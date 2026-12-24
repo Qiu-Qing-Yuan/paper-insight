@@ -7,6 +7,7 @@ import AppSidebar from './components/AppSidebar.vue'
 import TopBar from './components/TopBar.vue'
 import CommandPalette from './components/CommandPalette.vue'
 import FeedbackModal from './components/FeedbackModal.vue'
+import NoticeBar from './components/NoticeBar.vue'
 
 const store = usePapersStore()
 const route = useRoute()
@@ -25,9 +26,11 @@ watch(() => store.activeConference, conf => {
 </script>
 
 <template>
-  <div class="app">
+  <router-view v-if="route.meta.bare" />
+  <div v-else-if="route.matched.length" class="app">
     <AppSidebar />
     <div class="col">
+      <NoticeBar v-if="!route.meta.stage" />
       <TopBar />
       <main>
         <router-view v-slot="{ Component }">

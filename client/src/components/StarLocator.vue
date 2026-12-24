@@ -1,4 +1,5 @@
 <script lang="ts">
+import { confIndex } from '../atlas/data'
 import type { Atlas } from '../atlas/data'
 import { STAR } from '../atlas/engine'
 import { CONF_ORDER } from '../conf'
@@ -18,7 +19,7 @@ function chart(a: Atlas, size: number) {
   const tint = CONF_ORDER.map(c => [1, 3, 5].map(k => parseInt(STAR[c].slice(k, k + 2), 16) / 255))
   const gain = .8 * (size / 540) ** 2
   for (let i = 0; i < a.n; i++) {
-    const [x, y] = at(a, i, size), c = tint[(a.vol[i] / 3) | 0]
+    const [x, y] = at(a, i, size), c = tint[confIndex(a.vol[i])]
     const p = ((y | 0) * size + (x | 0)) * 3
     if (p < 0 || p + 2 >= sum.length) continue
     sum[p] += c[0] * gain; sum[p + 1] += c[1] * gain; sum[p + 2] += c[2] * gain

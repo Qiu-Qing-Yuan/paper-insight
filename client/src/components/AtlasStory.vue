@@ -1,16 +1,19 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { useRouter } from 'vue-router'
-import { loadAtlas, loadTitles, searchAtlas, volOf } from '../atlas/data'
+import { confOf, indexOf, loadAtlas, loadTitles, searchAtlas, volOf, yearOf } from '../atlas/data'
 import type { Atlas, Hits } from '../atlas/data'
 import { HEAT, STAR, StarEngine, WORLD } from '../atlas/engine'
 import { Labels } from '../atlas/labels'
-import { CONF_ORDER, fmt } from '../conf'
+import { BREADTH, REACH } from '../atlas/river'
+import type { Stream } from '../atlas/river'
+import { findRoute, Flight } from '../atlas/voyage'
+import { CONF_ORDER, fmt, yearSpan } from '../conf'
 import { setNight } from '../ui'
 import AppIcon from './AppIcon.vue'
 import YearBars from './YearBars.vue'
 
-// 首页的滚动叙事：书架 → 散成星空 → 按年分层 → 冷热变化 → 搜索点亮。
+// 首页的滚动叙事：书架 → 散成星空 → 按年分层 → 山势随年份起落 → 流成一条河 → 搜索点亮 → 一条航线。
 // 画布固定在背后，前景的文字按正常文档流滚动；不支持 WebGL2 时整段不出现，书架照常可用
 const props = defineProps<{ peek: { conf: string; year: number } | null }>()
 const router = useRouter()
@@ -20,19 +23,53 @@ const sky = ref<HTMLElement | null>(null)
 const canvas = ref<HTMLCanvasElement | null>(null)
 const labelHost = ref<HTMLElement | null>(null)
 const shade = ref<HTMLElement | null>(null)
+const trace = ref<HTMLCanvasElement | null>(null)
 const sheets = ref<HTMLElement[]>([])
 const atlas = shallowRef<Atlas | null>(null)
 const failed = ref(false)
 const scene = ref(0)
 
-const yearTotals = computed(() => [0, 1, 2].map(y => atlas.value?.counts.reduce((s, c, v) => s + (v % 3 === y ? c : 0), 0) || 0))
-const confTotals = computed(() => CONF_ORDER.map((_, c) => atlas.value?.counts.slice(c * 3, c * 3 + 3).reduce((a, b) => a + b, 0) || 0))
+const years = computed(() => atlas.value?.years || [])
+const last = computed(() => Math.max(1, years.value.length - 1))
+const yearNow = computed(() => years.value[Math.round(era.value)])
+/** 当年的会议录还没上线、占比沿用上一年的会议 */
+const pending = computed(() => {
+  const a = atlas.value
+  return a ? a.counts.flatMap((n, v) => (n ? [] : [`${confOf(v)} ${yearOf(v)}`])) : []
+})
 // 太小的区域涨跌不稳定，不进榜
 const ranked = computed(() => (atlas.value?.regions || []).filter(r => r.n >= 300).sort((a, b) => b.heat - a.heat))
 const rising = computed(() => ranked.value.slice(0, 5))
 const falling = computed(() => ranked.value.slice(-4).reverse())
 const beam = computed(() => atlas.value?.regions.find(r => r.name === '智能体'))
 const beamEl = ref<HTMLElement | null>(null)
+/** 地形走到第几年，由滚动位置决定 */
+const era = ref(0)
+const shareNow = (s: number[]) => { const i = Math.min(s.length - 2, era.value | 0); return s[i] + (s[i + 1] - s[i]) * (era.value - i) }
+
+// 河：每个大方向一条水流，滚动时水往新的年份流
+const streams = shallowRef<Stream[]>([])
+const mouths = ref<HTMLElement[]>([])
+const surge = computed(() => [...streams.value].sort((a, b) => (b.share[last.value] - b.share[0]) - (a.share[last.value] - a.share[0])))
+let opened = 0, laid = false
+
+// 最后一幕：真实的一条航线，随滚动画出来
+const FROM = ['ACL', 2023, '2023.acl-long.406'] as const, TO = ['ICML', 2024, 'rs8Sh2UASt'] as const
+const voyage = { path: '/atlas', query: { from: `${FROM[0]}-${FROM[1]}/${FROM[2]}`, to: `${TO[0]}-${TO[1]}/${TO[2]}` } }
+const stops = shallowRef<{ title: string; conf: string; year: number }[]>([])
+const drawn = ref(-1)
+let flight: Flight | null = null
+async function plot() {
+  if (flight || !atlas.value || !engine) return
+  try {
+    const a = atlas.value, t = await loadTitles()
+    const route = await findRoute(a, indexOf(a, t, FROM[2], FROM[0], FROM[1]), indexOf(a, t, TO[2], TO[0], TO[1]))
+    if (flight || !engine || route.length < 2) return
+    flight = new Flight(engine, route)
+    flight.held = true
+    stops.value = route.map(i => ({ title: t.titles[i], conf: confOf(a.vol[i]), year: yearOf(a.vol[i]) }))
+  } catch (e) { console.error(e) }
+}
 const pct = (v: number) => (v * 100).toFixed(1) + '%'
 
 const q = ref('')
@@ -57,19 +94,38 @@ function aim(s: number) {
   const sx = wide ? .34 : 0, sy = wide ? 0 : .34
   const d = wide ? engine.fit(.68, .92) : engine.fit(1.12)
   engine.strataGoal = s === 2 ? 1 : 0
+  engine.reliefGoal = s === 3 || s === 6 ? 1 : 0
+  engine.era = s === 6 ? null : era.value
+  engine.glowGoal = s === 6 ? .74 : 1
+  engine.flowGoal = s === 4 ? 1 : 0
+  if (s === 4) engine.drift = false
+  else { engine.drift = true; engine.front = years.value.length + 1 }
+  engine.signGoal = s === 3 ? 1 : 0
+  engine.signAt = wide ? { x: .69, y: .76, w: .54 } : { x: .5, y: .86, w: .8 }
   engine.goal = [
     { x: 0, y: 0, d: d * 1.05, pitch: .42, yaw: -.16, sx, sy },
     { x: 0, y: 0, d, pitch: .34, yaw: -.1, sx, sy },
     { x: 0, y: 0, d: engine.fit(wide ? .74 : 1.02, wide ? .8 : .62), pitch: 1.2, yaw: .22, sx: wide ? .42 : .08, sy: wide ? 0 : .42 },
-    { x: 1.8, y: 2.2, d: d * .86, pitch: .5, yaw: .1, sx, sy },
+    { x: 1, y: 1.2, d: d * (wide ? .84 : .92), pitch: 1.1, yaw: -.5, sx, sy: wide ? -.12 : sy },
+    bank(wide),
     { x: 0, y: 0, d, pitch: .18, yaw: 0, sx, sy },
+    { x: 0, y: 0, d, pitch: .86, yaw: 0, sx, sy },
   ][s]
+}
+
+/** 河的机位：宽屏给左边的文字和右边的水流名字留出位置 */
+function bank(wide: boolean) {
+  const W = engine!.width, H = engine!.height, fov = Math.tan(Math.PI / 9), pitch = .46
+  const l = wide ? W * .36 : 10, r = wide ? 196 : 10, t = H * .13, b = wide ? H * .16 : H * .62
+  const lean = BREADTH / 2 * Math.sin(pitch)
+  const d = Math.max(years.value.length * REACH / 2 / (fov * W / H * (1 - (l + r) / W)) + lean, (BREADTH / 2 * Math.cos(pitch) + .8) / (fov * (1 - (t + b) / H)) + lean * .3)
+  return { x: 0, y: 0, d, pitch, yaw: 0, sx: (l - r) / W, sy: (b - t) / H }
 }
 
 function repaint() {
   if (!engine) return
   if (scene.value === 3) engine.paint({ mode: 'heat' })
-  else engine.paint({ mode: 'conf', lit: scene.value === 4 ? hits.value?.set : null })
+  else engine.paint({ mode: 'conf', lit: scene.value === 5 ? hits.value?.set : null })
 }
 
 let seek = 0
@@ -115,6 +171,22 @@ function sync() {
   let s = 0
   scenes.forEach((el, i) => { if (el.getBoundingClientRect().top - top < H * .62) s = i + 1 })
   if (s !== scene.value) scene.value = s
+  if (s === 3) {
+    // 滚动就是时间：山势从最早一年走到最新一年，镜头同时绕着山转
+    const box = scenes[2].getBoundingClientRect()
+    era.value = Math.round(clamp((H * .3 - (box.top - top)) / Math.max(1, box.height - H * .85)) * last.value * 100) / 100
+    engine.era = era.value
+    engine.goal.yaw = -.5 + era.value / last.value * .6
+  }
+  if (s === 4) {
+    const box = scenes[3].getBoundingClientRect(), Y = years.value.length
+    engine.front = still ? Y + 1 : 1 + clamp((H * .4 - (box.top - top)) / Math.max(1, box.height - H * .95)) * (Y + .1)
+  }
+  if (s === 6 && flight) {
+    const box = scenes[5].getBoundingClientRect(), n = stops.value.length - 1
+    flight.reveal = still ? 1 : clamp((H * .5 - (box.top - top)) / Math.max(1, box.height - H * 1.02))
+    drawn.value = Math.floor(flight.reveal * n + .02)
+  }
   // 舞台底部离开视口过半时天亮
   setNight(engine.night > .5 && root.value.getBoundingClientRect().bottom - top > H * .55)
 }
@@ -122,12 +194,40 @@ function sync() {
 function frame(dt: number) {
   if (!engine) return
   sync()
+  if (flight && trace.value) {
+    const on = scene.value === 6, el = trace.value, w = Math.round(engine.width * engine.dpr), h = Math.round(engine.height * engine.dpr)
+    if (on || el.dataset.on) {
+      if (el.width !== w || el.height !== h) { el.width = w; el.height = h }
+      const ctx = el.getContext('2d')!
+      ctx.setTransform(engine.dpr, 0, 0, engine.dpr, 0, 0)
+      ctx.clearRect(0, 0, engine.width, engine.height)
+      el.dataset.on = on ? '1' : ''
+      if (on) {
+        const wide = engine.width > 860
+        flight.step(dt, { sx: wide ? .34 : 0, sy: wide ? 0 : .34, free: wide ? .62 : 1 })
+        flight.draw(ctx)
+      }
+    }
+  }
   if (labels) {
     const box = scenes[scene.value - 1]?.firstElementChild?.getBoundingClientRect(), base = sky.value!.getBoundingClientRect()
     labels.avoid = box ? [{ x: box.left - base.left, y: box.top - base.top, w: box.width, h: box.height }] : []
-    labels.show = engine.morph > .96 && scene.value > 0 && scene.value !== 2 && !(scene.value === 4 && hits.value)
+    labels.show = engine.morph > .96 && scene.value > 0 && scene.value !== 2 && scene.value !== 4 && engine.flow < .02 && !(scene.value === 5 && hits.value)
     labels.update(dt)
   }
+  // 水流的名字写在入海口，水到了才出现
+  const Y = years.value.length, arrived = scene.value === 4 && engine.flow > .97 && engine.width > 860 ? smooth((engine.front - Y + .2) / .25) : 0
+  opened += (arrived - opened) * Math.min(1, dt * 5)
+  if (opened > .004 && engine.width > 860) {
+    const list = mouths.value.map((el, k) => {
+      const edge = streams.value[k].regions.map(r => engine!.lane(r, Y - .02))
+      const [x, y] = engine!.project(engine!.reach(Y - .02), (Math.max(...edge.map(l => l[0] + l[1])) + Math.min(...edge.map(l => l[0] - l[1]))) / 2)
+      return { el, x, y }
+    }).sort((a, b) => a.y - b.y)
+    for (let k = 0; k < 16; k++) for (let i = 1; i < list.length; i++) { const over = 23 - (list[i].y - list[i - 1].y); if (over > 0) { list[i - 1].y -= over / 2; list[i].y += over / 2 } }
+    for (const { el, x, y } of list) el.style.transform = `translate(${(x + 12).toFixed(1)}px, ${y.toFixed(1)}px) translateY(-50%)`
+  }
+  mouths.value.forEach(el => { el.style.opacity = opened.toFixed(3) })
   const open = smooth((engine.strata - .6) / .35) * (scene.value === 2 ? 1 : 0)
   sheets.value.forEach((el, y) => {
     const yaw = engine!.cam.yaw
@@ -141,7 +241,7 @@ function frame(dt: number) {
   if (r && beamEl.value) {
     beamEl.value.style.opacity = open.toFixed(3)
     if (open > .01) {
-      const at = [0, 1, 2].map(y => engine!.project(r.x * WORLD, r.y * WORLD, engine!.sheetZ(y)))
+      const at = years.value.map((_, y) => engine!.project(r.x * WORLD, r.y * WORLD, engine!.sheetZ(y)))
       beamEl.value.querySelector('path')!.setAttribute('d', `M${at.map(p => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('L')}`)
       beamEl.value.querySelectorAll<HTMLElement>('.stop').forEach((el, y) => { el.style.transform = `translate(${at[y][0].toFixed(1)}px, ${at[y][1].toFixed(1)}px) translate(14px, -50%)` })
     }
@@ -152,6 +252,10 @@ watch(scene, s => {
   aim(s)
   repaint()
   if (s >= 2) loadTitles().catch(() => {})
+  if (s >= 3 && engine && !laid) { laid = true; engine.lay() }
+  if (s >= 4) plot()
+  // 山势趁读第一段文字时算好，免得滚到那里才卡一下
+  if (s >= 1) (window.requestIdleCallback || setTimeout)(() => engine?.raise())
 })
 watch(() => props.peek, p => { if (engine) engine.peekGoal = p ? volOf(p.conf, p.year) : -1 })
 
@@ -175,6 +279,7 @@ onMounted(async () => {
   }
   engine.morph = 0
   engine.night = 0
+  streams.value = engine.streams
   labels = new Labels(labelHost.value!, engine)
   const measure = () => {
     engine!.resize(sky.value!.clientWidth, sky.value!.clientHeight)
@@ -211,9 +316,11 @@ onUnmounted(() => {
     <div v-if="!failed" ref="sky" class="sky" aria-hidden="true">
       <canvas ref="canvas"></canvas>
       <div ref="shade" class="shade"></div>
+      <canvas ref="trace"></canvas>
       <div ref="labelHost" class="labels" data-theme="dark"></div>
-      <div v-for="(y, i) in [2023, 2024, 2025]" :key="y" ref="sheets" class="sheet num">{{ y }}<span>{{ fmt(yearTotals[i]) }} 篇</span></div>
-      <div v-if="beam" ref="beamEl" class="beam"><svg><path /></svg><span v-for="(n, i) in beam.years" :key="i" class="stop"><template v-if="i === 2">{{ beam.name }}&nbsp;</template><b class="num">{{ n }}</b> 篇</span></div>
+      <div v-for="(y, i) in years" :key="y" ref="sheets" class="sheet num">{{ y }}<span>{{ fmt(atlas!.yearTotals[i]) }} 篇</span></div>
+      <div v-for="s in streams" :key="s.name" ref="mouths" class="mouth">{{ s.name }}<span class="num">{{ pct(s.share[last]) }}</span></div>
+      <div v-if="beam" ref="beamEl" class="beam"><svg><path /></svg><span v-for="(n, i) in beam.years" :key="i" class="stop"><template v-if="i === last">{{ beam.name }}&nbsp;</template><b class="num">{{ n }}</b> 篇</span></div>
     </div>
 
     <div class="flow">
@@ -225,38 +332,47 @@ onUnmounted(() => {
           <div class="words">
             <h2>书拆开以后，<br>论文自己找到了位置</h2>
             <p>每个光点是一篇论文，没有一颗是装饰。位置只由标题和摘要决定：写的内容越像，离得越近。不看会议，也不看年份。</p>
-            <ul class="legend"><li v-for="(c, i) in CONF_ORDER" :key="c"><i :style="{ background: STAR[c] }"></i>{{ c }} <span class="num">{{ fmt(confTotals[i]) }}</span></li></ul>
+            <ul class="legend"><li v-for="(c, i) in CONF_ORDER" :key="c"><i :style="{ background: STAR[c] }"></i>{{ c }} <span class="num">{{ fmt(atlas?.confTotals[i] || 0) }}</span></li></ul>
             <p v-if="atlas?.uncategorized" class="aside">按标题关键词分类时，有 <b class="num">{{ fmt(atlas.uncategorized) }}</b> 篇论文只能归进「其他」。在这里，它们都有了邻居。</p>
           </div>
         </article>
 
         <article class="scene" data-theme="dark">
           <div class="words">
-            <h2>把三年一层层拉开</h2>
-            <p>从下往上是 2023、2024、2025。同一片区域上下对着看，就能分辨哪里变密，哪里变稀。</p>
-            <p v-if="beam" class="aside">竖线穿过的是「{{ beam.name }}」：三年里从 <b class="num">{{ beam.years[0] }}</b> 篇长到 <b class="num">{{ beam.years[2] }}</b> 篇。</p>
+            <h2>把{{ yearSpan(years.length || 3) }}一层层拉开</h2>
+            <p>从下往上是 {{ years.join('、') }}。同一片区域上下对着看，就能分辨哪里变密，哪里变稀。</p>
+            <p v-if="beam" class="aside">竖线穿过的是「{{ beam.name }}」：{{ yearSpan(years.length) }}里从 <b class="num">{{ fmt(beam.years[0]) }}</b> 篇长到 <b class="num">{{ fmt(beam.years[last]) }}</b> 篇。</p>
           </div>
         </article>
 
         <article class="scene tall" data-theme="dark">
           <div class="words">
             <h2>研究的重心正在移动</h2>
-            <p><b :style="{ color: HEAT.hot }">暖色</b>区域 2025 年的占比高于 2023 年，<b :style="{ color: HEAT.cold }">冷色</b>区域低于 2023 年。</p>
+            <p>山有多高，当年的论文在那里就有多密。继续往下滚，时间从 {{ years[0] }} 走到 {{ years[last] }}：<b :style="{ color: HEAT.hot }">暖色</b>的山在隆起，<b :style="{ color: HEAT.cold }">冷色</b>的山在沉下去。</p>
             <div class="moves">
               <table>
-                <caption>升温最快</caption>
-                <tbody><tr v-for="r in rising" :key="r.name"><th scope="row">{{ r.name }}</th><td class="num">{{ pct(r.share[0]) }}</td><td class="arrow" :style="{ color: HEAT.hot }" aria-label="升至">→</td><td class="num"><b>{{ pct(r.share[2]) }}</b></td></tr></tbody>
+                <thead><tr><th scope="col">升温最快</th><td class="num">{{ years[0] }}</td><td></td><td class="num">{{ yearNow }}</td></tr></thead>
+                <tbody><tr v-for="r in rising" :key="r.name"><th scope="row">{{ r.name }}</th><td class="num">{{ pct(r.share[0]) }}</td><td class="arrow" :style="{ color: HEAT.hot }" aria-label="升至">→</td><td class="num"><b>{{ pct(shareNow(r.share)) }}</b></td></tr></tbody>
               </table>
               <table>
-                <caption>降温最快</caption>
-                <tbody><tr v-for="r in falling" :key="r.name"><th scope="row">{{ r.name }}</th><td class="num">{{ pct(r.share[0]) }}</td><td class="arrow" :style="{ color: HEAT.cold }" aria-label="降至">→</td><td class="num"><b>{{ pct(r.share[2]) }}</b></td></tr></tbody>
+                <thead><tr><th scope="col">降温最快</th><td class="num">{{ years[0] }}</td><td></td><td class="num">{{ yearNow }}</td></tr></thead>
+                <tbody><tr v-for="r in falling" :key="r.name"><th scope="row">{{ r.name }}</th><td class="num">{{ pct(r.share[0]) }}</td><td class="arrow" :style="{ color: HEAT.cold }" aria-label="降至">→</td><td class="num"><b>{{ pct(shareNow(r.share)) }}</b></td></tr></tbody>
               </table>
             </div>
-            <p class="foot">2023 年到 2025 年，先算每个会议内部的占比，再对五个会议取平均，按变化倍数排序。不含 Workshop 和不足 300 篇的区域。</p>
+            <p class="foot">{{ years[0] }} 年到 {{ years[last] }} 年，先算每个会议内部的占比，再对五个会议取平均，按变化倍数排序。不含 Workshop 和不足 300 篇的区域。山的高度做了拉伸。<template v-if="pending.length">{{ pending.join('、') }} 的会议录还没上线，占比沿用上一年。</template></p>
           </div>
         </article>
 
-        <article class="scene last" data-theme="dark">
+        <article class="scene" data-theme="dark">
+          <div class="words">
+            <h2>把这些年连起来，<br>就流成一条河</h2>
+            <p>每条水流是一个研究方向，宽度是它当年的占比；名次变了，水流就换位置。</p>
+            <p v-if="surge.length" class="aside">「{{ surge[0].name }}」从 <b class="num">{{ pct(surge[0].share[0]) }}</b> 涨到 <b class="num">{{ pct(surge[0].share[last]) }}</b>，「{{ surge[surge.length - 1].name }}」从 <b class="num">{{ pct(surge[surge.length - 1].share[0]) }}</b> 退到 <b class="num">{{ pct(surge[surge.length - 1].share[last]) }}</b>。</p>
+            <router-link to="/trends" class="enter wade"><AppIcon name="river" :size="19" />走进思潮之河</router-link>
+          </div>
+        </article>
+
+        <article class="scene" data-theme="dark">
           <div class="words">
             <h2>说一个词，<br>看它亮在哪里</h2>
             <form class="ask" role="search" @submit.prevent="router.push({ path: '/atlas', query: q ? { q } : {} })">
@@ -265,10 +381,24 @@ onUnmounted(() => {
             </form>
             <div class="chips"><button v-for="w in WORDS" :key="w" lang="en" :aria-pressed="q === w" @click="run(q === w ? '' : w)">{{ w }}</button></div>
             <div class="result" aria-live="polite">
-              <template v-if="hits"><p><b class="num">{{ fmt(hits.total) }}</b> 篇{{ hits.regions ? '论文在这片区域' : '论文的标题里有它' }}</p><YearBars :values="hits.years" :totals="yearTotals" /></template>
+              <template v-if="hits"><p><b class="num">{{ fmt(hits.total) }}</b> 篇{{ hits.regions ? '论文在这片区域' : '论文的标题里有它' }}</p><YearBars :values="hits.years" :totals="atlas!.yearTotals" /></template>
               <p v-else-if="searching">正在载入标题…</p>
             </div>
             <router-link :to="{ path: '/atlas', query: q ? { q } : {} }" class="enter">走进星图<AppIcon name="right" :size="18" /></router-link>
+          </div>
+        </article>
+
+        <article class="scene last" data-theme="dark">
+          <div class="words">
+            <h2>任意两篇论文，<br>平均只隔 <span class="num">{{ atlas?.hops[0].toFixed(1) || 6 }}</span> 站</h2>
+            <p>每篇论文都连着内容最接近的 8 篇，一站接一站，写诗也能走到蛋白质。</p>
+            <ol class="stops">
+              <li v-for="(s, k) in stops" :key="k" :class="{ on: k <= drawn }"><i :style="{ borderColor: STAR[s.conf] }"></i><span lang="en">{{ s.title }}</span></li>
+            </ol>
+            <div class="fly">
+              <router-link :to="voyage" class="enter"><AppIcon name="route" :size="19" />飞这一条</router-link>
+              <router-link :to="{ path: '/atlas', query: { trip: '1' } }" class="own">自己选两篇</router-link>
+            </div>
           </div>
         </article>
       </template>
@@ -291,15 +421,20 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .sheet { position: absolute; left: 0; top: 0; opacity: 0; padding-right: 14px; text-align: right; white-space: nowrap; color: #e8edea; font-size: 24px; font-weight: 700; line-height: 1.2; text-shadow: 0 0 14px #060a0b, 0 0 4px #060a0b; }
 .sheet span { display: block; font-size: 13px; font-weight: 450; color: #aeb9b5; }
 
+.mouth { position: absolute; left: 0; top: 0; opacity: 0; white-space: nowrap; font-size: 14.5px; font-weight: 600; line-height: 1.25; color: #eef3f0; }
+.mouth .num { margin-left: 7px; font-size: 13px; font-weight: 500; color: #aeb9b5; }
+.wade { margin-top: 26px; }
+
 .flow { position: relative; margin-top: calc(-1 * var(--stage)); }
 .hero { min-height: var(--stage); }
 .gap { height: 34vh; }
 .scene { min-height: 150vh; color: var(--ink); max-width: 1320px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); }
-.scene.tall { min-height: 165vh; }
-.scene.last { min-height: calc(var(--stage) + 20vh); }
+.scene.tall { min-height: 300vh; }
+.scene.last { min-height: 230vh; }
 .words { position: sticky; top: calc(var(--bar-h) + 13vh); width: min(410px, 100%); }
 h2 { font-size: clamp(28px, 3vw, 43px); font-weight: 680; line-height: 1.22; letter-spacing: -.005em; text-shadow: 0 0 30px #060a0b; }
 .words > p { margin-top: 18px; font-size: 16.5px; line-height: 1.85; color: #c5cfcb; }
+.words > p b { white-space: nowrap; }
 .words > .aside { font-size: 15px; color: var(--ink-2); }
 .words > .aside b { color: var(--ink); }
 .words > .foot { font-size: 13px; line-height: 1.7; color: var(--ink-3); }
@@ -310,7 +445,7 @@ h2 { font-size: clamp(28px, 3vw, 43px); font-weight: 680; line-height: 1.22; let
 
 .moves { display: grid; gap: 22px; margin-top: 24px; }
 table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-caption { text-align: left; font-size: 13px; color: var(--ink-3); padding-bottom: 6px; }
+thead th, thead td { font-size: 13px; font-weight: 500; color: var(--ink-3); }
 th { text-align: left; font-weight: 550; padding: 6px 0; }
 td { text-align: right; width: 54px; color: var(--ink-2); }
 td b { color: var(--ink); }
@@ -331,13 +466,30 @@ tr + tr { border-top: 1px solid rgb(255 255 255 / .09); }
 .enter { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px 0 24px; border-radius: var(--r); background: #f2f5f3; color: #0b1011; font-size: 16px; font-weight: 650; transition: background .15s, transform .2s var(--ease); }
 .enter:hover { background: #fff; transform: translateX(4px); }
 
+.stops { margin-top: 22px; }
+.stops li { position: relative; display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 13px; padding-bottom: 11px; opacity: .2; transition: opacity .45s; }
+.stops li.on { opacity: 1; }
+.stops i { width: 14px; height: 14px; margin-top: 4px; border-radius: 50%; border: 3px solid; background: #fff; }
+.stops li:not(:last-child)::before { content: ''; position: absolute; left: 6px; top: 20px; bottom: -3px; width: 2px; background: rgb(255 255 255 / .28); }
+.stops span { font-family: var(--serif); font-size: 15.5px; font-weight: 560; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #eaf0ed; }
+.fly { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; margin-top: 18px; }
+.own { font-size: 15.5px; font-weight: 600; text-decoration: underline; text-decoration-color: rgb(255 255 255 / .4); text-underline-offset: 5px; }
+.own:hover { text-decoration-color: #fff; }
+
 @media (min-width: 901px) { .scene.last { padding-bottom: 72px; } }
 @media (max-width: 900px) {
   .shade { background: linear-gradient(0deg, rgb(4 7 8 / .94), rgb(4 7 8 / .8) 44%, transparent 68%); }
   .words { position: sticky; top: auto; bottom: 0; width: auto; max-width: 560px; }
   .scene { display: flex; flex-direction: column; justify-content: flex-end; min-height: 140vh; padding-bottom: 92px; }
-  .scene .words { top: 46vh; bottom: auto; margin-top: 40vh; }
-  .scene.last { min-height: 130vh; }
+  .scene .words { top: calc(46vh - 56px); bottom: auto; margin: 40vh -20px 0; padding: 56px 20px 0; background: linear-gradient(transparent, rgb(4 7 8 / .86) 64px); }
+  .scene.tall, .scene.last { justify-content: flex-start; }
+  .scene.tall .words, .scene.last .words { top: calc(41vh - 56px); }
+  .moves table:first-child tbody tr:nth-child(n + 4), .moves table:last-child tbody tr:nth-child(n + 3) { display: none; }
+  .scene.tall { min-height: 260vh; }
+  .scene.last { min-height: 220vh; }
+  .stops li { padding-bottom: 6px; }
+  .stops span { font-size: 14px; }
+  .stops { margin-top: 14px; }
   .words > p { font-size: 15.5px; line-height: 1.75; margin-top: 12px; }
   .legend { margin-top: 16px; }
   .moves { gap: 14px; margin-top: 14px; }

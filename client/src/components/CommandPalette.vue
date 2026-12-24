@@ -20,7 +20,7 @@ let opener: HTMLElement | null = null
 interface Item { group: string; title: string; note: string; to: RouteLocationRaw; paper?: boolean }
 
 const pages: Item[] = [
-  ['首页', '/'], ['论文星图', '/atlas'], ['数据总览', '/overview'], ['论文列表', '/papers'], ['词云分析', '/wordcloud'], ['统计图表', '/charts'],
+  ['首页', '/'], ['论文星图', '/atlas'], ['规划航线', '/atlas?trip=1'], ['思潮之河', '/trends'], ['馆藏与导入', '/library'], ['数据总览', '/overview'], ['论文列表', '/papers'], ['词云分析', '/wordcloud'], ['统计图表', '/charts'], ['留言板', '/board'],
   ['作者检索', '/tools'], ['我的收藏', '/favorites'], ['浏览历史', '/history'],
 ].map(([title, to]) => ({ group: '页面', title, note: '', to }))
 
@@ -31,6 +31,7 @@ const items = computed<Item[]>(() => {
   const out: Item[] = [
     { group: '搜索', title: `在 ${store.activeConference} ${store.activeYear} 中搜索“${term}”`, note: '标题、摘要、作者', to: { path: '/papers', query: { search: term } } },
     { group: '搜索', title: `在星图里点亮“${term}”`, note: '全部会议和年份的标题', to: { path: '/atlas', query: { q: term } } },
+    { group: '搜索', title: `看“${term}”逐年的涨落`, note: '思潮之河', to: { path: '/trends', query: { q: term } } },
   ]
   if (store.ready) {
     for (const [sub, n] of Object.entries(store.subcategories).sort((a, b) => b[1] - a[1])) {

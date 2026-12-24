@@ -6,10 +6,14 @@ import type { Atlas, Titles } from '../atlas/data'
 import { usePapersStore } from '../stores/papers'
 import { useLibraryStore } from '../stores/library'
 import { generateBibtex, paperLinkUrl, paperTo, relatedPapers, scholarUrl, sourcePage, SUBCATEGORY_EN } from '../utils'
-import { fmt, tierLabels, tierOf, venueLabel, volumeKey } from '../conf'
+import { fmt, tierOf, venueLabel, volumeKey } from '../conf'
 import type { Tier } from '../conf'
+import { isKeeper } from '../desk/api'
+import { site } from '../site'
 import AppIcon from '../components/AppIcon.vue'
 import StarLocator from '../components/StarLocator.vue'
+import ZhNote from '../components/ZhNote.vue'
+import { autoZh, translate, zhOf } from '../zh'
 
 // App.vue 保证挂载时当前卷已就绪
 const store = usePapersStore()
@@ -46,17 +50,26 @@ const near = computed(() => {
 const starLink = computed(() => ({ path: '/atlas', query: { at: `${volumeKey(store.activeConference, store.activeYear)}/${id.value}` } }))
 const source = computed(() => (paper.value ? sourcePage(paper.value) : null))
 const bibtex = computed(() => (paper.value ? generateBibtex(paper.value) : ''))
+const keeper = isKeeper()
 const fav = computed(() => library.isFavorite(id.value))
 
 const view = ref<'en' | 'zh' | 'both'>('en')
-const both = computed(() => !!paper.value?.abstract_en && !!paper.value?.abstract_zh)
+const zh = computed(() => (paper.value ? zhOf(paper.value) : null))
+const zhTitle = computed(() => zh.value?.zh?.title || '')
+const zhText = computed(() => paper.value?.abstract_zh || zh.value?.zh?.abstract || '')
+// 选了要看中文、而中文还没有时才去翻译
+function show(v: 'en' | 'zh' | 'both') {
+  view.value = v
+  if (v !== 'en' && paper.value && (!zhText.value || !zhTitle.value)) translate(paper.value)
+}
+watch(autoZh, on => { if (on && view.value === 'en') show('both') })
 
 // 同细分方向的层级构成
 const peers = computed(() => {
   const n: Record<Tier, number> = { 1: 0, 2: 0, 3: 0, 4: 0 }
   const list = store.papers.filter(p => p.subcategory === paper.value?.subcategory)
   for (const p of list) n[tierOf(p.venue)]++
-  const labels = tierLabels(store.activeConference)
+  const labels = store.labels
   return {
     total: list.length,
     parts: ([1, 2, 3, 4] as Tier[]).filter(t => n[t]).map(t => ({ tier: t, label: labels[t], count: n[t] })),
@@ -66,16 +79,20 @@ const peers = computed(() => {
 // 旧链接没有携带卷信息：到其他卷里查找
 const searching = ref(false)
 const notFound = ref(false)
+const hiddenHere = computed(() => Object.entries(site.fixes).some(([key, f]) => f.hidden && key.slice(key.indexOf('/') + 1) === id.value))
 watch([id, paper], async () => {
   notFound.value = false
   if (paper.value) {
     library.visit(paper.value)
-    view.value = both.value ? 'both' : 'en'
+    if (autoZh.value) show('both')
+    else view.value = zhText.value && paper.value.abstract_en ? 'both' : 'en'
     return
   }
   // 当前卷还没就位时不算找不到；就位后本页会重新挂载
   if (!store.ready || !route.path.startsWith('/paper/')) return
   const wanted = id.value
+  // 站长隐藏了的论文，不必翻遍各卷去找
+  if (hiddenHere.value) { notFound.value = true; return }
   searching.value = true
   const vol = await store.locate(wanted)
   searching.value = false
@@ -106,10 +123,12 @@ async function copyBibtex() {
 
     <header class="top">
       <h1 lang="en" class="vt-title">{{ paper.title }}</h1>
+      <p v-if="zhTitle && view !== 'en'" class="zh-title">{{ zhTitle }}</p>
       <p class="authors"><template v-for="(a, i) in paper.authors" :key="i"><router-link :to="{ path: '/papers', query: { search: a } }" :title="`查看 ${a} 在本卷的论文`">{{ a }}</router-link><template v-if="i < paper.authors.length - 1">, </template></template></p>
       <div class="acts">
         <a v-if="paperLinkUrl(paper)" class="btn btn-solid" :href="paperLinkUrl(paper)" target="_blank" rel="noopener">阅读 PDF<AppIcon name="external" :size="15" /></a>
         <button class="btn fav" :class="{ on: fav }" :aria-pressed="fav" @click="library.toggleFavorite(paper)"><AppIcon name="star" :size="17" />{{ fav ? '已收藏' : '收藏' }}</button>
+        <router-link v-if="keeper" class="btn" :to="{ path: '/admin', query: { tab: 'content', paper: `${volumeKey(store.activeConference, store.activeYear)}/${id}` } }">修改</router-link>
         <a v-if="source" class="btn" :href="source.url" target="_blank" rel="noopener">{{ source.label }}</a>
         <a class="btn" :href="scholarUrl(paper.title)" target="_blank" rel="noopener">Google Scholar</a>
       </div>
@@ -120,17 +139,18 @@ async function copyBibtex() {
         <section>
           <div class="section-head">
             <h2>摘要</h2>
-            <div v-if="both" class="seg" role="group" aria-label="摘要语言">
-              <button :aria-pressed="view === 'both'" @click="view = 'both'">对照</button>
-              <button :aria-pressed="view === 'en'" @click="view = 'en'">English</button>
-              <button :aria-pressed="view === 'zh'" @click="view = 'zh'">中文</button>
+            <div class="seg" role="group" aria-label="摘要语言">
+              <button :aria-pressed="view === 'both'" @click="show('both')">对照</button>
+              <button :aria-pressed="view === 'en'" @click="show('en')">English</button>
+              <button :aria-pressed="view === 'zh'" @click="show('zh')">中文</button>
             </div>
-            <p v-else-if="!paper.abstract_zh">本卷暂无中文翻译</p>
           </div>
           <div class="abs" :class="view">
             <p v-if="view !== 'zh'" lang="en">{{ paper.abstract_en || '暂无英文摘要' }}</p>
-            <p v-if="view !== 'en'">{{ paper.abstract_zh }}</p>
+            <p v-if="view !== 'en' && (zhText || !paper.abstract_en)">{{ zhText || '暂无摘要' }}</p>
+            <div v-else-if="view !== 'en'" class="blank" :class="{ busy: zh?.busy }" aria-hidden="true"><i v-for="k in 9" :key="k"></i></div>
           </div>
+          <ZhNote v-if="view !== 'en'" :paper="paper" />
         </section>
 
         <section class="section">
@@ -157,6 +177,7 @@ async function copyBibtex() {
             <StarLocator v-if="spot" :atlas="spot.atlas" :index="spot.i" :near="spot.near" />
           </router-link>
           <p v-if="spot">位于「{{ spot.atlas.regions[spot.atlas.region[spot.i]].name }}」<router-link :to="starLink">走进星图<AppIcon name="right" :size="13" /></router-link></p>
+          <router-link :to="{ path: '/atlas', query: { from: starLink.query.at } }" class="btn launch"><AppIcon name="route" :size="17" />从这篇飞到另一篇</router-link>
         </section>
         <section>
           <h2>论文信息</h2>
@@ -179,7 +200,7 @@ async function copyBibtex() {
 
   <div v-else class="wrap">
     <div v-if="searching" class="empty" role="status"><strong>正在各卷中查找这篇论文</strong>链接里没有注明所在的会议，可能需要一点时间</div>
-    <div v-else-if="notFound" class="empty"><strong>没有找到这篇论文</strong>编号 {{ id }} 不在已收录的会议录中<br><router-link to="/papers" class="btn">返回论文列表</router-link></div>
+    <div v-else-if="notFound" class="empty"><template v-if="hiddenHere"><strong>这篇论文已经不展示了</strong>站长把它从网站上撤下了<br></template><template v-else><strong>没有找到这篇论文</strong>编号 {{ id }} 不在已收录的会议录中<br></template><router-link to="/papers" class="btn">返回论文列表</router-link></div>
   </div>
 </template>
 
@@ -188,6 +209,8 @@ async function copyBibtex() {
 .crumbs a:hover { color: var(--c-t); text-decoration: underline; text-underline-offset: 3px; }
 .top { padding-bottom: 30px; margin-bottom: 34px; border-bottom: 6px solid var(--c); }
 .top h1 { font-size: clamp(27px, 3.7vw, 46px); font-weight: 650; line-height: 1.18; letter-spacing: -.008em; max-width: 24em; overflow-wrap: anywhere; }
+.zh-title { margin-top: 12px; font-family: var(--serif); font-size: clamp(18px, 2vw, 25px); line-height: 1.45; color: var(--ink-2); max-width: 30em; animation: zh-in .5s var(--ease); }
+@keyframes zh-in { from { opacity: 0; transform: translateY(-6px); } }
 .authors { margin-top: 16px; font-family: var(--serif); font-size: 17px; line-height: 1.6; color: var(--ink-2); max-width: 74ch; }
 .authors a:hover { color: var(--c-t); text-decoration: underline; text-underline-offset: 3px; }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
@@ -199,6 +222,12 @@ async function copyBibtex() {
 .abs { font-family: var(--serif); font-size: 18px; line-height: 1.68; }
 .abs p { max-width: 68ch; hanging-punctuation: first; }
 .abs p:not([lang]) { font-size: 16.5px; line-height: 1.95; }
+.blank { display: grid; align-content: start; gap: 17px; padding-top: 9px; }
+.blank i { height: 13px; background: var(--sunken); border-radius: var(--r); }
+.blank i:last-child { width: 46%; }
+.blank.busy i { background: linear-gradient(90deg, var(--sunken) 30%, var(--line) 50%, var(--sunken) 70%) 0 0 / 300% 100%; animation: sweep 1.4s linear infinite; }
+@keyframes sweep { from { background-position: 100% 0; } to { background-position: 0 0; } }
+.abs.both .blank { padding-left: 32px; border-left: 1px solid var(--line); }
 .abs.both { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; font-size: 16.5px; }
 .abs.both p:not([lang]) { font-size: 15.5px; padding-left: 32px; border-left: 1px solid var(--line); }
 pre { font-family: var(--mono); font-size: 13px; line-height: 1.65; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -226,9 +255,10 @@ dd.tier-tag { font-size: 14px; font-weight: 450; color: var(--ink); }
 .window { display: block; aspect-ratio: 1; background: #060a0b; border-radius: var(--r-lg); overflow: hidden; }
 .locate p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; margin-top: 10px; font-size: 14px; color: var(--ink-2); }
 .locate p a { display: inline-flex; align-items: center; gap: 3px; font-weight: 600; color: var(--c-t); }
+.launch { width: 100%; margin-top: 12px; }
 .locate p a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-@media (max-width: 1180px) { .abs.both { grid-template-columns: 1fr; gap: 20px; } .abs.both p:not([lang]) { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--line); } }
+@media (max-width: 1180px) { .abs.both { grid-template-columns: 1fr; gap: 20px; } .abs.both p:not([lang]) { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--line); } .abs.both .blank { padding: 20px 0 0; border-left: 0; } }
 @media (max-width: 960px) { .cols { grid-template-columns: minmax(0, 1fr); gap: 44px; } .window { max-width: 420px; } }
 @media (max-width: 640px) { .near { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .acts .btn { flex: 1 1 calc(50% - 4px); } .abs { font-size: 17px; } }

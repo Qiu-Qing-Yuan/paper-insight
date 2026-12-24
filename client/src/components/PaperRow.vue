@@ -4,13 +4,27 @@ import type { Paper } from '../types'
 import { useLibraryStore } from '../stores/library'
 import { paperLinkUrl, paperTo, scholarUrl, splitHits } from '../utils'
 import { tierOf, venueLabel } from '../conf'
+import { autoZh, translate, zhOf } from '../zh'
 import AppIcon from './AppIcon.vue'
+import ZhNote from './ZhNote.vue'
 
 const props = withDefaults(defineProps<{ paper: Paper; index?: number; q?: string; showVolume?: boolean }>(), { q: '' })
 const library = useLibraryStore()
 
 const expanded = ref(false)
-const abstract = computed(() => props.paper.abstract_zh || props.paper.abstract_en || '')
+const zh = computed(() => zhOf(props.paper))
+const zhTitle = computed(() => zh.value.zh?.title || '')
+const zhText = computed(() => props.paper.abstract_zh || zh.value.zh?.abstract || '')
+const chinese = ref(!!props.paper.abstract_zh || autoZh.value)
+const abstract = computed(() => (chinese.value && zhText.value) || props.paper.abstract_en || zhText.value)
+function toggle() {
+  expanded.value = !expanded.value
+  if (expanded.value && chinese.value && !zhText.value) translate(props.paper)
+}
+function swap() {
+  chinese.value = !chinese.value
+  if (chinese.value && !zhText.value) translate(props.paper)
+}
 const authors = computed(() => {
   const a = props.paper.authors || []
   return a.length > 4 ? `${a.slice(0, 4).join(', ')} 等 ${a.length} 人` : a.join(', ')
@@ -23,13 +37,15 @@ const fav = computed(() => library.isFavorite(props.paper.id))
     <span v-if="index !== undefined" class="idx num">{{ index }}</span>
     <div class="body">
       <h3 class="vt-source"><router-link :to="paperTo(paper)"><template v-for="(s, i) in splitHits(paper.title, q)" :key="i"><mark v-if="s.hit">{{ s.text }}</mark><template v-else>{{ s.text }}</template></template></router-link></h3>
+      <p v-if="zhTitle && (autoZh || expanded)" class="zh-title">{{ zhTitle }}</p>
       <p v-if="authors" class="authors"><template v-for="(s, i) in splitHits(authors, q)" :key="i"><mark v-if="s.hit">{{ s.text }}</mark><template v-else>{{ s.text }}</template></template></p>
-      <p v-if="abstract && expanded" class="abs">{{ abstract }}</p>
+      <template v-if="abstract && expanded"><p class="abs" :lang="chinese && zhText ? undefined : 'en'">{{ abstract }}</p><ZhNote v-if="chinese" class="note" :paper="paper" /></template>
       <div class="meta">
         <span v-if="showVolume && paper.source" class="vol">{{ paper.source }} <span class="num">{{ paper.year }}</span></span>
         <span v-if="paper.venue" class="tier-tag"><i class="swatch" :data-tier="tierOf(paper.venue)"></i>{{ venueLabel(paper.venue) }}</span>
         <span v-if="paper.subcategory">{{ paper.subcategory }}</span>
-        <button v-if="abstract" class="act" :aria-expanded="expanded" @click="expanded = !expanded">{{ expanded ? '收起摘要' : '摘要' }}</button>
+        <button v-if="abstract" class="act" :aria-expanded="expanded" @click="toggle">{{ expanded ? '收起摘要' : '摘要' }}</button>
+        <button v-if="expanded && paper.abstract_en" class="act" @click="swap">{{ chinese ? '看英文' : '译成中文' }}</button>
         <a v-if="paperLinkUrl(paper)" class="act" :href="paperLinkUrl(paper)" target="_blank" rel="noopener">PDF</a>
         <a class="act" :href="scholarUrl(paper.title)" target="_blank" rel="noopener">Scholar</a>
       </div>
@@ -51,6 +67,8 @@ h3 a::after { content: ''; position: absolute; inset: 0; }
 h3 a:focus-visible { outline: none; }
 h3 a:focus-visible::after { outline: 2px solid var(--c-t); outline-offset: -2px; }
 .row:hover h3 { color: var(--c-t); }
+.zh-title { margin-top: 3px; font-family: var(--serif); font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+.note { position: relative; z-index: 1; margin-top: 10px; max-width: 72ch; }
 .authors { margin-top: 4px; font-size: 14px; color: var(--ink-2); }
 .abs { position: relative; z-index: 1; margin-top: 10px; font-family: var(--serif); font-size: 15.5px; line-height: 1.7; color: var(--ink-2); max-width: 72ch; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 9px; font-size: 13px; color: var(--ink-3); }

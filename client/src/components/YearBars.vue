@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { YEARS } from '../atlas/data'
 import { fmt } from '../conf'
 
-// 三年走势：条长是占当年收录论文的比例，数字是篇数
+// 逐年走势：条长是占当年收录论文的比例，数字是篇数
 const props = defineProps<{ values: number[]; totals: number[] }>()
 const rows = computed(() => {
   const share = props.values.map((v, i) => (props.totals[i] ? v / props.totals[i] : 0))
   const top = Math.max(...share, 1e-9)
-  return [2023, 2024, 2025].map((year, i) => ({ year, n: props.values[i], share: share[i], w: share[i] / top }))
+  return YEARS.map((year, i) => ({ year, n: props.values[i], share: share[i], w: share[i] / top }))
 })
 </script>
 

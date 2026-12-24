@@ -34,17 +34,19 @@ export type Tier = 1 | 2 | 3 | 4
 
 const OTHER_VENUES = ['系统演示', '学生研讨会', '教程', '工业Track']
 
+// 「录用」：官方会议录没有标明 Oral / Spotlight / Poster 的年份
 export function tierOf(venue: string | undefined): Tier {
   if (!venue) return 4
   if (venue === 'Oral' || venue.startsWith('主会')) return 1
   if (venue === 'Spotlight' || venue === 'Findings') return 2
-  if (venue === 'Poster' || venue.startsWith('Workshop')) return 3
+  if (venue === 'Poster' || venue === '录用' || venue.startsWith('Workshop')) return 3
   return 4
 }
 
-export function tierLabels(conf: string): Record<Tier, string> {
+/** graded：这一卷是否区分了 Oral / Spotlight / Poster */
+export function tierLabels(conf: string, graded = true): Record<Tier, string> {
   return isOpenReviewConf(conf)
-    ? { 1: 'Oral', 2: 'Spotlight', 3: 'Poster', 4: '其他' }
+    ? { 1: 'Oral', 2: 'Spotlight', 3: graded ? 'Poster' : '录用', 4: '其他' }
     : { 1: '主会', 2: 'Findings', 3: 'Workshop', 4: '其他' }
 }
 
@@ -59,10 +61,12 @@ export function venueLabel(venue: string | undefined): string {
 export function matchVenue(venue: string | undefined, wanted: string): boolean {
   const v = venue || ''
   if (!wanted) return true
-  if (wanted === '主会') return v.startsWith('主会') || ['Oral', 'Spotlight', 'Poster'].includes(v)
+  if (wanted === '主会') return v.startsWith('主会') || ['Oral', 'Spotlight', 'Poster', '录用'].includes(v)
   if (wanted === '其他') return OTHER_VENUES.includes(v)
   if (wanted === 'Workshop') return v.startsWith('Workshop')
   return v === wanted
 }
 
 export const fmt = (n: number) => n.toLocaleString('en-US')
+/** 三年、四年…… */
+export const yearSpan = (n: number) => (['零', '一', '两', '三', '四', '五', '六', '七', '八', '九', '十'][n] || n) + '年'

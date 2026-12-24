@@ -3,12 +3,17 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 import HomePage from './views/HomePage.vue'
 import { usePapersStore } from './stores/papers'
 import { parseVolume } from './conf'
+import { countVisits } from './visit'
 
 declare module 'vue-router' {
   interface RouteMeta {
     title: string
     /** 页面依赖当前卷的论文数据；由 App.vue 统一加载并处理加载 / 失败状态 */
     data?: boolean
+    /** 不带站点的侧栏和顶栏（管理后台） */
+    bare?: boolean
+    /** 画面占满一屏，不放公告条 */
+    stage?: boolean
   }
 }
 
@@ -17,7 +22,9 @@ const router = createRouter({
   history: createWebHashHistory(),
   routes: [
     { path: '/', component: HomePage, meta: { title: '首页' } },
-    { path: '/atlas', component: () => import('./views/AtlasPage.vue'), meta: { title: '论文星图' } },
+    { path: '/atlas', component: () => import('./views/AtlasPage.vue'), meta: { title: '论文星图', stage: true } },
+    { path: '/trends', component: () => import('./views/TrendsPage.vue'), meta: { title: '思潮之河', stage: true } },
+    { path: '/library', component: () => import('./views/LibraryPage.vue'), meta: { title: '馆藏' } },
     { path: '/overview', component: () => import('./views/OverviewPage.vue'), meta: { title: '数据总览', data: true } },
     { path: '/papers', component: () => import('./views/PapersPage.vue'), meta: { title: '论文列表', data: true } },
     { path: '/paper/:id', component: () => import('./views/PaperDetailPage.vue'), meta: { title: '论文详情', data: true } },
@@ -26,6 +33,8 @@ const router = createRouter({
     { path: '/tools', component: () => import('./views/ToolsPage.vue'), meta: { title: '作者检索', data: true } },
     { path: '/favorites', component: () => import('./views/FavoritesPage.vue'), meta: { title: '我的收藏' } },
     { path: '/history', component: () => import('./views/HistoryPage.vue'), meta: { title: '浏览历史' } },
+    { path: '/board', component: () => import('./views/BoardPage.vue'), meta: { title: '留言板' } },
+    { path: '/admin', component: () => import('./views/AdminPage.vue'), meta: { title: '管理后台', bare: true } },
     { path: '/user', component: () => import('./views/UserCenterPage.vue'), meta: { title: '用户中心' } },
   ],
   scrollBehavior(to, from, saved) {
@@ -77,5 +86,7 @@ router.afterEach(async to => {
   await nextTick()
   done()
 })
+
+countVisits(router)
 
 export default router

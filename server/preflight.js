@@ -9,8 +9,8 @@ const CLIENT = path.join(BASE, 'client');
 const DIST = path.join(CLIENT, 'dist');
 const INDEX = path.join(DIST, 'index.html');
 
-// 这些文件变了，网页就需要重新构建
-const SOURCES = ['src', 'public', 'index.html', 'package.json', 'vite.config.ts'];
+// 这些文件变了，网页就需要重新构建。public/data 由服务器直接提供，不在其中
+const SOURCES = ['src', 'index.html', 'package.json', 'vite.config.ts'];
 
 function newestMtime(target) {
   const stat = fs.statSync(target, { throwIfNoEntry: false });

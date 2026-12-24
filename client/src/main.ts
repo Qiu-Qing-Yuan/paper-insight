@@ -7,6 +7,9 @@ import '@fontsource-variable/noto-serif-sc/index.css'
 import './style.css'
 import router from './router'
 import App from './App.vue'
+import { loadSite } from './site'
+
+loadSite()
 
 const app = createApp(App)
 app.use(createPinia())

@@ -1,6 +1,7 @@
 export interface Paper {
   id: string
   title: string
+  title_zh?: string
   authors: string[]
   venue: string
   abstract_en?: string
@@ -10,6 +11,8 @@ export interface Paper {
   source?: string
   year?: number
   pdf_url?: string
+  /** 官方会议录里的页面 */
+  page_url?: string
 }
 
 export interface Progress {
@@ -33,6 +36,8 @@ export interface ConferenceEntry {
   paperCount: number
   lastUpdated: string | null
   status: 'not_loaded' | 'fetching' | 'cached' | 'ready' | 'error'
+  /** 有存好的中文译文 */
+  zh?: boolean
 }
 
 export interface Conference {

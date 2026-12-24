@@ -5,6 +5,7 @@ import { categorizeDetailed } from '../utils'
 import { CONF_ORDER, DEFAULT_VOLUME, isOpenReviewConf, parseVolume, tierLabels, tierOf, volumeKey } from '../conf'
 import type { Tier } from '../conf'
 import * as api from '../api'
+import { applyFixes, siteReady } from '../site'
 
 const VOLUME_STORAGE_KEY = 'acl_active_volume'
 
@@ -34,13 +35,13 @@ export const usePapersStore = defineStore('papers', () => {
     const key = volumeKey(conf, year)
     let job = cache.get(key)
     if (!job) {
-      job = api.fetchVolume(conf, year).then(data => {
+      job = Promise.all([api.fetchVolume(conf, year), siteReady()]).then(([data]) => {
         for (const p of data) {
           const r = categorizeDetailed(p.title, p.abstract_en || '')
           p.category = r.category
           p.subcategory = r.subcategory
         }
-        return data
+        return applyFixes(data)
       })
       job.catch(() => cache.delete(key))
       cache.set(key, job)
@@ -101,7 +102,12 @@ export const usePapersStore = defineStore('papers', () => {
 
   async function loadConferences() {
     try {
-      conferences.value = await api.fetchConferences()
+      conferences.value = await api.fetchConferences(true)
+      // 选中的那一卷可能已经因为空间不够被移除，换到同一会议最新的一卷
+      if (shelf.value.length && !paperCount(activeConference.value, activeYear.value)) {
+        const g = shelf.value.find(s => s.id === activeConference.value && s.entries.length) || shelf.value.find(s => s.entries.length)
+        if (g) setVolume(g.id, g.entries[g.entries.length - 1].year)
+      }
     } catch (e) {
       console.error(e)
     }
@@ -143,7 +149,9 @@ export const usePapersStore = defineStore('papers', () => {
 
   // ===== 统计 =====
   const isOpenReview = computed(() => isOpenReviewConf(activeConference.value))
-  const labels = computed(() => tierLabels(activeConference.value))
+  /** 官方会议录没有标明 Oral / Spotlight 的卷，统一叫「录用」 */
+  const graded = computed(() => !isOpenReview.value || papers.value.some(p => tierOf(p.venue) < 3))
+  const labels = computed(() => tierLabels(activeConference.value, graded.value))
 
   const venueCounts = computed(() => {
     const m: Record<string, number> = {}
@@ -181,7 +189,7 @@ export const usePapersStore = defineStore('papers', () => {
     activeConference, activeYear, activeKey, conferences, lang,
     papers, categories, subcategories, catSubMap,
     loading, error, ready,
-    shelf, shelfTotal, isOpenReview, tiers, venueCounts, venueFilterOptions,
-    ensureLoaded, reload, setVolume, loadConferences, locate, paperCount,
+    shelf, shelfTotal, isOpenReview, graded, labels, tiers, venueCounts, venueFilterOptions,
+    ensureLoaded, reload, readVolume, forget: (conf: string, year: number) => { cache.delete(volumeKey(conf, year)); if (loadedKey.value === volumeKey(conf, year)) loadedKey.value = '' }, setVolume, loadConferences, locate, paperCount,
   }
 })

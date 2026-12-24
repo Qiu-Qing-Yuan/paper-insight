@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import { usePapersStore } from '../stores/papers'
 import { fmt, volumeKey } from '../conf'
 
@@ -6,18 +7,20 @@ import { fmt, volumeKey } from '../conf'
 defineProps<{ compact?: boolean }>()
 const emit = defineEmits<{ pick: [conf: string, year: number]; peek: [key: string | null] }>()
 const store = usePapersStore()
+const order = computed(() => new Map(store.shelf.flatMap(g => g.entries.map(e => e.key)).map((k, i) => [k, i])))
+const widest = computed(() => Math.max(1, ...store.shelf.map(g => g.total)))
 </script>
 
 <template>
   <div class="shelf" :class="{ compact }" role="group" aria-label="选择会议录，书脊越厚论文越多" @mouseleave="emit('peek', null)">
-    <div v-for="(g, gi) in store.shelf" :key="g.id" class="bay" :data-conf="g.id" :style="{ flexGrow: g.total, '--total': g.total }">
+    <div v-for="g in store.shelf" :key="g.id" class="bay" :data-conf="g.id" :style="{ flexGrow: g.total, '--part': g.total / widest }">
       <div class="books">
         <button
-          v-for="(e, i) in g.entries"
+          v-for="e in g.entries"
           :key="e.key"
           class="spine"
           :data-vol="volumeKey(g.id, e.year)"
-          :style="{ flexGrow: e.paperCount, '--i': gi * 3 + i }"
+          :style="{ flexGrow: e.paperCount, '--i': order.get(e.key) }"
           :aria-pressed="store.activeKey === volumeKey(g.id, e.year)"
           :aria-label="`${g.id} ${e.year}，${fmt(e.paperCount)} 篇论文`"
           @click="emit('pick', g.id, e.year)"
@@ -89,7 +92,7 @@ const store = usePapersStore()
 @media (max-width: 760px) {
   .shelf { --h: 146px; --lift: 9px; --used: 70px; flex-wrap: wrap; gap: 14px 18px; }
   .compact { --h: 132px; }
-  .bay { flex: 0 0 auto; width: calc(var(--total) * .0245px); }
+  .bay { flex: 0 0 auto; width: calc(var(--part) * 100%); }
   .spine { padding: 15px 0 13px; }
   .spine::before { top: 6px; }
   .spine::after { bottom: 5px; }

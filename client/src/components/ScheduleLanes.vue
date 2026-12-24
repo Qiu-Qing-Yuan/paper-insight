@@ -13,7 +13,9 @@ const store = usePapersStore()
 
 const years = computed(() => [...new Set(props.schedules.map(s => s.year))].sort((a, b) => b - a))
 const picked = ref<number | null>(null)
-const year = computed(() => picked.value ?? years.value[0])
+// 默认停在下一个节点所在的那一届
+const coming = computed(() => { let at = Infinity, y = years.value[0]; for (const s of props.schedules) for (const d of s.dates) { const t = dateEnd(d); if (t > props.now && t < at) { at = t; y = s.year } } return y })
+const year = computed(() => picked.value ?? coming.value)
 
 const lanes = computed(() => props.schedules
   .filter(s => s.year === year.value)

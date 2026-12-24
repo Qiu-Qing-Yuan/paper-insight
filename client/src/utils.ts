@@ -295,6 +295,7 @@ export const ZH_NOUN_SET = new Set([
 ])
 
 import type { Paper } from './types'
+import { toEnglish, wordStart } from './terms'
 
 export function extractNounKeywords(papers: Paper[], lang: 'en' | 'zh' = 'en', topN = 150): [string, number][] {
   const keywords: Record<string, number> = {}
@@ -328,6 +329,10 @@ export function paperLinkUrl(paper: Paper): string {
 
 // 论文在官方论文库中的页面：ACL / EMNLP 在 ACL Anthology，其余在 OpenReview
 export function sourcePage(paper: Paper): { label: string; url: string } {
+  if (paper.page_url) {
+    const host = new URL(paper.page_url).hostname
+    return { label: { 'proceedings.mlr.press': 'PMLR', 'aclanthology.org': 'ACL Anthology', 'openreview.net': 'OpenReview' }[host] || '官方会议录', url: paper.page_url }
+  }
   if (/^\d{4}\.[\w-]+\.\d+$/.test(paper.id)) {
     return { label: 'ACL Anthology', url: `https://aclanthology.org/${paper.id}/` }
   }
@@ -344,6 +349,11 @@ export function paperTo(paper: Paper) {
 export function splitHits(text: string, q: string): { text: string; hit: boolean }[] {
   const needle = q.trim().toLowerCase()
   if (!needle) return [{ text, hit: false }]
+  // 用中文搜到的英文题目，标出对应的英文词
+  const en = toEnglish(needle)
+  if (en && !text.toLowerCase().includes(needle)) {
+    return text.split(new RegExp(`(${wordStart(en.flat()).source}[a-z]*)`, 'i')).map((t, i) => ({ text: t, hit: i % 2 === 1 })).filter(t => t.text)
+  }
   const lower = text.toLowerCase()
   const parts: { text: string; hit: boolean }[] = []
   let from = 0
@@ -379,6 +389,9 @@ export function relatedPapers(paper: Paper, papers: Paper[], limit = 6): Paper[]
     .map(x => x.p)
 }
 
+/** 1st、2nd、3rd、11th…… */
+const nth = (n: number) => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th')
+
 // Generate BibTeX for a paper
 export function generateBibtex(paper: Paper): string {
   const authors = (paper.authors || []).join(' and ')
@@ -387,11 +400,11 @@ export function generateBibtex(paper: Paper): string {
   const year = paper.year || 2025
 
   const proceedingsMap: Record<string, string> = {
-    'ACL': `Proceedings of the ${year === 2025 ? '63rd' : year === 2024 ? '62nd' : '61st'} Annual Meeting of the Association for Computational Linguistics (ACL ${year})`,
-    'EMNLP': `Proceedings of the ${year === 2025 ? '29th' : year === 2024 ? '28th' : '27th'} Conference on Empirical Methods in Natural Language Processing (EMNLP ${year})`,
-    'ICML': `Proceedings of the ${year === 2025 ? '42nd' : year === 2024 ? '41st' : '40th'} International Conference on Machine Learning (ICML ${year})`,
-    'ICLR': `Proceedings of the ${year === 2025 ? '13th' : year === 2024 ? '12th' : '11th'} International Conference on Learning Representations (ICLR ${year})`,
-    'NeurIPS': `Proceedings of the ${year === 2025 ? '39th' : year === 2024 ? '38th' : '37th'} Conference on Neural Information Processing Systems (NeurIPS ${year})`,
+    'ACL': `Proceedings of the ${nth(year - 1962)} Annual Meeting of the Association for Computational Linguistics (ACL ${year})`,
+    'EMNLP': `Proceedings of the ${year} Conference on Empirical Methods in Natural Language Processing (EMNLP ${year})`,
+    'ICML': `Proceedings of the ${nth(year - 1983)} International Conference on Machine Learning (ICML ${year})`,
+    'ICLR': `Proceedings of the ${nth(year - 2012)} International Conference on Learning Representations (ICLR ${year})`,
+    'NeurIPS': `Proceedings of the ${nth(year - 1986)} Conference on Neural Information Processing Systems (NeurIPS ${year})`,
   }
   const booktitle = proceedingsMap[source] || `Proceedings of ${source} ${year}`
 

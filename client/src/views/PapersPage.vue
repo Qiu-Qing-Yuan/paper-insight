@@ -1,16 +1,21 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { usePaperQuery } from '../composables/usePaperQuery'
 import { usePapersStore } from '../stores/papers'
 import { fmt } from '../conf'
 import AppIcon from '../components/AppIcon.vue'
 import PagerBar from '../components/PagerBar.vue'
 import PaperRow from '../components/PaperRow.vue'
+import { toEnglish } from '../terms'
+import { autoZh, translateTitles } from '../zh'
 
 const store = usePapersStore()
 const { filter, total, totalPages, page, offset, items, searchText, onSearchInput, setFilter, goToPage, reset } = usePaperQuery()
 
 const facetsOpen = ref(false)
+/** 用中文搜索时，实际去找的英文写法 */
+const english = computed(() => toEnglish(filter.value.search)?.map(g => g[0]).join(' + ') || '')
+watch([items, autoZh], () => { if (autoZh.value) translateTitles(items.value).catch(console.error) }, { immediate: true })
 
 const byCount = (m: Record<string, number>) => Object.entries(m).sort((a, b) => b[1] - a[1])
 const cats = computed(() => byCount(store.categories).sort((a, b) => Number(a[0] === '其他') - Number(b[0] === '其他')))
@@ -73,8 +78,10 @@ function pickSub(c: string, s: string) {
 
         <div class="status">
           <p class="num" role="status"><b>{{ fmt(total) }}</b> 篇<template v-if="totalPages > 1">，第 {{ page }} / {{ totalPages }} 页</template></p>
+          <p v-if="english" class="also">同时按英文 <span lang="en">{{ english }}</span> 查找</p>
           <button v-for="c in chips" :key="c.label" class="chip" :aria-label="`移除筛选 ${c.label}`" @click="c.clear">{{ c.label }}<AppIcon name="close" :size="13" /></button>
           <button v-if="chips.length > 1" class="link" @click="reset">全部清除</button>
+          <label class="zh-on"><input v-model="autoZh" type="checkbox">显示中文题目</label>
         </div>
 
         <PaperRow v-for="(p, i) in items" :key="p.id" :paper="p" :index="offset + i + 1" :q="filter.search" />
@@ -108,6 +115,9 @@ function pickSub(c: string, s: string) {
 .status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-height: 52px; padding: 10px 0; border-bottom: 1px solid var(--line-2); font-size: 14px; color: var(--ink-3); }
 .status b { color: var(--ink); font-size: 16px; }
 .status p { margin-right: 6px; }
+.zh-on { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; cursor: pointer; color: var(--ink-2); }
+.zh-on input { accent-color: var(--c); width: 15px; height: 15px; }
+.also span { color: var(--ink-2); }
 .chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 9px; border-radius: var(--r); font-size: 13px; color: var(--ink); background: color-mix(in oklab, var(--c) 20%, transparent); }
 .chip:hover { background: color-mix(in oklab, var(--c) 32%, transparent); }
 

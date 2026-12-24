@@ -189,6 +189,10 @@ svg { display: block; flex-shrink: 0; }
 .star-label[data-size='1'] { font-size: 18px; }
 .star-label[data-size='2'] { font-size: 15.5px; }
 .star-label[data-size='3'] { font-size: 14px; color: #cfd8d4; }
+.star-label small { display: none; }
+/* 地形视角：名字立在峰顶，用一根细线连到山尖 */
+[data-peaks] .star-label small:not(:empty) { display: inline-block; width: 35px; margin-left: 6px; font-family: var(--ui); font-size: 12.5px; font-weight: 600; color: #b9c6c1; }
+[data-peaks] .star-label::after { content: ''; position: absolute; left: 50%; top: calc(100% + 1px); width: 1px; height: 19px; background: linear-gradient(rgb(255 255 255 / .75), rgb(255 255 255 / .1)); }
 button.star-label:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 
 /* 荧光笔：搜索命中 */

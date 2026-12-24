@@ -3,16 +3,20 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { usePapersStore } from '../stores/papers'
 import { fetchSchedules } from '../api'
 import type { ScheduleEntry } from '../api'
-import { CONF_FULL, fmt, parseVolume } from '../conf'
+import { CONF_FULL, fmt, parseVolume, yearSpan } from '../conf'
 import { countdown, dateEnd, daysLeft, localEnd, monthDay } from '../dates'
 import { usePickVolume } from '../composables/usePickVolume'
 import AppIcon from '../components/AppIcon.vue'
 import AtlasStory from '../components/AtlasStory.vue'
 import VolumeShelf from '../components/VolumeShelf.vue'
 import ScheduleLanes from '../components/ScheduleLanes.vue'
+import { site } from '../site'
+
+const pickTo = (key: string) => ({ path: `/paper/${encodeURIComponent(key.slice(key.indexOf('/') + 1))}`, query: { v: key.slice(0, key.indexOf('/')) } })
 
 const store = usePapersStore()
 const pick = usePickVolume()
+const span = computed(() => new Set(store.shelf.flatMap(g => g.entries.map(e => e.year))).size || 3)
 
 // 悬停的书优先，否则显示当前卷
 const peek = ref<string | null>(null)
@@ -54,7 +58,7 @@ onUnmounted(() => clearInterval(timer))
     <AtlasStory :peek="peeked">
       <div class="wrap home">
         <header class="hero">
-          <h1>五个顶会，三年，<br><span class="num">{{ store.shelfTotal ? fmt(store.shelfTotal) : '…' }}</span> 篇论文</h1>
+          <h1>五个顶会，{{ yearSpan(span) }}，<br><span class="num">{{ store.shelfTotal ? fmt(store.shelfTotal) : '…' }}</span> 篇论文</h1>
           <p>每册书脊是一卷会议录，书脊越厚，论文越多。取下一册，全站就切换到那一卷。</p>
         </header>
 
@@ -81,6 +85,11 @@ onUnmounted(() => clearInterval(timer))
     </AtlasStory>
 
     <div class="wrap">
+      <section v-if="site.picks.length" class="picks">
+        <div class="section-head"><h2>站长推荐</h2></div>
+        <ul><li v-for="p in site.picks" :key="p.key" :data-conf="p.key.split('-')[0]"><router-link :to="pickTo(p.key)"><b lang="en">{{ p.title }}</b><span v-if="p.note">{{ p.note }}</span><small>{{ p.key.slice(0, p.key.indexOf('/')).replace('-', ' ') }}</small></router-link></li></ul>
+      </section>
+
       <section ref="schedule" class="agenda">
         <div class="section-head">
           <h2>会议日程</h2>
@@ -131,6 +140,13 @@ onUnmounted(() => clearInterval(timer))
 .cue:not(.quiet):hover svg { transform: translateY(4px); }
 .quiet { font-weight: 450; color: var(--ink-2); }
 
+.picks { margin-bottom: 64px; }
+.picks ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px; }
+.picks a { display: grid; align-content: start; gap: 8px; height: 100%; padding: 18px 20px 16px; background: var(--surface); border: 1px solid var(--line); border-top: 7px solid var(--c); border-radius: var(--r); transition: border-color .15s, transform .25s var(--ease); }
+.picks a:hover { border-color: var(--c); transform: translateY(-3px); }
+.picks b { font-family: var(--serif); font-size: 18px; font-weight: 620; line-height: 1.38; }
+.picks span { font-size: 14.5px; line-height: 1.65; color: var(--ink-2); }
+.picks small { font-size: 13px; color: var(--c-t); font-weight: 600; }
 .agenda { scroll-margin-top: calc(var(--bar-h) + 28px); }
 .next { display: grid; grid-template-columns: 1fr auto; gap: 20px 32px; align-items: center; padding: 26px 28px; margin-bottom: 28px; background: var(--cloth); color: #fff; border-radius: var(--r); }
 .next h3 { font-size: clamp(22px, 2.6vw, 30px); margin: 2px 0; }

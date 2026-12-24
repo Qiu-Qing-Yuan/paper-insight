@@ -17,6 +17,7 @@ function toggle() {
 const main = [
   { icon: 'home', label: '首页', path: '/' },
   { icon: 'atlas', label: '论文星图', short: '星图', path: '/atlas' },
+  { icon: 'river', label: '思潮之河', short: '趋势', path: '/trends' },
   { icon: 'overview', label: '数据总览', short: '总览', path: '/overview' },
   { icon: 'papers', label: '论文列表', short: '论文', path: '/papers' },
   { icon: 'cloud', label: '词云分析', short: '词云', path: '/wordcloud' },
@@ -26,6 +27,7 @@ const main = [
 const mine = [
   { icon: 'star', label: '收藏', path: '/favorites' },
   { icon: 'clock', label: '历史', path: '/history' },
+  { icon: 'shelf', label: '馆藏', path: '/library' },
   { icon: 'user', label: '用户中心', path: '/user' },
 ] as const
 
@@ -60,7 +62,7 @@ function isActive(path: string) {
     </nav>
 
     <div class="foot">
-      <button class="item" aria-label="反馈" :title="collapsed ? '反馈' : undefined" @click="ui.feedback = true"><AppIcon name="feedback" /><span class="label">反馈</span></button>
+      <button class="item" aria-label="留言" :title="collapsed ? '留言' : undefined" @click="ui.feedback = true"><AppIcon name="feedback" /><span class="label">留言</span></button>
       <button class="item" :aria-label="collapsed ? '展开侧栏' : '收起侧栏'" :aria-expanded="!collapsed" :title="collapsed ? '展开侧栏' : undefined" @click="toggle"><AppIcon name="sidebar" /><span class="label">收起侧栏</span></button>
     </div>
   </aside>
@@ -97,7 +99,7 @@ function isActive(path: string) {
 @media (max-width: 760px) {
   .nav { position: fixed; inset: auto 0 0; width: auto; height: auto; z-index: 60; padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); background: var(--surface); border-right: 0; border-top: 1px solid var(--line); overflow: visible; }
   .brand, .mine, .foot, .label { display: none; }
-  .group { grid-template-columns: repeat(6, 1fr); gap: 0; }
+  .group { grid-template-columns: repeat(7, 1fr); gap: 0; }
   .item { flex-direction: column; justify-content: center; gap: 3px; height: 50px; padding: 0; font-size: 12px; }
   .label-short { display: block; }
   .item.on { background: none; box-shadow: inset 0 3px 0 -1px var(--c); }

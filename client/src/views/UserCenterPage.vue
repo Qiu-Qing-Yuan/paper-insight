@@ -4,6 +4,7 @@ import { usePapersStore } from '../stores/papers'
 import { useLibraryStore } from '../stores/library'
 import { fmt } from '../conf'
 import { ui } from '../ui'
+import { setStatsOff, statsOff } from '../visit'
 import AppIcon from '../components/AppIcon.vue'
 
 const store = usePapersStore()
@@ -14,6 +15,9 @@ onMounted(() => {
   visits.value = parseInt(localStorage.getItem('acl_visit_count') || '0') + 1
   localStorage.setItem('acl_visit_count', String(visits.value))
 })
+
+const counted = ref(!statsOff())
+function toggleStats() { counted.value = !counted.value; setStatsOff(!counted.value) }
 
 // 清空收藏不可恢复，需要二次确认
 const confirming = ref(false)
@@ -30,9 +34,11 @@ function clearFavorites() {
 
     <div class="links">
       <router-link to="/favorites"><AppIcon name="star" /><span>收藏</span><b class="num">{{ library.favorites.length }}</b></router-link>
+      <router-link to="/library"><AppIcon name="shelf" /><span>馆藏与导入</span><b class="num">{{ store.shelf.reduce((n, g) => n + g.entries.length, 0) }}</b></router-link>
       <router-link to="/history"><AppIcon name="clock" /><span>浏览历史</span><b class="num">{{ library.history.length }}</b></router-link>
       <router-link to="/tools"><AppIcon name="search" /><span>作者检索</span></router-link>
-      <button @click="ui.feedback = true"><AppIcon name="feedback" /><span>反馈与建议</span></button>
+      <button @click="ui.feedback = true"><AppIcon name="feedback" /><span>给站长留言</span></button>
+      <router-link to="/board"><AppIcon name="papers" /><span>留言板</span></router-link>
     </div>
 
     <div class="two">
@@ -40,14 +46,16 @@ function clearFavorites() {
         <div class="section-head"><h2>数据管理</h2></div>
         <div class="row"><span>浏览历史<small>{{ library.history.length }} 条记录</small></span><button class="btn btn-sm" :disabled="!library.history.length" @click="library.clearHistory()">清空</button></div>
         <div class="row"><span>收藏<small>清空后无法恢复</small></span><button class="btn btn-sm" :disabled="!library.favorites.length" @click="clearFavorites" @blur="confirming = false">{{ confirming ? `确认清空 ${library.favorites.length} 篇` : '清空' }}</button></div>
+        <div class="row"><span>访问统计<small>记录来源、地区、设备、看过的页面和论文、站内搜索词；不用 Cookie，不保存 IP</small></span><button class="btn btn-sm" :aria-pressed="counted" @click="toggleStats">{{ counted ? '不统计我' : '已关闭，重新打开' }}</button></div>
         <div class="row"><span>{{ store.activeConference }} {{ store.activeYear }} 论文数据<small>重新从服务器读取当前卷</small></span><button class="btn btn-sm" :disabled="store.loading" @click="store.reload()">{{ store.loading ? '读取中' : '重新加载' }}</button></div>
       </section>
       <section>
         <div class="section-head"><h2>关于平台</h2></div>
         <div class="row"><span>收录规模</span><span class="num">{{ store.shelf.length }} 个会议，{{ fmt(store.shelfTotal) }} 篇</span></div>
-        <div class="row"><span>数据来源</span><span>ACL Anthology、OpenReview</span></div>
+        <div class="row"><span>数据来源</span><span>各会议的官方会议录、OpenReview</span></div>
         <div class="row"><span>版本</span><span class="num">v2.0.0</span></div>
         <div class="row"><span>访问本页</span><span class="num">{{ visits }} 次</span></div>
+        <div class="row"><span>站长入口</span><router-link class="link" to="/admin">管理后台</router-link></div>
       </section>
     </div>
   </div>
