@@ -51,24 +51,37 @@ let local: Promise<LocalTranslator> | null = null
 /** 语言包下载进度，0 到 1；没有在下载时为 null */
 export const packProgress = ref<number | null>(null)
 
-const localState = async () => (api ? api.availability(PAIR).catch(() => 'unavailable' as const) : 'unavailable' as const)
+// 有的浏览器有这个接口却一直不回应，所以每一步都限时；beat() 表示还有进展，重新计时
+function within<T>(ms: number, why: string, run: (beat: () => void) => Promise<T>): Promise<T> {
+  return new Promise((ok, no) => {
+    let t: ReturnType<typeof setTimeout>
+    const beat = () => { clearTimeout(t); t = setTimeout(() => no(new Error(why)), ms) }
+    beat()
+    run(beat).then(ok, no).finally(() => clearTimeout(t))
+  })
+}
+const STUCK = '浏览器自带的翻译没有回应'
+
+/** 没有回应就当作不能用 */
+const localState = async () => (api ? within(4000, STUCK, () => api.availability(PAIR)).catch(() => 'unavailable' as const) : 'unavailable' as const)
 function openLocal() {
-  local ||= api!.create({
+  local ||= within(60000, STUCK, beat => api!.create({
     ...PAIR,
-    monitor(m: EventTarget) { m.addEventListener('downloadprogress', e => { packProgress.value = (e as ProgressEvent).loaded }) },
-  }).finally(() => { packProgress.value = null })
+    monitor(m: EventTarget) { m.addEventListener('downloadprogress', e => { beat(); packProgress.value = (e as ProgressEvent).loaded }) },
+  })).finally(() => { packProgress.value = null })
   local.catch(() => { local = null })
   return local
 }
+const ask = (t: LocalTranslator, text: string) => within(40000, STUCK, () => t.translate(text))
 async function viaBrowser(p: Paper): Promise<Zh> {
   const t = await openLocal()
-  const title = polish(p.title, await t.translate(p.title))
-  const abstract = p.abstract_zh || (p.abstract_en ? polish(p.abstract_en, await t.translate(p.abstract_en)) : '')
+  const title = polish(p.title, await ask(t, p.title))
+  const abstract = p.abstract_zh || (p.abstract_en ? polish(p.abstract_en, await ask(t, p.abstract_en)) : '')
   return { title, abstract, by: '浏览器自带的翻译' }
 }
 
 async function viaSite(key: string, id: string): Promise<Zh> {
-  const r = await fetch(`/api/translate?${new URLSearchParams({ v: key, id })}`)
+  const r = await within(45000, '翻译服务很久没有回应', () => fetch(`/api/translate?${new URLSearchParams({ v: key, id })}`))
   const data = (r.headers.get('content-type') || '').includes('json') ? await r.json() : null
   if (!r.ok || !data) throw new Error(data?.error || '翻译服务暂时连不上')
   return data
@@ -130,7 +143,7 @@ export async function translateTitles(list: Paper[]): Promise<void> {
   for (const p of wait) {
     const s = zhOf(p)
     if (s.zh?.title) continue
-    const title = polish(p.title, await t.translate(p.title))
+    const title = polish(p.title, await ask(t, p.title))
     s.zh = { title, abstract: s.zh?.abstract || '', by: '浏览器自带的翻译' }
   }
 }

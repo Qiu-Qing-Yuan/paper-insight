@@ -600,7 +600,7 @@ function onKey(e: KeyboardEvent) {
     '+': () => zoomBtn(.75), '=': () => zoomBtn(.75), '-': () => zoomBtn(1.33), Escape: () => (trip.open ? endTrip(true) : clear()),
     ...(trip.phase === 'fly' ? { ' ': toggleFlight, ArrowLeft: () => jumpTo(trip.stop - 1), ArrowRight: () => jumpTo(trip.stop + 1) } : {}),
   }
-  if (!acts[e.key] || (e.key === ' ' && (e.target as HTMLElement).closest?.('button, a')) || document.querySelector('[aria-modal="true"]')) return
+  if (!acts[e.key] || (e.key === ' ' && (e.target as HTMLElement).closest?.('button, a')) || document.querySelector('[aria-modal="true"], dialog[open]')) return
   e.preventDefault()
   wake()
   acts[e.key]()

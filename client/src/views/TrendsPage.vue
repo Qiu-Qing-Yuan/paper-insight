@@ -278,7 +278,7 @@ function onUp(e: PointerEvent) {
 }
 function zoom(f: number) { if (engine && !ride.value) { engine.goal.d = Math.max(9, Math.min(90, engine.goal.d * f)); wake() } }
 function onKey(e: KeyboardEvent) {
-  if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target as HTMLElement).tagName) || e.ctrlKey || e.metaKey || document.querySelector('[aria-modal="true"]')) return
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target as HTMLElement).tagName) || e.ctrlKey || e.metaKey || document.querySelector('[aria-modal="true"], dialog[open]')) return
   if (e.key === 'Escape') { if (ride.value) stopRide(); else if (table.value) table.value = false; else if (focus.value >= 0) focus.value = -1; else q.value = '' }
   else if (e.key === ' ' && !(e.target as HTMLElement).closest?.('button, a, summary')) { e.preventDefault(); if (ride.value) stopRide(); else startRide() }
 }
