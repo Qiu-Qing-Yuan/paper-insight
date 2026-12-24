@@ -6,7 +6,7 @@
 
 ---
 
-## 1. EcomScriptBench: A Multi-task Benchmark forE-commerce Script Planning via Step-wise Intention-Driven Product Association
+## 1. EcomScriptBench: A Multi-task Benchmark for E-commerce Script Planning via Step-wise Intention-Driven Product Association
 
 **类别**: `主会-长文`
 
@@ -38,7 +38,7 @@
 
 ---
 
-## 3. Token Prepending: A Training-Free Approach for Eliciting Better Sentence Embeddings fromLLMs
+## 3. Token Prepending: A Training-Free Approach for Eliciting Better Sentence Embeddings from LLMs
 
 **类别**: `主会-长文`
 
@@ -54,7 +54,7 @@
 
 ---
 
-## 4. Contrastive Prompting Enhances Sentence Embeddings inLLMs through Inference-Time Steering
+## 4. Contrastive Prompting Enhances Sentence Embeddings in LLMs through Inference-Time Steering
 
 **类别**: `主会-长文`
 
@@ -86,7 +86,7 @@
 
 ---
 
-## 6. IRT-Router: Effective and Interpretable Multi-LLMRouting via Item Response Theory
+## 6. IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory
 
 **类别**: `主会-长文`
 
@@ -95,7 +95,7 @@
 **ID**: 2025.acl-long.761
 
 **摘要(英文)**:
-> Large language models (LLMs) have demonstrated exceptional performance across a wide range of natural language tasks. However, selecting the optimal LLM to respond to a user query often necessitates a delicate balance between performance and cost. While powerful models deliver better results, they come at a high cost, whereas smaller models are more cost-effective but less capable. To address this trade-off, we propose IRT-Router, a multi-LLM routing framework that efficiently routes user queries to the most suitable LLM. Inspired by Item Response Theory (IRT), a psychological measurement methodology, IRT-Router explicitly models the relationship between LLM capabilities and user query attributes. This not only enables accurate prediction of response performance but also provides interpretable insights, such as LLM abilities and query difficulty. Additionally, we design an online query warm-up technique based on semantic similarity, further enhancing the online generalization capability of IRT-Router. Extensive experiments on 20 LLMs and 12 datasets demonstrate that IRT-Router outperforms most baseline methods in terms of effectiveness and interpretability. Its superior performance in cold-start scenarios further confirms the reliability and practicality of IRT-Router in real-world applications. Code is available athttps://github.com/Mercidaiha/IRT-Router.
+> Large language models (LLMs) have demonstrated exceptional performance across a wide range of natural language tasks. However, selecting the optimal LLM to respond to a user query often necessitates a delicate balance between performance and cost. While powerful models deliver better results, they come at a high cost, whereas smaller models are more cost-effective but less capable. To address this trade-off, we propose IRT-Router, a multi-LLM routing framework that efficiently routes user queries to the most suitable LLM. Inspired by Item Response Theory (IRT), a psychological measurement methodology, IRT-Router explicitly models the relationship between LLM capabilities and user query attributes. This not only enables accurate prediction of response performance but also provides interpretable insights, such as LLM abilities and query difficulty. Additionally, we design an online query warm-up technique based on semantic similarity, further enhancing the online generalization capability of IRT-Router. Extensive experiments on 20 LLMs and 12 datasets demonstrate that IRT-Router outperforms most baseline methods in terms of effectiveness and interpretability. Its superior performance in cold-start scenarios further confirms the reliability and practicality of IRT-Router in real-world applications. Code is available at https://github.com/Mercidaiha/IRT-Router.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在各种自然语言任务中都表现出了卓越的性能。然而，选择最佳的大语言模型来响应用户查询通常需要在性能和成本之间取得微妙的平衡。虽然强大的模型可以提供更好的结果，但它们的成本很高，而较小的模型更具成本效益，但能力较差。为了解决这种权衡问题，我们提出了IRT-Router，这是一个多LLM路由框架，可以有效地将用户查询路由到最合适的LLM。受项目响应理论（IRT）（一种心理测量方法）的启发，IRT-Router 显式地建模了 LLM 功能和用户查询属性之间的关系。这不仅可以准确预测响应性能，还可以提供可解释的见解，例如 LLM 能力和查询难度。此外，我们设计了一种基于语义相似性的在线查询预热技术，进一步增强了IRT-Router的在线泛化能力。对 20 个大语言模型和 12 个数据集的大量实验表明，IRT-Router 在有效性和可解释性方面优于大多数基线方法。其在冷启动场景中的优越性能进一步证实了IRT-Router在实际应用中的可靠性和实用性。代码可在 https://github.com/Mercidaiha/IRT-Router 获取。
@@ -111,7 +111,7 @@
 **ID**: 2025.acl-long.1344
 
 **摘要(英文)**:
-> Semantic Text Embedding is a fundamental NLP task that encodes textual content into vector representations, where proximity in the embedding space reflects semantic similarity. While existing embedding models excel at capturing general meaning, they often overlook ideological nuances, limiting their effectiveness in tasks that require an understanding of political bias. To address this gap, we introduce PRISM, the first framework designed toProduce inteRpretable polItical biaSeMbeddings. PRISM operates in two key stages: (1) Controversial Topic Bias Indicator Mining, which systematically extracts fine-grained political topics and corresponding bias indicators from weakly labeled news data, and (2) Cross-Encoder Political Bias Embedding, which assigns structured bias scores to news articles based on their alignment with these indicators. This approach ensures that embeddings are explicitly tied to bias-revealing dimensions, enhancing both interpretability and predictive power. Through extensive experiments on large-scale datasets, we demonstrate that PRISM outperforms state-of-the-art text embedding models in political bias classification while offering highly interpretable representations that facilitate diversified retrieval and ideological analysis. The source code is available athttps://anonymous.4open.science/r/PRISM-80B4/.
+> Semantic Text Embedding is a fundamental NLP task that encodes textual content into vector representations, where proximity in the embedding space reflects semantic similarity. While existing embedding models excel at capturing general meaning, they often overlook ideological nuances, limiting their effectiveness in tasks that require an understanding of political bias. To address this gap, we introduce PRISM, the first framework designed to Produce inteRpretable polItical biaS eMbeddings. PRISM operates in two key stages: (1) Controversial Topic Bias Indicator Mining, which systematically extracts fine-grained political topics and corresponding bias indicators from weakly labeled news data, and (2) Cross-Encoder Political Bias Embedding, which assigns structured bias scores to news articles based on their alignment with these indicators. This approach ensures that embeddings are explicitly tied to bias-revealing dimensions, enhancing both interpretability and predictive power. Through extensive experiments on large-scale datasets, we demonstrate that PRISM outperforms state-of-the-art text embedding models in political bias classification while offering highly interpretable representations that facilitate diversified retrieval and ideological analysis. The source code is available at https://anonymous.4open.science/r/PRISM-80B4/.
 
 **摘要(中文)**:
 > 语义文本嵌入是一项基本的 NLP 任务，它将文本内容编码为向量表示，其中嵌入空间的接近程度反映了语义相似性。虽然现有的嵌入模型擅长捕捉一般含义，但它们经常忽略意识形态的细微差别，从而限制了它们在需要理解政治偏见的任务中的有效性。为了解决这一差距，我们引入了 PRISM，这是第一个旨在产生可解释的政治偏见的框架。 PRISM 分为两个关键阶段：(1) 有争议的主题偏见指标挖掘，从弱标记的新闻数据中系统地提取细粒度的政治主题和相应的偏见指标；(2) 跨编码器政治偏见嵌入，根据新闻文章与这些指标的一致性，为新闻文章分配结构化偏见分数。这种方法确保嵌入与偏差揭示维度明确相关，从而增强可解释性和预测能力。通过对大规模数据集的大量实验，我们证明 PRISM 在政治偏见分类方面优于最先进的文本嵌入模型，同时提供高度可解释的表示，促进多样化的检索和意识形态分析。源代码可在 https://anonymous.4open.science/r/PRISM-80B4/ 获取。
@@ -143,7 +143,7 @@
 **ID**: 2025.acl-long.1406
 
 **摘要(英文)**:
-> Large language models (LLMs) have demonstrated remarkable multilingual capabilities, however, how to evaluate cross-lingual alignment remains underexplored. Existing alignment benchmarks primarily focus on sentence embeddings, but prior research has shown that neural models tend to induce a non-smooth representation space, which impact of semantic alignment evaluation on low-resource languages. Inspired by neuroscientific findings that similar information activates overlapping neuronal regions, we propose a novel *Neuron State-Based Cross-Lingual Alignment*(NeuronXA)to assess the cross-lingual a lignment capabilities of LLMs, which offers a more semantically grounded approach to assess cross-lingual alignment. We evaluate NeuronXA on several prominent multilingual LLMs (LLaMA, Qwen, Mistral, GLM, and OLMo) across two transfer tasks and three multilingual benchmarks. The results demonstrate that with only 100 parallel sentence pairs, NeuronXA achieves a Pearson correlation of 0.9556 with downstream tasks performance and 0.8524 with transferability. These findings demonstrate NeuronXA’s effectiveness in assessing both cross-lingual alignment and transferability, even with a small dataset. This highlights its potential to advance cross-lingual alignment research and to improve the semantic understanding of multilingual LLMs.
+> Large language models (LLMs) have demonstrated remarkable multilingual capabilities, however, how to evaluate cross-lingual alignment remains underexplored. Existing alignment benchmarks primarily focus on sentence embeddings, but prior research has shown that neural models tend to induce a non-smooth representation space, which impact of semantic alignment evaluation on low-resource languages. Inspired by neuroscientific findings that similar information activates overlapping neuronal regions, we propose a novel *Neuron State-Based Cross-Lingual Alignment*(NeuronXA) to assess the cross-lingual a lignment capabilities of LLMs, which offers a more semantically grounded approach to assess cross-lingual alignment. We evaluate NeuronXA on several prominent multilingual LLMs (LLaMA, Qwen, Mistral, GLM, and OLMo) across two transfer tasks and three multilingual benchmarks. The results demonstrate that with only 100 parallel sentence pairs, NeuronXA achieves a Pearson correlation of 0.9556 with downstream tasks performance and 0.8524 with transferability. These findings demonstrate NeuronXA’s effectiveness in assessing both cross-lingual alignment and transferability, even with a small dataset. This highlights its potential to advance cross-lingual alignment research and to improve the semantic understanding of multilingual LLMs.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）已经表现出了卓越的多语言能力，然而，如何评估跨语言对齐仍然有待探索。现有的对齐基准主要关注句子嵌入，但先前的研究表明，神经模型往往会产生非平滑的表示空间，这会影响语义对齐评估对低资源语言的影响。受神经科学发现相似信息激活重叠神经元区域的启发，我们提出了一种新颖的*基于神经元状态的跨语言对齐*（NeuronXA）来评估大语言模型的跨语言对齐能力，它提供了一种更基于语义的方法来评估跨语言对齐。我们在几个著名的多语言 LLM（LLaMA、Qwen、Mistral、GLM 和 OLMo）上通过两个迁移任务和三个多语言基准评估 NeuronXA。结果表明，仅使用 100 个并行句子对，NeuronXA 与下游任务性能的皮尔逊相关性为 0.9556，与可迁移性的皮尔逊相关性为 0.8524。这些发现证明了 NeuronXA 在评估跨语言对齐和可转移性方面的有效性，即使使用小数据集也是如此。这凸显了其推进跨语言对齐研究和提高多语言大语言模型语义理解的潜力。
@@ -182,7 +182,7 @@
 
 ---
 
-## 12. Squeezed Attention: Accelerating Long Context LengthLLMInference
+## 12. Squeezed Attention: Accelerating Long Context Length LLM Inference
 
 **类别**: `主会-长文`
 
@@ -191,14 +191,14 @@
 **ID**: 2025.acl-long.1568
 
 **摘要(英文)**:
-> Emerging Large Language Model (LLM) applications require long input context in order to perform complex tasks like document analysis and code generation.For these long context length applications, the length of the input prompt poses a significant challenge in terms of inference efficiency since the inference costs increase linearly with sequence length.However, for many of these applications, much of the context in the prompt is fixed across different user inputs, thereby providing the opportunity to perform offline optimizations in order to process user inputs quickly, as they are received. We propose Squeezed Attention to accelerate LLM applications where a large portion of the input context is fixed.We first leverage K-means clustering offline to group the keys for the fixed context based on semantic similarity and represent each cluster with a single centroid value.During inference, we compare query tokens from the user input with the centroids to predict which keys from the fixed context are semantically relevant, and then compute exact attention using only the important keys, thereby reducing bandwidth and computational costs. We also present a hierarchical version of our algorithm which can reduce the complexity of attention from linear to logarithmic with respect to the fixed context length.We evaluate our method on various long-context benchmarks including LongBench, where it achieves a 3.1×reduction in KV budget with no noticeable accuracy loss and up to an 8×reduction with only a 0.5 point accuracy gap for the LLaMA-2-7B-32K, LWM-Text-Chat-1M, and Longchat-7B-v1.5-32K models.Futhermore, we implement kernels for centroid comparison and sparse FlashAttention with important keys, achieving more than 4×speedups during both the prefill and generation phases for long-context inference.Our code is available at https://github.com/SqueezeAILab/SqueezedAttention.
+> Emerging Large Language Model (LLM) applications require long input context in order to perform complex tasks like document analysis and code generation.For these long context length applications, the length of the input prompt poses a significant challenge in terms of inference efficiency since the inference costs increase linearly with sequence length.However, for many of these applications, much of the context in the prompt is fixed across different user inputs, thereby providing the opportunity to perform offline optimizations in order to process user inputs quickly, as they are received. We propose Squeezed Attention to accelerate LLM applications where a large portion of the input context is fixed.We first leverage K-means clustering offline to group the keys for the fixed context based on semantic similarity and represent each cluster with a single centroid value.During inference, we compare query tokens from the user input with the centroids to predict which keys from the fixed context are semantically relevant, and then compute exact attention using only the important keys, thereby reducing bandwidth and computational costs. We also present a hierarchical version of our algorithm which can reduce the complexity of attention from linear to logarithmic with respect to the fixed context length.We evaluate our method on various long-context benchmarks including LongBench, where it achieves a 3.1× reduction in KV budget with no noticeable accuracy loss and up to an 8× reduction with only a 0.5 point accuracy gap for the LLaMA-2-7B-32K, LWM-Text-Chat-1M, and Longchat-7B-v1.5-32K models.Futhermore, we implement kernels for centroid comparison and sparse FlashAttention with important keys, achieving more than 4× speedups during both the prefill and generation phases for long-context inference.Our code is available at https://github.com/SqueezeAILab/SqueezedAttention.
 
 **摘要(中文)**:
 > 新兴的大型语言模型 (LLM) 应用程序需要较长的输入上下文，以便执行文档分析和代码生成等复杂任务。对于这些较长上下文长度的应用程序，输入提示的长度对推理效率提出了重大挑战，因为推理成本随序列长度线性增加。但是，对于许多此类应用程序，提示中的大部分上下文在不同的用户输入之间是固定的，从而提供了执行离线优化的机会，以便在收到用户输入时快速处理用户输入。我们提出 Squeezed Attention 来加速 LLM 应用程序，其中大部分输入上下文是固定的。我们首先利用 K 均值离线聚类根据语义相似性对固定上下文的键进行分组，并用单个质心值表示每个集群。在推理过程中，我们将用户输入的查询标记与质心进行比较，以预测固定上下文中的哪些键在语义上相关，然后仅使用重要的键计算精确注意力，从而减少带宽和计算成本。我们还提出了算法的分层版本，可以将相对于固定上下文长度的注意力复杂度从线性降低到对数。我们在包括 LongBench 在内的各种长上下文基准上评估了我们的方法，其中它实现了 KV 预算的 3.1 倍减少，而没有明显的精度损失，并且 LLaMA-2-7B-32K、LWM-Text-Chat-1M 和 LWM-Text-Chat-1M 的 KV 预算减少了 8 倍，精度差距仅为 0.5 点。 Longchat-7B-v1.5-32K 模型。此外，我们实现了用于质心比较的内核和具有重要键的稀疏 FlashAttention，在长上下文推理的预填充和生成阶段实现了超过 4 倍的加速。我们的代码可在 https://github.com/SqueezeAILab/SqueezedAttention 获取。
 
 ---
 
-## 13. GenDLN: Evolutionary Algorithm-Based StackedLLMFramework for Joint Prompt Optimization
+## 13. GenDLN: Evolutionary Algorithm-Based Stacked LLM Framework for Joint Prompt Optimization
 
 **类别**: `学生研讨会`
 
@@ -214,7 +214,7 @@
 
 ---
 
-## 14. Semantic Outlier Removal with Embedding Models andLLMs
+## 14. Semantic Outlier Removal with Embedding Models and LLMs
 
 **类别**: `工业Track`
 
@@ -246,7 +246,7 @@
 
 ---
 
-## 16. AreLLMs reliable? An exploration of the reliability of large language models in clinical note generation
+## 16. Are LLMs reliable? An exploration of the reliability of large language models in clinical note generation
 
 **类别**: `工业Track`
 
@@ -287,7 +287,7 @@
 **ID**: 2025.findings-acl.97
 
 **摘要(英文)**:
-> Retrieval-Augmented Generation (RAG) systems often struggle with imperfect retrieval, as traditional retrievers focus on lexical or semantic similarity rather than logical relevance. To address this, we proposeHopRAG, a novel RAG framework that augments retrieval with logical reasoning through graph-structured knowledge exploration. During indexing, HopRAG constructs a passage graph, with text chunks as vertices and logical connections established via LLM-generated pseudo-queries as edges. During retrieval, it employs aretrieve-reason-prunemechanism: starting with lexically or semantically similar passages, the system explores multi-hop neighbors guided by pseudo-queries and LLM reasoning to identify truly relevant ones. Experiments on multiple multi-hop benchmarks demonstrate that HopRAG’sretrieve-reason-prunemechanism can expand the retrieval scope based on logical connections and improve final answer quality.
+> Retrieval-Augmented Generation (RAG) systems often struggle with imperfect retrieval, as traditional retrievers focus on lexical or semantic similarity rather than logical relevance. To address this, we propose HopRAG, a novel RAG framework that augments retrieval with logical reasoning through graph-structured knowledge exploration. During indexing, HopRAG constructs a passage graph, with text chunks as vertices and logical connections established via LLM-generated pseudo-queries as edges. During retrieval, it employs a retrieve-reason-prune mechanism: starting with lexically or semantically similar passages, the system explores multi-hop neighbors guided by pseudo-queries and LLM reasoning to identify truly relevant ones. Experiments on multiple multi-hop benchmarks demonstrate that HopRAG’s retrieve-reason-prune mechanism can expand the retrieval scope based on logical connections and improve final answer quality.
 
 **摘要(中文)**:
 > 检索增强生成（RAG）系统经常与不完美的检索作斗争，因为传统检索器关注词汇或语义相似性而不是逻辑相关性。为了解决这个问题，我们提出了HopRAG，一种新颖的 RAG 框架，它通过图结构知识探索来增强逻辑推理检索。在索引过程中，HopRAG 构建一个段落图，其中文本块作为顶点，通过 LLM 生成的伪查询建立的逻辑连接作为边。在检索过程中，它采用检索-推理-剪枝机制：从词汇或语义相似的段落开始，系统在伪查询和 LLM 推理的指导下探索多跳邻居，以识别真正相关的段落。多个多跳基准的实验表明，HopRAG的检索原因剪枝机制可以扩大基于逻辑连接的检索范围并提高最终答案质量。
@@ -303,7 +303,7 @@
 **ID**: 2025.findings-acl.166
 
 **摘要(英文)**:
-> Document retrieval techniques are essential for developing large-scale information systems. The common approach involves using a bi-encoder to compute the semantic similarity between a query and documents. However, the scalar similarity often fail to reflect enough information, hindering the interpretation of retrieval results. In addition, this process primarily focuses on global semantics, overlooking the finer-grained semantic relationships between the query and the document’s content. In this paper, we introduce a novel method,GenerationAugmentedRetrieval (GeAR), which not only improves the global document-query similarity through contrastive learning, but also integrates well-designed fusion and decoding modules. This enables GeAR to generate relevant context within the documents based on a given query, facilitating learning to retrieve local fine-grained information.Furthermore, when used as a retriever, GeAR does not incur any additional computational cost over bi-encoders. GeAR exhibits competitive retrieval performance across diverse scenarios and tasks. Moreover, qualitative analysis and the results generated by GeAR provide novel insights into the interpretation of retrieval results. The code, data, and models will be released at https://github.com/microsoft/LMOps.
+> Document retrieval techniques are essential for developing large-scale information systems. The common approach involves using a bi-encoder to compute the semantic similarity between a query and documents. However, the scalar similarity often fail to reflect enough information, hindering the interpretation of retrieval results. In addition, this process primarily focuses on global semantics, overlooking the finer-grained semantic relationships between the query and the document’s content. In this paper, we introduce a novel method, Generation Augmented Retrieval (GeAR), which not only improves the global document-query similarity through contrastive learning, but also integrates well-designed fusion and decoding modules. This enables GeAR to generate relevant context within the documents based on a given query, facilitating learning to retrieve local fine-grained information.Furthermore, when used as a retriever, GeAR does not incur any additional computational cost over bi-encoders. GeAR exhibits competitive retrieval performance across diverse scenarios and tasks. Moreover, qualitative analysis and the results generated by GeAR provide novel insights into the interpretation of retrieval results. The code, data, and models will be released at https://github.com/microsoft/LMOps.
 
 **摘要(中文)**:
 > 文档检索技术对于开发大规模信息系统至关重要。常见的方法涉及使用双编码器来计算查询和文档之间的语义相似度。然而，标量相似度往往无法反映足够的信息，阻碍了检索结果的解释。此外，这个过程主要关注全局语义，忽略了查询和文档内容之间更细粒度的语义关系。在本文中，我们介绍了一种新颖的方法，GenerationAugmentedRetrieval（GeAR），它不仅通过对比学习提高了全局文档查询相似度，而且还集成了精心设计的融合和解码模块。这使得 GeAR 能够根据给定的查询在文档中生成相关上下文，从而有助于学习检索本地细粒度信息。此外，当用作检索器时，GeAR 不会比双编码器产生任何额外的计算成本。 GeAR 在不同的场景和任务中展现出有竞争力的检索性能。此外，定性分析和 GeAR 生成的结果为检索结果的解释提供了新颖的见解。代码、数据和模型将在 https://github.com/microsoft/LMOps 发布。
@@ -374,7 +374,7 @@
 
 ---
 
-## 24. MinosEval: Distinguishing Factoid and Non-Factoid for Tailored Open-EndedQAEvaluation withLLMs
+## 24. MinosEval: Distinguishing Factoid and Non-Factoid for Tailored Open-Ended QA Evaluation with LLMs
 
 **类别**: `Findings`
 
@@ -383,14 +383,14 @@
 **ID**: 2025.findings-acl.548
 
 **摘要(英文)**:
-> Open-ended question answering (QA) is a key task for evaluating the capabilities of large language models (LLMs). Compared to closed-ended QA, it demands longer answer statements, more nuanced reasoning processes, and diverse expressions, making refined and interpretable automatic evaluation both crucial and challenging. Traditional metrics like ROUGE and BERTScore struggle to capture semantic similarities due to different patterns between model responses and reference answers. Current LLM-based evaluation approaches, such as pairwise or listwise comparisons of candidate answers, lack intuitive interpretability. While pointwise scoring of each response provides some descriptions, it fails to adapt across different question contents. Most notably, existing methods overlook the distinction between factoid and non-factoid questions. To address these challenges, we proposeMinosEval, a novel evaluation method that first distinguishes open-ended questions and then ranks candidate answers using different evaluation strategies. For factoid questions, it applies an adaptive key-point scoring strategy, while for non-factoid questions, it uses an instance-aware listwise ranking strategy. Experiments on multiple open-ended QA datasets, including self-built ones with more candidate responses to complement community resources, show that MinosEval better aligns with human annotations and offers more interpretable results.
+> Open-ended question answering (QA) is a key task for evaluating the capabilities of large language models (LLMs). Compared to closed-ended QA, it demands longer answer statements, more nuanced reasoning processes, and diverse expressions, making refined and interpretable automatic evaluation both crucial and challenging. Traditional metrics like ROUGE and BERTScore struggle to capture semantic similarities due to different patterns between model responses and reference answers. Current LLM-based evaluation approaches, such as pairwise or listwise comparisons of candidate answers, lack intuitive interpretability. While pointwise scoring of each response provides some descriptions, it fails to adapt across different question contents. Most notably, existing methods overlook the distinction between factoid and non-factoid questions. To address these challenges, we propose MinosEval, a novel evaluation method that first distinguishes open-ended questions and then ranks candidate answers using different evaluation strategies. For factoid questions, it applies an adaptive key-point scoring strategy, while for non-factoid questions, it uses an instance-aware listwise ranking strategy. Experiments on multiple open-ended QA datasets, including self-built ones with more candidate responses to complement community resources, show that MinosEval better aligns with human annotations and offers more interpretable results.
 
 **摘要(中文)**:
 > 开放式问答（QA）是评估大型语言模型（LLM）能力的关键任务。与封闭式问答相比，它需要更长的答案陈述、更细致的推理过程和多样化的表达方式，使得精细化和可解释的自动评估变得至关重要和具有挑战性。由于模型响应和参考答案之间的模式不同，ROUGE 和 BERTScore 等传统指标很难捕获语义相似性。当前基于大语言模型的评估方法，例如候选答案的成对或列表比较，缺乏直观的可解释性。虽然每个答案的逐点评分提供了一些描述，但它无法适应不同的问题内容。最值得注意的是，现有方法忽略了事实陈述和非事实陈述问题之间的区别。为了应对这些挑战，我们提出了MinosEval，这是一种新颖的评估方法，它首先区分开放式问题，然后使用不同的评估策略对候选答案进行排名。对于事实类问题，它采用自适应关键点评分策略，而对于非事实类问题，它使用实例感知列表排序策略。对多个开放式 QA 数据集（包括具有更多候选响应以补充社区资源的自建数据集）进行的实验表明，MinosEval 更好地与人类注释保持一致，并提供了更可解释的结果。
 
 ---
 
-## 25. ToolExpNet: Optimizing Multi-Tool Selection inLLMs with Similarity and Dependency-Aware Experience Networks
+## 25. ToolExpNet: Optimizing Multi-Tool Selection in LLMs with Similarity and Dependency-Aware Experience Networks
 
 **类别**: `Findings`
 
@@ -431,7 +431,7 @@
 **ID**: 2025.findings-acl.1090
 
 **摘要(英文)**:
-> Grammatical Error Correction (GEC) involves detecting and correcting the wrong usage of grammar. While large language models (LLMs) with in-context learning (ICL) capabilities have shown significant progress on various natural language processing (NLP) tasks, their few-shot performance on GEC remains suboptimal. This is mainly due to the challenge of retrieving suitable in-context demonstrations that capture error patterns instead of semantic similarity. In this paper, we demonstrate that LLMs can inherently capture information related to grammatical errors through their internal states. From these states, we extract the Grammatical Error Representation (GER), an informative and semantically neutral encoding of grammatical errors. Our novel GER-based retrieval method significantly boosts performance in ICL settings on multilingual GEC datasets, improving the precision of correction. For high-resource languages, our results on 8B-sized open-source models match those of closed-source models such as Deepseek2.5 and GPT-4o-mini. For low-resource languages, ourF0.5scores surpass the baseline by up to a factor of 1.2. This method provides a more precise and resource-efficient solution for multilingual GEC, offering a promising direction for interpretable GEC research.
+> Grammatical Error Correction (GEC) involves detecting and correcting the wrong usage of grammar. While large language models (LLMs) with in-context learning (ICL) capabilities have shown significant progress on various natural language processing (NLP) tasks, their few-shot performance on GEC remains suboptimal. This is mainly due to the challenge of retrieving suitable in-context demonstrations that capture error patterns instead of semantic similarity. In this paper, we demonstrate that LLMs can inherently capture information related to grammatical errors through their internal states. From these states, we extract the Grammatical Error Representation (GER), an informative and semantically neutral encoding of grammatical errors. Our novel GER-based retrieval method significantly boosts performance in ICL settings on multilingual GEC datasets, improving the precision of correction. For high-resource languages, our results on 8B-sized open-source models match those of closed-source models such as Deepseek2.5 and GPT-4o-mini. For low-resource languages, our F0.5 scores surpass the baseline by up to a factor of 1.2. This method provides a more precise and resource-efficient solution for multilingual GEC, offering a promising direction for interpretable GEC research.
 
 **摘要(中文)**:
 > 语法错误纠正 (GEC) 涉及检测和纠正错误的语法用法。虽然具有上下文学习 (ICL) 功能的大型语言模型 (LLM) 在各种自然语言处理 (NLP) 任务上取得了显着进展，但它们在 GEC 上的少数样本性能仍然不够理想。这主要是由于检索合适的上下文演示来捕获错误模式而不是语义相似性的挑战。在本文中，我们证明了大语言模型可以通过其内部状态本质上捕获与语法错误相关的信息。从这些状态中，我们提取语法错误表示（GER），这是一种信息丰富且语义中立的语法错误编码。我们新颖的基于 GER 的检索方法显着提高了多语言 GEC 数据集上 ICL 设置的性能，提高了校正精度。对于高资源语言，我们在 8B 大小的开源模型上的结果与 Deepseek2.5 和 GPT-4o-mini 等闭源模型的结果相匹配。对于资源匮乏的语言，我们的 F0.5 分数超出基线高达 1.2 倍。该方法为多语言 GEC 提供了更精确、资源效率更高的解决方案，为可解释的 GEC 研究提供了一个有前途的方向。
@@ -502,7 +502,7 @@
 
 ---
 
-## 32. Evaluating Robustness ofLLMs to Typographical Noise inYorùbáQA
+## 32. Evaluating Robustness of LLMs to Typographical Noise in Yorùbá QA
 
 **类别**: `Workshop-AfricaNLP`
 
@@ -518,7 +518,7 @@
 
 ---
 
-## 33. DLSUatBEA2025 Shared Task: Towards Establishing Baseline Models for Pedagogical Response Evaluation Tasks
+## 33. DLSU at BEA 2025 Shared Task: Towards Establishing Baseline Models for Pedagogical Response Evaluation Tasks
 
 **类别**: `Workshop-BEA`
 
@@ -534,7 +534,7 @@
 
 ---
 
-## 34. A Retrieval-Based Approach to Medical Procedure Matching inRomanian
+## 34. A Retrieval-Based Approach to Medical Procedure Matching in Romanian
 
 **类别**: `Workshop-BioNLP`
 
@@ -550,7 +550,7 @@
 
 ---
 
-## 35. 5cNLPatBioLaySumm2025: Prompts, Retrieval, and Multimodal Fusion
+## 35. 5cNLP at BioLaySumm2025: Prompts, Retrieval, and Multimodal Fusion
 
 **类别**: `Workshop-BioNLP`
 
@@ -566,7 +566,7 @@
 
 ---
 
-## 36. MIRAGESatBioLaySumm2025: The Impact of Search Terms and Data Curation for Biomedical Lay Summarization
+## 36. MIRAGES at BioLaySumm2025: The Impact of Search Terms and Data Curation for Biomedical Lay Summarization
 
 **类别**: `Workshop-BioNLP`
 
@@ -598,7 +598,7 @@
 
 ---
 
-## 38. Fathom: A Fast and ModularRAGPipeline for Fact-Checking
+## 38. Fathom: A Fast and Modular RAG Pipeline for Fact-Checking
 
 **类别**: `Workshop-FEVER`
 
@@ -623,7 +623,7 @@
 **ID**: 2025.gem-1.66
 
 **摘要(英文)**:
-> While large language models (LLMs) afford new possibilities for user modeling and approximation of human behaviors, they often fail to capture the multidimensional nuances of individual users. In this work, we introducePersonaTwin, a multi-tier prompt conditioning framework that builds adaptive digital twins by integrating demographic, behavioral, and psychometric data. Using a comprehensive data set in the healthcare context of more than 8,500 individuals, we systematically benchmarkPersonaTwinagainst standard LLM outputs, and our rigorous evaluation unites state-of-the-art text similarity metrics with dedicated demographic parity assessments, ensuring that generated responses remain accurate and unbiased. Experimental results show that our framework produces simulation fidelity on par with oracle settings. Moreover, downstream models trained on persona-twins approximate models trained on individuals in terms of prediction and fairness metrics across both GPT-4o-based and Llama-based models. Together, these findings underscore the potential for LLM digital twin-based approaches in producing realistic and emotionally nuanced user simulations, offering a powerful tool for personalized digital user modeling and behavior analysis.
+> While large language models (LLMs) afford new possibilities for user modeling and approximation of human behaviors, they often fail to capture the multidimensional nuances of individual users. In this work, we introduce PersonaTwin, a multi-tier prompt conditioning framework that builds adaptive digital twins by integrating demographic, behavioral, and psychometric data. Using a comprehensive data set in the healthcare context of more than 8,500 individuals, we systematically benchmark PersonaTwin against standard LLM outputs, and our rigorous evaluation unites state-of-the-art text similarity metrics with dedicated demographic parity assessments, ensuring that generated responses remain accurate and unbiased. Experimental results show that our framework produces simulation fidelity on par with oracle settings. Moreover, downstream models trained on persona-twins approximate models trained on individuals in terms of prediction and fairness metrics across both GPT-4o-based and Llama-based models. Together, these findings underscore the potential for LLM digital twin-based approaches in producing realistic and emotionally nuanced user simulations, offering a powerful tool for personalized digital user modeling and behavior analysis.
 
 **摘要(中文)**:
 > 虽然大型语言模型 (LLM) 为用户建模和人类行为近似提供了新的可能性，但它们通常无法捕捉单个用户的多维细微差别。在这项工作中，我们介绍了 PersonaTwin，这是一个多层提示调节框架，它通过整合人口统计、行为和心理测量数据来构建自适应数字双胞胎。我们使用超过 8,500 名个人的医疗保健环境中的综合数据集，系统地根据标准大语言模型输出对PersonaTwin进行基准测试，并且我们严格的评估将最先进的文本相似性指标与专门的人口统计平等评估相结合，确保生成的响应保持准确和公正。实验结果表明，我们的框架产生的模拟保真度与预言机设置相当。此外，在基于 GPT-4o 和基于 Llama 的模型的预测和公平性指标方面，在角色双胞胎上训练的下游模型近似于在个体上训练的模型。总之，这些发现强调了基于 LLM 数字孪生的方法在生成逼真且情感细腻的用户模拟方面的潜力，为个性化数字用户建模和行为分析提供了强大的工具。
@@ -646,7 +646,7 @@
 
 ---
 
-## 41. Unsupervised Sustainability Report Labeling based on the integration of theGRIandSDGstandards
+## 41. Unsupervised Sustainability Report Labeling based on the integration of the GRI and SDG standards
 
 **类别**: `Workshop-NLP4PI`
 
@@ -678,7 +678,7 @@
 
 ---
 
-## 43. Transformer25 atSemEval-2025 Task 1: A similarity-based approach
+## 43. Transformer25 at SemEval-2025 Task 1: A similarity-based approach
 
 **类别**: `Workshop-SemEval`
 
@@ -710,7 +710,7 @@
 
 ---
 
-## 45. MisinfoTeleGraph: Network-driven Misinformation Detection forGerman Telegram Messages
+## 45. MisinfoTeleGraph: Network-driven Misinformation Detection for German Telegram Messages
 
 **类别**: `Workshop-WOAH`
 
@@ -776,7 +776,7 @@
 
 ---
 
-## 49. Behind Closed Words: Creating and Investigating the forePLay Annotated Dataset forPolish Erotic Discourse
+## 49. Behind Closed Words: Creating and Investigating the forePLay Annotated Dataset for Polish Erotic Discourse
 
 **类别**: `主会-长文`
 
@@ -792,7 +792,7 @@
 
 ---
 
-## 50. Revisiting Common Assumptions aboutArabic Dialects inNLP
+## 50. Revisiting Common Assumptions about Arabic Dialects in NLP
 
 **类别**: `主会-长文`
 
@@ -936,7 +936,7 @@
 
 ---
 
-## 59. BERT-like Models forSlavic Morpheme Segmentation
+## 59. BERT-like Models for Slavic Morpheme Segmentation
 
 **类别**: `主会-长文`
 
@@ -1032,7 +1032,7 @@
 
 ---
 
-## 65. Between Circuits andChomsky: Pre-pretraining on Formal Languages Imparts Linguistic Biases
+## 65. Between Circuits and Chomsky: Pre-pretraining on Formal Languages Imparts Linguistic Biases
 
 **类别**: `主会-长文`
 
@@ -1057,7 +1057,7 @@
 **ID**: 2025.acl-long.507
 
 **摘要(英文)**:
-> Language models excel in various tasks by making complex decisions, yet understanding the rationale behind these decisions remains a challenge. This paper investigatesdata-centric interpretabilityin language models, focusing on the next-word prediction task. Using representer theorem, we identify two types ofsupport samples—those that either promote or deter specific predictions. Our findings reveal that being a support sample is an intrinsic property, predictable even before training begins. Additionally, while non-support samples are less influential in direct predictions, they play a critical role in preventing overfitting and shaping generalization and representation learning. Notably, the importance of non-support samples increases in deeper layers, suggesting their significant role in intermediate representation formation.These insights shed light on the interplay between data and model decisions, offering a new dimension to understanding language model behavior and interpretability.
+> Language models excel in various tasks by making complex decisions, yet understanding the rationale behind these decisions remains a challenge. This paper investigates data-centric interpretability in language models, focusing on the next-word prediction task. Using representer theorem, we identify two types of support samples—those that either promote or deter specific predictions. Our findings reveal that being a support sample is an intrinsic property, predictable even before training begins. Additionally, while non-support samples are less influential in direct predictions, they play a critical role in preventing overfitting and shaping generalization and representation learning. Notably, the importance of non-support samples increases in deeper layers, suggesting their significant role in intermediate representation formation.These insights shed light on the interplay between data and model decisions, offering a new dimension to understanding language model behavior and interpretability.
 
 **摘要(中文)**:
 > 语言模型通过做出复杂的决策而在各种任务中表现出色，但理解这些决策背后的基本原理仍然是一个挑战。本文研究了语言模型中以数据为中心的可解释性，重点关注下一个单词的预测任务。使用表示定理，我们确定了两种类型的支持样本——促进或阻止特定预测的样本。我们的研究结果表明，作为支持样本是一种内在属性，甚至在训练开始之前就可以预测。此外，虽然非支持样本在直接预测中影响较小，但它们在防止过度拟合以及塑造泛化和表示学习方面发挥着关键作用。值得注意的是，非支持样本的重要性在更深层次上增加，表明它们在中间表示形成中发挥着重要作用。这些见解揭示了数据和模型决策之间的相互作用，为理解语言模型行为和可解释性提供了新的维度。
@@ -1128,7 +1128,7 @@
 
 ---
 
-## 71. A New Formulation ofZipf’s Meaning-Frequency Law through Contextual Diversity
+## 71. A New Formulation of Zipf’s Meaning-Frequency Law through Contextual Diversity
 
 **类别**: `主会-长文`
 
@@ -1176,7 +1176,7 @@
 
 ---
 
-## 74. From Human Reading toNLMUnderstanding: Evaluating the Role of Eye-Tracking Data in Encoder-Based Models
+## 74. From Human Reading to NLM Understanding: Evaluating the Role of Eye-Tracking Data in Encoder-Based Models
 
 **类别**: `主会-长文`
 
@@ -1400,7 +1400,7 @@
 
 ---
 
-## 88. The Nature ofNLP: Analyzing Contributions inNLPPapers
+## 88. The Nature of NLP: Analyzing Contributions in NLP Papers
 
 **类别**: `主会-长文`
 
@@ -1409,7 +1409,7 @@
 **ID**: 2025.acl-long.1224
 
 **摘要(英文)**:
-> Natural Language Processing (NLP) is an established and dynamic field. Despite this, what constitutes NLP research remains debated. In this work, we address the question by quantitatively examining NLP research papers. We propose a taxonomy of research contributions and introduce _NLPContributions_, a dataset of nearly2kNLP research paper abstracts, carefully annotated to identify scientific contributions and classify their types according to this taxonomy. We also introduce a novel task of automatically identifying contribution statements and classifying their types from research papers. We present experimental results for this task and apply our model to ~29kNLP research papers to analyze their contributions, aiding in the understanding of the nature of NLP research. We show that NLP research has taken a winding path — with the focus on language and human-centric studies being prominent in the 1970s and 80s, tapering off in the 1990s and 2000s, and starting to rise again since the late 2010s. Alongside this revival, we observe a steady rise in dataset and methodological contributions since the 1990s, such that today, on average, individual NLP papers contribute in more ways than ever before. Our dataset and analyses offer a powerful lens for tracing research trends and offer potential for generating informed, data-driven literature surveys.
+> Natural Language Processing (NLP) is an established and dynamic field. Despite this, what constitutes NLP research remains debated. In this work, we address the question by quantitatively examining NLP research papers. We propose a taxonomy of research contributions and introduce _NLPContributions_, a dataset of nearly 2k NLP research paper abstracts, carefully annotated to identify scientific contributions and classify their types according to this taxonomy. We also introduce a novel task of automatically identifying contribution statements and classifying their types from research papers. We present experimental results for this task and apply our model to ~29k NLP research papers to analyze their contributions, aiding in the understanding of the nature of NLP research. We show that NLP research has taken a winding path — with the focus on language and human-centric studies being prominent in the 1970s and 80s, tapering off in the 1990s and 2000s, and starting to rise again since the late 2010s. Alongside this revival, we observe a steady rise in dataset and methodological contributions since the 1990s, such that today, on average, individual NLP papers contribute in more ways than ever before. Our dataset and analyses offer a powerful lens for tracing research trends and offer potential for generating informed, data-driven literature surveys.
 
 **摘要(中文)**:
 > 自然语言处理（NLP）是一个成熟且充满活力的领域。尽管如此，NLP 研究的构成仍然存在争议。在这项工作中，我们通过定量研究 NLP 研究论文来解决这个问题。我们提出了研究贡献的分类法，并引入了 _NLPContributions_，这是一个近 2kNLP 研究论文摘要的数据集，经过仔细注释以识别科学贡献并根据该分类法对其类型进行分类。我们还引入了一项新任务，即自动识别贡献陈述并从研究论文中对其类型进行分类。我们展示了该任务的实验结果，并将我们的模型应用于约 29kNLP 研究论文来分析他们的贡献，帮助理解 NLP 研究的本质。我们表明，NLP 研究走过了一条曲折的道路——对语言和以人为中心的研究的关注在 20 世纪 70 年代和 80 年代最为突出，在 1990 年代和 2000 年代逐渐减弱，并自 2010 年代末开始再次兴起。除了这种复兴之外，我们还观察到自 20 世纪 90 年代以来数据集和方法论贡献的稳步增长，因此今天平均而言，每篇 NLP 论文的贡献比以往任何时候都多。我们的数据集和分析为追踪研究趋势提供了强大的视角，并为生成知情的、数据驱动的文献调查提供了潜力。
@@ -1425,7 +1425,7 @@
 **ID**: 2025.acl-long.1357
 
 **摘要(英文)**:
-> Inductive biases are inherent in every machine learning system, shaping how models generalize from finite data. In the case of neural language models (LMs), debates persist as to whether these biases align with or diverge from human processing constraints. To address this issue, we propose a quantitative framework that allows for controlled investigations into the nature of these biases. Within our framework, we introducem-local entropy—an information-theoretic measure derived from average lossy-context surprisal—that captures the local uncertainty of a language by quantifying how effectively the preceding symbols disambiguate the next symbol. In experiments on both perturbed natural language corpora and languages defined by probabilistic finite-state automata (PFSA), we show that languages with higherm-local entropy are more difficult for Transformer and LSTM LMs to learn. These results suggest that neural LMs, much like humans, are highly sensitive to the local statistical structure of a language.
+> Inductive biases are inherent in every machine learning system, shaping how models generalize from finite data. In the case of neural language models (LMs), debates persist as to whether these biases align with or diverge from human processing constraints. To address this issue, we propose a quantitative framework that allows for controlled investigations into the nature of these biases. Within our framework, we introduce m-local entropy—an information-theoretic measure derived from average lossy-context surprisal—that captures the local uncertainty of a language by quantifying how effectively the preceding symbols disambiguate the next symbol. In experiments on both perturbed natural language corpora and languages defined by probabilistic finite-state automata (PFSA), we show that languages with higher m-local entropy are more difficult for Transformer and LSTM LMs to learn. These results suggest that neural LMs, much like humans, are highly sensitive to the local statistical structure of a language.
 
 **摘要(中文)**:
 > 归纳偏差是每个机器学习系统所固有的，影响着模型如何从有限数据中进行概括。就神经语言模型 (LM) 而言，关于这些偏差是否符合或偏离人类处理限制的争论一直存在。为了解决这个问题，我们提出了一个定量框架，允许对这些偏见的性质进行受控调查。在我们的框架内，我们引入了局部熵（一种从平均有损上下文意外中得出的信息论度量），它通过量化前面的符号消除下一个符号的歧义的效率来捕获语言的局部不确定性。在对受扰动的自然语言语料库和概率有限状态自动机 (PFSA) 定义的语言进行的实验中，我们表明具有较高局部熵的语言对于 Transformer 和 LSTM LM 来说更难学习。这些结果表明，神经语言模型与人类非常相似，对语言的局部统计结构高度敏感。
@@ -1473,7 +1473,7 @@
 **ID**: 2025.acl-long.1374
 
 **摘要(英文)**:
-> Modern language models are typically trained over subword sequences, but ultimately define probabilities over character-strings. Ideally, the choice of the tokeniser—which maps character-strings to subwords—should not affect the probability assigned to the underlying character-string; in practice, it does. We define this mismatch as **tokenisation bias**. In this work, we quantify one particular type of tokenisation bias: the effect of including or not a subword (e.g.,⟨hello⟩) in a tokeniser’s vocabulary on the probability a trained model assigns to the corresponding characters (i.e., “hello”). Estimating this effect is challenging because each model is trained with only one tokeniser. We address this by framing tokenisation bias as a causal effect and estimating it using the regression discontinuity design. Specifically, we exploit the fact that tokenisation algorithms rank subwords and add the firstKto a tokeniser’s vocabulary, whereKis an arbitrary cutoff point. As such, we can estimate a causal effect by comparing similar subwords around this cutoff. Experimentally, we find that tokenisation consistently affects models’ outputs across scales, vocabularies, and tokenisers. Notably, a subword’s presence in a small model’s vocabulary may increase its characters’ probability by up to 17 times, highlighting tokenisation as a key design choice in language modelling.
+> Modern language models are typically trained over subword sequences, but ultimately define probabilities over character-strings. Ideally, the choice of the tokeniser—which maps character-strings to subwords—should not affect the probability assigned to the underlying character-string; in practice, it does. We define this mismatch as **tokenisation bias**. In this work, we quantify one particular type of tokenisation bias: the effect of including or not a subword (e.g., ⟨ hello ⟩) in a tokeniser’s vocabulary on the probability a trained model assigns to the corresponding characters (i.e., “hello”). Estimating this effect is challenging because each model is trained with only one tokeniser. We address this by framing tokenisation bias as a causal effect and estimating it using the regression discontinuity design. Specifically, we exploit the fact that tokenisation algorithms rank subwords and add the first K to a tokeniser’s vocabulary, where K is an arbitrary cutoff point. As such, we can estimate a causal effect by comparing similar subwords around this cutoff. Experimentally, we find that tokenisation consistently affects models’ outputs across scales, vocabularies, and tokenisers. Notably, a subword’s presence in a small model’s vocabulary may increase its characters’ probability by up to 17 times, highlighting tokenisation as a key design choice in language modelling.
 
 **摘要(中文)**:
 > 现代语言模型通常通过子字序列进行训练，但最终定义字符串的概率。理想情况下，标记器（将字符串映射到子词）的选择不应影响分配给基础字符串的概率；实际上，确实如此。我们将这种不匹配定义为**标记化偏差**。在这项工作中，我们量化了一种特定类型的标记化偏差：标记器词汇中包含或不包含子词（例如，⟨hello⟩）对经过训练的模型分配给相应字符（即“hello”）的概率的影响。估计这种效果具有挑战性，因为每个模型仅使用一个标记器进行训练。我们通过将标记化偏差视为因果效应并使用回归不连续性设计来估计它来解决这个问题。具体来说，我们利用分词算法对子词进行排名的事实，并将第一个 K 添加到分词器的词汇表中，其中 K 是任意截止点。因此，我们可以通过比较此截止点周围的相似子词来估计因果效应。通过实验，我们发现标记化持续影响模型在尺度、词汇和标记化器上的输出。值得注意的是，子词出现在小模型的词汇表中可能会将其字符的概率增加多达 17 倍，这凸显了标记化作为语言建模中的关键设计选择。
@@ -1489,7 +1489,7 @@
 **ID**: 2025.acl-long.1385
 
 **摘要(英文)**:
-> Semiparametric language models (LMs) have shown promise in various Natural Language Processing (NLP) tasks. However, they utilize non-parametric memory as static storage, which lacks learning capability and remains disconnected from the internal information flow of the parametric models, limiting scalability and efficiency. Based on recent interpretability theories of LMs, we reconceptualize the non-parametric memory represented bykNN-LM as a learnable Mixture-of-Neighbors Induction Memory (MoNIM), which synergizes the induction capabilities of attention heads with the memorization strength of feed-forward networks (FFN). By integrating into the model’s information flow, MoNIM functions as an FFN-like bypass layer within the Transformer architecture, enabling effective learning of new knowledge. Extensive experiments demonstrate that MoNIM is a retentive and scalable continual learner in both data- and model-wise, enhancing the scalability and continual learning performance of semiparametric LMs.
+> Semiparametric language models (LMs) have shown promise in various Natural Language Processing (NLP) tasks. However, they utilize non-parametric memory as static storage, which lacks learning capability and remains disconnected from the internal information flow of the parametric models, limiting scalability and efficiency. Based on recent interpretability theories of LMs, we reconceptualize the non-parametric memory represented by kNN-LM as a learnable Mixture-of-Neighbors Induction Memory (MoNIM), which synergizes the induction capabilities of attention heads with the memorization strength of feed-forward networks (FFN). By integrating into the model’s information flow, MoNIM functions as an FFN-like bypass layer within the Transformer architecture, enabling effective learning of new knowledge. Extensive experiments demonstrate that MoNIM is a retentive and scalable continual learner in both data- and model-wise, enhancing the scalability and continual learning performance of semiparametric LMs.
 
 **摘要(中文)**:
 > 半参数语言模型 (LM) 在各种自然语言处理 (NLP) 任务中表现出了良好的前景。然而，它们利用非参数内存作为静态存储，缺乏学习能力，并且与参数模型的内部信息流保持脱节，限制了可扩展性和效率。基于最近的语言模型可解释性理论，我们将 kNN-LM 所代表的非参数记忆重新概念化为可学习的邻居混合归纳记忆（MoNIM），它将注意力头的归纳能力与前馈网络（FFN）的记忆强度相结合。通过集成到模型的信息流中，MoNIM 在 Transformer 架构中充当类似 FFN 的旁路层，从而能够有效学习新知识。大量实验表明，MoNIM 在数据和模型方面都是一种具有记忆性和可扩展性的持续学习器，增强了半参数 LM 的可扩展性和持续学习性能。
@@ -1521,7 +1521,7 @@
 **ID**: 2025.acl-long.1409
 
 **摘要(英文)**:
-> This work concerns the path-star task, a minimal example of searching over a graph. The graph,G, is star-shaped withDarms radiating from a start node,s. A language model (LM) is givenG,s, and a target node,t, which ends one of the arms and is tasked with generating the arm containingt. The minimal nature of this task means only a single choice needs to be made: which of the arms contains?Decoder-only LMs fail to solve this elementary task above1/Dchance due to a learned shortcut that absorbs training supervision. We show how this pathology is caused by excess supervision and present a series of solutions demonstrating that the task is solvable via decoder-only LMs. We find that the task’s minimal nature causes its difficulty, as it prevents task decomposition. Our solutions provide insight into the pathology and its implications for LMs trained via next-token prediction.
+> This work concerns the path-star task, a minimal example of searching over a graph. The graph, G, is star-shaped with D arms radiating from a start node, s. A language model (LM) is given G, s, and a target node, t, which ends one of the arms and is tasked with generating the arm containing t. The minimal nature of this task means only a single choice needs to be made: which of the arms contains?Decoder-only LMs fail to solve this elementary task above 1/D chance due to a learned shortcut that absorbs training supervision. We show how this pathology is caused by excess supervision and present a series of solutions demonstrating that the task is solvable via decoder-only LMs. We find that the task’s minimal nature causes its difficulty, as it prevents task decomposition. Our solutions provide insight into the pathology and its implications for LMs trained via next-token prediction.
 
 **摘要(中文)**:
 > 这项工作涉及路径星任务，这是在图上搜索的最小示例。该图 G 是星形的，Darms 从起始节点 s 辐射。给定语言模型 (LM)G,s 和目标节点 t，目标节点 t 结束其中一个臂，并负责生成包含 t 的臂。这项任务的最小性质意味着只需要做出一个选择：哪个臂包含？仅解码器的 LM 无法解决上述基本任务，因为吸收了训练监督的学习捷径。我们展示了这种病理现象是如何由过度监督引起的，并提出了一系列解决方案，证明该任务可以通过仅解码器的 LM 来解决。我们发现任务的最小性质导致了它的困难，因为它阻止了任务分解。我们的解决方案提供了对病理学及其对通过下一个令牌预测训练的 LM 的影响的深入了解。
@@ -1576,7 +1576,7 @@
 
 ---
 
-## 99. Robust Estimation of Population-Level Effects in Repeated-MeasuresNLPExperimental Designs
+## 99. Robust Estimation of Population-Level Effects in Repeated-Measures NLP Experimental Designs
 
 **类别**: `主会-长文`
 
@@ -1640,7 +1640,7 @@
 
 ---
 
-## 103. Meaning Variation and Data Quality in the Corpus of Founding EraAmericanEnglish
+## 103. Meaning Variation and Data Quality in the Corpus of Founding Era American English
 
 **类别**: `主会-短文`
 
@@ -1681,14 +1681,14 @@
 **ID**: 2025.acl-demo.45
 
 **摘要(英文)**:
-> This paper introduces and evaluates a novel web-based application designed to identify and repair fallacious arguments in political debates. DISPUTool 3.0 offers a comprehensive tool for argumentation analysis of political debate, integrating state-of-the-art natural language processing techniques to mine and classify argument components and relations. DISPUTool 3.0 builds on theElecDeb60to20dataset, covering US presidential debates from 1960 to 2020. In this paper, we introduce a novel task which is integrated as a new module in DISPUTool, i.e., the automatic detection and classification of fallacious arguments, and the automaticrepairingof such misleading arguments. The goal is to show to the user a tool which not only identifies fallacies in political debates, but it also shows how the argument looks like once the veil of fallacy falls down. An extensive evaluation of the module is addressed employing both automated metrics and human assessments. With the inclusion of this module, DISPUTool 3.0 advances even more user critical thinking in front of the augmenting spread of such nefarious kind of content in political debates and beyond. The tool is publicly available here: https://3ia-demos.inria.fr/disputool/
+> This paper introduces and evaluates a novel web-based application designed to identify and repair fallacious arguments in political debates. DISPUTool 3.0 offers a comprehensive tool for argumentation analysis of political debate, integrating state-of-the-art natural language processing techniques to mine and classify argument components and relations. DISPUTool 3.0 builds on the ElecDeb60to20 dataset, covering US presidential debates from 1960 to 2020. In this paper, we introduce a novel task which is integrated as a new module in DISPUTool, i.e., the automatic detection and classification of fallacious arguments, and the automatic repairing of such misleading arguments. The goal is to show to the user a tool which not only identifies fallacies in political debates, but it also shows how the argument looks like once the veil of fallacy falls down. An extensive evaluation of the module is addressed employing both automated metrics and human assessments. With the inclusion of this module, DISPUTool 3.0 advances even more user critical thinking in front of the augmenting spread of such nefarious kind of content in political debates and beyond. The tool is publicly available here: https://3ia-demos.inria.fr/disputool/
 
 **摘要(中文)**:
 > 本文介绍并评估了一种新颖的基于网络的应用程序，旨在识别和修复政治辩论中的错误论点。 DISPUTool 3.0 提供了一个用于政治辩论论证分析的综合工具，集成了最先进的自然语言处理技术来挖掘和分类论证成分和关系。 DISPUTool 3.0 建立在 ElecDeb60to20 数据集的基础上，涵盖了从 1960 年到 2020 年的美国总统辩论。在本文中，我们介绍了一项新任务，该任务集成为 DISPUTool 中的新模块，即错误论点的自动检测和分类，以及此类误导性论点的自动修复。我们的目标是向用户展示一种工具，它不仅可以识别政治辩论中的谬误，而且还可以显示一旦谬论的面纱揭开后论证的样子。使用自动指标和人工评估来对该模块进行广泛的评估。通过包含此模块，DISPUTool 3.0 在此类邪恶内容在政治辩论及其他领域的不断传播面前，进一步提高了用户的批判性思维。该工具可在此处公开使用：https://3ia-demos.inria.fr/disputool/
 
 ---
 
-## 106. Zero-shot prompt-based classification: topic labeling in times of foundation models inGerman Tweets
+## 106. Zero-shot prompt-based classification: topic labeling in times of foundation models in German Tweets
 
 **类别**: `学生研讨会`
 
@@ -1697,14 +1697,14 @@
 **ID**: 2025.acl-srw.4
 
 **摘要(英文)**:
-> Filtering and annotating textual data are routine tasks in many areas, like social media or news analytics. Automating these tasks allows to scale the analyses wrt. speed and breadth of content covered and decreases the manual effort required. Due to technical advancements in Natural Language Processing, specifically the success of large foundation models, a new tool for automating such annotation processes by using a text-to-text interface given written guidelines without providing training samples has become available. In this work, we assess these advancementsin-the-wildby empirically testing them in an annotation task on German Twitter data about social and political European crises. We compare the prompt-based results with our human annotation and preceding classification approaches, including Naive Bayes and a BERT-based fine-tuning/domain adaptation pipeline. Our results show that the prompt-based approach – despite being limited by local computation resources during the model selection – is comparable with the fine-tuned BERT but without any annotated training data. Our findings emphasize the ongoing paradigm shift in the NLP landscape, i.e., the unification of downstream tasks and elimination of the need for pre-labeled training data.
+> Filtering and annotating textual data are routine tasks in many areas, like social media or news analytics. Automating these tasks allows to scale the analyses wrt. speed and breadth of content covered and decreases the manual effort required. Due to technical advancements in Natural Language Processing, specifically the success of large foundation models, a new tool for automating such annotation processes by using a text-to-text interface given written guidelines without providing training samples has become available. In this work, we assess these advancements in-the-wild by empirically testing them in an annotation task on German Twitter data about social and political European crises. We compare the prompt-based results with our human annotation and preceding classification approaches, including Naive Bayes and a BERT-based fine-tuning/domain adaptation pipeline. Our results show that the prompt-based approach – despite being limited by local computation resources during the model selection – is comparable with the fine-tuned BERT but without any annotated training data. Our findings emphasize the ongoing paradigm shift in the NLP landscape, i.e., the unification of downstream tasks and elimination of the need for pre-labeled training data.
 
 **摘要(中文)**:
 > 过滤和注释文本数据是许多领域的例行任务，例如社交媒体或新闻分析。自动化这些任务可以扩展分析范围。覆盖内容的速度和广度，并减少所需的手动工作。由于自然语言处理技术的进步，特别是大型基础模型的成功，已经出现了一种新工具，可以通过使用给定书面指南的文本到文本界面来自动化此类注释过程，而无需提供训练样本。在这项工作中，我们通过在有关欧洲社会和政治危机的德国 Twitter 数据的注释任务中对这些进展进行实证测试来评估这些进展。我们将基于提示的结果与人工注释和之前的分类方法进行比较，包括朴素贝叶斯和基于 BERT 的微调/域适应管道。我们的结果表明，基于提示的方法尽管在模型选择过程中受到本地计算资源的限制，但与微调的 BERT 相当，但没有任何带注释的训练数据。我们的研究结果强调了 NLP 领域正在进行的范式转变，即下游任务的统一和消除对预先标记的训练数据的需求。
 
 ---
 
-## 107. SEPSIS:ICan Catch Your Lies – A New Paradigm for Deception Detection
+## 107. SEPSIS: I Can Catch Your Lies – A New Paradigm for Deception Detection
 
 **类别**: `学生研讨会`
 
@@ -1713,7 +1713,7 @@
 **ID**: 2025.acl-srw.7
 
 **摘要(英文)**:
-> Deception is the intentional practice of twisting information. It is a nuanced societal practice deeply intertwined with human societal evolution, characterized by a multitude of facets. This research explores the problem of deception through the lens of psychology, employing a framework that categorizes deception into three forms: lies of omission, lies of commission, and lies of influence. The primary focus of this study is specifically on investigating only lies of omission. We propose a novel framework for deception detection leveraging NLP techniques. We curated an annotated dataset of 876,784 samples by amalgamating a popular large-scale fake news dataset and scraped news headlines from the Twitter handle of “Times of India”, a well-known Indian news media house. Each sample has been labeled with four layers, namely: (i) the type of omission (speculation, bias, distortion, sounds factual, and opinion), (ii) colors of lies (black, white, grey, and red), and (iii) the intention of such lies (to influence, gain social prestige, etc) (iv) topic of lies (political, educational, religious, racial, and ethnicity). We present a novel multi-task learning [MTL] pipeline that leverages the dataless merging of fine-tuned language models to address the deception detection task mentioned earlier. Our proposed model achieved an impressive F1 score of 0.87, demonstrating strong performance across all layers including the type, color, intent, and topic aspects of deceptive content. Finally, our research aims to explore the relationship between the lies of omission and propaganda techniques. To accomplish this, we conducted an in-depth analysis, uncovering compelling findings. For instance, our analysis revealed a significant correlation between loaded language and opinion, shedding light on their interconnectedness. To encourage further research in this field, we are releasing the SEPSIS dataset and code athttps://huggingface.co/datasets/ankurani/deception.
+> Deception is the intentional practice of twisting information. It is a nuanced societal practice deeply intertwined with human societal evolution, characterized by a multitude of facets. This research explores the problem of deception through the lens of psychology, employing a framework that categorizes deception into three forms: lies of omission, lies of commission, and lies of influence. The primary focus of this study is specifically on investigating only lies of omission. We propose a novel framework for deception detection leveraging NLP techniques. We curated an annotated dataset of 876,784 samples by amalgamating a popular large-scale fake news dataset and scraped news headlines from the Twitter handle of “Times of India”, a well-known Indian news media house. Each sample has been labeled with four layers, namely: (i) the type of omission (speculation, bias, distortion, sounds factual, and opinion), (ii) colors of lies (black, white, grey, and red), and (iii) the intention of such lies (to influence, gain social prestige, etc) (iv) topic of lies (political, educational, religious, racial, and ethnicity). We present a novel multi-task learning [MTL] pipeline that leverages the dataless merging of fine-tuned language models to address the deception detection task mentioned earlier. Our proposed model achieved an impressive F1 score of 0.87, demonstrating strong performance across all layers including the type, color, intent, and topic aspects of deceptive content. Finally, our research aims to explore the relationship between the lies of omission and propaganda techniques. To accomplish this, we conducted an in-depth analysis, uncovering compelling findings. For instance, our analysis revealed a significant correlation between loaded language and opinion, shedding light on their interconnectedness. To encourage further research in this field, we are releasing the SEPSIS dataset and code at https://huggingface.co/datasets/ankurani/deception.
 
 **摘要(中文)**:
 > 欺骗是故意扭曲信息的行为。它是一种与人类社会进化深深交织在一起的微妙的社会实践，具有多个方面的特点。这项研究通过心理学的视角探讨了欺骗问题，采用的框架将欺骗分为三种形式：不作为的谎言、委托的谎言和影响的谎言。这项研究的主要重点是专门调查遗漏的谎言。我们提出了一种利用 NLP 技术进行欺骗检测的新颖框架。我们通过合并流行的大规模假新闻数据集，并从印度著名新闻媒体《印度时报》的 Twitter 账号上抓取新闻头条，整理了一个包含 876,784 个样本的带注释数据集。每个样本都被标记为四层，即：（i）遗漏的类型（猜测、偏见、歪曲、听起来事实和观点），（ii）谎言的颜色（黑色、白色、灰色和红色），以及（iii）此类谎言的意图（影响、获得社会声望等）（iv）谎言的主题（政治、教育、宗教、种族和民族）。我们提出了一种新颖的多任务学习 [MTL] 管道，它利用微调语言模型的无数据合并来解决前面提到的欺骗检测任务。我们提出的模型取得了 0.87 的令人印象深刻的 F1 分数，在所有层面上都表现出了强大的性能，包括欺骗性内容的类型、颜色、意图和主题方面。最后，我们的研究旨在探讨遗漏谎言与宣传技巧之间的关系。为了实现这一目标，我们进行了深入分析，发现了令人信服的发现。例如，我们的分析揭示了负载语言和观点之间的显着相关性，揭示了它们的相互关联性。为了鼓励该领域的进一步研究，我们在 https://huggingface.co/datasets/ankurani/deception 上发布了 SEPSIS 数据集和代码。
@@ -1736,7 +1736,7 @@
 
 ---
 
-## 109. Towards Multi-PerspectiveNLPSystems: A Thesis Proposal
+## 109. Towards Multi-Perspective NLP Systems: A Thesis Proposal
 
 **类别**: `学生研讨会`
 
@@ -1752,7 +1752,7 @@
 
 ---
 
-## 110. Cross-Genre Learning forOldEnglish PoetryPOSTagging
+## 110. Cross-Genre Learning for Old English Poetry POS Tagging
 
 **类别**: `学生研讨会`
 
@@ -1800,7 +1800,7 @@
 
 ---
 
-## 113. Lost and Found: Computational Quality Assurance of Crowdsourced Knowledge on Morphological Defectivity inWiktionary
+## 113. Lost and Found: Computational Quality Assurance of Crowdsourced Knowledge on Morphological Defectivity in Wiktionary
 
 **类别**: `学生研讨会`
 
@@ -1848,7 +1848,7 @@
 
 ---
 
-## 116. Understanding the Gap: an Analysis of Research Collaborations inNLPand Language Documentation
+## 116. Understanding the Gap: an Analysis of Research Collaborations in NLP and Language Documentation
 
 **类别**: `Findings`
 
@@ -1889,7 +1889,7 @@
 **ID**: 2025.findings-acl.91
 
 **摘要(英文)**:
-> In psycholinguistic modeling, surprisal from larger pre-trained language models has been shown to be a poorer predictor of naturalistic human reading times. However, it has been speculated that this may be due to data leakage that caused language models to see the text stimuli during training. This paper presents two studies to address this concern at scale. The first study reveals relatively little leakage of five naturalistic reading time corpora in two pre-training datasets in terms of length and frequency of tokenn-gram overlap. The second study replicates the negative relationship between language model size and the fit of surprisal to reading times using models trained on ‘leakage-free’ data that overlaps only minimally with the reading time corpora. Taken together, this suggests that previous results using language models trained on these corpora are not driven by the effects of data leakage.
+> In psycholinguistic modeling, surprisal from larger pre-trained language models has been shown to be a poorer predictor of naturalistic human reading times. However, it has been speculated that this may be due to data leakage that caused language models to see the text stimuli during training. This paper presents two studies to address this concern at scale. The first study reveals relatively little leakage of five naturalistic reading time corpora in two pre-training datasets in terms of length and frequency of token n-gram overlap. The second study replicates the negative relationship between language model size and the fit of surprisal to reading times using models trained on ‘leakage-free’ data that overlaps only minimally with the reading time corpora. Taken together, this suggests that previous results using language models trained on these corpora are not driven by the effects of data leakage.
 
 **摘要(中文)**:
 > 在心理语言学建模中，较大的预训练语言模型所带来的惊讶已被证明不能很好地预测自然主义的人类阅读时间。然而，有人推测这可能是由于数据泄漏导致语言模型在训练期间看到文本刺激。本文提出了两项​​研究来大规模解决这一问题。第一项研究揭示了两个预训练数据集中的五个自然阅读时间语料库在 tokenn-gram 重叠的长度和频率方面的泄漏相对较小。第二项研究使用在“无泄漏”数据上训练的模型复制了语言模型大小与惊讶与阅读时间的拟合之间的负相关关系，该数据与阅读时间语料库仅很少重叠。总而言之，这表明之前使用在这些语料库上训练的语言模型得到的结果并不是由数据泄漏的影响驱动的。
@@ -1969,7 +1969,7 @@
 **ID**: 2025.findings-acl.275
 
 **摘要(英文)**:
-> The current paradigm of language modeling is a two-stage pipeline that first transforms raw text to token indices, where the distribution is then estimated. It inherently discards linguistic relations between tokens during tokenization, creating a fundamental gap. To address this, we proposeTriEmbed, a reparameterization method for embeddings that incorporates the morphological relationships inherent in subword tokenizer algorithms. Specifically, by organizing the vocabulary into a Trie structure, we can encode these relations and reparametrize the embeddings, facilitating the recovery of other linguistic relationships during training. Empirical results across various settings demonstrate that TriEmbed outperforms conventional embeddings from the perspective of scaling, while offering more linguistically informative token embeddings.
+> The current paradigm of language modeling is a two-stage pipeline that first transforms raw text to token indices, where the distribution is then estimated. It inherently discards linguistic relations between tokens during tokenization, creating a fundamental gap. To address this, we propose TriEmbed, a reparameterization method for embeddings that incorporates the morphological relationships inherent in subword tokenizer algorithms. Specifically, by organizing the vocabulary into a Trie structure, we can encode these relations and reparametrize the embeddings, facilitating the recovery of other linguistic relationships during training. Empirical results across various settings demonstrate that TriEmbed outperforms conventional embeddings from the perspective of scaling, while offering more linguistically informative token embeddings.
 
 **摘要(中文)**:
 > 当前的语言建模范例是一个两阶段管道，首先将原始文本转换为标记索引，然后估计分布。它本质上在标记化过程中丢弃了标记之间的语言关系，从而造成了根本性的差距。为了解决这个问题，我们提出了 TriEmbed，一种嵌入的重新参数化方法，它结合了子词分词器算法中固有的形态关系。具体来说，通过将词汇组织成 Trie 结构，我们可以对这些关系进行编码并重新参数化嵌入，从而有助于在训练期间恢复其他语言关系。各种设置的经验结果表明，从扩展的角度来看，TriEmbed 优于传统嵌入，同时提供了更多语言信息的标记嵌入。
@@ -2017,7 +2017,7 @@
 **ID**: 2025.findings-acl.420
 
 **摘要(英文)**:
-> Finetuning language models (LMs) is crucial for adapting the models to downstream data and tasks. However, full finetuning is usually costly. Existing work, such as parameter-efficient finetuning (PEFT), often focuses onhow to finetunebut neglects the issue ofwhere to finetune. As a pioneering work on reducing the cost of backpropagation (at the layer level) by answering where to finetune, we conduct a semantic analysis of the LM inference process. We first propose using transition traces of the latent representation to compute deviations (or loss). Then, using a derived formula of scaling law, we estimate the gain of each layer in reducing deviation (or loss). Further, we narrow down the scope for finetuning, and also, study the cost-benefit balance of LM finetuning. We perform extensive experiments across well-known LMs and datasets. The results show that our approach is effective and efficient, and outperforms the existing baselines. Our approach is orthogonal to other techniques for improving finetuning efficiency, such as PEFT methods, offering practical values on LM finetuning.
+> Finetuning language models (LMs) is crucial for adapting the models to downstream data and tasks. However, full finetuning is usually costly. Existing work, such as parameter-efficient finetuning (PEFT), often focuses on how to finetune but neglects the issue of where to finetune. As a pioneering work on reducing the cost of backpropagation (at the layer level) by answering where to finetune, we conduct a semantic analysis of the LM inference process. We first propose using transition traces of the latent representation to compute deviations (or loss). Then, using a derived formula of scaling law, we estimate the gain of each layer in reducing deviation (or loss). Further, we narrow down the scope for finetuning, and also, study the cost-benefit balance of LM finetuning. We perform extensive experiments across well-known LMs and datasets. The results show that our approach is effective and efficient, and outperforms the existing baselines. Our approach is orthogonal to other techniques for improving finetuning efficiency, such as PEFT methods, offering practical values on LM finetuning.
 
 **摘要(中文)**:
 > 微调语言模型 (LM) 对于使模型适应下游数据和任务至关重要。然而，全面的微调通常成本高昂。现有的工作，例如参数高效微调（PEFT），往往关注如何微调，而忽略了在哪里微调的问题。作为一项通过回答微调位置来降低反向传播成本（在层级别）的开创性工作，我们对 LM 推理过程进行了语义分析。我们首先建议使用潜在表示的转换轨迹来计算偏差（或损失）。然后，使用缩放定律的导出公式，我们估计每一层在减少偏差（或损失）方面的增益。此外，我们缩小了微调的范围，并研究了 LM 微调的成本收益平衡。我们在著名的 LM 和数据集上进行了广泛的实验。结果表明，我们的方法有效且高效，并且优于现有基线。我们的方法与其他提高微调效率的技术（例如 PEFT 方法）正交，为 LM 微调提供了实用价值。
@@ -2049,7 +2049,7 @@
 **ID**: 2025.findings-acl.525
 
 **摘要(英文)**:
-> Recent studies on reasoning in language models (LMs) have sparked a debate on whether they can learn systematic inferential principles or merely exploit superficial patterns in the training data. To understand and uncover the mechanisms adopted for formal reasoning in LMs, this paper presents a mechanistic interpretation of syllogistic inference. Specifically, we present a methodology for circuit discovery aimed at interpreting content-independent and formal reasoning mechanisms. Through two distinct intervention methods, we uncover a sufficient and necessary circuit involving middle-term suppression that elucidates how LMs transfer information to derive valid conclusions from premises. Furthermore, we investigate how belief biases manifest in syllogistic inference, finding evidence of partial contamination from additional attention heads responsible for encoding commonsense and contextualized knowledge. Finally, we explore the generalization of the discovered mechanisms across various syllogistic schemes, model sizes and architectures. The identified circuit is sufficient and necessary for syllogistic schemes on which the models achieve high accuracy (≥60%), with compatible activation patterns across models of different families. Overall, our findings suggest that LMs learn transferable content-independent reasoning mechanisms, but that, at the same time, such mechanisms do not involve generalizable and abstract logical primitives, being susceptible to contamination by the same world knowledge acquired during pre-training.
+> Recent studies on reasoning in language models (LMs) have sparked a debate on whether they can learn systematic inferential principles or merely exploit superficial patterns in the training data. To understand and uncover the mechanisms adopted for formal reasoning in LMs, this paper presents a mechanistic interpretation of syllogistic inference. Specifically, we present a methodology for circuit discovery aimed at interpreting content-independent and formal reasoning mechanisms. Through two distinct intervention methods, we uncover a sufficient and necessary circuit involving middle-term suppression that elucidates how LMs transfer information to derive valid conclusions from premises. Furthermore, we investigate how belief biases manifest in syllogistic inference, finding evidence of partial contamination from additional attention heads responsible for encoding commonsense and contextualized knowledge. Finally, we explore the generalization of the discovered mechanisms across various syllogistic schemes, model sizes and architectures. The identified circuit is sufficient and necessary for syllogistic schemes on which the models achieve high accuracy (≥ 60%), with compatible activation patterns across models of different families. Overall, our findings suggest that LMs learn transferable content-independent reasoning mechanisms, but that, at the same time, such mechanisms do not involve generalizable and abstract logical primitives, being susceptible to contamination by the same world knowledge acquired during pre-training.
 
 **摘要(中文)**:
 > 最近关于语言模型（LM）推理的研究引发了关于它们是否可以学习系统推理原则或仅仅利用训练数据中的表面模式的争论。为了理解和揭示语言模型中形式推理所采用的机制，本文提出了三段论推理的机械解释。具体来说，我们提出了一种电路发现方法，旨在解释与内容无关的形式推理机制。通过两种不同的干预方法，我们发现了一个涉及中期抑制的充分且必要的回路，阐明了语言模型如何传递信息以从前提中得出有效的结论。此外，我们研究了信念偏差如何在三段论推理中表现出来，找到了来自负责编码常识和情境化知识的额外注意力头的部分污染的证据。最后，我们探索了所发现的机制在各种三段论方案、模型大小和架构中的泛化。所识别的电路对于模型实现高精度（≥60%）的三段论方案来说是充分且必要的，并且在不同系列的模型之间具有兼容的激活模式。总体而言，我们的研究结果表明，LM 学习可转移的独立于内容的推理机制，但同时，此类机制不涉及可概括和抽象的逻辑原语，容易受到预训练期间获得的相同世界知识的污染。
@@ -2081,7 +2081,7 @@
 **ID**: 2025.findings-acl.635
 
 **摘要(英文)**:
-> We make the case for language models over logical forms (LFLMs), arguing that such models are more data-efficient than their textual counterparts. To that end, we introduce the̲Graph-based̲Formal-̲Logical̲Distributional̲Semantics(GFoLDS) prototype, a pretrained LM over graph representations of logical forms, as a proof-of-concept of LFLMs. Using GFoLDS, we present strong experimental evidence that LFLMs can leverage the built-in, basic linguistic knowledge inherent in such models to immediately begin learning more complex patterns. On downstream tasks, we show that GFoLDS vastly outperforms textual, transformer LMs (BERT) pretrained on the same data, indicating that LFLMs can learn with substantially less data than models over plain text. Furthermore, we show that the performance of this model is likely to scale with additional parameters and pretraining data, suggesting the viability of LFLMs in real-world applications.
+> We make the case for language models over logical forms (LFLMs), arguing that such models are more data-efficient than their textual counterparts. To that end, we introduce the ̲Graph-based ̲Formal- ̲Logical ̲Distributional ̲Semantics (GFoLDS) prototype, a pretrained LM over graph representations of logical forms, as a proof-of-concept of LFLMs. Using GFoLDS, we present strong experimental evidence that LFLMs can leverage the built-in, basic linguistic knowledge inherent in such models to immediately begin learning more complex patterns. On downstream tasks, we show that GFoLDS vastly outperforms textual, transformer LMs (BERT) pretrained on the same data, indicating that LFLMs can learn with substantially less data than models over plain text. Furthermore, we show that the performance of this model is likely to scale with additional parameters and pretraining data, suggesting the viability of LFLMs in real-world applications.
 
 **摘要(中文)**:
 > 我们论证了基于逻辑形式的语言模型（LFLM），认为此类模型比文本模型更具数据效率。为此，我们引入了基于图的形式形式逻辑逻辑分布式语义（GFoLDS）原型，这是一种基于逻辑形式的图表示的预训练 LM，作为 LFLM 的概念验证。使用 GFOLDS，我们提供了强有力的实验证据，表明 LFLM 可以利用此类模型固有的内置基本语言知识立即开始学习更复杂的模式。在下游任务中，我们表明 GFoLDS 的性能远远优于在相同数据上预训练的文本变换器 LM (BERT)，这表明 LFLM 可以使用比纯文本模型少得多的数据进行学习。此外，我们表明该模型的性能可能会随着额外的参数和预训练数据而扩展，这表明 LFLM 在实际应用中的可行性。
@@ -2152,7 +2152,7 @@
 
 ---
 
-## 135. HatePRISM: Policies, Platforms, and Research Integration. AdvancingNLPfor Hate Speech Proactive Mitigation
+## 135. HatePRISM: Policies, Platforms, and Research Integration. Advancing NLP for Hate Speech Proactive Mitigation
 
 **类别**: `Findings`
 
@@ -2193,7 +2193,7 @@
 **ID**: 2025.findings-acl.914
 
 **摘要(英文)**:
-> Text-embedding models often exhibit biases arising from the data on which they are trained. In this paper, we examine a hitherto unexplored bias in text-embeddings: bias arising from the presence ofnamessuch as persons, locations, organizations etc. in the text. Our study shows how the presence ofname-biasin text-embedding models can potentially lead to erroneous conclusions in the assessment of thematic similarity.Text-embeddings can mistakenly indicate similarity between texts based on names in the text, even when their actual semantic content has no similarity or indicate dissimilarity simply because of the names in the text even when the texts match semantically. We first demonstrate the presence of name bias in different text-embedding models and then proposetext-anonymizationduring inference which involves removing references to names, while preserving the core theme of the text. The efficacy of the anonymization approach is demonstrated on three downstream NLP tasks involving embedding similarities, achieving significant performance gains. Our simple and training-optimization-free approach offers a practical and easily implementable solution to mitigate name bias.
+> Text-embedding models often exhibit biases arising from the data on which they are trained. In this paper, we examine a hitherto unexplored bias in text-embeddings: bias arising from the presence of names such as persons, locations, organizations etc. in the text. Our study shows how the presence of name-bias in text-embedding models can potentially lead to erroneous conclusions in the assessment of thematic similarity. Text-embeddings can mistakenly indicate similarity between texts based on names in the text, even when their actual semantic content has no similarity or indicate dissimilarity simply because of the names in the text even when the texts match semantically. We first demonstrate the presence of name bias in different text-embedding models and then propose text-anonymization during inference which involves removing references to names, while preserving the core theme of the text. The efficacy of the anonymization approach is demonstrated on three downstream NLP tasks involving embedding similarities, achieving significant performance gains. Our simple and training-optimization-free approach offers a practical and easily implementable solution to mitigate name bias.
 
 **摘要(中文)**:
 > 文本嵌入模型通常会表现出因训练数据而产生的偏差。在本文中，我们研究了文本嵌入中迄今为止尚未探索的偏差：由于文本中的人名、位置、组织等名称的存在而产生的偏差。我们的研究表明，文本嵌入模型中名称偏差的存在可能会导致在评估主题相似性时得出错误的结论。文本嵌入可能会根据文本中的名称错误地指示文本之间的相似性，即使它们的实际语义内容没有相似性，或者仅仅因为文本中的名称而表明不相似，即使文本在语义上匹配。我们首先证明不同文本嵌入模型中存在名称偏差，然后在推理过程中提出文本匿名化，其中涉及删除对名称的引用，同时保留文本的核心主题。匿名化方法的有效性在涉及嵌入相似性的三个下游 NLP 任务中得到了证明，从而实现了显着的性能提升。我们简单且无需培训优化的方法提供了实用且易于实施的解决方案，以减轻名称偏见。
@@ -2328,7 +2328,7 @@
 
 ---
 
-## 146. Exploiting Phonetics and Glyph Representation at Radical-level for ClassicalChinese Understanding
+## 146. Exploiting Phonetics and Glyph Representation at Radical-level for Classical Chinese Understanding
 
 **类别**: `Findings`
 
@@ -2344,7 +2344,7 @@
 
 ---
 
-## 147. Structured Pruning for Diverse Best-of-NReasoning Optimization
+## 147. Structured Pruning for Diverse Best-of-N Reasoning Optimization
 
 **类别**: `Findings`
 
@@ -2353,14 +2353,14 @@
 **ID**: 2025.findings-acl.1225
 
 **摘要(英文)**:
-> Model pruning in transformer-based language models, traditionally seen as a means of computational savings, can enhance the model’s reasoning capabilities. In this work, we uncover the surprising phenomenon that the selective pruning of certain attention heads leads to improvements in reasoning performance, particularly on challenging tasks. Motivated by this observation, we propose SPRINT, a novel contrastive learning framework that dynamically selects the optimal head and layer to prune during inference. By aligning question embeddings with head embeddings, our approach identifies those pruned-head configurations that result in more accurate reasoning. Extensive experiments on the MATH dataset demonstrate that our method significantly outperforms traditional best-of-Nand random head selection strategies on the MATH500 and GSM8K datasets.
+> Model pruning in transformer-based language models, traditionally seen as a means of computational savings, can enhance the model’s reasoning capabilities. In this work, we uncover the surprising phenomenon that the selective pruning of certain attention heads leads to improvements in reasoning performance, particularly on challenging tasks. Motivated by this observation, we propose SPRINT, a novel contrastive learning framework that dynamically selects the optimal head and layer to prune during inference. By aligning question embeddings with head embeddings, our approach identifies those pruned-head configurations that result in more accurate reasoning. Extensive experiments on the MATH dataset demonstrate that our method significantly outperforms traditional best-of-N and random head selection strategies on the MATH500 and GSM8K datasets.
 
 **摘要(中文)**:
 > 基于 Transformer 的语言模型中的模型剪枝传统上被视为节省计算的一种手段，可以增强模型的推理能力。在这项工作中，我们发现了一个令人惊讶的现象，即选择性修剪某些注意力头会导致推理性能的提高，特别是在具有挑战性的任务上。受这一观察的启发，我们提出了 SPRINT，这是一种新颖的对比学习框架，可以在推理过程中动态选择要修剪的最佳头和层。通过将问题嵌入与头部嵌入对齐，我们的方法可以识别那些导致更准确推理的修剪头部配置。对 MATH 数据集的大量实验表明，我们的方法在 MATH500 和 GSM8K 数据集上显着优于传统的 best-of-Nand 随机头选择策略。
 
 ---
 
-## 148. Standard Quality Criteria Derived from CurrentNLPEvaluations for Guiding Evaluation Design and Grounding Comparability andAICompliance Assessments
+## 148. Standard Quality Criteria Derived from Current NLP Evaluations for Guiding Evaluation Design and Grounding Comparability and AI Compliance Assessments
 
 **类别**: `Findings`
 
@@ -2385,14 +2385,14 @@
 **ID**: 2025.findings-acl.1374
 
 **摘要(英文)**:
-> Multi-task prompt tuning utilizes multiple high-resource source tasks to improve performance on low-source target tasks. Existing approaches transfer the soft prompt trained by combining all source tasks or a single “high-similar” source task one-time-only. However, we find that the optimal transfer performance often comes from a combination of source tasks, which is neither one nor all. Further, we find that the similarity between source and target tasks also changes dynamically during fine-tuning after transfering, making similarity calculation in the initiation stage inadequate. To address these issues, we propose a method called Dynamic Task Vector Grouping (DTVG), whose core ideas contain (1) measuring the task similarity with task vectors instead of soft prompt, (2) grouping the optimal source task combination based on two metrics:target similarityandknowledge consistency; (3) dynamically updating the combination in each iteration step. Extensive experiments on the 26 NLP datasets under different settings demonstrate that DTVG effectively groups similar source tasks while reducing negative transfer, achieving the start-of-art performance.
+> Multi-task prompt tuning utilizes multiple high-resource source tasks to improve performance on low-source target tasks. Existing approaches transfer the soft prompt trained by combining all source tasks or a single “high-similar” source task one-time-only. However, we find that the optimal transfer performance often comes from a combination of source tasks, which is neither one nor all. Further, we find that the similarity between source and target tasks also changes dynamically during fine-tuning after transfering, making similarity calculation in the initiation stage inadequate. To address these issues, we propose a method called Dynamic Task Vector Grouping (DTVG), whose core ideas contain (1) measuring the task similarity with task vectors instead of soft prompt, (2) grouping the optimal source task combination based on two metrics: target similarity and knowledge consistency; (3) dynamically updating the combination in each iteration step. Extensive experiments on the 26 NLP datasets under different settings demonstrate that DTVG effectively groups similar source tasks while reducing negative transfer, achieving the start-of-art performance.
 
 **摘要(中文)**:
 > 多任务提示调优利用多个高资源源任务来提高低资源目标任务的性能。现有方法传输通过组合所有源任务或一次性单个“高相似”源任务训练的软提示。然而，我们发现最佳的传输性能往往来自于源任务的组合，它既不是一个也不是全部。此外，我们发现源任务和目标任务之间的相似度在传输后的微调过程中也会动态变化，使得启动阶段的相似度计算不足。为了解决这些问题，我们提出了一种称为动态任务向量分组（DTVG）的方法，其核心思想包括（1）用任务向量而不是软提示来衡量任务相似度，（2）基于目标相似度和知识一致性两个指标对最佳源任务组合进行分组； (3)在每个迭代步骤中动态更新组合。在不同设置下的 26 个 NLP 数据集上进行的大量实验表明，DTVG 有效地将相似的源任务分组，同时减少负迁移，实现了最先进的性能。
 
 ---
 
-## 150. Yankari: MonolingualYoruba Dataset
+## 150. Yankari: Monolingual Yoruba Dataset
 
 **类别**: `Workshop-AfricaNLP`
 
@@ -2408,7 +2408,7 @@
 
 ---
 
-## 151. Designing and Contextualising Probes forAfrican Languages
+## 151. Designing and Contextualising Probes for African Languages
 
 **类别**: `Workshop-AfricaNLP`
 
@@ -2449,7 +2449,7 @@
 **ID**: 2025.argmining-1.12
 
 **摘要(英文)**:
-> In assessing argument strength, the notions of what makes a good argument are manifold. With the broader trend towards treating subjectivity as an asset and not a problem in NLP, new dimensions of argument quality are studied. Although studies on individual subjective features like personal stories exist, there is a lack of large-scale analyses of the relation between these features and argument strength. To address this gap, we conduct regression analysis to quantify the impact of subjective factors – emotions, storytelling, and hedging-on two standard datasets annotated for objective argument quality and subjective persuasion. As such, our contribution is twofold: at the level of contributed resources, as there are no datasets annotated with all studied dimensions, this work compares and evaluates automated annotation methods for each subjective feature. At the level of novel insights, our regression analysis uncovers different patterns of impact of subjective features on the two facets of argument strength encoded in the datasets. Our results show that storytelling and hedging have contrasting effects on objective and subjective argument quality, while the influence of emotions depends on their rhetoric utilization rather than the domain.
+> In assessing argument strength, the notions of what makes a good argument are manifold. With the broader trend towards treating subjectivity as an asset and not a problem in NLP, new dimensions of argument quality are studied. Although studies on individual subjective features like personal stories exist, there is a lack of large-scale analyses of the relation between these features and argument strength. To address this gap, we conduct regression analysis to quantify the impact of subjective factors – emotions, storytelling, and hedging - on two standard datasets annotated for objective argument quality and subjective persuasion. As such, our contribution is twofold: at the level of contributed resources, as there are no datasets annotated with all studied dimensions, this work compares and evaluates automated annotation methods for each subjective feature. At the level of novel insights, our regression analysis uncovers different patterns of impact of subjective features on the two facets of argument strength encoded in the datasets. Our results show that storytelling and hedging have contrasting effects on objective and subjective argument quality, while the influence of emotions depends on their rhetoric utilization rather than the domain.
 
 **摘要(中文)**:
 > 在评估论证强度时，构成良好论证的概念是多种多样的。随着 NLP 中将主观性视为资产而不是问题的更广泛趋势，人们开始研究论证质量的新维度。尽管存在对个人主观特征（例如个人故事）的研究，但缺乏对这些特征与论证强度之间关系的大规模分析。为了解决这一差距，我们进行回归分析，以量化主观因素（情绪、讲故事和对冲）的影响，这两个标准数据集注释了客观论证质量和主观说服力。因此，我们的贡献是双重的：在贡献资源的层面上，由于没有用所有研究维度注释的数据集，这项工作比较和评估每个主观特征的自动注释方法。在新颖见解的层面上，我们的回归分析揭示了主观特征对数据集中编码的论证强度两个方面的不同影响模式。我们的结果表明，讲故事和对冲对客观和主观论证质量具有相反的影响，而情绪的影响取决于修辞的运用而不是领域。
@@ -2488,7 +2488,7 @@
 
 ---
 
-## 156. Quasi-symbolic Semantic Geometry over Transformer-based VariationalAutoEncoder
+## 156. Quasi-symbolic Semantic Geometry over Transformer-based Variational AutoEncoder
 
 **类别**: `Workshop-CoNLL`
 
@@ -2497,7 +2497,7 @@
 **ID**: 2025.conll-1.2
 
 **摘要(英文)**:
-> Formal/symbolic semantics can provide canonical, rigid controllability and interpretability to sentence representations due to theirlocalisationorcompositionproperty. How can we deliver such property to the current distributional sentence representations to better control and interpret the generation of language models (LMs)? In this work, we theoretically frame the sentence semantics as the composition ofsemantic role - word contentfeatures and propose the formal semantic geometrical framework. To inject such geometry into Transformer-based LMs (i.e. GPT2), we deploy a supervised Transformer-based Variational AutoEncoder, where the sentence generation can be manipulated and explained over low-dimensional latent Gaussian space. In addition, we propose a new probing algorithm to guide the movement of sentence vectors over such geometry. Experimental results reveal that the formal semantic geometry can potentially deliver better control and interpretation to sentence generation.
+> Formal/symbolic semantics can provide canonical, rigid controllability and interpretability to sentence representations due to their localisation or composition property. How can we deliver such property to the current distributional sentence representations to better control and interpret the generation of language models (LMs)? In this work, we theoretically frame the sentence semantics as the composition of semantic role - word content features and propose the formal semantic geometrical framework. To inject such geometry into Transformer-based LMs (i.e. GPT2), we deploy a supervised Transformer-based Variational AutoEncoder, where the sentence generation can be manipulated and explained over low-dimensional latent Gaussian space. In addition, we propose a new probing algorithm to guide the movement of sentence vectors over such geometry. Experimental results reveal that the formal semantic geometry can potentially deliver better control and interpretation to sentence generation.
 
 **摘要(中文)**:
 > 由于其定位或组合属性，形式/符号语义可以为句子表示提供规范的、严格的可控性和可解释性。我们如何将这样的属性传递给当前的分布式句子表示，以更好地控制和解释语言模型（LM）的生成？在这项工作中，我们从理论上将句子语义框架为语义角色-单词内容特征的组合，并提出了形式语义几何框架。为了将这种几何形状注入基于 Transformer 的 LM（即 GPT2），我们部署了一个基于 Transformer 的监督变分自动编码器，其中可以在低维潜在高斯空间上操纵和解释句子生成。此外，我们提出了一种新的探测算法来指导句子向量在这种几何形状上的移动。实验结果表明，形式语义几何可以为句子生成提供更好的控制和解释。
@@ -2520,7 +2520,7 @@
 
 ---
 
-## 158. Polarity inversion operators inPLM
+## 158. Polarity inversion operators in PLM
 
 **类别**: `Workshop-CoNLL`
 
@@ -2536,7 +2536,7 @@
 
 ---
 
-## 159. Construction Identification and Disambiguation UsingBERT: A Case Study ofNPN
+## 159. Construction Identification and Disambiguation Using BERT: A Case Study of NPN
 
 **类别**: `Workshop-CoNLL`
 
@@ -2545,7 +2545,7 @@
 **ID**: 2025.conll-1.24
 
 **摘要(英文)**:
-> Construction Grammar hypothesizes that knowledge of a language consists chiefly of knowledge of form–meaning pairs (“constructions”) that include vocabulary, general grammar rules, and even idiosyncratic patterns. Recent work has shown that transformer language models represent at least some constructional patterns, including ones where the construction is rare overall. In this work, we probe BERT’s representation of the form and meaning of a minor construction of English, the NPN (noun–preposition–noun) construction—exhibited in such expressions asface to faceandday to day—which is known to be polysemous. We construct a benchmark dataset of semantically annotated corpus instances (including distractors that superficially resemble the construction). With this dataset, we train and evaluate probing classifiers. They achieve decent discrimination of the construction from distractors, as well as sense disambiguation among true instances of the construction, revealing that BERT embeddings carry indications of the construction’s semantics. Moreover, artificially permuting the word order of true construction instances causes them to be rejected, indicating sensitivity to matters of form. We conclude that BERT does latently encode at least some knowledge of the NPN construction going beyond a surface syntactic pattern and lexical cues.
+> Construction Grammar hypothesizes that knowledge of a language consists chiefly of knowledge of form–meaning pairs (“constructions”) that include vocabulary, general grammar rules, and even idiosyncratic patterns. Recent work has shown that transformer language models represent at least some constructional patterns, including ones where the construction is rare overall. In this work, we probe BERT’s representation of the form and meaning of a minor construction of English, the NPN (noun–preposition–noun) construction—exhibited in such expressions as face to face and day to day—which is known to be polysemous. We construct a benchmark dataset of semantically annotated corpus instances (including distractors that superficially resemble the construction). With this dataset, we train and evaluate probing classifiers. They achieve decent discrimination of the construction from distractors, as well as sense disambiguation among true instances of the construction, revealing that BERT embeddings carry indications of the construction’s semantics. Moreover, artificially permuting the word order of true construction instances causes them to be rejected, indicating sensitivity to matters of form. We conclude that BERT does latently encode at least some knowledge of the NPN construction going beyond a surface syntactic pattern and lexical cues.
 
 **摘要(中文)**:
 > 构式语法假设语言知识主要由形式-意义对（“构式”）的知识组成，其中包括词汇、一般语法规则，甚至特殊模式。最近的工作表明，Transformer 语言模型至少代表了一些构造模式，包括总体上构造很少的模式。在这项工作中，我们探讨了 BERT 对英语小结构 NPN（名词-介词-名词）结构的形式和含义的表示——以 Face to Face 和 Day to Day 等表达形式展示——众所周知，这种结构是多义的。我们构建了语义注释语料库实例的基准数据集（包括表面上类似于构造的干扰项）。利用这个数据集，我们训练和评估探测分类器。他们实现了对结构与干扰项的良好区分，以及结构的真实实例之间的意义消歧，揭示了 BERT 嵌入带有结构语义的指示。此外，人为地排列真实构造实例的词序会导致它们被拒绝，这表明对形式问题的敏感性。我们得出的结论是，BERT 确实潜在地编码了至少一些 NPN 结构的知识，超越了表面句法模式和词汇线索。
@@ -2600,7 +2600,7 @@
 
 ---
 
-## 163. IPACHILDES&G2P+: Feature-Rich Resources for Cross-Lingual Phonology and Phonemic Language Modeling
+## 163. IPA CHILDES & G2P+: Feature-Rich Resources for Cross-Lingual Phonology and Phonemic Language Modeling
 
 **类别**: `Workshop-CoNLL`
 
@@ -2632,7 +2632,7 @@
 
 ---
 
-## 165. A Practical Tool to Help Automate Interlinear Glossing: a Study on MukrīKurdish
+## 165. A Practical Tool to Help Automate Interlinear Glossing: a Study on Mukrī Kurdish
 
 **类别**: `Workshop-FieldMatters`
 
@@ -2648,7 +2648,7 @@
 
 ---
 
-## 166. Field to Model: Pairing Community Data Collection with ScalableNLPthrough theLiFESuite
+## 166. Field to Model: Pairing Community Data Collection with Scalable NLP through the LiFE Suite
 
 **类别**: `Workshop-FieldMatters`
 
@@ -2664,7 +2664,7 @@
 
 ---
 
-## 167. Detecting Bias and Intersectional Bias inItalian Word Embeddings and Language Models
+## 167. Detecting Bias and Intersectional Bias in Italian Word Embeddings and Language Models
 
 **类别**: `Workshop-GEBNLP`
 
@@ -2680,7 +2680,7 @@
 
 ---
 
-## 168. Power(ful) Associations: Rethinking “Stereotype” forNLP
+## 168. Power(ful) Associations: Rethinking “Stereotype” for NLP
 
 **类别**: `Workshop-GEBNLP`
 
@@ -2728,7 +2728,7 @@
 
 ---
 
-## 171. ReproHum #0031-01: Reproducing the Human Evaluation of Readability from “It isAI’s Turn to Ask Humans a Question”
+## 171. ReproHum #0031-01: Reproducing the Human Evaluation of Readability from “It is AI’s Turn to Ask Humans a Question”
 
 **类别**: `Workshop-GEM`
 
@@ -2840,7 +2840,7 @@
 
 ---
 
-## 178. ForbiddenFRUITis the Sweetest: An Annotated Tweets Corpus forFrench Unfrozen Idioms Identification
+## 178. Forbidden FRUIT is the Sweetest: An Annotated Tweets Corpus for French Unfrozen Idioms Identification
 
 **类别**: `Workshop-LAW`
 
@@ -2856,7 +2856,7 @@
 
 ---
 
-## 179. ClassifyingTEIEncoding forDutchDraCor with Transformer Models
+## 179. Classifying TEI Encoding for DutchDraCor with Transformer Models
 
 **类别**: `Workshop-LAW`
 
@@ -2872,7 +2872,7 @@
 
 ---
 
-## 180. Bridging Perceptual Gaps in FoodNLP: A Structured Approach Using Sensory Anchors
+## 180. Bridging Perceptual Gaps in Food NLP: A Structured Approach Using Sensory Anchors
 
 **类别**: `Workshop-NLP4PI`
 
@@ -2888,7 +2888,7 @@
 
 ---
 
-## 181. AfD-CCC: Analyzing the Climate Change Discourse of aGerman Right-wing Political Party
+## 181. AfD-CCC: Analyzing the Climate Change Discourse of a German Right-wing Political Party
 
 **类别**: `Workshop-NLP4PI`
 
@@ -2904,7 +2904,7 @@
 
 ---
 
-## 182. Participatory Design for Positive Impact: Behind the Scenes of ThreeNLPProjects
+## 182. Participatory Design for Positive Impact: Behind the Scenes of Three NLP Projects
 
 **类别**: `Workshop-NLP4PI`
 
@@ -2920,7 +2920,7 @@
 
 ---
 
-## 183. TheClimateCheck Dataset: Mapping Social Media Claims About Climate Change to Corresponding Scholarly Articles
+## 183. The ClimateCheck Dataset: Mapping Social Media Claims About Climate Change to Corresponding Scholarly Articles
 
 **类别**: `Workshop-SDP`
 
@@ -2936,7 +2936,7 @@
 
 ---
 
-## 184. IRNLPatSemEval-2025 Task 10: Multilingual Narrative Characterization and Classification
+## 184. IRNLP at SemEval-2025 Task 10: Multilingual Narrative Characterization and Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -2952,7 +2952,7 @@
 
 ---
 
-## 185. LTGatSemEval-2025 Task 10: Optimizing Context for Classification of Narrative Roles
+## 185. LTG at SemEval-2025 Task 10: Optimizing Context for Classification of Narrative Roles
 
 **类别**: `Workshop-SemEval`
 
@@ -2968,7 +2968,7 @@
 
 ---
 
-## 186. Duluth atSemEval-2025 Task 7:TF-IDFwith Optimized Vector Dimensions for Multilingual Fact-Checked Claim Retrieval
+## 186. Duluth at SemEval-2025 Task 7: TF-IDF with Optimized Vector Dimensions for Multilingual Fact-Checked Claim Retrieval
 
 **类别**: `Workshop-SemEval`
 
@@ -2984,7 +2984,7 @@
 
 ---
 
-## 187. UMUTeam atSemEval-2025 Task 7: Multilingual Fact-Checked Claim Retrieval withXLM-RoBERTa and Self-Alignment Pretraining Strategy
+## 187. UMUTeam at SemEval-2025 Task 7: Multilingual Fact-Checked Claim Retrieval with XLM-RoBERTa and Self-Alignment Pretraining Strategy
 
 **类别**: `Workshop-SemEval`
 
@@ -3000,7 +3000,7 @@
 
 ---
 
-## 188. Tewodros atSemEval-2025 Task 11: Multilingual Emotion Intensity Detection using Small Language Models
+## 188. Tewodros at SemEval-2025 Task 11: Multilingual Emotion Intensity Detection using Small Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -3016,7 +3016,7 @@
 
 ---
 
-## 189. Fossils atSemEval-2025 Task 9: Tasting Loss Functions for Food Hazard Detection in Text Reports
+## 189. Fossils at SemEval-2025 Task 9: Tasting Loss Functions for Food Hazard Detection in Text Reports
 
 **类别**: `Workshop-SemEval`
 
@@ -3032,7 +3032,7 @@
 
 ---
 
-## 190. Oath Breakers atSemEval-2025 Task 06:PromiseEval
+## 190. Oath Breakers at SemEval-2025 Task 06: PromiseEval
 
 **类别**: `Workshop-SemEval`
 
@@ -3048,7 +3048,7 @@
 
 ---
 
-## 191. StanfordMLab atSemEval-2025 Task 11: TrackB–Emotion Intensity Detection
+## 191. Stanford MLab at SemEval-2025 Task 11: Track B–Emotion Intensity Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -3064,7 +3064,7 @@
 
 ---
 
-## 192. YNU-HPCCatSemEval-2025 Task 10: A Two-Stage Approach to Solving Multi-Label and Multi-Class Role Classification Based onDeBERTa
+## 192. YNU-HPCC at SemEval-2025 Task 10: A Two-Stage Approach to Solving Multi-Label and Multi-Class Role Classification Based on DeBERTa
 
 **类别**: `Workshop-SemEval`
 
@@ -3080,7 +3080,7 @@
 
 ---
 
-## 193. JU_NLPatSemEval-2025 Task 7: Leveraging Transformer-Based Models for Multilingual & Crosslingual Fact-Checked Claim Retrieval
+## 193. JU_NLP at SemEval-2025 Task 7: Leveraging Transformer-Based Models for Multilingual & Crosslingual Fact-Checked Claim Retrieval
 
 **类别**: `Workshop-SemEval`
 
@@ -3096,7 +3096,7 @@
 
 ---
 
-## 194. YNU-HPCCatSemEval-2025 Task 5: Contrastive Learning forGNDSubject Tagging with Multilingual Sentence-BERT
+## 194. YNU-HPCC at SemEval-2025 Task 5: Contrastive Learning for GND Subject Tagging with Multilingual Sentence-BERT
 
 **类别**: `Workshop-SemEval`
 
@@ -3144,7 +3144,7 @@
 
 ---
 
-## 197. HODIAT: A Dataset for Detecting Homotransphobic Hate Speech inItalian with Aggressiveness and Target Annotation
+## 197. HODIAT: A Dataset for Detecting Homotransphobic Hate Speech in Italian with Aggressiveness and Target Annotation
 
 **类别**: `Workshop-WOAH`
 
@@ -3160,7 +3160,7 @@
 
 ---
 
-## 198. Hate Speech in Times of Crises: a Cross-Disciplinary Analysis of Online Xenophobia inGreece
+## 198. Hate Speech in Times of Crises: a Cross-Disciplinary Analysis of Online Xenophobia in Greece
 
 **类别**: `Workshop-WOAH`
 
@@ -3258,7 +3258,7 @@
 
 ---
 
-## 204. Enhancing Text Editing for Grammatical Error Correction:Arabic as a Case Study
+## 204. Enhancing Text Editing for Grammatical Error Correction: Arabic as a Case Study
 
 **类别**: `主会-长文`
 
@@ -3315,7 +3315,7 @@
 **ID**: 2025.acl-demo.50
 
 **摘要(英文)**:
-> We introduce gec-metrics, a library for using and developing grammatical error correction (GEC) evaluation metrics through a unified interface. Our library enables fair system comparisons by ensuring that everyone conducts evaluations using a consistent implementation. Moreover, it is designed with a strong focus on API usage, making it highly extensible. It also includes meta-evaluation functionalities and provides analysis and visualization scripts, contributing to developing GEC evaluation metrics. Our code is released under the MIT license1and is also distributed as an installable package2. The video is available at YouTube3.1GitHub: https://github.com/gotutiyan/gec-metrics2PyPi: https://pypi.org/project/gec-metrics/3Video: https://youtu.be/cor6dkN6EfI
+> We introduce gec-metrics, a library for using and developing grammatical error correction (GEC) evaluation metrics through a unified interface. Our library enables fair system comparisons by ensuring that everyone conducts evaluations using a consistent implementation. Moreover, it is designed with a strong focus on API usage, making it highly extensible. It also includes meta-evaluation functionalities and provides analysis and visualization scripts, contributing to developing GEC evaluation metrics. Our code is released under the MIT license1 and is also distributed as an installable package2. The video is available at YouTube3.1GitHub: https://github.com/gotutiyan/gec-metrics2PyPi: https://pypi.org/project/gec-metrics/3Video: https://youtu.be/cor6dkN6EfI
 
 **摘要(中文)**:
 > 我们引入了 gec-metrics，这是一个通过统一接口使用和开发语法错误纠正 (GEC) 评估指标的库。我们的库通过确保每个人都使用一致的实现进行评估来实现公平的系统比较。此外，它的设计非常注重 API 的使用，使其具有高度的可扩展性。它还包括元评估功能并提供分析和可视化脚本，有助于开发 GEC 评估指标。我们的代码是在 MIT 许可证下发布的，并且还作为可安装包进行分发2。该视频可在YouTube3.1GitHub：https://github.com/gotutiyan/gec-metrics2PyPi：https://pypi.org/project/gec-metrics/3视频：https://youtu.be/cor6dkN6EfI
@@ -3338,7 +3338,7 @@
 
 ---
 
-## 209. Grammatical Error Correction via Sequence Tagging forRussian
+## 209. Grammatical Error Correction via Sequence Tagging for Russian
 
 **类别**: `学生研讨会`
 
@@ -3354,7 +3354,7 @@
 
 ---
 
-## 210. Rethinking the Roles of Large Language Models inChinese Grammatical Error Correction
+## 210. Rethinking the Roles of Large Language Models in Chinese Grammatical Error Correction
 
 **类别**: `工业Track`
 
@@ -3370,7 +3370,7 @@
 
 ---
 
-## 211. Failing Forward: Improving Generative Error Correction forASRwith Synthetic Data and Retrieval Augmentation
+## 211. Failing Forward: Improving Generative Error Correction for ASR with Synthetic Data and Retrieval Augmentation
 
 **类别**: `Findings`
 
@@ -3386,7 +3386,7 @@
 
 ---
 
-## 212. LeveragingLLMs forBangla Grammar Error Correction: Error Categorization, Synthetic Data, and Model Evaluation
+## 212. Leveraging LLMs for Bangla Grammar Error Correction: Error Categorization, Synthetic Data, and Model Evaluation
 
 **类别**: `Findings`
 
@@ -3418,7 +3418,7 @@
 
 ---
 
-## 214. AdaptingLLMs for Minimal-edit Grammatical Error Correction
+## 214. Adapting LLMs for Minimal-edit Grammatical Error Correction
 
 **类别**: `Workshop-BEA`
 
@@ -3450,7 +3450,7 @@
 
 ---
 
-## 216. Automated Scoring of aGerman Written Elicited Imitation Test
+## 216. Automated Scoring of a German Written Elicited Imitation Test
 
 **类别**: `Workshop-BEA`
 
@@ -3498,7 +3498,7 @@
 
 ---
 
-## 219. GermDetect: Verb Placement Error Detection Datasets for Learners ofGermanic Languages
+## 219. GermDetect: Verb Placement Error Detection Datasets for Learners of Germanic Languages
 
 **类别**: `Workshop-BEA`
 
@@ -3507,14 +3507,14 @@
 **ID**: 2025.bea-1.59
 
 **摘要(英文)**:
-> Correct verb placement is difficult to acquire for second-language (L2) learners of Germanic languages. However, word order errors and, consequently, verb placement errors, are heavily underrepresented in benchmark datasets of NLP tasks such as grammatical error detection (GED)/correction (GEC) and linguistic acceptability assessment (LA). If they are present, they are most often naively introduced, or classification occurs at the sentence level, preventing the precise identification of individual errors and the provision of appropriate feedback to learners. To remedy this, we presentGermDetect: Universal Dependencies-based (UD), linguistically informed verb placement errordetection datasets for learners ofGermanic languages, designed as a token classification task. As our datasets are UD-based, we are able to provide them in most major Germanic languages: Afrikaans, German, Dutch, Faroese, Icelandic, Danish, Norwegian (Bokmål and Nynorsk), and Swedish. We train multilingual BERT (mBERT) models on GermDetect and show that linguistically informed, UD-based error induction results in more effective models for verb placement error detection than models trained on naively introduced errors. Finally, we conduct ablation studies on multilingual training and find that lower-resource languages benefit from the inclusion of structurally related languages in training.
+> Correct verb placement is difficult to acquire for second-language (L2) learners of Germanic languages. However, word order errors and, consequently, verb placement errors, are heavily underrepresented in benchmark datasets of NLP tasks such as grammatical error detection (GED)/correction (GEC) and linguistic acceptability assessment (LA). If they are present, they are most often naively introduced, or classification occurs at the sentence level, preventing the precise identification of individual errors and the provision of appropriate feedback to learners. To remedy this, we present GermDetect: Universal Dependencies-based (UD), linguistically informed verb placement error detection datasets for learners of Germanic languages, designed as a token classification task. As our datasets are UD-based, we are able to provide them in most major Germanic languages: Afrikaans, German, Dutch, Faroese, Icelandic, Danish, Norwegian (Bokmål and Nynorsk), and Swedish. We train multilingual BERT (mBERT) models on GermDetect and show that linguistically informed, UD-based error induction results in more effective models for verb placement error detection than models trained on naively introduced errors. Finally, we conduct ablation studies on multilingual training and find that lower-resource languages benefit from the inclusion of structurally related languages in training.
 
 **摘要(中文)**:
 > 对于日耳曼语言的第二语言（L2）学习者来说，掌握正确的动词位置是很困难的。然而，词序错误以及动词位置错误在语法错误检测 (GED)/纠正 (GEC) 和语言可接受性评估 (LA) 等 NLP 任务的基准数据集中严重不足。如果存在，它们通常是天真地引入的，或者在句子级别进行分类，从而妨碍了对个体错误的精确识别以及向学习者提供适当的反馈。为了解决这个问题，我们提出了 GermDetect：基于通用依赖关系 (UD)、语言学上通知的动词位置错误检测数据集，适用于日耳曼语言学习者，设计为标记分类任务。由于我们的数据集是基于 UD 的，因此我们能够提供大多数主要日耳曼语言的数据：南非荷兰语、德语、荷兰语、法罗语、冰岛语、丹麦语、挪威语（博克马尔语和尼诺斯克语）和瑞典语。我们在 GermDetect 上训练多语言 BERT (mBERT) 模型，并表明，与单纯引入的错误训练的模型相比，基于语言的、基于 UD 的错误归纳可以产生更有效的动词位置错误检测模型。最后，我们对多语言训练进行了消融研究，发现资源较低的语言受益于在训练中包含结构相关的语言。
 
 ---
 
-## 220. Paragraph-level Error Correction and Explanation Generation: Case Study forEstonian
+## 220. Paragraph-level Error Correction and Explanation Generation: Case Study for Estonian
 
 **类别**: `Workshop-BEA`
 
@@ -3530,7 +3530,7 @@
 
 ---
 
-## 221. IntroducingOmniGEC: A Silver Multilingual Dataset for Grammatical Error Correction
+## 221. Introducing OmniGEC: A Silver Multilingual Dataset for Grammatical Error Correction
 
 **类别**: `Workshop-UNLP`
 
@@ -3564,7 +3564,7 @@
 
 ---
 
-## 223. Less for More: Enhanced Feedback-aligned MixedLLMs for Molecule Caption Generation and Fine-GrainedNLIEvaluation
+## 223. Less for More: Enhanced Feedback-aligned Mixed LLMs for Molecule Caption Generation and Fine-Grained NLI Evaluation
 
 **类别**: `主会-长文`
 
@@ -3628,7 +3628,7 @@
 
 ---
 
-## 227. Learning Together to Perform Better: Teaching Small-ScaleLLMs to Collaborate via Preferential Rationale Tuning
+## 227. Learning Together to Perform Better: Teaching Small-Scale LLMs to Collaborate via Preferential Rationale Tuning
 
 **类别**: `主会-长文`
 
@@ -3644,7 +3644,7 @@
 
 ---
 
-## 228. Entailed Between the Lines: Incorporating Implication intoNLI
+## 228. Entailed Between the Lines: Incorporating Implication into NLI
 
 **类别**: `主会-长文`
 
@@ -3740,7 +3740,7 @@
 
 ---
 
-## 234. Supervised and Unsupervised Probing of Shortcut Learning: Case Study on the Emergence and Evolution of Syntactic Heuristics inBERT
+## 234. Supervised and Unsupervised Probing of Shortcut Learning: Case Study on the Emergence and Evolution of Syntactic Heuristics in BERT
 
 **类别**: `Findings`
 
@@ -3772,7 +3772,7 @@
 
 ---
 
-## 236. A Rose by Any Other Name:LLM-Generated Explanations Are Good Proxies for Human Explanations to Collect Label Distributions onNLI
+## 236. A Rose by Any Other Name: LLM-Generated Explanations Are Good Proxies for Human Explanations to Collect Label Distributions on NLI
 
 **类别**: `Findings`
 
@@ -3804,7 +3804,7 @@
 
 ---
 
-## 238. Neutralizing Bias inLLMReasoning using Entailment Graphs
+## 238. Neutralizing Bias in LLM Reasoning using Entailment Graphs
 
 **类别**: `Findings`
 
@@ -3813,7 +3813,7 @@
 **ID**: 2025.findings-acl.705
 
 **摘要(英文)**:
-> LLMs are often claimed to be capable of Natural Language Inference (NLI), which is widely regarded as a cornerstone of more complex forms of reasoning. However, recent works show that LLMs still suffer from hallucinations in NLI due toattestation bias, where LLMs overly rely on propositional memory to build shortcuts. To solve the issue, we design an unsupervised framework to construct counterfactual reasoning data and fine-tune LLMs to reduce attestation bias. To measure bias reduction, we buildbias-adversarialvariants of NLI datasets with randomly replaced predicates in premises while keeping hypotheses unchanged. Extensive evaluations show that our framework can significantly reduce hallucinations from attestation bias. Then, we further evaluate LLMs fine-tuned with our framework on original NLI datasets and their bias-neutralized versions, where original entities are replaced with randomly sampled ones. Extensive results show that our framework consistently improves inferential performance on both original and bias-neutralized NLI datasets.
+> LLMs are often claimed to be capable of Natural Language Inference (NLI), which is widely regarded as a cornerstone of more complex forms of reasoning. However, recent works show that LLMs still suffer from hallucinations in NLI due to attestation bias, where LLMs overly rely on propositional memory to build shortcuts. To solve the issue, we design an unsupervised framework to construct counterfactual reasoning data and fine-tune LLMs to reduce attestation bias. To measure bias reduction, we build bias-adversarial variants of NLI datasets with randomly replaced predicates in premises while keeping hypotheses unchanged. Extensive evaluations show that our framework can significantly reduce hallucinations from attestation bias. Then, we further evaluate LLMs fine-tuned with our framework on original NLI datasets and their bias-neutralized versions, where original entities are replaced with randomly sampled ones. Extensive results show that our framework consistently improves inferential performance on both original and bias-neutralized NLI datasets.
 
 **摘要(中文)**:
 > 大语言模型通常被认为具有自然语言推理（NLI）的能力，这被广泛认为是更复杂的推理形式的基石。然而，最近的研究表明，由于证明偏差，大语言模型仍然在 NLI 中遭受幻觉，大语言模型过度依赖命题记忆来建立捷径。为了解决这个问题，我们设计了一个无监督框架来构建反事实推理数据并微调大语言模型以减少证明偏差。为了衡量偏差的减少，我们在保持假设不变的情况下，在前提中使用随机替换的谓词构建 NLI 数据集的偏差对抗变体。广泛的评估表明，我们的框架可以显着减少证明偏差造成的幻觉。然后，我们进一步评估在原始 NLI 数据集及其偏差中和版本上使用我们的框架进行微调的 LLM，其中原始实体被随机采样的实体替换。大量结果表明，我们的框架持续提高了原始 NLI 数据集和偏差中和 NLI 数据集的推理性能。
@@ -3852,7 +3852,7 @@
 
 ---
 
-## 241. AMISMATCHEDBenchmark for Scientific Natural Language Inference
+## 241. A MISMATCHED Benchmark for Scientific Natural Language Inference
 
 **类别**: `Findings`
 
@@ -3868,7 +3868,7 @@
 
 ---
 
-## 242. “You are Beautiful, Body Image Stereotypes are Ugly!”BIStereo: A Benchmark to Measure Body Image Stereotypes in Language Models
+## 242. “You are Beautiful, Body Image Stereotypes are Ugly!” BIStereo: A Benchmark to Measure Body Image Stereotypes in Language Models
 
 **类别**: `Findings`
 
@@ -3877,14 +3877,14 @@
 **ID**: 2025.findings-acl.1257
 
 **摘要(英文)**:
-> While a few high-quality bias benchmark datasets exist to address stereotypes in Language Models (LMs), a notable lack of focus remains on body image stereotypes. To bridge this gap, we proposeBIStereo, a suite to uncover LMs’ biases towards people of certain physical appearance characteristics, namely,skin complexion, body shape, height, attire,and amiscellaneous categoryincludinghair texture, eye color, and more. Our dataset comprises 40k sentence pairs designed to assess LMs’ biased preference for certain body types. We further include 60k premise-hypothesis pairs designed to comprehensively assess LMs’ preference for fair skin tone. Additionally, we curate 553 tuples consisting of abody image descriptor, gender, and a stereotypical attribute, validated by a diverse pool of annotators for physical appearance stereotypes.We propose a metric,TriSentBias, that captures the biased preferences of LMs towards a certain body type over others. UsingBIStereo, we assess the presence of body image biases in ten different language models, revealing significant biases in models Muril, XLMR, Llama3, and Gemma. We further evaluate the LMs through downstream NLI and Analogy tasks.Our NLI experiments highlight notable patterns in the LMs that align with the well-documented cognitive bias in humans known asthe Halo Effect.
+> While a few high-quality bias benchmark datasets exist to address stereotypes in Language Models (LMs), a notable lack of focus remains on body image stereotypes. To bridge this gap, we propose BIStereo, a suite to uncover LMs’ biases towards people of certain physical appearance characteristics, namely, skin complexion, body shape, height, attire, and a miscellaneous category including hair texture, eye color, and more. Our dataset comprises 40k sentence pairs designed to assess LMs’ biased preference for certain body types. We further include 60k premise-hypothesis pairs designed to comprehensively assess LMs’ preference for fair skin tone. Additionally, we curate 553 tuples consisting of a body image descriptor, gender, and a stereotypical attribute, validated by a diverse pool of annotators for physical appearance stereotypes.We propose a metric, TriSentBias, that captures the biased preferences of LMs towards a certain body type over others. Using BIStereo, we assess the presence of body image biases in ten different language models, revealing significant biases in models Muril, XLMR, Llama3, and Gemma. We further evaluate the LMs through downstream NLI and Analogy tasks.Our NLI experiments highlight notable patterns in the LMs that align with the well-documented cognitive bias in humans known as the Halo Effect.
 
 **摘要(中文)**:
 > 虽然存在一些高质量的偏见基准数据集来解决语言模型（LM）中的刻板印象，但对身体图像刻板印象仍然明显缺乏关注。为了弥合这一差距，我们提出了 BIStereo，这是一个套件，用于揭示 LM 对某些身体外观特征的人的偏见，即肤色、体型、身高、服装和其他类别，包括头发质地、眼睛颜色等。我们的数据集包含 40k 个句子对，旨在评估 LM 对某些体型的偏见偏好。我们还包括 60k 个前提-假设对，旨在全面评估 LM 对白皙肤色的偏好。此外，我们还整理了 553 个元组，其中包括身体图像描述符、性别和刻板属性，并由不同的物理外观刻板印象注释器进行验证。我们提出了一个指标 TriSentBias，它可以捕获 LM 对某种体型相对于其他体型的偏见偏好。使用BIStereo，我们评估了十种不同语言模型中是否存在身体图像偏差，揭示了 Muril、XLMR、Llama3 和 Gemma 模型中的显着偏差。我们通过下游 NLI 和类比任务进一步评估 LM。我们的 NLI 实验突出了 LM 中的显着模式，这些模式与人类有据可查的认知偏差（称为光环效应）相一致。
 
 ---
 
-## 243. UsingNLIto Identify Potential Collocation Transfer inL2English
+## 243. Using NLI to Identify Potential Collocation Transfer in L2 English
 
 **类别**: `Workshop-BEA`
 
@@ -3916,7 +3916,7 @@
 
 ---
 
-## 245. Lost in Variation? EvaluatingNLIPerformance inBasque andSpanish Geographical Variants
+## 245. Lost in Variation? Evaluating NLI Performance in Basque and Spanish Geographical Variants
 
 **类别**: `Workshop-CoNLL`
 
@@ -3932,7 +3932,7 @@
 
 ---
 
-## 246. Beyond Accuracy: Revisiting Out-of-Distribution Generalization inNLIModels
+## 246. Beyond Accuracy: Revisiting Out-of-Distribution Generalization in NLI Models
 
 **类别**: `Workshop-CoNLL`
 
@@ -3989,14 +3989,14 @@
 **ID**: 2025.sdp-1.33
 
 **摘要(英文)**:
-> Modern generative Large Language Models (LLMs) are capable of generating text that sounds coherent and convincing, but are also prone to producinghallucinations, facts that contradict the world knowledge. Even in the case of Retrieval-Augmented Generation (RAG) systems, where relevant context is first retrieved and passed in the input, the generated facts can contradict or not be verifiable by the provided references. This has motivated SciHal 2025, a shared task that focuses on the detection of hallucinations for scientific content. The two subtasks focused on: (1) predicting whether a claim from a generated LLM answer is entailed, contradicted, or unverifiable by the used references; (2) predicting a fine-grained category of erroneous claims. Our best performing approach used an ensemble of fine-tuned encoder-only ModernBERT and DeBERTa-v3 models for classification. Out of nine competing teams, our approach achieved the first place in sub-task 1 and the second place in sub-task 2.
+> Modern generative Large Language Models (LLMs) are capable of generating text that sounds coherent and convincing, but are also prone to producing hallucinations, facts that contradict the world knowledge. Even in the case of Retrieval-Augmented Generation (RAG) systems, where relevant context is first retrieved and passed in the input, the generated facts can contradict or not be verifiable by the provided references. This has motivated SciHal 2025, a shared task that focuses on the detection of hallucinations for scientific content. The two subtasks focused on: (1) predicting whether a claim from a generated LLM answer is entailed, contradicted, or unverifiable by the used references; (2) predicting a fine-grained category of erroneous claims. Our best performing approach used an ensemble of fine-tuned encoder-only ModernBERT and DeBERTa-v3 models for classification. Out of nine competing teams, our approach achieved the first place in sub-task 1 and the second place in sub-task 2.
 
 **摘要(中文)**:
 > 现代生成式大型语言模型（LLM）能够生成听起来连贯且令人信服的文本，但也容易产生幻觉和与世界知识相矛盾的事实。即使在检索增强生成（RAG）系统中，首先检索相关上下文并在输入中传递，生成的事实也可能与所提供的参考相矛盾或无法验证。这激发了 SciHal 2025，这是一项专注于检测科学内容幻觉的共享任务。这两个子任务侧重于：(1) 预测生成的 LLM 答案中的主张是否与所使用的参考文献相符、矛盾或无法验证； (2) 预测错误声明的细粒度类别。我们性能最佳的方法使用一组经过微调的仅编码器的 ModernBERT 和 DeBERTa-v3 模型进行分类。在九个竞争团队中，我们的方法在子任务 1 中获得第一名，在子任务 2 中获得第二名。
 
 ---
 
-## 250. FromRAGto Reality: Coarse-Grained Hallucination Detection viaNLIFine-Tuning
+## 250. From RAG to Reality: Coarse-Grained Hallucination Detection via NLI Fine-Tuning
 
 **类别**: `Workshop-SDP`
 
@@ -4012,7 +4012,7 @@
 
 ---
 
-## 251. Hallucination Detectives atSemEval-2025 Task 3: Span-Level Hallucination Detection forLLM-Generated Answers
+## 251. Hallucination Detectives at SemEval-2025 Task 3: Span-Level Hallucination Detection for LLM-Generated Answers
 
 **类别**: `Workshop-SemEval`
 
@@ -4028,7 +4028,7 @@
 
 ---
 
-## 252. MALTOatSemEval-2025 Task 3: Detecting Hallucinations inLLMs via Uncertainty Quantification and Larger Model Validation
+## 252. MALTO at SemEval-2025 Task 3: Detecting Hallucinations in LLMs via Uncertainty Quantification and Larger Model Validation
 
 **类别**: `Workshop-SemEval`
 
@@ -4044,7 +4044,7 @@
 
 ---
 
-## 253. RaggedyFive atSemEval-2025 Task 3: Hallucination Span Detection Using Unverifiable Answer Detection
+## 253. RaggedyFive at SemEval-2025 Task 3: Hallucination Span Detection Using Unverifiable Answer Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -4060,7 +4060,7 @@
 
 ---
 
-## 254. HausaNLPatSemEval-2025 Task 3: Towards a Fine-Grained Model-Aware Hallucination Detection
+## 254. HausaNLP at SemEval-2025 Task 3: Towards a Fine-Grained Model-Aware Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -4110,7 +4110,7 @@
 
 ---
 
-## 257. Prompt Candidates, then Distill: A Teacher-Student Framework forLLM-driven Data Annotation
+## 257. Prompt Candidates, then Distill: A Teacher-Student Framework for LLM-driven Data Annotation
 
 **类别**: `主会-长文`
 
@@ -4135,7 +4135,7 @@
 **ID**: 2025.acl-long.226
 
 **摘要(英文)**:
-> In this work, we propose ProtoLens, a novel prototype-based model that provides fine-grained, sub-sentence level interpretability for text classification. ProtoLens uses a Prototype-aware Span Extraction module to identify relevant text spans associated with learned prototypes and a Prototype Alignment mechanism to ensure prototypes are semantically meaningful throughout training. By aligning the prototype embeddings with human-understandable examples, ProtoLens provides interpretable predictions while maintaining competitive accuracy. Extensive experiments demonstrate that ProtoLens outperforms both prototype-based and non-interpretable baselines on multiple text classification benchmarks. Code and data are available athttps://github.com/weibowen555/ProtoLens.
+> In this work, we propose ProtoLens, a novel prototype-based model that provides fine-grained, sub-sentence level interpretability for text classification. ProtoLens uses a Prototype-aware Span Extraction module to identify relevant text spans associated with learned prototypes and a Prototype Alignment mechanism to ensure prototypes are semantically meaningful throughout training. By aligning the prototype embeddings with human-understandable examples, ProtoLens provides interpretable predictions while maintaining competitive accuracy. Extensive experiments demonstrate that ProtoLens outperforms both prototype-based and non-interpretable baselines on multiple text classification benchmarks. Code and data are available at https://github.com/weibowen555/ProtoLens.
 
 **摘要(中文)**:
 > 在这项工作中，我们提出了 ProtoLens，这是一种基于原型的新颖模型，可为文本分类提供细粒度、子句级别的可解释性。 ProtoLens 使用原型感知跨度提取模块来识别与学习原型相关的相关文本跨度，并使用原型对齐机制来确保原型在整个训练过程中具有语义意义。通过将原型嵌入与人类可理解的示例对齐，ProtoLens 提供可解释的预测，同时保持有竞争力的准确性。大量实验表明，ProtoLens 在多个文本分类基准上均优于基于原型和不可解释的基线。代码和数据可在 https://github.com/weibowen555/ProtoLens 获取。
@@ -4158,7 +4158,7 @@
 
 ---
 
-## 260. Vulnerability ofLLMs to Vertically Aligned Text Manipulations
+## 260. Vulnerability of LLMs to Vertically Aligned Text Manipulations
 
 **类别**: `主会-长文`
 
@@ -4167,7 +4167,7 @@
 **ID**: 2025.acl-long.978
 
 **摘要(英文)**:
-> Vertical text input is commonly encountered in various real-world applications, such as mathematical computations and word-based Sudoku puzzles. While current large language models (LLMs) have excelled in natural language tasks, they remain vulnerable to variations in text formatting.Recent research demonstrates that modifying input formats, such as vertically aligning words for encoder-based models, can substantially lower accuracy in text classification tasks. While easily understood by humans, these inputs can significantly mislead models, posing a potential risk of bypassing detection in real-world scenarios involving harmful or sensitive information. With the expanding application of LLMs, a crucial question arises: Do decoder-based LLMs exhibit similar vulnerabilities to vertically formatted text input? In this paper, we investigate the impact of vertical text input on the performance of various LLMs across multiple text classification datasets and analyze the underlying causes. Our findings are as follows: (i) Vertical text input significantly degrades the accuracy of LLMs in text classification tasks. (ii) Chain of Thought (CoT) reasoning does not help LLMs recognize vertical input or mitigate its vulnerability, butfew-shot learningwith careful analysis does. (iii) We explore the underlying cause of the vulnerability by analyzing the inherent issues in tokenization and attention matrices.
+> Vertical text input is commonly encountered in various real-world applications, such as mathematical computations and word-based Sudoku puzzles. While current large language models (LLMs) have excelled in natural language tasks, they remain vulnerable to variations in text formatting.Recent research demonstrates that modifying input formats, such as vertically aligning words for encoder-based models, can substantially lower accuracy in text classification tasks. While easily understood by humans, these inputs can significantly mislead models, posing a potential risk of bypassing detection in real-world scenarios involving harmful or sensitive information. With the expanding application of LLMs, a crucial question arises: Do decoder-based LLMs exhibit similar vulnerabilities to vertically formatted text input? In this paper, we investigate the impact of vertical text input on the performance of various LLMs across multiple text classification datasets and analyze the underlying causes. Our findings are as follows: (i) Vertical text input significantly degrades the accuracy of LLMs in text classification tasks. (ii) Chain of Thought (CoT) reasoning does not help LLMs recognize vertical input or mitigate its vulnerability, but few-shot learning with careful analysis does. (iii) We explore the underlying cause of the vulnerability by analyzing the inherent issues in tokenization and attention matrices.
 
 **摘要(中文)**:
 > 垂直文本输入在各种现实应用中都很常见，例如数学计算和基于单词的数独谜题。虽然当前的大型语言模型 (LLM) 在自然语言任务中表现出色，但它们仍然容易受到文本格式变化的影响。最近的研究表明，修改输入格式（例如为基于编码器的模型垂直对齐单词）可能会大大降低文本分类任务的准确性。虽然这些输入很容易被人类理解，但它们可能会严重误导模型，从而在涉及有害或敏感信息的现实场景中带来绕过检测的潜在风险。随着大语言模型应用的不断扩大，一个关键问题出现了：基于解码器的大语言模型是否与垂直格式的文本输入表现出类似的漏洞？在本文中，我们研究了垂直文本输入对跨多个文本分类数据集的各种大语言模型性能的影响，并分析了根本原因。我们的发现如下：（i）垂直文本输入显着降低了大语言模型在文本分类任务中的准确性。 (ii) 思维链 (CoT) 推理不能帮助大语言模型识别垂直输入或减轻其脆弱性，但经过仔细分析的少量学习可以。 （iii）我们通过分析标记化和注意力矩阵的固有问题来探讨漏洞的根本原因。
@@ -4183,7 +4183,7 @@
 **ID**: 2025.acl-long.1231
 
 **摘要(英文)**:
-> This paper develops an ensemble method for fine-tuning a language model to multiple datasets. Existing methods, such as quantized LoRA (QLoRA), are efficient when adapting to a single dataset. When training on multiple datasets of different tasks, a common setup in practice, it remains unclear how to design an efficient adaptation for fine-tuning language models. We propose to use an ensemble of multiple smaller adapters instead of a single adapter per task. We design an efficient algorithm that partitionsndatasets intomgroups, wheremis typically much smaller thannin practice, and train one adapter for each group before taking a weighted combination to form the ensemble. The algorithm leverages a first-order approximation property of low-rank adaptation to quickly obtain the fine-tuning performances of dataset combinations since methods like LoRA stay close to the base model. Hence, we use the gradients of the base model to estimate its behavior during fine-tuning. Empirically, this approximation holds with less than 1% error on models with up to 34 billion parameters, leading to an estimation of true fine-tuning performances under 5% error while speeding up computation compared to base fine-tuning by 105 times. When applied to fine-tune Llama and GPT models on ten text classification tasks, our approach provides up to 10% higher average test accuracy over QLoRA, with only 9% more FLOPs. On a Llama model with 34 billion parameters, an ensemble of QLoRA increases test accuracy by 3% compared to QLoRA, with only 8% more FLOPs.
+> This paper develops an ensemble method for fine-tuning a language model to multiple datasets. Existing methods, such as quantized LoRA (QLoRA), are efficient when adapting to a single dataset. When training on multiple datasets of different tasks, a common setup in practice, it remains unclear how to design an efficient adaptation for fine-tuning language models. We propose to use an ensemble of multiple smaller adapters instead of a single adapter per task. We design an efficient algorithm that partitions n datasets into m groups, where m is typically much smaller than n in practice, and train one adapter for each group before taking a weighted combination to form the ensemble. The algorithm leverages a first-order approximation property of low-rank adaptation to quickly obtain the fine-tuning performances of dataset combinations since methods like LoRA stay close to the base model. Hence, we use the gradients of the base model to estimate its behavior during fine-tuning. Empirically, this approximation holds with less than 1% error on models with up to 34 billion parameters, leading to an estimation of true fine-tuning performances under 5% error while speeding up computation compared to base fine-tuning by 105 times. When applied to fine-tune Llama and GPT models on ten text classification tasks, our approach provides up to 10% higher average test accuracy over QLoRA, with only 9% more FLOPs. On a Llama model with 34 billion parameters, an ensemble of QLoRA increases test accuracy by 3% compared to QLoRA, with only 8% more FLOPs.
 
 **摘要(中文)**:
 > 本文开发了一种集成方法，用于针对多个数据集微调语言模型。现有方法，例如量化 LoRA (QLoRA)，在适应单个数据集时非常有效。当对不同任务的多个数据集进行训练时（实践中的常见设置），目前尚不清楚如何设计一种有效的适应方式来微调语言模型。我们建议每个任务使用多个较小适配器的集合，而不是单个适配器。我们设计了一种有效的算法，将数据集划分为组（通常比实践小得多），并在采用加权组合形成整体之前为每个组训练一个适配器。该算法利用低秩适应的一阶近似特性来快速获得数据集组合的微调性能，因为 LoRA 等方法与基本模型保持接近。因此，我们使用基本模型的梯度来估计其在微调期间的行为。根据经验，这种近似在具有多达 340 亿个参数的模型上保持小于 1% 的误差，从而导致估计误差低于 5% 的真实微调性能，同时与基础微调相比，计算速度提高了 105 倍。当应用于对 10 个文本分类任务的 Llama 和 GPT 模型进行微调时，我们的方法提供的平均测试精度比 QLoRA 高出 10%，而 FLOP 只增加了 9%。在具有 340 亿个参数的 Llama 模型上，与 QLoRA 相比，QLoRA 集成将测试精度提高了 3%，而 FLOP 只增加了 8%。
@@ -4286,7 +4286,7 @@
 
 ---
 
-## 268. Are Dialects Better Prompters? A Case Study onArabic Subjective Text Classification
+## 268. Are Dialects Better Prompters? A Case Study on Arabic Subjective Text Classification
 
 **类别**: `Findings`
 
@@ -4302,7 +4302,7 @@
 
 ---
 
-## 269. BEDAA:Bayesian EnhancedDeBERTa for Uncertainty-Aware Authorship Attribution
+## 269. BEDAA: Bayesian Enhanced DeBERTa for Uncertainty-Aware Authorship Attribution
 
 **类别**: `Findings`
 
@@ -4350,7 +4350,7 @@
 
 ---
 
-## 272. Swahili News Classification: Performance, Challenges, and Explainability AcrossML,DL, and Transformers
+## 272. Swahili News Classification: Performance, Challenges, and Explainability Across ML, DL, and Transformers
 
 **类别**: `Workshop-AfricaNLP`
 
@@ -4366,7 +4366,7 @@
 
 ---
 
-## 273. LIMICSatArchEHR-QA2025: PromptingLLMs Beats Fine-Tuned Embeddings
+## 273. LIMICS at ArchEHR-QA 2025: Prompting LLMs Beats Fine-Tuned Embeddings
 
 **类别**: `Workshop-BioNLP`
 
@@ -4382,7 +4382,7 @@
 
 ---
 
-## 274. Hierarchical Classification of Propaganda Techniques inSlavic Texts in Hyperbolic Space
+## 274. Hierarchical Classification of Propaganda Techniques in Slavic Texts in Hyperbolic Space
 
 **类别**: `Workshop-BSNLP`
 
@@ -4398,7 +4398,7 @@
 
 ---
 
-## 275. Transforming adaptation tracking: benchmarking Transformer-basedNLPapproaches to retrieve adaptation-relevant information from climate policy text
+## 275. Transforming adaptation tracking: benchmarking Transformer-based NLP approaches to retrieve adaptation-relevant information from climate policy text
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -4446,7 +4446,7 @@
 
 ---
 
-## 278. NCLTeam atSemEval-2025 Task 10: Enhancing Multilingual, multi-class, and Multi-Label Document Classification via Contrastive Learning Augmented CascadedUNet and Embedding based Approaches
+## 278. NCLTeam at SemEval-2025 Task 10: Enhancing Multilingual, multi-class, and Multi-Label Document Classification via Contrastive Learning Augmented Cascaded UNet and Embedding based Approaches
 
 **类别**: `Workshop-SemEval`
 
@@ -4462,7 +4462,7 @@
 
 ---
 
-## 279. cocoa atSemEval-2025 Task 10: Prompting vs. Fine-Tuning: A Multilevel Approach to Propaganda Classification
+## 279. cocoa at SemEval-2025 Task 10: Prompting vs. Fine-Tuning: A Multilevel Approach to Propaganda Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -4478,7 +4478,7 @@
 
 ---
 
-## 280. BlueToad atSemEval-2025 Task 3: Using Question-Answering-Based Language Models to Extract Hallucinations from Machine-Generated Text
+## 280. BlueToad at SemEval-2025 Task 3: Using Question-Answering-Based Language Models to Extract Hallucinations from Machine-Generated Text
 
 **类别**: `Workshop-SemEval`
 
@@ -4494,7 +4494,7 @@
 
 ---
 
-## 281. Anaselka atSemEval-2025 Task 9: LeveragingSVMandMNBfor Detecting Food Hazard
+## 281. Anaselka at SemEval-2025 Task 9: Leveraging SVM and MNB for Detecting Food Hazard
 
 **类别**: `Workshop-SemEval`
 
@@ -4510,7 +4510,7 @@
 
 ---
 
-## 282. TeamINSALyon2 atSemEval-2025 Task 10: A Zero-shot Agentic Approach to Text Classification
+## 282. Team INSALyon2 at SemEval-2025 Task 10: A Zero-shot Agentic Approach to Text Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -4526,7 +4526,7 @@
 
 ---
 
-## 283. TeamINSAntive atSemEval-2025 Task 10: Hierarchical Text Classification usingBERT
+## 283. Team INSAntive at SemEval-2025 Task 10: Hierarchical Text Classification using BERT
 
 **类别**: `Workshop-SemEval`
 
@@ -4542,7 +4542,7 @@
 
 ---
 
-## 284. COGNACatSemEval-2025 Task 10: Multi-level Narrative Classification with Summarization and Hierarchical Prompting
+## 284. COGNAC at SemEval-2025 Task 10: Multi-level Narrative Classification with Summarization and Hierarchical Prompting
 
 **类别**: `Workshop-SemEval`
 
@@ -4558,7 +4558,7 @@
 
 ---
 
-## 285. Precision vs. Perturbation: Robustness Analysis of Synonym Attacks inUkrainianNLP
+## 285. Precision vs. Perturbation: Robustness Analysis of Synonym Attacks in Ukrainian NLP
 
 **类别**: `Workshop-UNLP`
 
@@ -4640,7 +4640,7 @@
 
 ---
 
-## 290. TheUD-NewsCrawl Treebank: Reflections and Challenges from a Large-scaleTagalog Syntactic Annotation Project
+## 290. The UD-NewsCrawl Treebank: Reflections and Challenges from a Large-scale Tagalog Syntactic Annotation Project
 
 **类别**: `主会-长文`
 
@@ -4688,7 +4688,7 @@
 
 ---
 
-## 293. Text-to-ESBench: A Comprehensive Benchmark for Converting Natural Language toElasticsearch Query
+## 293. Text-to-ES Bench: A Comprehensive Benchmark for Converting Natural Language to Elasticsearch Query
 
 **类别**: `主会-长文`
 
@@ -4704,7 +4704,7 @@
 
 ---
 
-## 294. GRaMPa: Subword Regularisation by Skewing Uniform Segmentation Distributions with an Efficient Path-countingMarkov Model
+## 294. GRaMPa: Subword Regularisation by Skewing Uniform Segmentation Distributions with an Efficient Path-counting Markov Model
 
 **类别**: `主会-长文`
 
@@ -4720,7 +4720,7 @@
 
 ---
 
-## 295. Contrastive Learning onLLMBack Generation Treebank for Cross-domain Constituency Parsing
+## 295. Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing
 
 **类别**: `主会-长文`
 
@@ -4736,7 +4736,7 @@
 
 ---
 
-## 296. Rethinking Semantic Parsing for Large Language Models: EnhancingLLMPerformance with Semantic Hints
+## 296. Rethinking Semantic Parsing for Large Language Models: Enhancing LLM Performance with Semantic Hints
 
 **类别**: `主会-短文`
 
@@ -4768,7 +4768,7 @@
 
 ---
 
-## 298. Vision-aided Unsupervised Constituency Parsing with Multi-MLLMDebating
+## 298. Vision-aided Unsupervised Constituency Parsing with Multi-MLLM Debating
 
 **类别**: `Findings`
 
@@ -4857,7 +4857,7 @@
 **ID**: 2025.findings-acl.1008
 
 **摘要(英文)**:
-> Uniform Meaning Representation (UMR) is a cross-lingual document-level graph-based representation that is based on Abstract Meaning Representation (AMR) but extends it to include document-level semantic annotations such as coreference, modal and temporal dependencies.With recent advancements in UMR annotation efforts, a reliable evaluation metric is essential for assessing annotation consistency and tracking progress in automatic parsing. In this paper, we present AnCast++, an aggregated metric that unifies the evaluation of four distinct sub-structures of UMR: (1) sentence-level graphs that represent word senses, named entities, semantic relations between events and their participants, aspectual attributes of events as well as person and number attributes of entities, (2) modal dependencies that represent the level of certainty that a source holds with respect to an event, (3) temporal dependencies between events and their reference times, and (4) coreference relations between entities and between events. In particular, we describe a unified methodTC2for evaluating temporal and coreference relations that captures their shared transitive properties, and present experimental results on English and Chinese UMR parsing based on UMR v1.0 corpus to demonstrate the reliability of our metric. The tool will be made publicly available on Github.
+> Uniform Meaning Representation (UMR) is a cross-lingual document-level graph-based representation that is based on Abstract Meaning Representation (AMR) but extends it to include document-level semantic annotations such as coreference, modal and temporal dependencies.With recent advancements in UMR annotation efforts, a reliable evaluation metric is essential for assessing annotation consistency and tracking progress in automatic parsing. In this paper, we present AnCast++, an aggregated metric that unifies the evaluation of four distinct sub-structures of UMR: (1) sentence-level graphs that represent word senses, named entities, semantic relations between events and their participants, aspectual attributes of events as well as person and number attributes of entities, (2) modal dependencies that represent the level of certainty that a source holds with respect to an event, (3) temporal dependencies between events and their reference times, and (4) coreference relations between entities and between events. In particular, we describe a unified method TC2 for evaluating temporal and coreference relations that captures their shared transitive properties, and present experimental results on English and Chinese UMR parsing based on UMR v1.0 corpus to demonstrate the reliability of our metric. The tool will be made publicly available on Github.
 
 **摘要(中文)**:
 > 统一含义表示（UMR）是一种跨语言的文档级基于图形的表示，它基于抽象含义表示（AMR），但将其扩展为包括文档级语义注释，例如共指、模态和时间依赖性。随着 UMR 注释工作的最新进展，可靠的评估指标对于评估注释一致性和跟踪自动解析的进度至关重要。在本文中，我们提出了 AnCast++，一种聚合度量，统一了 UMR 四个不同子结构的评估：（1）句子级图，表示词义、命名实体、事件及其参与者之间的语义关系、事件的方面属性以及实体的人物和数字属性；（2）表示源对事件的确定性水平的模态依赖关系；（3）事件及其参考时间之间的时间依赖关系；（4）实体和事件之间的共指关系。事件之间。特别是，我们描述了一种用于评估时间和共指关系的统一方法 TC2，该方法捕获了它们共享的传递属性，并给出了基于 UMR v1.0 语料库的英语和中文 UMR 解析的实验结果，以证明我们的度量的可靠性。该工具将在 Github 上公开发布。
@@ -4896,7 +4896,7 @@
 
 ---
 
-## 306. Evidence of Generative Syntax inLLMs
+## 306. Evidence of Generative Syntax in Large Language Models
 
 **类别**: `Workshop-CoNLL`
 
@@ -4912,7 +4912,7 @@
 
 ---
 
-## 307. UD-KSLTreebank v1.3: A semi-automated framework for aligningXPOS-extracted units withUPOStags
+## 307. UD-KSL Treebank v1.3: A semi-automated framework for aligning XPOS-extracted units with UPOS tags
 
 **类别**: `Workshop-LAW`
 
@@ -4928,7 +4928,7 @@
 
 ---
 
-## 308. OseiBrefo-Liang atSemEval-2025 Task 8 : A Multi-AgentLLMcode generation approach for answering Tabular Questions
+## 308. OseiBrefo-Liang at SemEval-2025 Task 8 : A Multi-Agent LLM code generation approach for answering Tabular Questions
 
 **类别**: `Workshop-SemEval`
 
@@ -4944,7 +4944,7 @@
 
 ---
 
-## 309. EnhancingAMRParsing with Group Relative Policy Optimization
+## 309. Enhancing AMR Parsing with Group Relative Policy Optimization
 
 **类别**: `Workshop-XLLM`
 
@@ -4960,7 +4960,7 @@
 
 ---
 
-## 310. Structure Modeling Approach forUDParsing of HistoricalModernJapanese
+## 310. Structure Modeling Approach for UD Parsing of Historical Modern Japanese
 
 **类别**: `Workshop-XLLM`
 
@@ -4976,7 +4976,7 @@
 
 ---
 
-## 311. CanLLMs Interpret and Leverage Structured Linguistic Representations? A Case Study withAMRs
+## 311. Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs
 
 **类别**: `Workshop-XLLM`
 
@@ -4992,7 +4992,7 @@
 
 ---
 
-## 312. LLMDependency Parsing with In-Context Rules
+## 312. LLM Dependency Parsing with In-Context Rules
 
 **类别**: `Workshop-XLLM`
 
@@ -5008,7 +5008,7 @@
 
 ---
 
-## 313. DiaDP@XLLM25: AdvancingChinese Dialogue Parsing via Unified Pretrained Language Models and Biaffine Dependency Scoring
+## 313. DiaDP@XLLM25: Advancing Chinese Dialogue Parsing via Unified Pretrained Language Models and Biaffine Dependency Scoring
 
 **类别**: `Workshop-XLLM`
 
@@ -5026,7 +5026,7 @@
 
 ---
 
-## 314. Self-Error-Instruct: Generalizing from Errors forLLMs Mathematical Reasoning
+## 314. Self-Error-Instruct: Generalizing from Errors for LLMs Mathematical Reasoning
 
 **类别**: `主会-长文`
 
@@ -5042,7 +5042,7 @@
 
 ---
 
-## 315. LexKeyPlan: Planning with Keyphrases and Retrieval Augmentation for Legal Text Generation: A Case Study onEuropean Court of Human Rights Cases
+## 315. LexKeyPlan: Planning with Keyphrases and Retrieval Augmentation for Legal Text Generation: A Case Study on European Court of Human Rights Cases
 
 **类别**: `主会-短文`
 
@@ -5122,7 +5122,7 @@
 
 ---
 
-## 320. OPI-DRO-HELatSemEval-2025 Task 9: Integrating Transformer-Based Classification withLLM-Assisted Few-Shot Learning for Food Hazard Detection
+## 320. OPI-DRO-HEL at SemEval-2025 Task 9: Integrating Transformer-Based Classification with LLM-Assisted Few-Shot Learning for Food Hazard Detection
 
 **类别**: `Workshop-SemEval`
 

@@ -3,6 +3,11 @@ from bs4 import BeautifulSoup
 import re
 import json
 
+def clean_text(tag):
+    """取标签内文字。不能用 get_text(strip=True)：它会去掉每个内嵌标签
+    （如 <span class=acl-fixed-case>LLM</span>）两侧的空格，变成 withLLMs。"""
+    return ' '.join(tag.get_text().split())
+
 def crawl_acl2025():
     url = "https://aclanthology.org/events/acl-2025/"
     print("正在获取ACL 2025页面...")
@@ -21,7 +26,7 @@ def crawl_acl2025():
             href = a_tag.get('href')
             # 只处理论文链接（格式如 /2025.acl-long.1/）
             if re.match(r'/2025\.[^.]+\.\d+/', href):
-                title = a_tag.get_text(strip=True)
+                title = clean_text(a_tag)
                 paper_id = href.strip('/')
                 
                 # 获取作者信息（在strong标签后面的br标签后的a标签中）
@@ -32,7 +37,7 @@ def crawl_acl2025():
                     for author_link in parent.find_all('a'):
                         author_href = author_link.get('href', '')
                         if '/people/' in author_href:
-                            authors.append(author_link.get_text(strip=True))
+                            authors.append(clean_text(author_link))
                 
                 papers.append({
                     'id': paper_id,

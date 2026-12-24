@@ -5,6 +5,10 @@ import time
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+def clean_text(tag):
+    """取标签内文字。不能用 get_text(strip=True)：它会去掉内嵌标签两侧的空格。"""
+    return ' '.join(tag.get_text().split())
+
 def get_abstract_from_page(paper_id):
     """从ACL Anthology页面获取论文摘要"""
     # 构建摘要ID格式
@@ -21,7 +25,7 @@ def get_abstract_from_page(paper_id):
         abstract_div = soup.find('div', id=abstract_id)
         if abstract_div:
             # 提取摘要文本
-            abstract_text = abstract_div.get_text(strip=True)
+            abstract_text = clean_text(abstract_div)
             return abstract_text
     except Exception as e:
         print(f"获取摘要失败 {paper_id}: {e}")
@@ -38,7 +42,7 @@ def get_abstracts_from_html(html_content):
         abstract_id = div.get('id', '')
         # 转换ID格式: abstract-2025--acl-long--1 -> 2025.acl-long.1
         paper_id = abstract_id.replace('abstract-', '').replace('--', '.')
-        abstract_text = div.get_text(strip=True)
+        abstract_text = clean_text(div)
         abstracts[paper_id] = abstract_text
     
     return abstracts

@@ -70,7 +70,7 @@
 
 ---
 
-## 5. A Text is Worth Several Tokens: Text Embedding fromLLMs Secretly Aligns Well with The Key Tokens
+## 5. A Text is Worth Several Tokens: Text Embedding from LLMs Secretly Aligns Well with The Key Tokens
 
 **类别**: `主会-长文`
 
@@ -182,7 +182,7 @@
 
 ---
 
-## 12. ReinforcedIR: A Self-Boosting Framework For Domain-Adapted Information Retrieval
+## 12. Reinforced IR: A Self-Boosting Framework For Domain-Adapted Information Retrieval
 
 **类别**: `主会-长文`
 
@@ -191,7 +191,7 @@
 **ID**: 2025.acl-long.1071
 
 **摘要(英文)**:
-> While retrieval techniques are widely used in practice, they still face significant challenges in cross-domain scenarios. Recently, generation-augmented methods have emerged as a promising solution to this problem. These methods enhance raw queries by incorporating additional information from an LLM-based generator, facilitating more direct retrieval of relevant documents. However, existing methods struggle with highly specialized situations that require extensive domain expertise. To address this problem, we presentReinforced-IR, a novel approach that jointly adapts a pre-trained retriever and generator for precise cross-domain retrieval. A key innovation of Reinforced-IR is itsSelf-Boostingframework, which enables retriever and generator to learn from each other’s feedback. Specifically, the generator is reinforced to generate query augmentations that enhance the retriever’s performance, while the retriever is trained to better discriminate the relevant documents identified by the generator. This iterative process allows the end-to-end retrieval performance to be progressively optimized using an unlabeled corpus from the target domain. In our experiment, Reinforced-IR outperforms existing domain adaptation methods by a large margin, leading to substantial improvements in retrieval quality across a wide range of application scenarios.We have publicly released our code at this repo.
+> While retrieval techniques are widely used in practice, they still face significant challenges in cross-domain scenarios. Recently, generation-augmented methods have emerged as a promising solution to this problem. These methods enhance raw queries by incorporating additional information from an LLM-based generator, facilitating more direct retrieval of relevant documents. However, existing methods struggle with highly specialized situations that require extensive domain expertise. To address this problem, we present Reinforced-IR, a novel approach that jointly adapts a pre-trained retriever and generator for precise cross-domain retrieval. A key innovation of Reinforced-IR is its Self-Boosting framework, which enables retriever and generator to learn from each other’s feedback. Specifically, the generator is reinforced to generate query augmentations that enhance the retriever’s performance, while the retriever is trained to better discriminate the relevant documents identified by the generator. This iterative process allows the end-to-end retrieval performance to be progressively optimized using an unlabeled corpus from the target domain. In our experiment, Reinforced-IR outperforms existing domain adaptation methods by a large margin, leading to substantial improvements in retrieval quality across a wide range of application scenarios.We have publicly released our code at this repo.
 
 **摘要(中文)**:
 > 虽然检索技术在实践中得到广泛应用，但在跨领域场景中仍然面临重大挑战。最近，一代增强方法的出现成为解决这一问题的有希望的解决方案。这些方法通过合并来自基于 LLM 的生成器的附加信息来增强原始查询，从而促进更直接地检索相关文档。然而，现有方法难以应对需要广泛领域专业知识的高度专业化情况。为了解决这个问题，我们提出了 Reinforced-IR，这是一种新颖的方法，它联合采用预先训练的检索器和生成器来实现精确的跨域检索。 Reinforced-IR 的一个关键创新是其自我提升框架，它使检索器和生成器能够从彼此的反馈中学习。具体来说，生成器被增强以生成查询增强，从而增强检索器的性能，同时检索器被训练以更好地区分生成器识别的相关文档。这个迭代过程允许使用来自目标域的未标记语料库逐步优化端到端检索性能。在我们的实验中，Reinforced-IR 大大优于现有的领域适应方法，从而在广泛的应用场景中显着提高了检索质量。我们已在此存储库中公开发布了我们的代码。
@@ -326,7 +326,7 @@
 
 ---
 
-## 21. QUPID: Quantified Understanding for Enhanced Performance, Insights, and Decisions inKorean Search Engines
+## 21. QUPID: Quantified Understanding for Enhanced Performance, Insights, and Decisions in Korean Search Engines
 
 **类别**: `工业Track`
 
@@ -342,7 +342,7 @@
 
 ---
 
-## 22. Operational Advice for Dense and Sparse Retrievers:HNSW, Flat, or Inverted Indexes?
+## 22. Operational Advice for Dense and Sparse Retrievers: HNSW, Flat, or Inverted Indexes?
 
 **类别**: `工业Track`
 
@@ -399,14 +399,14 @@
 **ID**: 2025.findings-acl.92
 
 **摘要(英文)**:
-> Information retrieval plays a crucial role in resource localization. Current dense retrievers retrieve the relevant documents within a corpus via embedding similarities, which compute similarities between dense vectors mainly depending on word co-occurrence between queries and documents, but overlook the real query intents. Thus, they often retrieve numerous irrelevant documents. Particularly in the scenarios of complex queries such as negative-constraint queries, their retrieval performance could be catastrophic. To address the issue, we propose a neuro-symbolic information retrieval method, namely NS-IR, that leverages first-order logic (FOL) to optimize the embeddings of naive natural language by considering the logical consistency between queries and documents. Specifically, we introduce two novel techniques, logic alignment and connective constraint, to re-rank candidate documents, thereby enhancing retrieval relevance. Furthermore, we construct a new datasetNegConstraintincluding negative-constraint queries to evaluate our NS-IR’s performance on such complex IR scenarios. Our extensive experiments demonstrate that NS-IR not only achieves superior zero-shot retrieval performance on web search and low-resource retrieval tasks, but also performs better on negative-constraint queries. Our scource code and dataset are available at https://github.com/xgl-git/NS-IR-main.
+> Information retrieval plays a crucial role in resource localization. Current dense retrievers retrieve the relevant documents within a corpus via embedding similarities, which compute similarities between dense vectors mainly depending on word co-occurrence between queries and documents, but overlook the real query intents. Thus, they often retrieve numerous irrelevant documents. Particularly in the scenarios of complex queries such as negative-constraint queries, their retrieval performance could be catastrophic. To address the issue, we propose a neuro-symbolic information retrieval method, namely NS-IR, that leverages first-order logic (FOL) to optimize the embeddings of naive natural language by considering the logical consistency between queries and documents. Specifically, we introduce two novel techniques, logic alignment and connective constraint, to re-rank candidate documents, thereby enhancing retrieval relevance. Furthermore, we construct a new dataset NegConstraint including negative-constraint queries to evaluate our NS-IR’s performance on such complex IR scenarios. Our extensive experiments demonstrate that NS-IR not only achieves superior zero-shot retrieval performance on web search and low-resource retrieval tasks, but also performs better on negative-constraint queries. Our scource code and dataset are available at https://github.com/xgl-git/NS-IR-main.
 
 **摘要(中文)**:
 > 信息检索在资源定位中起着至关重要的作用。当前的密集检索器通过嵌入相似性来检索语料库中的相关文档，其主要取决于查询和文档之间的单词共现来计算密集向量之间的相似性，但忽略了真正的查询意图。因此，他们经常检索大量不相关的文档。特别是在负约束查询等复杂查询的场景下，它们的检索性能可能是灾难性的。为了解决这个问题，我们提出了一种神经符号信息检索方法，即 NS-IR，它利用一阶逻辑（FOL）通过考虑查询和文档之间的逻辑一致性来优化朴素自然语言的嵌入。具体来说，我们引入了两种新颖的技术，逻辑对齐和连接约束，对候选文档进行重新排序，从而增强检索相关性。此外，我们构建了一个新的数据集NegConstraint，包括负约束查询来评估我们的 NS-IR 在此类复杂的 IR 场景中的性能。我们大量的实验表明，NS-IR 不仅在网络搜索和低资源检索任务上实现了卓越的零样本检索性能，而且在负约束查询上也表现得更好。我们的源代码和数据集可在 https://github.com/xgl-git/NS-IR-main 获取。
 
 ---
 
-## 26. Improve Rule Retrieval and Reasoning with Self-Induction and RelevanceReEstimate
+## 26. Improve Rule Retrieval and Reasoning with Self-Induction and Relevance ReEstimate
 
 **类别**: `Findings`
 
@@ -422,7 +422,7 @@
 
 ---
 
-## 27. CA-GAR: Context-Aware Alignment ofLLMGeneration for Document Retrieval
+## 27. CA-GAR: Context-Aware Alignment of LLM Generation for Document Retrieval
 
 **类别**: `Findings`
 
@@ -438,7 +438,7 @@
 
 ---
 
-## 28. Optimized Text Embedding Models and Benchmarks forAmharic Passage Retrieval
+## 28. Optimized Text Embedding Models and Benchmarks for Amharic Passage Retrieval
 
 **类别**: `Findings`
 
@@ -447,14 +447,14 @@
 **ID**: 2025.findings-acl.543
 
 **摘要(英文)**:
-> Neural retrieval methods using transformer-based pre-trained language models have advanced multilingual and cross-lingual retrieval. However, their effectiveness for low-resource, morphologically rich languages such as Amharic remains underexplored due to data scarcity and suboptimal tokenization. We address this gap by introducing Amharic-specific dense retrieval models based on pre-trained Amharic BERT and RoBERTa backbones. Our proposed RoBERTa-Base-Amharic-Embed model (110M parameters) achieves a 17.6% relative improvement in MRR@10 and a 9.86% gain in Recall@10 over the strongest multilingual baseline, Arctic Embed 2.0 (568M parameters). More compact variants, such as RoBERTa-Medium-Amharic-Embed (42M), remain competitive while being over 13×smaller. Additionally, we train a ColBERT-based late interaction retrieval model that achieves the highest MRR@10 score (0.843) among all evaluated models. We benchmark our proposed models against both sparse and dense retrieval baselines to systematically assess retrieval effectiveness in Amharic. Our analysis highlights key challenges in low-resource settings and underscores the importance of language-specific adaptation. To foster future research in low-resource IR, we publicly release our dataset, codebase, and trained models at https://github.com/kidist-amde/amharic-ir-benchmarks.
+> Neural retrieval methods using transformer-based pre-trained language models have advanced multilingual and cross-lingual retrieval. However, their effectiveness for low-resource, morphologically rich languages such as Amharic remains underexplored due to data scarcity and suboptimal tokenization. We address this gap by introducing Amharic-specific dense retrieval models based on pre-trained Amharic BERT and RoBERTa backbones. Our proposed RoBERTa-Base-Amharic-Embed model (110M parameters) achieves a 17.6% relative improvement in MRR@10 and a 9.86% gain in Recall@10 over the strongest multilingual baseline, Arctic Embed 2.0 (568M parameters). More compact variants, such as RoBERTa-Medium-Amharic-Embed (42M), remain competitive while being over 13× smaller. Additionally, we train a ColBERT-based late interaction retrieval model that achieves the highest MRR@10 score (0.843) among all evaluated models. We benchmark our proposed models against both sparse and dense retrieval baselines to systematically assess retrieval effectiveness in Amharic. Our analysis highlights key challenges in low-resource settings and underscores the importance of language-specific adaptation. To foster future research in low-resource IR, we publicly release our dataset, codebase, and trained models at https://github.com/kidist-amde/amharic-ir-benchmarks.
 
 **摘要(中文)**:
 > 使用基于 Transformer 的预训练语言模型的神经检索方法具有先进的多语言和跨语言检索功能。然而，由于数据稀缺和次优标记化，它们对资源匮乏、形态丰富的语言（如阿姆哈拉语）的有效性仍未得到充分探索。我们通过引入基于预先训练的阿姆哈拉语 BERT 和 RoBERTa 主干的阿姆哈拉语特定密集检索模型来解决这一差距。我们提出的 RoBERTa-Base-Amharic-Embed 模型（110M 参数）与最强的多语言基线 Arctic Embed 2.0（568M 参数）相比，MRR@10 相对提高了 17.6%，Recall@10 提高了 9.86%。更紧凑的变体，例如 RoBERTa-Medium-Amharic-Embed (42M)，在尺寸缩小超过 13 倍的同时仍然保持竞争力。此外，我们训练了一个基于 ColBERT 的后期交互检索模型，该模型在所有评估的模型中获得了最高的 MRR@10 分数 (0.843)。我们根据稀疏和密集检索基线对我们提出的模型进行基准测试，以系统地评估阿姆哈拉语的检索有效性。我们的分析强调了资源匮乏环境中的主要挑战，并强调了特定语言适应的重要性。为了促进低资源 IR 的未来研究，我们在 https://github.com/kidist-amde/amharic-ir-benchmarks 公开发布我们的数据集、代码库和训练模型。
 
 ---
 
-## 29. GRAF: Graph Retrieval Augmented by Facts forRomanian Legal Multi-Choice Question Answering
+## 29. GRAF: Graph Retrieval Augmented by Facts for Romanian Legal Multi-Choice Question Answering
 
 **类别**: `Findings`
 
@@ -470,7 +470,7 @@
 
 ---
 
-## 30. Bridging Intuitive Associations and Deliberate Recall: EmpoweringLLMPersonal Assistant with Graph-Structured Long-term Memory
+## 30. Bridging Intuitive Associations and Deliberate Recall: Empowering LLM Personal Assistant with Graph-Structured Long-term Memory
 
 **类别**: `Findings`
 
@@ -495,7 +495,7 @@
 **ID**: 2025.findings-acl.1017
 
 **摘要(英文)**:
-> Speculative decoding (SD) accelerates Large Language Model (LLM) generation by using an efficient draft model to propose the next few tokens, which are verified by the LLM in a single forward call, reducing latency while preserving its outputs. We focus on retrieval-based SD where the draft model retrieves the next tokens from a non-parametric datastore. Sparse retrieval (He et al., 2023, REST), which operates on the surface form of strings, is currently the dominant paradigm due to its simplicity and scalability. However, its effectiveness is limited due to the usage of short contexts and exact string matching. Instead, we introduceDenseRetrieval forSpeculativeDecoding (DReSD), a novel framework that uses approximate nearest neighbour search with contextualised token embeddings to retrieve the most semantically relevant token sequences for SD. Extensive experiments show that DReSD achieves (on average) 87% higher acceptance rates, 65% longer accepted tokens and 19% faster generation speeds compared to sparse retrieval (REST).
+> Speculative decoding (SD) accelerates Large Language Model (LLM) generation by using an efficient draft model to propose the next few tokens, which are verified by the LLM in a single forward call, reducing latency while preserving its outputs. We focus on retrieval-based SD where the draft model retrieves the next tokens from a non-parametric datastore. Sparse retrieval (He et al., 2023, REST), which operates on the surface form of strings, is currently the dominant paradigm due to its simplicity and scalability. However, its effectiveness is limited due to the usage of short contexts and exact string matching. Instead, we introduce Dense Retrieval for Speculative Decoding (DReSD), a novel framework that uses approximate nearest neighbour search with contextualised token embeddings to retrieve the most semantically relevant token sequences for SD. Extensive experiments show that DReSD achieves (on average) 87% higher acceptance rates, 65% longer accepted tokens and 19% faster generation speeds compared to sparse retrieval (REST).
 
 **摘要(中文)**:
 > 推测性解码 (SD) 通过使用高效的草稿模型提出接下来的几个标记，加速大型语言模型 (LLM) 的生成，这些标记由 LLM 在单次前向调用中进行验证，从而减少延迟，同时保留其输出。我们专注于基于检索的 SD，其中草稿模型从非参数数据存储中检索下一个标记。稀疏检索（He et al., 2023, REST）在字符串的表面形式上运行，由于其简单性和可扩展性，目前是主导范例。然而，由于使用短上下文和精确的字符串匹配，其有效性受到限制。相反，我们引入了 DenseRetrieval for SpeculativeDecoding (DReSD)，这是一种新颖的框架，它使用近似最近邻搜索和上下文标记嵌入来检索 SD 中语义最相关的标记序列。大量实验表明，与稀疏检索 (REST) 相比，DReSD 的接受率（平均）高出 87%，接受的令牌长了 65%，生成速度快了 19%。
@@ -534,7 +534,7 @@
 
 ---
 
-## 34. When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora UsingGradNormIR
+## 34. When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora Using GradNormIR
 
 **类别**: `Findings`
 
@@ -550,7 +550,7 @@
 
 ---
 
-## 35. The Million Authors Corpus: A Cross-Lingual and Cross-DomainWikipedia Dataset for Authorship Verification
+## 35. The Million Authors Corpus: A Cross-Lingual and Cross-Domain Wikipedia Dataset for Authorship Verification
 
 **类别**: `Findings`
 
@@ -566,7 +566,7 @@
 
 ---
 
-## 36. Rubic2: Ensemble Model forRussian Lemmatization
+## 36. Rubic2: Ensemble Model for Russian Lemmatization
 
 **类别**: `Workshop-BSNLP`
 
@@ -630,7 +630,7 @@
 
 ---
 
-## 40. FORTIFY: Generative Model Fine-tuning withORPOforReTrieval Expansion ofInFormalNoisYText
+## 40. FORTIFY: Generative Model Fine-tuning with ORPO for ReTrieval Expansion of InFormal NoisY Text
 
 **类别**: `Workshop-MAGMAR`
 
@@ -646,7 +646,7 @@
 
 ---
 
-## 41. TheClimateCheck Shared Task: Scientific Fact-Checking of Social Media Claims about Climate Change
+## 41. The ClimateCheck Shared Task: Scientific Fact-Checking of Social Media Claims about Climate Change
 
 **类别**: `Workshop-SDP`
 
@@ -662,7 +662,7 @@
 
 ---
 
-## 42. WinningClimateCheck: A Multi-Stage System withBM25,BGE-Reranker Ensembles, andLLM-based Analysis for Scientific Abstract Retrieval
+## 42. Winning ClimateCheck: A Multi-Stage System with BM25, BGE-Reranker Ensembles, and LLM-based Analysis for Scientific Abstract Retrieval
 
 **类别**: `Workshop-SDP`
 
@@ -671,14 +671,14 @@
 **ID**: 2025.sdp-1.25
 
 **摘要(英文)**:
-> The ClimateCheck shared task addresses the critical challenge of grounding social media claims about climate change in scientific literature. This paper details our winning approach. For abstract retrieval, we propose a multi-stage pipeline: (1) initial candidate generation from a corpus of ~400,000 abstracts using BM25; (2) fine-grained reranking of these candidates using an ensemble of BGE-Reranker cross-encoder models, fine-tuned with a specialized training set incorporating both random and hard negative samples; and (3) final list selection based on an RRF-ensembled score. For the verification aspect, we leverage Gemini 2.5 Pro to classify the relationship (Supports, Refutes, Not Enough Information) between claims and the retrieved abstracts, guided by carefully engineered prompts. Our system achieved first place in both subtasks, demonstrating the efficacy of combining robust sparse retrieval, powerful neural rerankers, strategic negative sampling, and LLM-based semantic analysis for connecting social media discourse to scientific evidence. Part of the example code:https://anonymous.4open.science/r/climatecheck_solution-1120
+> The ClimateCheck shared task addresses the critical challenge of grounding social media claims about climate change in scientific literature. This paper details our winning approach. For abstract retrieval, we propose a multi-stage pipeline: (1) initial candidate generation from a corpus of ~400,000 abstracts using BM25; (2) fine-grained reranking of these candidates using an ensemble of BGE-Reranker cross-encoder models, fine-tuned with a specialized training set incorporating both random and hard negative samples; and (3) final list selection based on an RRF-ensembled score. For the verification aspect, we leverage Gemini 2.5 Pro to classify the relationship (Supports, Refutes, Not Enough Information) between claims and the retrieved abstracts, guided by carefully engineered prompts. Our system achieved first place in both subtasks, demonstrating the efficacy of combining robust sparse retrieval, powerful neural rerankers, strategic negative sampling, and LLM-based semantic analysis for connecting social media discourse to scientific evidence. Part of the example code: https://anonymous.4open.science/r/climatecheck_solution-1120
 
 **摘要(中文)**:
 > ClimateCheck 共享任务解决了将社交媒体有关气候变化的主张纳入科学文献的关键挑战。本文详细介绍了我们的获胜方法。对于摘要检索，我们提出了一个多阶段管道：（1）使用 BM25 从约 400,000 个摘要的语料库中生成初始候选者； (2) 使用 BGE-Reranker 交叉编码器模型集合对这些候选者进行细粒度重新排序，并使用包含随机样本和硬负样本的专门训练集进行微调； (3) 基于 RRF 综合评分的最终列表选择。对于验证方面，我们利用 Gemini 2.5 Pro 在精心设计的提示的指导下对主张和检索到的摘要之间的关系（支持、反驳、信息不足）进行分类。我们的系统在这两个子任务中都取得了第一名，展示了将稳健的稀疏检索、强大的神经重新排序、策略负采样和基于大语言模型的语义分析相结合，将社交媒体话语与科学证据联系起来的功效。部分示例代码：https://anonymous.4open.science/r/climatecheck_solution-1120
 
 ---
 
-## 43. AlexUNLP-FMTatClimateCheck Shared Task: Hybrid Retrieval with Adaptive Similarity Graph-based Reranking for Climate-related Social Media Claims Fact Checking
+## 43. AlexUNLP-FMT at ClimateCheck Shared Task: Hybrid Retrieval with Adaptive Similarity Graph-based Reranking for Climate-related Social Media Claims Fact Checking
 
 **类别**: `Workshop-SDP`
 
@@ -694,7 +694,7 @@
 
 ---
 
-## 44. ClimateCheck2025: Multi-Stage Retrieval MeetsLLMs for Automated Scientfic Fact-Checking
+## 44. ClimateCheck2025: Multi-Stage Retrieval Meets LLMs for Automated Scientfic Fact-Checking
 
 **类别**: `Workshop-SDP`
 
@@ -710,7 +710,7 @@
 
 ---
 
-## 45. GIL-IIMASUNAMatSemEval-2025 Task 3:MeSSI: A Multilmodule System to detect hallucinated Segments in trivia-like Inquiries.
+## 45. GIL-IIMAS UNAM at SemEval-2025 Task 3: MeSSI: A Multilmodule System to detect hallucinated Segments in trivia-like Inquiries.
 
 **类别**: `Workshop-SemEval`
 
@@ -726,7 +726,7 @@
 
 ---
 
-## 46. CAIDASatSemEval-2025 Task 7: Enriching Sparse Datasets withLLM-Generated Content for Improved Information Retrieval
+## 46. CAIDAS at SemEval-2025 Task 7: Enriching Sparse Datasets with LLM-Generated Content for Improved Information Retrieval
 
 **类别**: `Workshop-SemEval`
 
@@ -742,7 +742,7 @@
 
 ---
 
-## 47. ScottyPoseidon atSemEval-2025 Task 8:LLM-Driven Code Generation for Zero-Shot Question Answering on Tabular Data
+## 47. ScottyPoseidon at SemEval-2025 Task 8: LLM-Driven Code Generation for Zero-Shot Question Answering on Tabular Data
 
 **类别**: `Workshop-SemEval`
 
@@ -758,7 +758,7 @@
 
 ---
 
-## 48. TartuNLPatSemEval-2025 Task 5: Subject Tagging as Two-Stage Information Retrieval
+## 48. TartuNLP at SemEval-2025 Task 5: Subject Tagging as Two-Stage Information Retrieval
 
 **类别**: `Workshop-SemEval`
 
@@ -792,7 +792,7 @@
 
 ---
 
-## 50. EvoWiki: EvaluatingLLMs on Evolving Knowledge
+## 50. EvoWiki: Evaluating LLMs on Evolving Knowledge
 
 **类别**: `主会-长文`
 
@@ -984,7 +984,7 @@
 
 ---
 
-## 62. Pandora’s Box or Aladdin’s Lamp: A Comprehensive Analysis Revealing the Role ofRAGNoise in Large Language Models
+## 62. Pandora’s Box or Aladdin’s Lamp: A Comprehensive Analysis Revealing the Role of RAG Noise in Large Language Models
 
 **类别**: `主会-长文`
 
@@ -1048,7 +1048,7 @@
 
 ---
 
-## 66. NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring forPDFQuestion Answering
+## 66. NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering
 
 **类别**: `主会-长文`
 
@@ -1105,7 +1105,7 @@
 **ID**: 2025.acl-long.353
 
 **摘要(英文)**:
-> Personalized text generation aims to infer users’ writing style preferences from their historical texts and generate outputs that faithfully reflect these stylistic characteristics. Existing solutions primarily adopt two paradigms: retrieval-augmented generation (RAG) and parameter-efficient fine-tuning (PEFT). While these approaches have advanced the field, they suffer from two critical limitations: (1) the entanglement of content semantics and stylistic patterns in historical texts impedes accurate modeling of user-specific writing preferences; and (2) scalability challenges arising from both RAG’s inference latency by retrieval operations and PEFT’s parameter storage requirements for per user model. To overcome these limitations, we propose StyleVector, a training-free framework that disentangles and represents personalized writing style as a vector in LLM’s activation space, enabling style-steered generation during inference without requiring costly retrieval or parameter storage. Comprehensive experiments demonstrate that our framework achieves a significant 8% relative improvement in personalized generation while reducing storage requirements by 1700×over PEFT method.
+> Personalized text generation aims to infer users’ writing style preferences from their historical texts and generate outputs that faithfully reflect these stylistic characteristics. Existing solutions primarily adopt two paradigms: retrieval-augmented generation (RAG) and parameter-efficient fine-tuning (PEFT). While these approaches have advanced the field, they suffer from two critical limitations: (1) the entanglement of content semantics and stylistic patterns in historical texts impedes accurate modeling of user-specific writing preferences; and (2) scalability challenges arising from both RAG’s inference latency by retrieval operations and PEFT’s parameter storage requirements for per user model. To overcome these limitations, we propose StyleVector, a training-free framework that disentangles and represents personalized writing style as a vector in LLM’s activation space, enabling style-steered generation during inference without requiring costly retrieval or parameter storage. Comprehensive experiments demonstrate that our framework achieves a significant 8% relative improvement in personalized generation while reducing storage requirements by 1700 × over PEFT method.
 
 **摘要(中文)**:
 > 个性化文本生成旨在从用户的历史文本中推断用户的写作风格偏好，并生成忠实反映这些风格特征的输出。现有的解决方案主要采用两种范式：检索增强生成（RAG）和参数高效微调（PEFT）。虽然这些方法推动了该领域的发展，但它们存在两个关键局限性：（1）历史文本中内容语义和文体模式的纠缠阻碍了对用户特定写作偏好的准确建模； (2) RAG 检索操作的推理延迟和 PEFT 对每个用户模型的参数存储要求带来的可扩展性挑战。为了克服这些限制，我们提出了 StyleVector，这是一个免训练的框架，它将个性化的写作风格分解并表示为 LLM 激活空间中的向量，从而在推理过程中实现风格引导的生成，而不需要昂贵的检索或参数存储。综合实验表明，我们的框架在个性化生成方面实现了 8% 的显着相对改进，同时比 PEFT 方法减少了 1700 倍的存储需求。
@@ -1121,7 +1121,7 @@
 **ID**: 2025.acl-long.354
 
 **摘要(英文)**:
-> RAG systems rely on rerankers to identify relevant documents. However, fine-tuning these models remains challenging due to the scarcity of annotated query-document pairs. Existing distillation-based approaches suffer from training-inference misalignment and fail to capture interdependencies among candidate documents. To overcome these limitations, we reframe the reranking process as an attention-mask problem and propose Gumbel Reranking, an end-to-end training framework for rerankers aimed at minimizing the training-inference gap. In our approach, reranker optimization is reformulated as learning a stochastic, document-wise Top-kattention mask using the Gumbel Trick and Relaxed Top-kSampling. This formulation enables end-to-end optimization by minimizing the overall language loss. Experiments across various settings consistently demonstrate performance gains, including a 10.4% improvement in recall on HotpotQA for distinguishing indirectly relevant documents.
+> RAG systems rely on rerankers to identify relevant documents. However, fine-tuning these models remains challenging due to the scarcity of annotated query-document pairs. Existing distillation-based approaches suffer from training-inference misalignment and fail to capture interdependencies among candidate documents. To overcome these limitations, we reframe the reranking process as an attention-mask problem and propose Gumbel Reranking, an end-to-end training framework for rerankers aimed at minimizing the training-inference gap. In our approach, reranker optimization is reformulated as learning a stochastic, document-wise Top-k attention mask using the Gumbel Trick and Relaxed Top-k Sampling. This formulation enables end-to-end optimization by minimizing the overall language loss. Experiments across various settings consistently demonstrate performance gains, including a 10.4% improvement in recall on HotpotQA for distinguishing indirectly relevant documents.
 
 **摘要(中文)**:
 > RAG 系统依靠重新排序器来识别相关文档。然而，由于带注释的查询文档对的稀缺，微调这些模型仍然具有挑战性。现有的基于蒸馏的方法存在训练推理不一致的问题，并且无法捕获候选文档之间的相互依赖性。为了克服这些限制，我们将重排序过程重新定义为注意力掩模问题，并提出了 Gumbel Reranking，这是一种用于重排序的端到端训练框架，旨在最大限度地减少训练与推理之间的差距。在我们的方法中，重新排序优化被重新表述为使用 Gumbel Trick 和 Relaxed Top-kSampling 学习随机的、文档级的 Top-kattention mask。该公式通过最小化整体语言损失来实现端到端优化。各种设置下的实验一致证明了性能提升，包括 HotpotQA 区分间接相关文档的召回率提高了 10.4%。
@@ -1137,7 +1137,7 @@
 **ID**: 2025.acl-long.386
 
 **摘要(英文)**:
-> Large language models (LLMs) have demonstrated remarkable capabilities across various domains, yet their application to relational deep learning (RDL) remains underexplored. Existing approaches adapt LLMs by traversing relational links between entities in a database and converting the structured data into flat text documents, but this text-based serialization disregards critical relational structures, introduces redundancy, and often exceeds standard LLM context lengths. We introduce Rel-LLM, a novel architecture that employs a graph neural network (GNN) based encoder to create structured relational prompts for LLMs within a retrieval-augmented generation (RAG) framework. Unlike traditional text-based serialization approaches, our method preserves the inherent relational structure of databases while enabling LLMs to effectively process and reason over complex entity relationships. Specifically, the GNN encoder extracts a local subgraph around an entity to build feature representations that contain relevant entity relationships and temporal dependencies. These representations are transformed into structured prompts using a denormalization process, effectively allowing the LLM to reason over relational structures. Through extensive experiments, we demonstrate that Rel-LLM outperforms existing methods on key RDL tasks, offering a scalable and efficient approach to integrating LLMs with structured data sources. Code is available athttps://github.com/smiles724/Rel-LLM.
+> Large language models (LLMs) have demonstrated remarkable capabilities across various domains, yet their application to relational deep learning (RDL) remains underexplored. Existing approaches adapt LLMs by traversing relational links between entities in a database and converting the structured data into flat text documents, but this text-based serialization disregards critical relational structures, introduces redundancy, and often exceeds standard LLM context lengths. We introduce Rel-LLM, a novel architecture that employs a graph neural network (GNN) based encoder to create structured relational prompts for LLMs within a retrieval-augmented generation (RAG) framework. Unlike traditional text-based serialization approaches, our method preserves the inherent relational structure of databases while enabling LLMs to effectively process and reason over complex entity relationships. Specifically, the GNN encoder extracts a local subgraph around an entity to build feature representations that contain relevant entity relationships and temporal dependencies. These representations are transformed into structured prompts using a denormalization process, effectively allowing the LLM to reason over relational structures. Through extensive experiments, we demonstrate that Rel-LLM outperforms existing methods on key RDL tasks, offering a scalable and efficient approach to integrating LLMs with structured data sources. Code is available at https://github.com/smiles724/Rel-LLM.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在各个领域都表现出了卓越的能力，但它们在关系深度学习 (RDL) 中的应用仍未得到充分探索。现有的方法通过遍历数据库中实体之间的关系链接并将结构化数据转换为平面文本文档来适应LLM，但这种基于文本的序列化忽略了关键的关系结构，引入了冗余，并且通常超出了标准LLM上下文长度。我们引入了 Rel-LLM，这是一种新颖的架构，它采用基于图神经网络 (GNN) 的编码器，在检索增强生成 (RAG) 框架内为 LLM 创建结构化关系提示。与传统的基于文本的序列化方法不同，我们的方法保留了数据库固有的关系结构，同时使大语言模型能够有效地处理和推理复杂的实体关系。具体来说，GNN 编码器提取实体周围的局部子图，以构建包含相关实体关系和时间依赖性的特征表示。这些表示使用非规范化过程转换为结构化提示，有效地允许大语言模型对关系结构进行推理。通过大量实验，我们证明 Rel-LLM 在关键 RDL 任务上优于现有方法，提供了一种可扩展且高效的方法来将 LLM 与结构化数据源集成。代码可在 https://github.com/smiles724/Rel-LLM 获取。
@@ -1176,7 +1176,7 @@
 
 ---
 
-## 74. RAGEval: Scenario SpecificRAGEvaluation Dataset Generation Framework
+## 74. RAGEval: Scenario Specific RAG Evaluation Dataset Generation Framework
 
 **类别**: `主会-长文`
 
@@ -1208,7 +1208,7 @@
 
 ---
 
-## 76. AreLLMs effective psychological assessors? Leveraging adaptiveRAGfor interpretable mental health screening through psychometric practice
+## 76. Are LLMs effective psychological assessors? Leveraging adaptive RAG for interpretable mental health screening through psychometric practice
 
 **类别**: `主会-长文`
 
@@ -1224,7 +1224,7 @@
 
 ---
 
-## 77. Does Context Matter?ContextualJudgeBench for EvaluatingLLM-based Judges in Contextual Settings
+## 77. Does Context Matter? ContextualJudgeBench for Evaluating LLM-based Judges in Contextual Settings
 
 **类别**: `主会-长文`
 
@@ -1240,7 +1240,7 @@
 
 ---
 
-## 78. Towards Context-RobustLLMs: A Gated Representation Fine-tuning Approach
+## 78. Towards Context-Robust LLMs: A Gated Representation Fine-tuning Approach
 
 **类别**: `主会-长文`
 
@@ -1256,7 +1256,7 @@
 
 ---
 
-## 79. WebWalker: BenchmarkingLLMs in Web Traversal
+## 79. WebWalker: Benchmarking LLMs in Web Traversal
 
 **类别**: `主会-长文`
 
@@ -1272,7 +1272,7 @@
 
 ---
 
-## 80. S-RAG: A Novel Audit Framework for Detecting Unauthorized Use of Personal Data inRAGSystems
+## 80. S-RAG: A Novel Audit Framework for Detecting Unauthorized Use of Personal Data in RAG Systems
 
 **类别**: `主会-长文`
 
@@ -1320,7 +1320,7 @@
 
 ---
 
-## 83. TC–RAG:Turing–CompleteRAG’s Case study on MedicalLLMSystems
+## 83. TC–RAG: Turing–Complete RAG’s Case study on Medical LLM Systems
 
 **类别**: `主会-长文`
 
@@ -1336,7 +1336,7 @@
 
 ---
 
-## 84. Divide-Then-Align: Honest Alignment based on the Knowledge Boundary ofRAG
+## 84. Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG
 
 **类别**: `主会-长文`
 
@@ -1368,7 +1368,7 @@
 
 ---
 
-## 86. EpMAN: Episodic MemoryAttentioNfor Generalizing to Longer Contexts
+## 86. EpMAN: Episodic Memory AttentioN for Generalizing to Longer Contexts
 
 **类别**: `主会-长文`
 
@@ -1384,7 +1384,7 @@
 
 ---
 
-## 87. UniLR: Unleashing the Power ofLLMs on Multiple Legal Tasks with a Unified Legal Retriever
+## 87. UniLR: Unleashing the Power of LLMs on Multiple Legal Tasks with a Unified Legal Retriever
 
 **类别**: `主会-长文`
 
@@ -1416,7 +1416,7 @@
 
 ---
 
-## 89. HomeBench: EvaluatingLLMs in Smart Homes with Valid and Invalid Instructions Across Single and Multiple Devices
+## 89. HomeBench: Evaluating LLMs in Smart Homes with Valid and Invalid Instructions Across Single and Multiple Devices
 
 **类别**: `主会-长文`
 
@@ -1464,7 +1464,7 @@
 
 ---
 
-## 92. EfficientOpAmp Adaptation for Zoom Attention to Golden Contexts
+## 92. Efficient OpAmp Adaptation for Zoom Attention to Golden Contexts
 
 **类别**: `主会-长文`
 
@@ -1496,7 +1496,7 @@
 
 ---
 
-## 94. ChineseSafetyQA: A Safety Short-form Factuality Benchmark for Large Language Models
+## 94. Chinese SafetyQA: A Safety Short-form Factuality Benchmark for Large Language Models
 
 **类别**: `主会-长文`
 
@@ -1544,7 +1544,7 @@
 
 ---
 
-## 97. Removal of Hallucination on Hallucination: Debate-AugmentedRAG
+## 97. Removal of Hallucination on Hallucination: Debate-Augmented RAG
 
 **类别**: `主会-长文`
 
@@ -1560,7 +1560,7 @@
 
 ---
 
-## 98. RAEmoLLM: Retrieval AugmentedLLMs for Cross-Domain Misinformation Detection Using In-Context Learning Based on Emotional Information
+## 98. RAEmoLLM: Retrieval Augmented LLMs for Cross-Domain Misinformation Detection Using In-Context Learning Based on Emotional Information
 
 **类别**: `主会-长文`
 
@@ -1569,7 +1569,7 @@
 **ID**: 2025.acl-long.806
 
 **摘要(英文)**:
-> Misinformation is prevalent in various fields such as education, politics, health, etc., causing significant harm to society. However, current methods for cross-domain misinformation detection rely on effort- and resource-intensive fine-tuning and complex model structures. With the outstanding performance of LLMs, many studies have employed them for misinformation detection. Unfortunately, they focus on in-domain tasks and do not incorporate significant sentiment and emotion features (which we jointly callaffect). In this paper, we propose RAEmoLLM, the first retrieval augmented (RAG) LLMs framework to address cross-domain misinformation detection using in-context learning based on affective information. RAEmoLLM includes three modules. (1) In the index construction module, we apply an emotional LLM to obtain affective embeddings from all domains to construct a retrieval database. (2) The retrieval module uses the database to recommend top K examples (text-label pairs) from source domain data for target domain contents. (3) These examples are adopted as few-shot demonstrations for the inference module to process the target domain content. The RAEmoLLM can effectively enhance the general performance of LLMs in cross-domain misinformation detection tasks through affect-based retrieval, without fine-tuning. We evaluate our framework on three misinformation benchmarks. Results show that RAEmoLLM achieves significant improvements compared to the other few-shot methods on three datasets, with the highest increases of 15.64%, 31.18%, and 15.73% respectively. This project is available at https://github.com/lzw108/RAEmoLLM.
+> Misinformation is prevalent in various fields such as education, politics, health, etc., causing significant harm to society. However, current methods for cross-domain misinformation detection rely on effort- and resource-intensive fine-tuning and complex model structures. With the outstanding performance of LLMs, many studies have employed them for misinformation detection. Unfortunately, they focus on in-domain tasks and do not incorporate significant sentiment and emotion features (which we jointly call affect). In this paper, we propose RAEmoLLM, the first retrieval augmented (RAG) LLMs framework to address cross-domain misinformation detection using in-context learning based on affective information. RAEmoLLM includes three modules. (1) In the index construction module, we apply an emotional LLM to obtain affective embeddings from all domains to construct a retrieval database. (2) The retrieval module uses the database to recommend top K examples (text-label pairs) from source domain data for target domain contents. (3) These examples are adopted as few-shot demonstrations for the inference module to process the target domain content. The RAEmoLLM can effectively enhance the general performance of LLMs in cross-domain misinformation detection tasks through affect-based retrieval, without fine-tuning. We evaluate our framework on three misinformation benchmarks. Results show that RAEmoLLM achieves significant improvements compared to the other few-shot methods on three datasets, with the highest increases of 15.64%, 31.18%, and 15.73% respectively. This project is available at https://github.com/lzw108/RAEmoLLM.
 
 **摘要(中文)**:
 > 错误信息普遍存在于教育、政治、卫生等各个领域，给社会造成重大危害。然而，当前的跨域错误信息检测方法依赖于工作量和资源密集型的微调以及复杂的模型结构。由于大语言模型的出色表现，许多研究已将其用于错误信息检测。不幸的是，它们专注于领域内的任务，并且没有包含重要的情感和情感特征（我们统称为影响）。在本文中，我们提出了 RAEmoLLM，这是第一个检索增强 (RAG) LLM 框架，用于使用基于情感信息的上下文学习来解决跨域错误信息检测。 RAEmoLLM 包括三个模块。 （1）在索引构建模块中，我们应用情感LLM从所有领域获取情感嵌入来构建检索数据库。 (2) 检索模块使用数据库从源域数据中推荐前 K 个示例（文本标签对）以获取目标域内容。 (3) 这些例子被用作推理模块处理目标领域内容的小样本演示。 RAEmoLLM 通过基于情感的检索，无需微调，可以有效增强 LLM 在跨域错误信息检测任务中的总体性能。我们根据三个错误信息基准评估我们的框架。结果表明，在三个数据集上，RAEmoLLM 与其他少样本方法相比取得了显着的改进，最高提升分别为 15.64%、31.18% 和 15.73%。该项目位于 https://github.com/lzw108/RAEmoLLM。
@@ -1585,7 +1585,7 @@
 **ID**: 2025.acl-long.819
 
 **摘要(英文)**:
-> Large language models (LLMs) exhibit remarkable generative capabilities but often suffer from hallucinations. Retrieval-augmented generation (RAG) offers an effective solution by incorporating external knowledge, but existing methods still face several limitations: additional deployment costs of separate retrievers, redundant input tokens from retrieved text chunks, and the lack of joint optimization of retrieval and generation. To address these issues, we proposeRetroLLM, a unified framework that integrates retrieval and generation into a single, auto-regressive process, enabling LLMs to directly generate fine-grained evidence from the corpus with constrained decoding. Moreover, to mitigate false pruning in the process of constrained evidence generation, we introduce (1) hierarchical FM-Index constraints, which generate corpus-constrained clues to identify a subset of relevant documents before evidence generation, reducing irrelevant decoding space; and (2) a forward-looking constrained decoding strategy, which considers the relevance of future sequences to improve evidence accuracy. Extensive experiments on five open-domain QA datasets demonstrate RetroLLM’s superior performance across both in-domain and out-of-domain tasks. The code is available at https://anonymous.4open.science/r/RetroLLM-D95A.
+> Large language models (LLMs) exhibit remarkable generative capabilities but often suffer from hallucinations. Retrieval-augmented generation (RAG) offers an effective solution by incorporating external knowledge, but existing methods still face several limitations: additional deployment costs of separate retrievers, redundant input tokens from retrieved text chunks, and the lack of joint optimization of retrieval and generation. To address these issues, we propose RetroLLM, a unified framework that integrates retrieval and generation into a single, auto-regressive process, enabling LLMs to directly generate fine-grained evidence from the corpus with constrained decoding. Moreover, to mitigate false pruning in the process of constrained evidence generation, we introduce (1) hierarchical FM-Index constraints, which generate corpus-constrained clues to identify a subset of relevant documents before evidence generation, reducing irrelevant decoding space; and (2) a forward-looking constrained decoding strategy, which considers the relevance of future sequences to improve evidence accuracy. Extensive experiments on five open-domain QA datasets demonstrate RetroLLM’s superior performance across both in-domain and out-of-domain tasks. The code is available at https://anonymous.4open.science/r/RetroLLM-D95A.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）表现出卓越的生成能力，但经常出现幻觉。检索增强生成（RAG）通过结合外部知识提供了有效的解决方案，但现有方法仍然面临一些限制：单独检索器的额外部署成本、检索文本块的冗余输入标记以及缺乏检索和生成的联合优化。为了解决这些问题，我们提出了RetroLLM，这是一个统一的框架，它将检索和生成集成到单个自回归过程中，使大语言模型能够通过受约束的解码直接从语料库生成细粒度的证据。此外，为了减少约束证据生成过程中的错误剪枝，我们引入了（1）分层FM-Index约束，它生成语料库约束线索以在证据生成之前识别相关文档的子集，减少不相关的解码空间； （2）前瞻性约束解码策略，考虑未来序列的相关性以提高证据准确性。对五个开放域 QA 数据集的广泛实验证明了 RetroLLM 在域内和域外任务中的卓越性能。该代码可在 https://anonymous.4open.science/r/RetroLLM-D95A 获取。
@@ -1601,7 +1601,7 @@
 **ID**: 2025.acl-long.861
 
 **摘要(英文)**:
-> Retrieval in Retrieval-Augmented Generation (RAG) must ensure that retrieved passages are not only individually relevant but also collectively form a comprehensive set.Existing approaches primarily rerank top-kpassages based on their individual relevance, often failing to meet the information needs of complex queries in multi-hop question answering.In this work, we propose a set-wise passage selection approach and introduce SetR, which explicitly identifies the information requirements of a query through Chain-of-Thought reasoning and selects an optimal set of passages that collectively satisfy those requirements.Experiments on multi-hop RAG benchmarks show that SetR outperforms both proprietary LLM-based rerankers and open-source baselines in terms of answer correctness and retrieval quality, providing an effective and efficient alternative to traditional rerankers in RAG systems.The code is available at https://github.com/LGAI-Research/SetR
+> Retrieval in Retrieval-Augmented Generation (RAG) must ensure that retrieved passages are not only individually relevant but also collectively form a comprehensive set.Existing approaches primarily rerank top-k passages based on their individual relevance, often failing to meet the information needs of complex queries in multi-hop question answering.In this work, we propose a set-wise passage selection approach and introduce SetR, which explicitly identifies the information requirements of a query through Chain-of-Thought reasoning and selects an optimal set of passages that collectively satisfy those requirements.Experiments on multi-hop RAG benchmarks show that SetR outperforms both proprietary LLM-based rerankers and open-source baselines in terms of answer correctness and retrieval quality, providing an effective and efficient alternative to traditional rerankers in RAG systems.The code is available at https://github.com/LGAI-Research/SetR
 
 **摘要(中文)**:
 > 检索增强生成（RAG）中的检索必须确保检索到的段落不仅单独相关，而且集体形成一个全面的集合。现有方法主要是根据个体相关性对 top-k 段落进行重新排序，往往无法满足多跳问答中复杂查询的信息需求。在这项工作中，我们提出了一种基于集合的段落选择方法并引入 SetR，它通过思维链推理明确识别查询的信息需求并选择最佳的多跳 RAG 基准测试表明，SetR 在答案正确性和检索质量方面优于基于 LLM 的专有重排序器和开源基线，为 RAG 系统中的传统重排序器提供了有效且高效的替代方案。代码可在 https://github.com/LGAI-Research/SetR 上获取。
@@ -1624,7 +1624,7 @@
 
 ---
 
-## 102. The Distracting Effect: Understanding Irrelevant Passages inRAG
+## 102. The Distracting Effect: Understanding Irrelevant Passages in RAG
 
 **类别**: `主会-长文`
 
@@ -1745,7 +1745,7 @@
 **ID**: 2025.acl-long.1127
 
 **摘要(英文)**:
-> We introduceDynamic Retrieval-Augmented Expert Networks (DRAE), a groundbreaking architecture that addresses the challenges of lifelong learning, catastrophic forgetting, and task adaptation by combining the dynamic routing capabilities of Mixture-of-Experts (MoE); leveraging the knowledge-enhancement power of Retrieval-Augmented Generation (RAG); incorporating a novel hierarchical reinforcement learning (RL) framework; and coordinating through ReflexNet-SchemaPlanner-HyperOptima (RSHO).DRAE dynamically routes expert models via a sparse MoE gating mechanism, enabling efficient resource allocation while leveraging external knowledge through parametric retrieval (P-RAG) to augment the learning process. We propose a new RL framework with ReflexNet for low-level task execution, SchemaPlanner for symbolic reasoning, and HyperOptima for long-term context modeling, ensuring continuous adaptation and memory retention. Experimental results show that DRAE significantly outperforms baseline approaches in long-term task retention and knowledge reuse, achieving an average task success rate of 82.5% across a set of dynamic robotic manipulation tasks, compared to 74.2% for traditional MoE models. Furthermore, DRAE maintains an extremely low forgetting rate, outperforming state-of-the-art methods in catastrophic forgetting mitigation. These results demonstrate the effectiveness of our approach in enabling flexible, scalable, and efficient lifelong learning for robotics.
+> We introduce Dynamic Retrieval-Augmented Expert Networks (DRAE), a groundbreaking architecture that addresses the challenges of lifelong learning, catastrophic forgetting, and task adaptation by combining the dynamic routing capabilities of Mixture-of-Experts (MoE); leveraging the knowledge-enhancement power of Retrieval-Augmented Generation (RAG); incorporating a novel hierarchical reinforcement learning (RL) framework; and coordinating through ReflexNet-SchemaPlanner-HyperOptima (RSHO).DRAE dynamically routes expert models via a sparse MoE gating mechanism, enabling efficient resource allocation while leveraging external knowledge through parametric retrieval (P-RAG) to augment the learning process. We propose a new RL framework with ReflexNet for low-level task execution, SchemaPlanner for symbolic reasoning, and HyperOptima for long-term context modeling, ensuring continuous adaptation and memory retention. Experimental results show that DRAE significantly outperforms baseline approaches in long-term task retention and knowledge reuse, achieving an average task success rate of 82.5% across a set of dynamic robotic manipulation tasks, compared to 74.2% for traditional MoE models. Furthermore, DRAE maintains an extremely low forgetting rate, outperforming state-of-the-art methods in catastrophic forgetting mitigation. These results demonstrate the effectiveness of our approach in enabling flexible, scalable, and efficient lifelong learning for robotics.
 
 **摘要(中文)**:
 > 我们引入了动态检索增强专家网络（DRAE），这是一种突破性的架构，通过结合专家混合（MoE）的动态路由功能来解决终身学习、灾难性遗忘和任务适应的挑战；利用检索增强生成 (RAG) 的知识增强能力；纳入新颖的分层强化学习（RL）框架；并通过 ReflexNet-SchemaPlanner-HyperOptima (RSHO) 进行协调。DRAE 通过稀疏 MoE 门控机制动态路由专家模型，从而实现高效的资源分配，同时通过参数检索 (P-RAG) 利用外部知识来增强学习过程。我们提出了一个新的 RL 框架，其中 ReflexNet 用于低级任务执行，SchemaPlanner 用于符号推理，HyperOptima 用于长期上下文建模，确保持续适应和记忆保留。实验结果表明，DRAE 在长期任务保留和知识重用方面显着优于基线方法，在一组动态机器人操作任务中实现了 82.5% 的平均任务成功率，而传统 MoE 模型的平均任务成功率为 74.2%。此外，DRAE 保持极低的遗忘率，在灾难性遗忘缓解方面优于最先进的方法。这些结果证明了我们的方法在实现机器人技术灵活、可扩展和高效的终身学习方面的有效性。
@@ -1768,7 +1768,7 @@
 
 ---
 
-## 111. Beyond the Answer: Advancing Multi-HopQAwith Fine-Grained Graph Reasoning and Evaluation
+## 111. Beyond the Answer: Advancing Multi-Hop QA with Fine-Grained Graph Reasoning and Evaluation
 
 **类别**: `主会-长文`
 
@@ -1800,7 +1800,7 @@
 
 ---
 
-## 113. Dialogue-RAG: Enhancing Retrieval forLLMs via Node-Linking Utterance Rewriting
+## 113. Dialogue-RAG: Enhancing Retrieval for LLMs via Node-Linking Utterance Rewriting
 
 **类别**: `主会-长文`
 
@@ -1832,7 +1832,7 @@
 
 ---
 
-## 115. Can Language Models Replace Programmers for Coding?REPOCODSays ‘Not Yet’
+## 115. Can Language Models Replace Programmers for Coding? REPOCOD Says ‘Not Yet’
 
 **类别**: `主会-长文`
 
@@ -1848,7 +1848,7 @@
 
 ---
 
-## 116. Can We Further Elicit Reasoning inLLMs? Critic-Guided Planning with Retrieval-Augmentation for Solving Challenging Tasks
+## 116. Can We Further Elicit Reasoning in LLMs? Critic-Guided Planning with Retrieval-Augmentation for Solving Challenging Tasks
 
 **类别**: `主会-长文`
 
@@ -1864,7 +1864,7 @@
 
 ---
 
-## 117. The Efficiency vs. Accuracy Trade-off: OptimizingRAG-EnhancedLLMRecommender Systems Using Multi-Head Early Exit
+## 117. The Efficiency vs. Accuracy Trade-off: Optimizing RAG-Enhanced LLM Recommender Systems Using Multi-Head Early Exit
 
 **类别**: `主会-长文`
 
@@ -1960,7 +1960,7 @@
 
 ---
 
-## 123. SGIC: A Self-Guided Iterative Calibration Framework forRAG
+## 123. SGIC: A Self-Guided Iterative Calibration Framework for RAG
 
 **类别**: `主会-长文`
 
@@ -2040,7 +2040,7 @@
 
 ---
 
-## 128. Can we Retrieve Everything All at Once?ARM: An Alignment-OrientedLLM-based Retrieval Method
+## 128. Can we Retrieve Everything All at Once? ARM: An Alignment-Oriented LLM-based Retrieval Method
 
 **类别**: `主会-长文`
 
@@ -2056,7 +2056,7 @@
 
 ---
 
-## 129. AstuteRAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models
+## 129. Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models
 
 **类别**: `主会-长文`
 
@@ -2081,7 +2081,7 @@
 **ID**: 2025.acl-long.1481
 
 **摘要(英文)**:
-> Large language models (LLMs) have showcased remarkable capabilities as autonomous agents when augmented with external tools. Equipped with fixed tool sets, LLMs struggle with addressing diverse user inquiries in open-world tasks. To evaluate and boost the performance of LLMs in dealing with complex demands in the real-world, we propose open-world function calling, where LLMs need to retrieve suitable tools from a pre-defined external tool library and use retrieved tools to resolve the user’s problem. We introduce Meta-Tool, a versatile and plug-and-play tool retrieval system as the access of LLMs to external tool library. Drawing inspiration from the myriad of enhanced approaches associated with Retrieval-Augmented Generation (RAG), Meta-Tool employs ahypothesize-retrieve-invokeframework. We further propose Meta-Bench, a comprehensive benchmark for evaluating LLMs in open-world function calling and associated tasks. Meta-Bench encompasses 2,800 dialogues and 7,361 tools, spanning ten distinct scenarios to provide robust and diverse test categories. In conjunction, we present MT-LLaMA, a finetuned version of LLaMA-3.1, which exhibits remarkable performance improvements. Our empirical experiments reveal that Meta-Tool significantly enhances the ability of advanced LLMs to retrieve and leverage the most suitable tools compared to previous tool retrieval methods. Moreover, our fine-tuning enables even smaller-sized LLMs to achieve comparable even exceeding results to GPT-4o. Both the benchmark and the model are made publicly available at https://github.com/qinshengqian/Meta-Tool to foster further research and development in the field.
+> Large language models (LLMs) have showcased remarkable capabilities as autonomous agents when augmented with external tools. Equipped with fixed tool sets, LLMs struggle with addressing diverse user inquiries in open-world tasks. To evaluate and boost the performance of LLMs in dealing with complex demands in the real-world, we propose open-world function calling, where LLMs need to retrieve suitable tools from a pre-defined external tool library and use retrieved tools to resolve the user’s problem. We introduce Meta-Tool, a versatile and plug-and-play tool retrieval system as the access of LLMs to external tool library. Drawing inspiration from the myriad of enhanced approaches associated with Retrieval-Augmented Generation (RAG), Meta-Tool employs a hypothesize-retrieve-invoke framework. We further propose Meta-Bench, a comprehensive benchmark for evaluating LLMs in open-world function calling and associated tasks. Meta-Bench encompasses 2,800 dialogues and 7,361 tools, spanning ten distinct scenarios to provide robust and diverse test categories. In conjunction, we present MT-LLaMA, a finetuned version of LLaMA-3.1, which exhibits remarkable performance improvements. Our empirical experiments reveal that Meta-Tool significantly enhances the ability of advanced LLMs to retrieve and leverage the most suitable tools compared to previous tool retrieval methods. Moreover, our fine-tuning enables even smaller-sized LLMs to achieve comparable even exceeding results to GPT-4o. Both the benchmark and the model are made publicly available at https://github.com/qinshengqian/Meta-Tool to foster further research and development in the field.
 
 **摘要(中文)**:
 > 在使用外部工具增强时，大型语言模型（LLM）展示了作为自主代理的卓越能力。大语言模型配备了固定的工具集，很难在开放世界的任务中解决不同的用户查询。为了评估和提高大语言模型在处理现实世界中的复杂需求时的性能，我们提出了开放世界函数调用，其中大语言模型需要从预定义的外部工具库中检索合适的工具，并使用检索到的工具来解决用户的问题。我们引入Meta-Tool，一个多功能、即插即用的工具检索系统，作为大语言模型访问外部工具库的途径。 Meta-Tool 从与检索增强生成 (RAG) 相关的无数增强方法中汲取灵感，采用假设-检索-调用框架。我们进一步提出了 Meta-Bench，这是一个用于评估开放世界函数调用和相关任务中的大语言模型的综合基准。 Meta-Bench 包含 2,800 个对话和 7,361 个工具，跨越十个不同的场景，提供强大且多样化的测试类别。同时，我们推出了 MT-LLaMA，这是 LLaMA-3.1 的微调版本，它表现出了显着的性能改进。我们的实证实验表明，与以前的工具检索方法相比，元工具显着增强了高级大语言模型检索和利用最合适工具的能力。此外，我们的微调使规模较小的大语言模型能够达到与 GPT-4o 相当甚至超过的结果。基准测试和模型均在 https://github.com/qinshengqian/Meta-Tool 上公开发布，以促进该领域的进一步研究和开发。
@@ -2104,7 +2104,7 @@
 
 ---
 
-## 132. CoRe-MMRAG: Cross-Source Knowledge Reconciliation for MultimodalRAG
+## 132. CoRe-MMRAG: Cross-Source Knowledge Reconciliation for Multimodal RAG
 
 **类别**: `主会-长文`
 
@@ -2113,7 +2113,7 @@
 **ID**: 2025.acl-long.1583
 
 **摘要(英文)**:
-> Multimodal Retrieval-Augmented Generation (MMRAG) has been introduced to enhance Multimodal Large Language Models by incorporating externally retrieved multimodal knowledge, but it introduces two challenges: Parametric-Retrieved Knowledge Inconsistency (PRKI), where discrepancies between parametric and retrieved knowledge create uncertainty in determining reliability, and Visual-Textual Knowledge Inconsistency (VTKI), where misalignment between visual and textual sources disrupts entity representation. To address these challenges, we proposeCross-source knowledgeReconciliation forMultiModalRAG(CoRe-MMRAG), a novel end-to-end framework that effectively reconciles inconsistencies across knowledge sources. CoRe-MMRAG follows a four-stage pipeline: it first generates an internal response from parametric knowledge, then selects the most relevant multimodal evidence via joint similarity assessment, generates an external response, and finally integrates both to produce a reliable answer. Additionally, a specialized training paradigm enhances knowledge source discrimination, multimodal integration, and unified answer generation. Experiments on KB-VQA benchmarks show that CoRe-MMRAG achieves substantial improvements over baseline methods, achieving 5.6% and 9.3% performance gains on InfoSeek and Encyclopedic-VQA, respectively. We release code and data at https://github.com/TyangJN/CoRe-MMRAG.
+> Multimodal Retrieval-Augmented Generation (MMRAG) has been introduced to enhance Multimodal Large Language Models by incorporating externally retrieved multimodal knowledge, but it introduces two challenges: Parametric-Retrieved Knowledge Inconsistency (PRKI), where discrepancies between parametric and retrieved knowledge create uncertainty in determining reliability, and Visual-Textual Knowledge Inconsistency (VTKI), where misalignment between visual and textual sources disrupts entity representation. To address these challenges, we propose Cross-source knowledge Reconciliation for MultiModal RAG (CoRe-MMRAG), a novel end-to-end framework that effectively reconciles inconsistencies across knowledge sources. CoRe-MMRAG follows a four-stage pipeline: it first generates an internal response from parametric knowledge, then selects the most relevant multimodal evidence via joint similarity assessment, generates an external response, and finally integrates both to produce a reliable answer. Additionally, a specialized training paradigm enhances knowledge source discrimination, multimodal integration, and unified answer generation. Experiments on KB-VQA benchmarks show that CoRe-MMRAG achieves substantial improvements over baseline methods, achieving 5.6% and 9.3% performance gains on InfoSeek and Encyclopedic-VQA, respectively. We release code and data at https://github.com/TyangJN/CoRe-MMRAG.
 
 **摘要(中文)**:
 > 多模态检索增强生成（MMRAG）已被引入，通过合并外部检索的多模态知识来增强多模态大语言模型，但它引入了两个挑战：参数检索知识不一致（PRKI），其中参数和检索知识之间的差异在确定可靠性时产生不确定性；以及视觉文本知识不一致（VTKI），其中视觉和文本源之间的不一致会破坏实体表示。为了应对这些挑战，我们提出了跨源知识协调多模式RAG（CoRe-MMRAG），这是一种新颖的端到端框架，可以有效地协调跨知识源的不一致性。 CoRe-MMRAG 遵循四阶段流程：首先根据参数知识生成内部响应，然后通过联合相似性评估选择最相关的多模态证据，生成外部响应，最后将两者整合以产生可靠的答案。此外，专门的培训范式增强了知识源辨别、多模式集成和统一答案生成。 KB-VQA 基准测试的实验表明，CoRe-MMRAG 比基线方法取得了实质性改进，在 InfoSeek 和 Encyclopedic-VQA 上分别实现了 5.6% 和 9.3% 的性能提升。我们在 https://github.com/TyangJN/CoRe-MMRAG 发布代码和数据。
@@ -2136,7 +2136,7 @@
 
 ---
 
-## 134. KnowShiftQA: How Robust areRAGSystems when Textbook Knowledge Shifts in K-12 Education?
+## 134. KnowShiftQA: How Robust are RAG Systems when Textbook Knowledge Shifts in K-12 Education?
 
 **类别**: `主会-短文`
 
@@ -2152,7 +2152,7 @@
 
 ---
 
-## 135. Towards Geo-Culturally GroundedLLMGenerations
+## 135. Towards Geo-Culturally Grounded LLM Generations
 
 **类别**: `主会-短文`
 
@@ -2168,7 +2168,7 @@
 
 ---
 
-## 136. Decoder-OnlyLLMs can be Masked Auto-Encoders
+## 136. Decoder-Only LLMs can be Masked Auto-Encoders
 
 **类别**: `主会-短文`
 
@@ -2177,7 +2177,7 @@
 **ID**: 2025.acl-short.57
 
 **摘要(英文)**:
-> Modern NLP workflows (e.g., RAG systems) require different models for generation and embedding tasks, where bidirectional pre-trained encoders and decoder-only Large Language Models (LLMs) dominate respective tasks. Structural differences between models result in extra development costs and limit knowledge sharing between tasks. In this work, we present UniMAE, a novel unsupervised training method that transforms an Decoder-Only LLM into aUni-DirectionalMaskedAuto-Encoder. UniMAE compresses high-quality semantic information into the [EOS] embedding while preserving the generation capabilities of LLMs. Comprehensive evaluations across 56 MTEB datasets demonstrate that UniMAE can achieve state-of-the-art results under unsupervised settings with merely 100 training steps, establishing the first effective approach to unifying generation and representation learning in decoder-only architectures.
+> Modern NLP workflows (e.g., RAG systems) require different models for generation and embedding tasks, where bidirectional pre-trained encoders and decoder-only Large Language Models (LLMs) dominate respective tasks. Structural differences between models result in extra development costs and limit knowledge sharing between tasks. In this work, we present UniMAE, a novel unsupervised training method that transforms an Decoder-Only LLM into a Uni-Directional Masked Auto-Encoder. UniMAE compresses high-quality semantic information into the [EOS] embedding while preserving the generation capabilities of LLMs. Comprehensive evaluations across 56 MTEB datasets demonstrate that UniMAE can achieve state-of-the-art results under unsupervised settings with merely 100 training steps, establishing the first effective approach to unifying generation and representation learning in decoder-only architectures.
 
 **摘要(中文)**:
 > 现代 NLP 工作流程（例如 RAG 系统）需要不同的模型来生成和嵌入任务，其中双向预训练编码器和仅解码器的大语言模型 (LLM) 主导各自的任务。模型之间的结构差异会导致额外的开发成本并限制任务之间的知识共享。在这项工作中，我们提出了 UniMAE，这是一种新颖的无监督训练方法，可将仅解码器 LLM 转换为单向屏蔽自动编码器。 UniMAE 将高质量语义信息压缩到 [EOS] 嵌入中，同时保留 LLM 的生成能力。对 56 个 MTEB 数据集的综合评估表明，UniMAE 只需 100 个训练步骤即可在无监督设置下实现最先进的结果，建立了第一个在仅解码器架构中统一生成和表示学习的有效方法。
@@ -2200,7 +2200,7 @@
 
 ---
 
-## 138. Ai2 ScholarQA: Organized Literature Synthesis with Attribution
+## 138. Ai2 Scholar QA: Organized Literature Synthesis with Attribution
 
 **类别**: `系统演示`
 
@@ -2216,7 +2216,7 @@
 
 ---
 
-## 139. ROGRAG: A Robustly OptimizedGraphRAGFramework
+## 139. ROGRAG: A Robustly Optimized GraphRAG Framework
 
 **类别**: `系统演示`
 
@@ -2289,14 +2289,14 @@
 **ID**: 2025.acl-srw.32
 
 **摘要(英文)**:
-> Grounding large language models (LLMs) in verifiable external sources is a well-established strategy for generating reliable answers. Retrieval-augmented generation (RAG) is one such approach, particularly effective for tasks like question answering: it retrieves passages that are semantically related to the question and then conditions the model on this evidence. However, multi-hop questions, such as“Which company among NVIDIA, Apple, and Google made the biggest profit in 2023?,”challenge RAG because relevant facts are often distributed across multiple documents rather than co-occurring in one source, making it difficult for standard RAG to retrieve sufficient information. To address this, we propose a RAG pipeline that incorporates question decomposition: (i) an LLM decomposes the original query into sub-questions, (ii) passages are retrieved for each sub-question, and (iii) the merged candidate pool is reranked to improve the coverage and precision of the retrieved evidence. We show that question decomposition effectively assembles complementary documents, while reranking reduces noise and promotes the most relevant passages before answer generation. We evaluate our approach on the MultiHop-RAG and HotpotQA, showing gains in retrieval (MRR@10: +36.7%) and answer accuracy (F1: +11.6%) over standard RAG baselines. The pipeline is a practical, drop-in enhancement requiring no task-specific training or specialized indexing.
+> Grounding large language models (LLMs) in verifiable external sources is a well-established strategy for generating reliable answers. Retrieval-augmented generation (RAG) is one such approach, particularly effective for tasks like question answering: it retrieves passages that are semantically related to the question and then conditions the model on this evidence. However, multi-hop questions, such as “Which company among NVIDIA, Apple, and Google made the biggest profit in 2023?,” challenge RAG because relevant facts are often distributed across multiple documents rather than co-occurring in one source, making it difficult for standard RAG to retrieve sufficient information. To address this, we propose a RAG pipeline that incorporates question decomposition: (i) an LLM decomposes the original query into sub-questions, (ii) passages are retrieved for each sub-question, and (iii) the merged candidate pool is reranked to improve the coverage and precision of the retrieved evidence. We show that question decomposition effectively assembles complementary documents, while reranking reduces noise and promotes the most relevant passages before answer generation. We evaluate our approach on the MultiHop-RAG and HotpotQA, showing gains in retrieval (MRR@10: +36.7%) and answer accuracy (F1: +11.6%) over standard RAG baselines. The pipeline is a practical, drop-in enhancement requiring no task-specific training or specialized indexing.
 
 **摘要(中文)**:
 > 将大型语言模型 (LLM) 建立在可验证的外部资源中是生成可靠答案的行之有效的策略。检索增强生成（RAG）就是一种这样的方法，对于问答等任务特别有效：它检索与问题语义相关的段落，然后根据该证据来调整模型。然而，诸如“NVIDIA、苹果和谷歌中哪家公司在 2023 年利润最大？”之类的多跳问题对 RAG 提出了挑战，因为相关事实通常分布在多个文档中，而不是同时出现在一个来源中，这使得标准 RAG 很难检索到足够的信息。为了解决这个问题，我们提出了一个包含问题分解的 RAG 管道：（i）LLM 将原始查询分解为子问题，（ii）为每个子问题检索段落，（iii）对合并的候选池进行重新排序，以提高检索证据的覆盖范围和精度。我们表明，问题分解有效地组装了补充文档，而重新排序可以减少噪音并在答案生成之前提升最相关的段落。我们在 MultiHop-RAG 和 HotpotQA 上评估了我们的方法，显示出与标准 RAG 基线相比，检索（MRR@10：+36.7%）和答案准确性（F1：+11.6%）方面的提升。该管道是一种实用的插入式增强功能，不需要特定于任务的培训或专门的索引。
 
 ---
 
-## 144. ACL2025 Industry Track: Overview
+## 144. ACL 2025 Industry Track: Overview
 
 **类别**: `工业Track`
 
@@ -2312,7 +2312,7 @@
 
 ---
 
-## 145. Scaling Context, Not Parameters: Training a Compact 7BLanguage Model for Efficient Long-Context Processing
+## 145. Scaling Context, Not Parameters: Training a Compact 7B Language Model for Efficient Long-Context Processing
 
 **类别**: `工业Track`
 
@@ -2328,7 +2328,7 @@
 
 ---
 
-## 146. CiteFix: EnhancingRAGAccuracy Through Post-Processing Citation Correction
+## 146. CiteFix: Enhancing RAG Accuracy Through Post-Processing Citation Correction
 
 **类别**: `工业Track`
 
@@ -2344,7 +2344,7 @@
 
 ---
 
-## 147. GeneratingQ&ABenchmarks forRAGEvaluation in Enterprise Settings
+## 147. Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings
 
 **类别**: `工业Track`
 
@@ -2392,7 +2392,7 @@
 
 ---
 
-## 150. MedPlan: A Two-StageRAG-Based System for Personalized Medical Plan Generation
+## 150. MedPlan: A Two-Stage RAG-Based System for Personalized Medical Plan Generation
 
 **类别**: `工业Track`
 
@@ -2417,14 +2417,14 @@
 **ID**: 2025.acl-industry.108
 
 **摘要(英文)**:
-> Document question answering plays a crucial role in enhancing employee productivity by providing quick and accurate access to information. Two primary approaches have been developed: retrieval-augmented generation (RAG), which reduces input tokens and inference costs, and long-context question answering (LC), which processes entire documents for higher accuracy. We introduce EXPLAIN (EXtracting,Pre-summarizing,Linking and enhAcINg RAG), a novel retrieval-augmented generation method that automatically extracts useful entities and generates summaries from documents. EXPLAIN improves accuracy by retrieving more informative entity summaries, achieving precision comparable to LC while maintaining low token consumption. Experimental results on internal dataset (ROUGE-L from 30.14% to 30.31%) and three public datasets (HotpotQA, 2WikiMQA, and Quality, average score from 62% to 64%) demonstrate the efficacy of EXPLAIN. Human evaluation in ant group production deployment indicates EXPLAIN surpasses baseline RAG in comprehensiveness.
+> Document question answering plays a crucial role in enhancing employee productivity by providing quick and accurate access to information. Two primary approaches have been developed: retrieval-augmented generation (RAG), which reduces input tokens and inference costs, and long-context question answering (LC), which processes entire documents for higher accuracy. We introduce EXPLAIN (EXtracting, Pre-summarizing, Linking and enhAcINg RAG), a novel retrieval-augmented generation method that automatically extracts useful entities and generates summaries from documents. EXPLAIN improves accuracy by retrieving more informative entity summaries, achieving precision comparable to LC while maintaining low token consumption. Experimental results on internal dataset (ROUGE-L from 30.14% to 30.31%) and three public datasets (HotpotQA, 2WikiMQA, and Quality, average score from 62% to 64%) demonstrate the efficacy of EXPLAIN. Human evaluation in ant group production deployment indicates EXPLAIN surpasses baseline RAG in comprehensiveness.
 
 **摘要(中文)**:
 > 文档问答通过提供快速、准确的信息访问，在提高员工生产力方面发挥着至关重要的作用。已经开发了两种主要方法：检索增强生成（RAG），可减少输入标记和推理成本；长上下文问答（LC），可处理整个文档以获得更高的准确性。我们引入了 EXPLAIN（提取、预总结、链接和增强 RAG），这是一种新颖的检索增强生成方法，可以自动提取有用的实体并从文档中生成摘要。 EXPLAIN 通过检索信息更丰富的实体摘要来提高准确性，实现与 LC 相当的精度，同时保持较低的令牌消耗。在内部数据集（ROUGE-L从30.14％到30.31％）和三个公共数据集（HotpotQA、2WikiMQA和Quality，平均得分从62％到64％）上的实验结果证明了EXPLAIN的功效。蚂蚁集团生产部署中的人工评估表明 EXPLAIN 在全面性上超越了基线 RAG。
 
 ---
 
-## 152. EcoDoc: A Cost-Efficient Multimodal Document Processing System for Enterprises UsingLLMs
+## 152. EcoDoc: A Cost-Efficient Multimodal Document Processing System for Enterprises Using LLMs
 
 **类别**: `工业Track`
 
@@ -2433,14 +2433,14 @@
 **ID**: 2025.acl-industry.109
 
 **摘要(英文)**:
-> Enterprises are increasingly adopting Generative AI applications to extract insights from large volumes of multimodal documents in domains such as finance, law, healthcare, and industry. These documents contain structured and unstructured data (images, charts, handwritten texts, etc.) requiring robust AI systems for effective retrieval and comprehension. Recent advancements in Retrieval-Augmented Generation (RAG) frameworks and Vision-Language Models (VLMs) have improved retrieval performance on multimodal documents by processing pages as images. However, large-scale deployment remains challenging due to the high cost of LLM API usage and the slower inference speed of image-based processing of pages compared to text-based processing. To address these challenges, we propose EcoDoc, a cost-effective multimodal document processing system that dynamically selects the processing modalities for each page as an image or text based on page characteristics and query intent. Our experimental evaluation on TAT-DQA and DocVQA benchmarks shows that EcoDoc reduces average query processing latency by up to 2.29×and cost by up to 10×, without compromising accuracy.
+> Enterprises are increasingly adopting Generative AI applications to extract insights from large volumes of multimodal documents in domains such as finance, law, healthcare, and industry. These documents contain structured and unstructured data (images, charts, handwritten texts, etc.) requiring robust AI systems for effective retrieval and comprehension. Recent advancements in Retrieval-Augmented Generation (RAG) frameworks and Vision-Language Models (VLMs) have improved retrieval performance on multimodal documents by processing pages as images. However, large-scale deployment remains challenging due to the high cost of LLM API usage and the slower inference speed of image-based processing of pages compared to text-based processing. To address these challenges, we propose EcoDoc, a cost-effective multimodal document processing system that dynamically selects the processing modalities for each page as an image or text based on page characteristics and query intent. Our experimental evaluation on TAT-DQA and DocVQA benchmarks shows that EcoDoc reduces average query processing latency by up to 2.29× and cost by up to 10×, without compromising accuracy.
 
 **摘要(中文)**:
 > 企业越来越多地采用生成式人工智能应用程序，从金融、法律、医疗保健和工业等领域的大量多模式文档中提取见解。这些文档包含结构化和非结构化数据（图像、图表、手写文本等），需要强大的人工智能系统来有效检索和理解。检索增强生成 (RAG) 框架和视觉语言模型 (VLM) 的最新进展通过将页面处理为图像来提高多模式文档的检索性能。然而，由于LLM API使用成本较高，并且与基于文本的处理相比，基于图像的页面处理的推理速度较慢，大规模部署仍然具有挑战性。为了应对这些挑战，我们提出了 EcoDoc，这是一种经济高效的多模式文档处理系统，可根据页面特征和查询意图动态选择每个页面的处理模式作为图像或文本。我们对 TAT-DQA 和 DocVQA 基准的实验评估表明，EcoDoc 在不影响准确性的情况下，将平均查询处​​理延迟降低了 2.29 倍，成本降低了 10 倍。
 
 ---
 
-## 153. GOLFer: SmallerLMs-Generated Documents Hallucination Filter & Combiner for Query Expansion in Information Retrieval
+## 153. GOLFer: Smaller LMs-Generated Documents Hallucination Filter & Combiner for Query Expansion in Information Retrieval
 
 **类别**: `Findings`
 
@@ -2465,7 +2465,7 @@
 **ID**: 2025.findings-acl.20
 
 **摘要(英文)**:
-> When confronting long document information retrieval for Query-Focused Summarization(QFS), Traditional Retrieval-Augmented Generation(RAG) frameworks struggle to retrieve all relevant knowledge points, and the chunking and retrieve strategies of existing frameworks may disrupt the connections between knowledge points and the integrity of the information. To address these issues, we proposeTreeRAG, which employsTree-Chunkingfor chunking and embedding in a tree-like structure , coupled with "root-to-leaves" and "leaf-to-root" retrieve strategy namedBidirectional Traversal Retrieval. This approach effectively preserves the hierarchical structure among knowledge points and significantly enhances the ability to retrieve while minimizing noise inference. Our experimental results on theFinance, Law, and Medical subsets of the Dragonball datasetdemonstrate thatTreeRAGachieves significant enhancements in both recall quality and precision compared to traditional and popular existing methods and achieves better performance to corresponding question-answering tasks, marking a new breakthrough in long document knowledge retrieval.
+> When confronting long document information retrieval for Query-Focused Summarization(QFS), Traditional Retrieval-Augmented Generation(RAG) frameworks struggle to retrieve all relevant knowledge points, and the chunking and retrieve strategies of existing frameworks may disrupt the connections between knowledge points and the integrity of the information. To address these issues, we propose TreeRAG, which employs Tree-Chunking for chunking and embedding in a tree-like structure , coupled with "root-to-leaves" and "leaf-to-root" retrieve strategy named Bidirectional Traversal Retrieval. This approach effectively preserves the hierarchical structure among knowledge points and significantly enhances the ability to retrieve while minimizing noise inference. Our experimental results on the Finance, Law, and Medical subsets of the Dragonball dataset demonstrate that TreeRAG achieves significant enhancements in both recall quality and precision compared to traditional and popular existing methods and achieves better performance to corresponding question-answering tasks, marking a new breakthrough in long document knowledge retrieval.
 
 **摘要(中文)**:
 > 当面对以查询为中心的摘要（QFS）的长文档信息检索时，传统检索增强生成（RAG）框架难以检索所有相关知识点，并且现有框架的分块和检索策略可能会破坏知识点之间的联系和信息的完整性。为了解决这些问题，我们提出了TreeRAG，它采用Tree-Chunking进行分块并嵌入树状结构中，再加上“根到叶”和“叶到根”检索策略，称为双向遍历检索。这种方法有效地保留了知识点之间的层次结构，并显着增强了检索能力，同时最大限度地减少了噪声推断。我们在龙珠数据集的金融、法律和医学子集上的实验结果表明，与传统和流行的现有方法相比，TreeRA在召回质量和精确率方面均取得了显着增强，并且在相应的问答任务中取得了更好的性能，标志着长文档知识检索的新突破。
@@ -2481,14 +2481,14 @@
 **ID**: 2025.findings-acl.33
 
 **摘要(英文)**:
-> Retrieval-Augmented Language Modeling (RALM) by integrating large language models (LLM) with relevant documents from an external corpus is a proven methodology for enabling the LLM to generate information beyond the scope of its pre-training corpus. Previous work by retrieving a set of tokens iteratively with retrieved content prepending to the input poses a high runtime issue, which degrades the inference efficiency of the LLMs because they fail to use the Key-Value (KV) cache efficiently. We propose FlashBack, a modular RALM designed to improve the inference efficiency of RALM with appending context pattern while maintaining decent performance after fine-tuning by Low-Rank Adaption. FlashBack appends retrieved documents at the end of the context for efficiently utilizing the KV cache. We also introduce the Marking Token as two special prompt tokens for marking the appending context during fine-tuning. Our experiments show that FlashBack can improve language modeling performance in perplexity metric. We proved the Marking Token is a usable add-on when fine-tuning models on specific context patterns. By bypassing unnecessary re-computation, FlashBack achieves fast inference speed speed with long context input. The inference speed is up to4×faster than the prepending counterpart on a 7B LLM (Llama 2) in the runtime test.
+> Retrieval-Augmented Language Modeling (RALM) by integrating large language models (LLM) with relevant documents from an external corpus is a proven methodology for enabling the LLM to generate information beyond the scope of its pre-training corpus. Previous work by retrieving a set of tokens iteratively with retrieved content prepending to the input poses a high runtime issue, which degrades the inference efficiency of the LLMs because they fail to use the Key-Value (KV) cache efficiently. We propose FlashBack, a modular RALM designed to improve the inference efficiency of RALM with appending context pattern while maintaining decent performance after fine-tuning by Low-Rank Adaption. FlashBack appends retrieved documents at the end of the context for efficiently utilizing the KV cache. We also introduce the Marking Token as two special prompt tokens for marking the appending context during fine-tuning. Our experiments show that FlashBack can improve language modeling performance in perplexity metric. We proved the Marking Token is a usable add-on when fine-tuning models on specific context patterns. By bypassing unnecessary re-computation, FlashBack achieves fast inference speed speed with long context input. The inference speed is up to 4× faster than the prepending counterpart on a 7B LLM (Llama 2) in the runtime test.
 
 **摘要(中文)**:
 > 通过将大型语言模型 (LLM) 与外部语料库的相关文档集成来进行检索增强语言建模 (RALM)，这是一种经过验证的方法，使 LLM 能够生成超出其预训练语料库范围的信息。以前的工作是通过迭代地检索一组令牌并将检索到的内容前置到输入中，这会带来很高的运行时问题，这会降低 LLM 的推理效率，因为它们无法有效地使用键值 (KV) 缓存。我们提出了 FlashBack，这是一种模块化 RALM，旨在通过附加上下文模式来提高 RALM 的推理效率，同时在通过低秩自适应进行微调后保持良好的性能。 FlashBack 将检索到的文档附加在上下文的末尾，以有效利用 KV 缓存。我们还引入了标记令牌作为两个特殊的提示令牌，用于在微调期间标记附加上下文。我们的实验表明，FlashBack 可以提高困惑度度量中的语言建模性能。我们证明，在根据特定上下文模式微调模型时，标记令牌是一个可用的附加组件。通过绕过不必要的重新计算，FlashBack 通过长上下文输入实现了快速的推理速度。在运行时测试中，推理速度比 7B LLM (Llama 2) 上的推理速度快 4 倍。
 
 ---
 
-## 156. PersonaBench: EvaluatingAIModels on Understanding Personal Information through Accessing (Synthetic) Private User Data
+## 156. PersonaBench: Evaluating AI Models on Understanding Personal Information through Accessing (Synthetic) Private User Data
 
 **类别**: `Findings`
 
@@ -2513,14 +2513,14 @@
 **ID**: 2025.findings-acl.86
 
 **摘要(英文)**:
-> Retrieval-augmented methods have achieved remarkable advancements in alleviating the hallucination of large language models.Nevertheless, the introduction of external knowledge does not always lead to the expected improvement in model performance, as irrelevant or harmful information present in the retrieved knowledge can compromise the prediction process.To address these challenges, we propose a novel framework aimed at improving model performance by incorporating knowledge filtering and prediction fusion mechanisms.In particular, our approach first employs a perplexity-based annotation method to collect training data.Then, we design four distinct strategies to filter out harmful retrieved knowledge.Finally, we integrate the filtered knowledge to generate the final result via batch-wise predictions.We conduct extensive experiments across multiple discriminative task datasets to evaluate the proposed framework.The results demonstrate that our framework can significantly enhance the performance of models on discriminative tasks.
+> Retrieval-augmented methods have achieved remarkable advancements in alleviating the hallucination of large language models. Nevertheless, the introduction of external knowledge does not always lead to the expected improvement in model performance, as irrelevant or harmful information present in the retrieved knowledge can compromise the prediction process. To address these challenges, we propose a novel framework aimed at improving model performance by incorporating knowledge filtering and prediction fusion mechanisms.In particular, our approach first employs a perplexity-based annotation method to collect training data. Then, we design four distinct strategies to filter out harmful retrieved knowledge. Finally, we integrate the filtered knowledge to generate the final result via batch-wise predictions. We conduct extensive experiments across multiple discriminative task datasets to evaluate the proposed framework. The results demonstrate that our framework can significantly enhance the performance of models on discriminative tasks.
 
 **摘要(中文)**:
 > 检索增强方法在减轻大型语言模型的幻觉方面取得了显着的进步。然而，外部知识的引入并不总是能带来模型性能的预期改进，因为检索到的知识中存在的不相关或有害信息可能会影响预测过程。为了解决这些挑战，我们提出了一种新颖的框架，旨在通过结合知识过滤和预测融合机制来提高模型性能。特别是，我们的方法首先采用基于困惑的注释方法来收集训练数据。然后，我们设计了四种不同的策略来过滤掉有害的检索知识。最后，我们整合过滤后的知识，通过批量预测生成最终结果。我们在多个判别任务数据集上进行了广泛的实验，以评估所提出的框架。结果表明，我们的框架可以显着提高模型在判别任务上的性能。
 
 ---
 
-## 158. LTRAG: Enhancing Autoformalization and Self-refinement for Logical Reasoning with Thought-GuidedRAG
+## 158. LTRAG: Enhancing Autoformalization and Self-refinement for Logical Reasoning with Thought-Guided RAG
 
 **类别**: `Findings`
 
@@ -2552,7 +2552,7 @@
 
 ---
 
-## 160. RemoteRAG: A Privacy-PreservingLLMCloudRAGService
+## 160. RemoteRAG: A Privacy-Preserving LLM Cloud RAG Service
 
 **类别**: `Findings`
 
@@ -2561,7 +2561,7 @@
 **ID**: 2025.findings-acl.197
 
 **摘要(英文)**:
-> Retrieval-augmented generation (RAG) improves the service quality of large language models by retrieving relevant documents from credible literature and integrating them into the context of the user query.Recently, the rise of the cloud RAG service has made it possible for users to query relevant documents conveniently.However, directly sending queries to the cloud brings potential privacy leakage.In this paper, we are the first to formally define the privacy-preserving cloud RAG service to protect the user query and propose RemoteRAG as a solution regarding privacy, efficiency, and accuracy.For privacy, we introduce(n,𝜖)-DistanceDP to characterize privacy leakage of the user query and the leakage inferred from relevant documents.For efficiency, we limit the search range from the total documents to a small number of selected documents related to a perturbed embedding generated from(n,𝜖)-DistanceDP, so that computation and communication costs required for privacy protection significantly decrease.For accuracy, we ensure that the small range includes target documents related to the user query with detailed theoretical analysis.Experimental results also demonstrate that RemoteRAG can resist existing embedding inversion attack methods while achieving no loss in retrieval under various settings.Moreover, RemoteRAG is efficient, incurring only 0.67 seconds and 46.66KB of data transmission (2.72 hours and 1.43 GB with the non-optimized privacy-preserving scheme) when retrieving from a total of105documents.
+> Retrieval-augmented generation (RAG) improves the service quality of large language models by retrieving relevant documents from credible literature and integrating them into the context of the user query.Recently, the rise of the cloud RAG service has made it possible for users to query relevant documents conveniently.However, directly sending queries to the cloud brings potential privacy leakage.In this paper, we are the first to formally define the privacy-preserving cloud RAG service to protect the user query and propose RemoteRAG as a solution regarding privacy, efficiency, and accuracy.For privacy, we introduce (n,𝜖)-DistanceDP to characterize privacy leakage of the user query and the leakage inferred from relevant documents.For efficiency, we limit the search range from the total documents to a small number of selected documents related to a perturbed embedding generated from (n,𝜖)-DistanceDP, so that computation and communication costs required for privacy protection significantly decrease.For accuracy, we ensure that the small range includes target documents related to the user query with detailed theoretical analysis.Experimental results also demonstrate that RemoteRAG can resist existing embedding inversion attack methods while achieving no loss in retrieval under various settings.Moreover, RemoteRAG is efficient, incurring only 0.67 seconds and 46.66KB of data transmission (2.72 hours and 1.43 GB with the non-optimized privacy-preserving scheme) when retrieving from a total of 105 documents.
 
 **摘要(中文)**:
 > 检索增强生成（RAG）通过从可信文献中检索相关文档并将其集成到用户查询的上下文中来提高大语言模型的服务质量。最近云RAG服务的兴起使得用户可以方便地查询相关文档。但是，直接将查询发送到云端会带来潜在的隐私泄露。在本文中，我们首次正式定义了保护隐私的云RAG服务来保护用户查询，并提出RemoteRAG作为解决方案隐私、效率和准确性。对于隐私，我们引入(n,𝜖)-DistanceDP来表征用户查询的隐私泄漏和从相关文档推断的泄漏。为了效率，我们将搜索范围从整个文档限制为与(n,𝜖)-DistanceDP生成的扰动嵌入相关的少量选定文档，从而显着降低隐私保护所需的计算和通信成本。为了准确性，我们确保小范围包括与用户查询相关的目标文档详细的理论分析。实验结果还表明，RemoteRAG可以抵抗现有的嵌入反转攻击方法，同时实现各种设置下的检索无损失。此外，RemoteRAG非常高效，在总共105份文档中检索时仅花费0.67秒和46.66KB的数据传输（使用非优化隐私保护方案时为2.72小时和1.43GB）。
@@ -2712,7 +2712,7 @@
 
 ---
 
-## 170. Inter-Passage Verification for Multi-evidence Multi-answerQA
+## 170. Inter-Passage Verification for Multi-evidence Multi-answer QA
 
 **类别**: `Findings`
 
@@ -2840,7 +2840,7 @@
 
 ---
 
-## 178. SpeechT-RAG: Reliable Depression Detection inLLMs with Retrieval-Augmented Generation Using Speech Timing Information
+## 178. SpeechT-RAG: Reliable Depression Detection in LLMs with Retrieval-Augmented Generation Using Speech Timing Information
 
 **类别**: `Findings`
 
@@ -2872,7 +2872,7 @@
 
 ---
 
-## 180. RASPberry: Retrieval-AugmentedMonteCarlo Tree Self-Play with Reasoning Consistency for Multi-Hop Question Answering
+## 180. RASPberry: Retrieval-Augmented Monte Carlo Tree Self-Play with Reasoning Consistency for Multi-Hop Question Answering
 
 **类别**: `Findings`
 
@@ -2945,7 +2945,7 @@
 **ID**: 2025.findings-acl.624
 
 **摘要(英文)**:
-> Retrieval-augmented Generation (RAG) relies on effective retrieval capabilities, yet traditional sparse and dense retrievers inherently struggle with multi-hop retrieval scenarios. In this paper, we introduce GeAR, a system that advances RAG performance through two key innovations: (i) an efficient graph expansion mechanism that augments any conventional base retriever, such as BM25, and (ii) an agent framework that incorporates the resulting graph-based retrieval into a multi-step retrieval framework. Our evaluation demonstrates GeAR’s superior retrieval capabilities across three multi-hop question answering datasets. Notably, our system achieves state-of-the-art results with improvements exceeding 10% on the challenging MuSiQue dataset, while consuming fewer tokens and requiring fewer iterations than existing multi-step retrieval systems. The project page is available athttps://gear-rag.github.io.
+> Retrieval-augmented Generation (RAG) relies on effective retrieval capabilities, yet traditional sparse and dense retrievers inherently struggle with multi-hop retrieval scenarios. In this paper, we introduce GeAR, a system that advances RAG performance through two key innovations: (i) an efficient graph expansion mechanism that augments any conventional base retriever, such as BM25, and (ii) an agent framework that incorporates the resulting graph-based retrieval into a multi-step retrieval framework. Our evaluation demonstrates GeAR’s superior retrieval capabilities across three multi-hop question answering datasets. Notably, our system achieves state-of-the-art results with improvements exceeding 10% on the challenging MuSiQue dataset, while consuming fewer tokens and requiring fewer iterations than existing multi-step retrieval systems. The project page is available at https://gear-rag.github.io.
 
 **摘要(中文)**:
 > 检索增强生成（RAG）依赖于有效的检索能力，但传统的稀疏和密集检索器本质上难以应对多跳检索场景。在本文中，我们介绍了 GeAR，这是一个通过两项关键创新来提高 RAG 性能的系统：(i) 一种有效的图扩展机制，可以增强任何传统的基本检索器，例如 BM25，以及 (ii) 一个代理框架，它将基于图的检索合并到多步骤检索框架中。我们的评估证明了 GeAR 在三个多跳问答数据集上的卓越检索能力。值得注意的是，我们的系统在具有挑战性的 MuSiQue 数据集上实现了最先进的结果，改进超过 10%，同时比现有的多步骤检索系统消耗更少的标记并需要更少的迭代。该项目页面位于 https://gear-rag.github.io。
@@ -2984,7 +2984,7 @@
 
 ---
 
-## 187. RoseRAG: Robust Retrieval-augmented Generation with Small-scaleLLMs via Margin-aware Preference Optimization
+## 187. RoseRAG: Robust Retrieval-augmented Generation with Small-scale LLMs via Margin-aware Preference Optimization
 
 **类别**: `Findings`
 
@@ -3000,7 +3000,7 @@
 
 ---
 
-## 188. PECAN:LLM-Guided Dynamic Progress Control with Attention-Guided Hierarchical Weighted Graph for Long-DocumentQA
+## 188. PECAN: LLM-Guided Dynamic Progress Control with Attention-Guided Hierarchical Weighted Graph for Long-Document QA
 
 **类别**: `Findings`
 
@@ -3080,7 +3080,7 @@
 
 ---
 
-## 193. Why Uncertainty Estimation Methods Fall Short inRAG: An Axiomatic Analysis
+## 193. Why Uncertainty Estimation Methods Fall Short in RAG: An Axiomatic Analysis
 
 **类别**: `Findings`
 
@@ -3112,7 +3112,7 @@
 
 ---
 
-## 195. ASTRID- An Automated and ScalableTRIaDfor the Evaluation ofRAG-based Clinical Question Answering Systems
+## 195. ASTRID - An Automated and Scalable TRIaD for the Evaluation of RAG-based Clinical Question Answering Systems
 
 **类别**: `Findings`
 
@@ -3160,7 +3160,7 @@
 
 ---
 
-## 198. Filling the Temporal Void: Recovering Missing Publication Years in theProjectGutenberg Corpus UsingLLMs
+## 198. Filling the Temporal Void: Recovering Missing Publication Years in the Project Gutenberg Corpus Using LLMs
 
 **类别**: `Findings`
 
@@ -3176,7 +3176,7 @@
 
 ---
 
-## 199. Transparentize the Internal and External Knowledge Utilization inLLMs with Trustworthy Citation
+## 199. Transparentize the Internal and External Knowledge Utilization in LLMs with Trustworthy Citation
 
 **类别**: `Findings`
 
@@ -3192,7 +3192,7 @@
 
 ---
 
-## 200. Mitigating Bias inRAG: Controlling the Embedder
+## 200. Mitigating Bias in RAG: Controlling the Embedder
 
 **类别**: `Findings`
 
@@ -3201,7 +3201,7 @@
 **ID**: 2025.findings-acl.974
 
 **摘要(英文)**:
-> In retrieval augmented generation (RAG) systems, each individual component—the LLM, embedder, and corpus—could introduce biases in the form of skews towards certain genders or political leanings. In this work, we study the conflict between biases of each component and their relationship to the overall bias of the RAG system, which we callbias conflict. Examining both gender and political biases as case studies, we show that bias conflict can be characterized through a linear relationship among components despite its complexity. Through fine-tuning, we demonstrate how to control the bias of the embedder while maintaining utility and reveal the importance ofreverse-biasingthe embedder to mitigate bias in the overall system, Additionally, we find that LLMs and tasks exhibit varyingsensitivitiesto bias, a crucial factor to consider for debiasing. Our results underscore that a fair RAG system can be better achieved by carefully controlling the bias of the embedder rather than increasing its fairness.
+> In retrieval augmented generation (RAG) systems, each individual component—the LLM, embedder, and corpus—could introduce biases in the form of skews towards certain genders or political leanings. In this work, we study the conflict between biases of each component and their relationship to the overall bias of the RAG system, which we call bias conflict. Examining both gender and political biases as case studies, we show that bias conflict can be characterized through a linear relationship among components despite its complexity. Through fine-tuning, we demonstrate how to control the bias of the embedder while maintaining utility and reveal the importance of reverse-biasing the embedder to mitigate bias in the overall system, Additionally, we find that LLMs and tasks exhibit varying sensitivities to bias, a crucial factor to consider for debiasing. Our results underscore that a fair RAG system can be better achieved by carefully controlling the bias of the embedder rather than increasing its fairness.
 
 **摘要(中文)**:
 > 在检索增强生成（RAG）系统中，每个单独的组件（大语言模型、嵌入器和语料库）都可能以偏向某些性别或政治倾向的形式引入偏见。在这项工作中，我们研究了每个组件的偏差之间的冲突以及它们与 RAG 系统整体偏差的关系，我们将其称为偏差冲突。通过将性别和政治偏见作为案例研究，我们发现偏见冲突可以通过各组成部分之间的线性关系来表征，尽管其复杂性。通过微调，我们演示了如何在保持实用性的同时控制嵌入器的偏差，并揭示了反向偏置嵌入器以减轻整个系统中偏差的重要性。此外，我们发现 LLM 和任务对偏差表现出不同的敏感性，这是去偏差时需要考虑的关键因素。我们的结果强调，通过仔细控制嵌入器的偏差而不是增加其公平性，可以更好地实现公平的 RAG 系统。
@@ -3217,7 +3217,7 @@
 **ID**: 2025.findings-acl.985
 
 **摘要(英文)**:
-> Human activity is moderated by norms; however, supervision for normative reasoning is sparse, particularly where norms are physically- or socially-grounded. We thus present EgoNormia| 𝜖 |, comprising 1,853 (200 for EgoNormia-verified) multiple choice questions (MCQs) grounded within ego-centric videos of human interactions, enabling the evaluation and improvement of normative reasoning in vision-language models (VLMs). spans seven norm categories: safety, privacy, proxemics, politeness, cooperation, coordination/proactivity, and communication/legibility. To compile this dataset at scale, we propose a novel pipeline to generate grounded MCQs from raw egocentric video. Our work demonstrates that current state-of-the-art VLMs lack robust grounded norm understanding, scoring a maximum of 54% on EgoNormia and 58% on EgoNormia-verified, with performance across norm categories indicating significant risks of safety and privacy when VLMs are used in real-world agents. We additionally explore methods for improving normative understanding, demonstrating a naive retrieval-based generation (RAG) method using can enhance normative reasoning in VLMs.
+> Human activity is moderated by norms; however, supervision for normative reasoning is sparse, particularly where norms are physically- or socially-grounded. We thus present EgoNormia | 𝜖 |, comprising 1,853 (200 for EgoNormia-verified) multiple choice questions (MCQs) grounded within ego-centric videos of human interactions, enabling the evaluation and improvement of normative reasoning in vision-language models (VLMs). spans seven norm categories: safety, privacy, proxemics, politeness, cooperation, coordination/proactivity, and communication/legibility. To compile this dataset at scale, we propose a novel pipeline to generate grounded MCQs from raw egocentric video. Our work demonstrates that current state-of-the-art VLMs lack robust grounded norm understanding, scoring a maximum of 54% on EgoNormia and 58% on EgoNormia-verified, with performance across norm categories indicating significant risks of safety and privacy when VLMs are used in real-world agents. We additionally explore methods for improving normative understanding, demonstrating a naive retrieval-based generation (RAG) method using can enhance normative reasoning in VLMs.
 
 **摘要(中文)**:
 > 人类活动受到规范的调节；然而，对规范推理的监督很少，特别是在规范有物理或社会基础的情况下。因此，我们提出了自我规范| 𝜖 |，包含 1,853 个（经 EgoNormia 验证为 200 个）多项选择题 (MCQ)，这些问题基于以自我为中心的人类互动视频，能够评估和改进视觉语言模型 (VLM) 中的规范推理。涵盖七个规范类别：安全、隐私、关系学、礼貌、合作、协调/主动性和沟通/易读性。为了大规模编译这个数据集，我们提出了一种新颖的管道，用于从原始的以自我为中心的视频生成接地的 MCQ。我们的工作表明，当前最先进的 VLM 缺乏稳健的基础规范理解，在 EgoNormia 上得分最高为 54%，在 EgoNormia 验证上得分为 58%，跨规范类别的性能表明，当 VLM 用于现实世界的代理时，存在重大的安全和隐私风险。我们还探索了提高规范性理解的方法，证明了基于朴素检索的生成（RAG）方法可以增强 VLM 中的规范性推理。
@@ -3288,7 +3288,7 @@
 
 ---
 
-## 206. KITAB-Bench: A Comprehensive Multi-Domain Benchmark forArabicOCRand Document Understanding
+## 206. KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding
 
 **类别**: `Findings`
 
@@ -3304,7 +3304,7 @@
 
 ---
 
-## 207. Beyond instruction-conditioning,MoTE: Mixture of Task Experts for Multi-task Embedding Models
+## 207. Beyond instruction-conditioning, MoTE: Mixture of Task Experts for Multi-task Embedding Models
 
 **类别**: `Findings`
 
@@ -3384,7 +3384,7 @@
 
 ---
 
-## 212. SafeguardingRAGPipelines withGMTP: A Gradient-based Masked Token Probability Method for Poisoned Document Detection
+## 212. Safeguarding RAG Pipelines with GMTP: A Gradient-based Masked Token Probability Method for Poisoned Document Detection
 
 **类别**: `Findings`
 
@@ -3400,7 +3400,7 @@
 
 ---
 
-## 213. ECoRAG: Evidentiality-guided Compression for Long ContextRAG
+## 213. ECoRAG: Evidentiality-guided Compression for Long Context RAG
 
 **类别**: `Findings`
 
@@ -3409,7 +3409,7 @@
 **ID**: 2025.findings-acl.1365
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have shown remarkable performance in Open-Domain Question Answering (ODQA) by leveraging external documents through Retrieval-Augmented Generation (RAG). To reduce RAG overhead, from longer context, context compression is necessary. However, prior compression methods do not focus on filtering out non-evidential information, which limit the performance in LLM-based RAG. We thus propose Evidentiality-guided RAG, orECoRAGframework. ECoRAG improves LLM performance by compressing retrieved documents based on evidentiality, ensuring whether answer generation is supported by the correct evidence. As an additional step, ECoRAG reflects whether the compressed content provides sufficient evidence, and if not, retrieves more until sufficient. Experiments show that ECoRAG improves LLM performance on ODQA tasks, outperforming existing compression methods. Furthermore, ECoRAG is highly cost-efficient, as it not only reduces latency but also minimizes token usage by retaining only the necessary information to generate the correct answer. Code is available at https://github.com/ldilab/ECoRAG.
+> Large Language Models (LLMs) have shown remarkable performance in Open-Domain Question Answering (ODQA) by leveraging external documents through Retrieval-Augmented Generation (RAG). To reduce RAG overhead, from longer context, context compression is necessary. However, prior compression methods do not focus on filtering out non-evidential information, which limit the performance in LLM-based RAG. We thus propose Evidentiality-guided RAG, or ECoRAG framework. ECoRAG improves LLM performance by compressing retrieved documents based on evidentiality, ensuring whether answer generation is supported by the correct evidence. As an additional step, ECoRAG reflects whether the compressed content provides sufficient evidence, and if not, retrieves more until sufficient. Experiments show that ECoRAG improves LLM performance on ODQA tasks, outperforming existing compression methods. Furthermore, ECoRAG is highly cost-efficient, as it not only reduces latency but also minimizes token usage by retaining only the necessary information to generate the correct answer. Code is available at https://github.com/ldilab/ECoRAG.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 通过检索增强生成 (RAG) 利用外部文档，在开放域问答 (ODQA) 方面表现出了卓越的性能。为了减少 RAG 开销，从较长的上下文来看，上下文压缩是必要的。然而，现有的压缩方法并不注重过滤掉非证据信息，这限制了基于 LLM 的 RAG 的性能。因此，我们提出了证据引导的 RAG，或 ECoRAG 框架。 ECoRAG 通过基于证据压缩检索到的文档来提高 LLM 性能，确保答案生成是否得到正确证据的支持。作为附加步骤，ECoRAG 反映压缩内容是否提供了足够的证据，如果没有，则检索更多证据直到足够。实验表明，ECoRAG 提高了 ODQA 任务上的 LLM 性能，优于现有的压缩方法。此外，ECoRAG 具有很高的成本效益，因为它不仅减少了延迟，而且还通过仅保留生成正确答案所需的信息来最大限度地减少令牌的使用。代码可在 https://github.com/ldilab/ECoRAG 获取。
@@ -3448,7 +3448,7 @@
 
 ---
 
-## 216. EnhancingAI-Driven Farming Advisory inKenya with EfficientRAGAgents via Quantized Fine-Tuned Language Models
+## 216. Enhancing AI-Driven Farming Advisory in Kenya with Efficient RAG Agents via Quantized Fine-Tuned Language Models
 
 **类别**: `Workshop-AfricaNLP`
 
@@ -3464,7 +3464,7 @@
 
 ---
 
-## 217. CommandR7BArabic: a small, enterprise-focused, multilingual, and culturally awareArabicLLM
+## 217. Command R7B Arabic: a small, enterprise-focused, multilingual, and culturally aware Arabic LLM
 
 **类别**: `Workshop-AfricaNLP`
 
@@ -3480,7 +3480,7 @@
 
 ---
 
-## 218. COGNACatCQs-Gen 2025: Generating Critical Questions withLLM-Assisted Prompting and MultipleRAGVariants
+## 218. COGNAC at CQs-Gen 2025: Generating Critical Questions with LLM-Assisted Prompting and Multiple RAG Variants
 
 **类别**: `Workshop-ArgMining`
 
@@ -3496,7 +3496,7 @@
 
 ---
 
-## 219. ImprovingAIassistants embedded in short e-learning courses with limited textual content
+## 219. Improving AI assistants embedded in short e-learning courses with limited textual content
 
 **类别**: `Workshop-BEA`
 
@@ -3528,7 +3528,7 @@
 
 ---
 
-## 221. heiDSatArchEHR-QA2025: From Fixed-k to Query-dependent-k for Retrieval Augmented Generation
+## 221. heiDS at ArchEHR-QA 2025: From Fixed-k to Query-dependent-k for Retrieval Augmented Generation
 
 **类别**: `Workshop-BioNLP`
 
@@ -3544,7 +3544,7 @@
 
 ---
 
-## 222. DKITNLPatArchEHR-QA2025: A Retrieval AugmentedLLMPipeline for Evidence-Based Patient Question Answering
+## 222. DKITNLP at ArchEHR-QA 2025: A Retrieval Augmented LLM Pipeline for Evidence-Based Patient Question Answering
 
 **类别**: `Workshop-BioNLP`
 
@@ -3560,7 +3560,7 @@
 
 ---
 
-## 223. Enhancing Retrieval forESGLLMviaESG-CID: A Disclosure Content Index Finetuning Dataset for MappingGRIandESRS
+## 223. Enhancing Retrieval for ESGLLM via ESG-CID: A Disclosure Content Index Finetuning Dataset for Mapping GRI and ESRS
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -3576,7 +3576,7 @@
 
 ---
 
-## 224. Evaluating Retrieval Augmented Generation to CommunicateUKClimate Change Information
+## 224. Evaluating Retrieval Augmented Generation to Communicate UK Climate Change Information
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -3656,7 +3656,7 @@
 
 ---
 
-## 229. RAGbased Question Answering ofKorean Laws and Precedents
+## 229. RAG based Question Answering of Korean Laws and Precedents
 
 **类别**: `Workshop-FEVER`
 
@@ -3688,7 +3688,7 @@
 
 ---
 
-## 231. AICCTU@FEVER8: On-premise fact checking through long contextRAG
+## 231. AIC CTU@FEVER 8: On-premise fact checking through long context RAG
 
 **类别**: `Workshop-FEVER`
 
@@ -3720,7 +3720,7 @@
 
 ---
 
-## 233. Winning Big with Small Models: Knowledge Distillation vs. Self-Training for Reducing Hallucination inQAAgents
+## 233. Winning Big with Small Models: Knowledge Distillation vs. Self-Training for Reducing Hallucination in QA Agents
 
 **类别**: `Workshop-GEM`
 
@@ -3752,7 +3752,7 @@
 
 ---
 
-## 235. ToolReAGt: Tool Retrieval forLLM-based Complex Task Solution via Retrieval Augmented Generation
+## 235. ToolReAGt: Tool Retrieval for LLM-based Complex Task Solution via Retrieval Augmented Generation
 
 **类别**: `Workshop-KnowLLM`
 
@@ -3784,7 +3784,7 @@
 
 ---
 
-## 237. On the Way toLLMPersonalization: Learning to Remember User Conversations
+## 237. On the Way to LLM Personalization: Learning to Remember User Conversations
 
 **类别**: `Workshop-L2M2`
 
@@ -3800,7 +3800,7 @@
 
 ---
 
-## 238. MultiReflect: Multimodal Self-ReflectiveRAG-based Automated Fact-Checking
+## 238. MultiReflect: Multimodal Self-Reflective RAG-based Automated Fact-Checking
 
 **类别**: `Workshop-MAGMAR`
 
@@ -3816,7 +3816,7 @@
 
 ---
 
-## 239. CollEX– A Multimodal AgenticRAGSystem Enabling Interactive Exploration of Scientific Collections
+## 239. CollEX – A Multimodal Agentic RAG System Enabling Interactive Exploration of Scientific Collections
 
 **类别**: `Workshop-MAGMAR`
 
@@ -3832,7 +3832,7 @@
 
 ---
 
-## 240. VoxRAG: A Step Toward Transcription-FreeRAGSystems in Spoken Question Answering
+## 240. VoxRAG: A Step Toward Transcription-Free RAG Systems in Spoken Question Answering
 
 **类别**: `Workshop-MAGMAR`
 
@@ -3857,7 +3857,7 @@
 **ID**: 2025.magmar-1.4
 
 **摘要(英文)**:
-> Recent advances in retrieval-augmented generative image captioning (RAG-IC) have significantly improved caption quality by incorporating external knowledge and similar examples into language model-driven caption generators. However, these methods still encounter challenges when applied to real-world scenarios. First, many existing approaches rely on bimodal retrieval datastores that require large amounts of labeled data and substantial manual effort to construct, making them costly and time-consuming. Moreover, they simply retrieve the nearest samples to the input query from datastores, which leads to high redundancy in the retrieved content and subsequently degrades the quality of the generated captions. In this paper, we introduce a novel RAG-IC approach namedCross-modalDiversity-promotingRetrieval technique(CoDiRet), which integrates a text-only unimodal retrieval module with our unique cluster-based retrieval mechanism. This proposal simultaneously enhances the scalability of the datastore, promotes diversity in retrieved content, and improves robustness against out-of-domain inputs, which eventually facilitates real-world applications. Experimental results demonstrate that our method, despite being exclusively trained on the COCO benchmark dataset, achieves competitive performance on the in-domain benchmark and generalizes robustly across different domains without additional training.
+> Recent advances in retrieval-augmented generative image captioning (RAG-IC) have significantly improved caption quality by incorporating external knowledge and similar examples into language model-driven caption generators. However, these methods still encounter challenges when applied to real-world scenarios. First, many existing approaches rely on bimodal retrieval datastores that require large amounts of labeled data and substantial manual effort to construct, making them costly and time-consuming. Moreover, they simply retrieve the nearest samples to the input query from datastores, which leads to high redundancy in the retrieved content and subsequently degrades the quality of the generated captions. In this paper, we introduce a novel RAG-IC approach named Cross-modal Diversity-promoting Retrieval technique (CoDiRet), which integrates a text-only unimodal retrieval module with our unique cluster-based retrieval mechanism. This proposal simultaneously enhances the scalability of the datastore, promotes diversity in retrieved content, and improves robustness against out-of-domain inputs, which eventually facilitates real-world applications. Experimental results demonstrate that our method, despite being exclusively trained on the COCO benchmark dataset, achieves competitive performance on the in-domain benchmark and generalizes robustly across different domains without additional training.
 
 **摘要(中文)**:
 > 检索增强生成图像字幕 (RAG-IC) 的最新进展通过将外部知识和类似示例合并到语言模型驱动的字幕生成器中，显着提高了字幕质量。然而，这些方法在应用于现实场景时仍然遇到挑战。首先，许多现有方法依赖于双模态检索数据存储，这需要大量标记数据和大量手动工作来构建，这使得它们成本高昂且耗时。此外，它们只是从数据存储中检索与输入查询最接近的样本，这导致检索到的内容存在高度冗余，从而降低了生成的字幕的质量。在本文中，我们介绍了一种新颖的 RAG-IC 方法，名为跨模态多样性促进检索技术（CoDiRet），它将纯文本单模态检索模块与我们独特的基于集群的检索机制集成在一起。该提案同时增强了数据存储的可扩展性，促进了检索内容的多样性，并提高了针对域外输入的鲁棒性，最终促进了现实世界的应用程序。实验结果表明，我们的方法尽管专门在 COCO 基准数据集上进行了训练，但在域内基准上实现了有竞争力的性能，并且无需额外训练即可在不同领域中稳健地泛化。
@@ -3873,7 +3873,7 @@
 **ID**: 2025.magmar-1.5
 
 **摘要(英文)**:
-> Retrieval-augmented generation (RAG) is a powerful paradigm for leveraging external data to enhance the capabilities of large language models (LLMs). However, most existing RAG solutions are tailored for single-modality or limited multimodal scenarios, restricting their applicability in real-world contexts where diverse data sources—including text, tables, images, and videos—must be integrated seamlessly. In this work proposes a unifiedMultimodal Retrieval-augmented generation (mRAG)system designed to unify information processing across all four modalities. Our pipeline ingests and indexes data from PDFs and videos using tools like Amazon Textract, Transcribe, Langfuse, and multimodal LLMs (e.g., Claude 3.5 Sonnet) for structured extraction and semantic enrichment. The dataset includes text queries, table lookups, image-based questions, and videos. Evaluation with the Deepeval framework shows improved retrieval accuracy and response quality, especially for structured text and tables. While performance on image and video queries is lower, the multimodal integration framework remains robust, underscoring the value of unified pipelines for diverse data.
+> Retrieval-augmented generation (RAG) is a powerful paradigm for leveraging external data to enhance the capabilities of large language models (LLMs). However, most existing RAG solutions are tailored for single-modality or limited multimodal scenarios, restricting their applicability in real-world contexts where diverse data sources—including text, tables, images, and videos—must be integrated seamlessly. In this work proposes a unified Multimodal Retrieval-augmented generation (mRAG) system designed to unify information processing across all four modalities. Our pipeline ingests and indexes data from PDFs and videos using tools like Amazon Textract, Transcribe, Langfuse, and multimodal LLMs (e.g., Claude 3.5 Sonnet) for structured extraction and semantic enrichment. The dataset includes text queries, table lookups, image-based questions, and videos. Evaluation with the Deepeval framework shows improved retrieval accuracy and response quality, especially for structured text and tables. While performance on image and video queries is lower, the multimodal integration framework remains robust, underscoring the value of unified pipelines for diverse data.
 
 **摘要(中文)**:
 > 检索增强生成 (RAG) 是利用外部数据增强大型语言模型 (LLM) 功能的强大范例。然而，大多数现有的 RAG 解决方案都是针对单模态或有限的多模态场景量身定制的，限制了它们在必须无缝集成不同数据源（包括文本、表格、图像和视频）的现实环境中的适用性。在这项工作中，提出了一个统一的多模态检索增强生成（mRAG）系统，旨在统一所有四种模态的信息处理。我们的管道使用 Amazon Textract、Transcribe、Langfuse 和多模式 LLM（例如 Claude 3.5 Sonnet）等工具从 PDF 和视频中提取数据并建立索引，以进行结构化提取和语义丰富。该数据集包括文本查询、表查找、基于图像的问题和视频。使用 Deepeval 框架进行的评估显示检索准确性和响应质量有所提高，特别是对于结构化文本和表格。虽然图像和视频查询的性能较低，但多模式集成框架仍然强大，强调了不同数据的统一管道的价值。
@@ -3896,7 +3896,7 @@
 
 ---
 
-## 244. The Power of Simplicity inLLM-Based Event Forecasting
+## 244. The Power of Simplicity in LLM-Based Event Forecasting
 
 **类别**: `Workshop-ReALM`
 
@@ -3928,7 +3928,7 @@
 
 ---
 
-## 246. Predicting The Scholarly Impact of Research Papers Using Retrieval-AugmentedLLMs
+## 246. Predicting The Scholarly Impact of Research Papers Using Retrieval-Augmented LLMs
 
 **类别**: `Workshop-SDP`
 
@@ -3944,7 +3944,7 @@
 
 ---
 
-## 247. ExpertNeurons atSciVQA-2025: Retrieval AugmentedVQAwith Vision Language Model (RAVQA-VLM)
+## 247. ExpertNeurons at SciVQA-2025: Retrieval Augmented VQA with Vision Language Model (RAVQA-VLM)
 
 **类别**: `Workshop-SDP`
 
@@ -3960,7 +3960,7 @@
 
 ---
 
-## 248. YNU-HPCCatSemEval-2025 Task3: Leveraging Zero-Shot Learning for Halluciantion Detection
+## 248. YNU-HPCC at SemEval-2025 Task3: Leveraging Zero-Shot Learning for Halluciantion Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -3976,7 +3976,7 @@
 
 ---
 
-## 249. CYUTatSemEval-2025 Task 6: Prompting with Precision –ESGAnalysis via Structured Prompts
+## 249. CYUT at SemEval-2025 Task 6: Prompting with Precision – ESG Analysis via Structured Prompts
 
 **类别**: `Workshop-SemEval`
 
@@ -3992,7 +3992,7 @@
 
 ---
 
-## 250. MyMy atSemEval-2025 Task 9: A Robust Knowledge-Augmented Data Approach for Reliable Food Hazard Detection
+## 250. MyMy at SemEval-2025 Task 9: A Robust Knowledge-Augmented Data Approach for Reliable Food Hazard Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -4008,7 +4008,7 @@
 
 ---
 
-## 251. TabaQAatSemEval-2025 Task 8: Column Augmented Generation for Question Answering over Tabular Data
+## 251. TabaQA at SemEval-2025 Task 8: Column Augmented Generation for Question Answering over Tabular Data
 
 **类别**: `Workshop-SemEval`
 
@@ -4024,7 +4024,7 @@
 
 ---
 
-## 252. FENJIatSemEval-2025 Task 3: Retrieval-Augmented Generation and Hallucination Span Detection
+## 252. FENJI at SemEval-2025 Task 3: Retrieval-Augmented Generation and Hallucination Span Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -4040,7 +4040,7 @@
 
 ---
 
-## 253. NLP_CIMATatSemEval-2025 Task 3: Just AskGPTor look Inside. A prompt and Neural Networks Approach to Hallucination Detection
+## 253. NLP_CIMAT at SemEval-2025 Task 3: Just Ask GPT or look Inside. A prompt and Neural Networks Approach to Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -4056,7 +4056,7 @@
 
 ---
 
-## 254. Team Anotheroption atSemEval-2025 Task 8: Bridging the Gap Between Open-Source and ProprietaryLLMs in TableQA
+## 254. Team Anotheroption at SemEval-2025 Task 8: Bridging the Gap Between Open-Source and Proprietary LLMs in Table QA
 
 **类别**: `Workshop-SemEval`
 
@@ -4072,7 +4072,7 @@
 
 ---
 
-## 255. Last Minute atSemEval-2025 Task 5:RAGSystem for Subject Tagging
+## 255. Last Minute at SemEval-2025 Task 5: RAG System for Subject Tagging
 
 **类别**: `Workshop-SemEval`
 
@@ -4088,7 +4088,7 @@
 
 ---
 
-## 256. TableKV:KVCache Compression for In-Context Table Processing
+## 256. TableKV: KV Cache Compression for In-Context Table Processing
 
 **类别**: `Workshop-TRL`
 
@@ -4104,7 +4104,7 @@
 
 ---
 
-## 257. Comparing Methods for Multi-Label Classification of Manipulation Techniques inUkrainian Telegram Content
+## 257. Comparing Methods for Multi-Label Classification of Manipulation Techniques in Ukrainian Telegram Content
 
 **类别**: `Workshop-UNLP`
 
@@ -4120,7 +4120,7 @@
 
 ---
 
-## 258. Wikivecs: A Fully Reproducible Vectorization of MultilingualWikipedia
+## 258. Wikivecs: A Fully Reproducible Vectorization of Multilingual Wikipedia
 
 **类别**: `Workshop-WikiNLP`
 
@@ -4136,7 +4136,7 @@
 
 ---
 
-## 259. RAGand Recall: Multilingual Hate Speech Detection with Semantic Memory
+## 259. RAG and Recall: Multilingual Hate Speech Detection with Semantic Memory
 
 **类别**: `Workshop-WOAH`
 
@@ -4163,7 +4163,7 @@
 **ID**: 2025.acl-long.84
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have demonstrated strong performance in handling complex tasks that require both extensive knowledge and reasoning abilities. However, the existing LLM inference pipeline operates as an opaque process without explicit separation between knowledge retrieval and reasoning steps, making the model’s decision-making process unclear and disorganized. Recent research has shown that this ambiguity will lead to issues such as knowledge forgetting, which significantly impact the reliability of LLMs. In this paper, we propose a novel language model inference paradigm that decomposes the complex inference process into two distinct and clear actions:(1) memory recall: which retrieves relevant knowledge in LLM, and(2) reasoning: which performs reasoning steps based on the recalled knowledge. To facilitate this decomposition, we introduce two special tokens memory and reason, guiding the model to distinguish between steps that require knowledge retrieval and those that involve reasoning. Our experiment results show that this decomposition not only improves LLMs’ performance among utility benchmarks but also enhances interpretability during the inference process, enabling users to identify sources of error and refine model responses effectively. The code is available at: https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning.
+> Large Language Models (LLMs) have demonstrated strong performance in handling complex tasks that require both extensive knowledge and reasoning abilities. However, the existing LLM inference pipeline operates as an opaque process without explicit separation between knowledge retrieval and reasoning steps, making the model’s decision-making process unclear and disorganized. Recent research has shown that this ambiguity will lead to issues such as knowledge forgetting, which significantly impact the reliability of LLMs. In this paper, we propose a novel language model inference paradigm that decomposes the complex inference process into two distinct and clear actions: (1) memory recall: which retrieves relevant knowledge in LLM, and (2) reasoning: which performs reasoning steps based on the recalled knowledge. To facilitate this decomposition, we introduce two special tokens memory and reason, guiding the model to distinguish between steps that require knowledge retrieval and those that involve reasoning. Our experiment results show that this decomposition not only improves LLMs’ performance among utility benchmarks but also enhances interpretability during the inference process, enabling users to identify sources of error and refine model responses effectively. The code is available at: https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在处理需要广泛知识和推理能力的复杂任务方面表现出了强大的性能。然而，现有的LLM推理流程是一个不透明的过程，知识检索和推理步骤之间没有明确的分离，使得模型的决策过程不清晰且无组织。最近的研究表明，这种模糊性会导致知识遗忘等问题，从而严重影响大语言模型的可靠性。在本文中，我们提出了一种新颖的语言模型推理范式，将复杂的推理过程分解为两个不同且清晰的动作：（1）记忆回忆：检索大语言模型中的相关知识；（2）推理：根据回忆的知识执行推理步骤。为了促进这种分解，我们引入了两个特殊的标记：记忆和推理，指导模型区分需要知识检索的步骤和涉及推理的步骤。我们的实验结果表明，这种分解不仅提高了大语言模型在效用基准中的性能，而且还增强了推理过程中的可解释性，使用户能够有效地识别错误来源并细化模型响应。代码位于：https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning。
@@ -4202,7 +4202,7 @@
 
 ---
 
-## 263. User Behavior Prediction as a Generic, Robust, Scalable, and Low-Cost Evaluation Strategy for Estimating Generalization inLLMs
+## 263. User Behavior Prediction as a Generic, Robust, Scalable, and Low-Cost Evaluation Strategy for Estimating Generalization in LLMs
 
 **类别**: `Findings`
 
@@ -4227,7 +4227,7 @@
 **ID**: 2025.findings-acl.737
 
 **摘要(英文)**:
-> Knowledge retrieval and response generation are fundamental to task-oriented dialogue systems. However, dialogue context frequently contains noisy or irrelevant information, leading to sub-optimal result in knowledge retrieval. One possible approach to retrieving knowledge is to manually annotate standard queries for each dialogue. Yet, this approach is hindered by the challenge of data scarcity, as human annotation is costly. To solve the challenge, we propose an LLM-enhanced model of query-guided knowledge retrieval for task-oriented dialogue. It generates high-quality queries for knowledge retrieval in task-oriented dialogue solely using low-resource annotated queries. To strengthen the performance correlation between response generation and knowledge retrieval, we propose a retrieval preservation mechanism by further selecting the most relevant knowledge from retrieved top-Krecords and explicitly incorporating these as prompts to guide a generator in response generation. Experiments on three standard benchmarks demonstrate that our model and mechanism outperform previous state-of-the-art by 3.26% on average with two widely used evaluation metrics.
+> Knowledge retrieval and response generation are fundamental to task-oriented dialogue systems. However, dialogue context frequently contains noisy or irrelevant information, leading to sub-optimal result in knowledge retrieval. One possible approach to retrieving knowledge is to manually annotate standard queries for each dialogue. Yet, this approach is hindered by the challenge of data scarcity, as human annotation is costly. To solve the challenge, we propose an LLM-enhanced model of query-guided knowledge retrieval for task-oriented dialogue. It generates high-quality queries for knowledge retrieval in task-oriented dialogue solely using low-resource annotated queries. To strengthen the performance correlation between response generation and knowledge retrieval, we propose a retrieval preservation mechanism by further selecting the most relevant knowledge from retrieved top-K records and explicitly incorporating these as prompts to guide a generator in response generation. Experiments on three standard benchmarks demonstrate that our model and mechanism outperform previous state-of-the-art by 3.26% on average with two widely used evaluation metrics.
 
 **摘要(中文)**:
 > 知识检索和响应生成是面向任务的对话系统的基础。然而，对话上下文经常包含噪声或不相关的信息，导致知识检索的结果不理想。检索知识的一种可能方法是手动注释每个对话的标准查询。然而，这种方法受到数据稀缺挑战的阻碍，因为人工注释成本高昂。为了解决这一挑战，我们提出了一种用于面向任务的对话的查询引导知识检索的大语言模型增强模型。它仅使用低资源带注释的查询来生成高质量的查询，以在面向任务的对话中进行知识检索。为了加强响应生成和知识检索之间的性能相关性，我们提出了一种检索保存机制，通过进一步从检索到的顶级 K 记录中选择最相关的知识，并明确地将这些知识作为提示来指导生成器生成响应。对三个标准基准的实验表明，我们的模型和机制在两个广泛使用的评估指标上平均比之前最先进的技术高出 3.26%。
@@ -4298,7 +4298,7 @@
 
 ---
 
-## 269. VerbaNexAIatSemEval-2025 Task 3: Fact Retrieval withGoogle Snippets forLLMContext Filtering to identify Hallucinations
+## 269. VerbaNexAI at SemEval-2025 Task 3: Fact Retrieval with Google Snippets for LLM Context Filtering to identify Hallucinations
 
 **类别**: `Workshop-SemEval`
 

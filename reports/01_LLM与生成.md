@@ -6,7 +6,7 @@
 
 ---
 
-## 1. ELABORATION: A Comprehensive Benchmark on Human-LLMCompetitive Programming
+## 1. ELABORATION: A Comprehensive Benchmark on Human-LLM Competitive Programming
 
 **类别**: `主会-长文`
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 2. The Impossibility of FairLLMs
+## 2. The Impossibility of Fair LLMs
 
 **类别**: `主会-长文`
 
@@ -38,7 +38,7 @@
 
 ---
 
-## 3. Bias in Language Models: Beyond Trick Tests and TowardsRUTEd Evaluation
+## 3. Bias in Language Models: Beyond Trick Tests and Towards RUTEd Evaluation
 
 **类别**: `主会-长文`
 
@@ -118,7 +118,7 @@
 
 ---
 
-## 8. Capture the Key in Reasoning to EnhanceCoTDistillation Generalization
+## 8. Capture the Key in Reasoning to Enhance CoT Distillation Generalization
 
 **类别**: `主会-长文`
 
@@ -134,7 +134,7 @@
 
 ---
 
-## 9. UniICL: An EfficientICLFramework Unifying Compression, Selection, and Generation
+## 9. UniICL: An Efficient ICL Framework Unifying Compression, Selection, and Generation
 
 **类别**: `主会-长文`
 
@@ -143,14 +143,14 @@
 **ID**: 2025.acl-long.24
 
 **摘要(英文)**:
-> In-context learning (ICL) enhances the reasoning abilities of Large Language Models (LLMs) by prepending a few demonstrations. It motivates researchers to introduce more examples to provide additional contextual information for the generation. However, existing methods show a significant limitation due to the problem of excessive growth in context length which causes a large hardware burden. Additionally, shallow-relevant examples selected by out-off-shelf tools hinder LLMs from capturing useful contextual information for generation. In this paper, to approach these limitations, we proposeUniICL, a novel Unified ICL framework that unifies demonstration compression, demonstration selection, and final response generation. Furthermore, to avoid repeated compression of the same demonstration and boost inference efficiency, we design a tailored compression strategy that allows UniICL caching compression results into Demonstration Bank(DB). Extensive out-of-domain evaluations prove the advantages of UniICL in both effectiveness and efficiency.
+> In-context learning (ICL) enhances the reasoning abilities of Large Language Models (LLMs) by prepending a few demonstrations. It motivates researchers to introduce more examples to provide additional contextual information for the generation. However, existing methods show a significant limitation due to the problem of excessive growth in context length which causes a large hardware burden. Additionally, shallow-relevant examples selected by out-off-shelf tools hinder LLMs from capturing useful contextual information for generation. In this paper, to approach these limitations, we propose UniICL, a novel Unified ICL framework that unifies demonstration compression, demonstration selection, and final response generation. Furthermore, to avoid repeated compression of the same demonstration and boost inference efficiency, we design a tailored compression strategy that allows UniICL caching compression results into Demonstration Bank(DB). Extensive out-of-domain evaluations prove the advantages of UniICL in both effectiveness and efficiency.
 
 **摘要(中文)**:
 > 上下文学习（ICL）通过预先进行一些演示来增强大型语言模型（LLM）的推理能力。它激励研究人员引入更多示例，为一代人提供额外的上下文信息。然而，由于上下文长度过度增长导致硬件负担过大的问题，现有方法显示出很大的局限性。此外，现成工具选择的浅层相关示例阻碍了大语言模型捕获有用的上下文信息以进行生成。在本文中，为了解决这些限制，我们提出了 UniICL，这是一种新颖的统一 ICL 框架，它统一了演示压缩、演示选择和最终响应生成。此外，为了避免重复压缩相同的演示并提高推理效率，我们设计了一种定制的压缩策略，允许 UniICL 将压缩结果缓存到演示库（DB）中。广泛的域外评估证明了 UniICL 在有效性和效率方面的优势。
 
 ---
 
-## 10. RuleArena: A Benchmark for Rule-Guided Reasoning withLLMs in Real-World Scenarios
+## 10. RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios
 
 **类别**: `主会-长文`
 
@@ -166,7 +166,7 @@
 
 ---
 
-## 11. ExtendingLLMContext Window with Adaptive Grouped Positional Encoding: A Training-Free Method
+## 11. Extending LLM Context Window with Adaptive Grouped Positional Encoding: A Training-Free Method
 
 **类别**: `主会-长文`
 
@@ -198,7 +198,7 @@
 
 ---
 
-## 13. TrimLLM: Progressive Layer Dropping for Domain-SpecificLLMs
+## 13. TrimLLM: Progressive Layer Dropping for Domain-Specific LLMs
 
 **类别**: `主会-长文`
 
@@ -207,14 +207,14 @@
 **ID**: 2025.acl-long.33
 
 **摘要(英文)**:
-> Specializing large language models (LLMs) for local deployment in domain-specific use cases is necessary for strong performance while meeting latency and privacy constraints. However, conventional task-specific adaptation approaches do not show simultaneous memory saving and inference speedup at deployment time. Practical compression techniques like quantization and pruning require dedicated hardware or kernel support to achieve measured inference speedup. We develop TrimLLM based on the layer-wise specialization phenomenon we empirically observed and verified on contemporary LLMs. TrimLLM reduces the depth of LLMs via progressive layer dropping. We show it retains LLMs’ capacity in specific domains and achieves inference speedup irrespective of hardware and deep learning frameworks. We evaluated TrimLLM on LLMs of various sizes for inference; models adapted on medical, legal, and financial datasets all demonstrate2.1 - 5.7×inference speedup on consumer GPUs and up to3.1×speedup on A100 when compared to state-of-the-art model compression algorithms, with no loss in accuracy at50∼ 60% model compression ratio.
+> Specializing large language models (LLMs) for local deployment in domain-specific use cases is necessary for strong performance while meeting latency and privacy constraints. However, conventional task-specific adaptation approaches do not show simultaneous memory saving and inference speedup at deployment time. Practical compression techniques like quantization and pruning require dedicated hardware or kernel support to achieve measured inference speedup. We develop TrimLLM based on the layer-wise specialization phenomenon we empirically observed and verified on contemporary LLMs. TrimLLM reduces the depth of LLMs via progressive layer dropping. We show it retains LLMs’ capacity in specific domains and achieves inference speedup irrespective of hardware and deep learning frameworks. We evaluated TrimLLM on LLMs of various sizes for inference; models adapted on medical, legal, and financial datasets all demonstrate 2.1 - 5.7× inference speedup on consumer GPUs and up to 3.1× speedup on A100 when compared to state-of-the-art model compression algorithms, with no loss in accuracy at 50∼ 60% model compression ratio.
 
 **摘要(中文)**:
 > 在特定领域的用例中专门用于本地部署的大型语言模型 (LLM) 对于在满足延迟和隐私限制的同时获得强大的性能是必要的。然而，传统的特定于任务的适应方法并没有在部署时同时显示出内存节省和推理加速。量化和修剪等实用压缩技术需要专用硬件或内核支持才能实现测量的推理加速。我们基于我们在当代大语言模型上凭经验观察和验证的分层专业化现象开发了 TrimLLM。 TrimLLM 通过渐进层下降来减少 LLM 的深度。我们证明它保留了大语言模型在特定领域的能力，并且无论硬件和深度学习框架如何，都能实现推理加速。我们在各种规模的大语言模型上评估了 TrimLLM 以进行推理；与最先进的模型压缩算法相比，适用于医疗、法律和金融数据集的模型均在消费级 GPU 上实现了 2.1 - 5.7 倍的推理加速，在 A100 上实现了高达 3.1 倍的加速，并且在 50∼60% 的模型压缩比下精度没有损失。
 
 ---
 
-## 14. JuStRank: BenchmarkingLLMJudges for System Ranking
+## 14. JuStRank: Benchmarking LLM Judges for System Ranking
 
 **类别**: `主会-长文`
 
@@ -294,7 +294,7 @@
 
 ---
 
-## 19. HALoGEN: FantasticLLMHallucinations and Where to Find Them
+## 19. HALoGEN: Fantastic LLM Hallucinations and Where to Find Them
 
 **类别**: `主会-长文`
 
@@ -310,7 +310,7 @@
 
 ---
 
-## 20. Wait, that’s not an option:LLMs Robustness with Incorrect Multiple-Choice Options
+## 20. Wait, that’s not an option: LLMs Robustness with Incorrect Multiple-Choice Options
 
 **类别**: `主会-长文`
 
@@ -342,7 +342,7 @@
 
 ---
 
-## 22. From Information to Insight: LeveragingLLMs for Open Aspect-Based Educational Summarization
+## 22. From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization
 
 **类别**: `主会-长文`
 
@@ -358,7 +358,7 @@
 
 ---
 
-## 23. Second Language (Arabic) Acquisition ofLLMs via Progressive Vocabulary Expansion
+## 23. Second Language (Arabic) Acquisition of LLMs via Progressive Vocabulary Expansion
 
 **类别**: `主会-长文`
 
@@ -367,14 +367,14 @@
 **ID**: 2025.acl-long.100
 
 **摘要(英文)**:
-> This paper addresses the critical need for democratizing large language models (LLM) in the Arab world, a region that has seen slower progress in developing models comparable to state-of-the-art offerings like GPT-4 or GPT-3.5, due to a predominant focus on mainstream languages (e.g., English and Chinese). One practical objective for Arabic LLMs is to utilize Arabic-specific vocabulary in the tokenizer to accelerate decoding. However, using a different vocabulary often leads to degradation of the model’s learned knowledge, since many words become out-of-vocabulary (OOV) at the beginning of training. Inspired by the vocabulary learning during Second Language (Arabic) Acquisition for humans, the released AraLLaMA employs progressive vocabulary expansion, which is implemented by a modified BPE algorithm that progressively extends the Arabic subwords in its dynamic vocabulary during training, thereby balancing the OOV ratio at every stage. The ablation study demonstrated the effectiveness of Progressive Vocabulary Expansion.Moreover, AraLLaMA achieves decent performance comparable to the best Arabic LLMs across a variety of Arabic benchmarks. Our model weights are available at:https://github.com/FreedomIntelligence/AraLLaMa.
+> This paper addresses the critical need for democratizing large language models (LLM) in the Arab world, a region that has seen slower progress in developing models comparable to state-of-the-art offerings like GPT-4 or GPT-3.5, due to a predominant focus on mainstream languages (e.g., English and Chinese). One practical objective for Arabic LLMs is to utilize Arabic-specific vocabulary in the tokenizer to accelerate decoding. However, using a different vocabulary often leads to degradation of the model’s learned knowledge, since many words become out-of-vocabulary (OOV) at the beginning of training. Inspired by the vocabulary learning during Second Language (Arabic) Acquisition for humans, the released AraLLaMA employs progressive vocabulary expansion, which is implemented by a modified BPE algorithm that progressively extends the Arabic subwords in its dynamic vocabulary during training, thereby balancing the OOV ratio at every stage. The ablation study demonstrated the effectiveness of Progressive Vocabulary Expansion.Moreover, AraLLaMA achieves decent performance comparable to the best Arabic LLMs across a variety of Arabic benchmarks. Our model weights are available at: https://github.com/FreedomIntelligence/AraLLaMa.
 
 **摘要(中文)**:
 > 本文解决了阿拉伯世界对大语言模型 (LLM) 民主化的迫切需求，该地区由于主要关注主流语言（例如英语和中文），因此在开发与 GPT-4 或 GPT-3.5 等最先进产品相当的模型方面进展缓慢。阿拉伯语大语言模型的一个实际目标是利用分词器中的阿拉伯语特定词汇来加速解码。然而，使用不同的词汇通常会导致模型所学知识的退化，因为许多单词在训练开始时就变成了词汇外（OOV）。受到人类第二语言（阿拉伯语）习得过程中词汇学习的启发，发布的 AraLLaMA 采用渐进式词汇扩展，这是通过改进的 BPE 算法实现的，该算法在训练过程中逐步扩展动态词汇中的阿拉伯语子词，从而平衡每个阶段的 OOV 比率。消融研究证明了渐进式词汇扩展的有效性。此外，AraLLaMA 在各种阿拉伯语基准测试中取得了与最好的阿拉伯语大语言模型相当的表现。我们的模型权重位于：https://github.com/FreedomIntelligence/AraLLaMa。
 
 ---
 
-## 24. CompileAgent: Automated Real-World Repo-Level Compilation with Tool-IntegratedLLM-based Agent System
+## 24. CompileAgent: Automated Real-World Repo-Level Compilation with Tool-Integrated LLM-based Agent System
 
 **类别**: `主会-长文`
 
@@ -406,7 +406,7 @@
 
 ---
 
-## 26. LegalAgentBench: EvaluatingLLMAgents in Legal Domain
+## 26. LegalAgentBench: Evaluating LLM Agents in Legal Domain
 
 **类别**: `主会-长文`
 
@@ -422,7 +422,7 @@
 
 ---
 
-## 27. INVESTORBENCH: A Benchmark for Financial Decision-Making Tasks withLLM-based Agent
+## 27. INVESTORBENCH: A Benchmark for Financial Decision-Making Tasks with LLM-based Agent
 
 **类别**: `主会-长文`
 
@@ -486,7 +486,7 @@
 
 ---
 
-## 31. TRACT: Regression-Aware Fine-tuning Meets Chain-of-Thought Reasoning forLLM-as-a-Judge
+## 31. TRACT: Regression-Aware Fine-tuning Meets Chain-of-Thought Reasoning for LLM-as-a-Judge
 
 **类别**: `主会-长文`
 
@@ -502,7 +502,7 @@
 
 ---
 
-## 32. Refuse Whenever You Feel Unsafe: Improving Safety inLLMs via Decoupled Refusal Training
+## 32. Refuse Whenever You Feel Unsafe: Improving Safety in LLMs via Decoupled Refusal Training
 
 **类别**: `主会-长文`
 
@@ -511,14 +511,14 @@
 **ID**: 2025.acl-long.158
 
 **摘要(英文)**:
-> This study addresses a critical gap in safety tuning practices for Large Language Models (LLMs) by identifying and tackling a refusal position bias within safety tuning data, which compromises the models’ ability to appropriately refuse generating unsafe content. We introduce a novel approach,DecoupledRefusalTraining (DeRTa), designed to empower LLMs to refuse compliance to harmful prompts at any response position, significantly enhancing their safety capabilities. DeRTa incorporates two novel components: (1) Maximum Likelihood Estimation (MLE) with Harmful Response Prefix, which trains models to recognize and avoid unsafe content by appending a segment of harmful response to the beginning of a safe response, and (2) Reinforced Transition Optimization (RTO), which equips models with the ability to transition from potential harm to safety refusal consistently throughout the harmful response sequence. Our empirical evaluation, conducted using LLaMA3 and Mistral model families across six attack scenarios, demonstrates that our method not only improves model safety without compromising performance but also surpasses baseline methods in defending against attacks.
+> This study addresses a critical gap in safety tuning practices for Large Language Models (LLMs) by identifying and tackling a refusal position bias within safety tuning data, which compromises the models’ ability to appropriately refuse generating unsafe content. We introduce a novel approach, Decoupled Refusal Training (DeRTa), designed to empower LLMs to refuse compliance to harmful prompts at any response position, significantly enhancing their safety capabilities. DeRTa incorporates two novel components: (1) Maximum Likelihood Estimation (MLE) with Harmful Response Prefix, which trains models to recognize and avoid unsafe content by appending a segment of harmful response to the beginning of a safe response, and (2) Reinforced Transition Optimization (RTO), which equips models with the ability to transition from potential harm to safety refusal consistently throughout the harmful response sequence. Our empirical evaluation, conducted using LLaMA3 and Mistral model families across six attack scenarios, demonstrates that our method not only improves model safety without compromising performance but also surpasses baseline methods in defending against attacks.
 
 **摘要(中文)**:
 > 这项研究通过识别和解决安全调优数据中的拒绝位置偏差，解决了大型语言模型 (LLM) 安全调优实践中的一个关键差距，该偏差损害了模型适当拒绝生成不安全内容的能力。我们引入了一种新颖的方法，解耦拒绝训练（DeRTa），旨在使大语言模型能够在任何响应位置拒绝遵守有害提示，从而显着增强他们的安全能力。 DeRTa 包含两个新颖的组件：(1) 带有有害响应前缀的最大似然估计 (MLE)，它通过在安全响应的开头附加一段有害响应来训练模型识别和避免不安全内容；(2) 强化过渡优化 (RTO)，它使模型能够在整个有害响应序列中一致地从潜在危害过渡到安全拒绝。我们使用 LLaMA3 和 Mistral 模型系列在六种攻击场景中进行的实证评估表明，我们的方法不仅在不影响性能的情况下提高了模型安全性，而且在防御攻击方面也超越了基线方法。
 
 ---
 
-## 33. TamingLLMs with Gradient Grouping
+## 33. Taming LLMs with Gradient Grouping
 
 **类别**: `主会-长文`
 
@@ -566,7 +566,7 @@
 
 ---
 
-## 36. FoldMoE: Efficient Long SequenceMoETraining via Attention-MoEPipelining
+## 36. FoldMoE: Efficient Long Sequence MoE Training via Attention-MoE Pipelining
 
 **类别**: `主会-长文`
 
@@ -582,7 +582,7 @@
 
 ---
 
-## 37. Fine-Tuning on Diverse Reasoning Chains Drives Within-InferenceCoTRefinement inLLMs
+## 37. Fine-Tuning on Diverse Reasoning Chains Drives Within-Inference CoT Refinement in LLMs
 
 **类别**: `主会-长文`
 
@@ -598,7 +598,7 @@
 
 ---
 
-## 38. Do Large Language Models have anEnglish Accent? Evaluating and Improving the Naturalness of MultilingualLLMs
+## 38. Do Large Language Models have an English Accent? Evaluating and Improving the Naturalness of Multilingual LLMs
 
 **类别**: `主会-长文`
 
@@ -646,7 +646,7 @@
 
 ---
 
-## 41. Automating Legal Interpretation withLLMs: Retrieval, Generation, and Evaluation
+## 41. Automating Legal Interpretation with LLMs: Retrieval, Generation, and Evaluation
 
 **类别**: `主会-长文`
 
@@ -694,7 +694,7 @@
 
 ---
 
-## 44. Game Development as Human-LLMInteraction
+## 44. Game Development as Human-LLM Interaction
 
 **类别**: `主会-长文`
 
@@ -703,14 +703,14 @@
 **ID**: 2025.acl-long.218
 
 **摘要(英文)**:
-> Game development is a highly specialized task that relies on a complex game engine powered by complex programming languages, preventing many gaming enthusiasts from handling it. This paper introduces theChat Game Engine (ChatGE)powered by LLM, which allows everyone to develop a custom game using natural language through Human-LLM interaction. To enable an LLM to function as a ChatGE, we instruct it to perform the following processes in each turn: (1)Pscript: configure the game script segment based on the user’s input; (2)Pcode: generate the corresponding code snippet based on the game script segment; (3)Putter: interact with the user, including guidance and feedback. We propose a data synthesis pipeline based on LLM to generate game script-code pairs and interactions from a few manually crafted seed data. We propose a three-stage training strategy following curriculum learning principles to transfer the dialogue-based LLM to our ChatGE smoothly. We construct a ChatGE for poker games as a case study and comprehensively evaluate it from two perspectives: interaction quality and code correctness.
+> Game development is a highly specialized task that relies on a complex game engine powered by complex programming languages, preventing many gaming enthusiasts from handling it. This paper introduces the Chat Game Engine (ChatGE) powered by LLM, which allows everyone to develop a custom game using natural language through Human-LLM interaction. To enable an LLM to function as a ChatGE, we instruct it to perform the following processes in each turn: (1) Pscript: configure the game script segment based on the user’s input; (2) Pcode: generate the corresponding code snippet based on the game script segment; (3) Putter: interact with the user, including guidance and feedback. We propose a data synthesis pipeline based on LLM to generate game script-code pairs and interactions from a few manually crafted seed data. We propose a three-stage training strategy following curriculum learning principles to transfer the dialogue-based LLM to our ChatGE smoothly. We construct a ChatGE for poker games as a case study and comprehensively evaluate it from two perspectives: interaction quality and code correctness.
 
 **摘要(中文)**:
 > 游戏开发是一项高度专业化的任务，依赖于由复杂编程语言支持的复杂游戏引擎，这使得许多游戏爱好者无法处理它。本文介绍了由LLM支持的聊天游戏引擎（ChatGE），它允许每个人通过Human-LLM交互使用自然语言开发自定义游戏。为了使LLM能够充当ChatGE，我们指示它在每一轮中执行以下过程：（1）Pscript：根据用户的输入配置游戏脚本段； (2)Pcode：根据游戏脚本段生成对应的代码段； (3)推杆：与用户交互，包括指导和反馈。我们提出了一种基于 LLM 的数据合成管道，用于从一些手动制作的种子数据生成游戏脚本代码对和交互。我们提出了遵循课程学习原则的三阶段培训策略，以将基于对话的大语言模型顺利转移到我们的ChatGE。我们构建了一个扑克游戏的ChatGE作为案例研究，并从交互质量和代码正确性两个角度对其进行综合评估。
 
 ---
 
-## 45. CanLLMs SimulateL2-English Dialogue? An Information-Theoretic Analysis ofL1-Dependent Biases
+## 45. Can LLMs Simulate L2-English Dialogue? An Information-Theoretic Analysis of L1-Dependent Biases
 
 **类别**: `主会-长文`
 
@@ -726,7 +726,7 @@
 
 ---
 
-## 46. How Humans andLLMs Organize Conceptual Knowledge: Exploring Subordinate Categories inItalian
+## 46. How Humans and LLMs Organize Conceptual Knowledge: Exploring Subordinate Categories in Italian
 
 **类别**: `主会-长文`
 
@@ -918,7 +918,7 @@
 
 ---
 
-## 58. X-TURING: Towards an Enhanced and EfficientTuring Test for Long-Term Dialogue Agents
+## 58. X-TURING: Towards an Enhanced and Efficient Turing Test for Long-Term Dialogue Agents
 
 **类别**: `主会-长文`
 
@@ -934,7 +934,7 @@
 
 ---
 
-## 59. Uncertainty Propagation onLLMAgent
+## 59. Uncertainty Propagation on LLM Agent
 
 **类别**: `主会-长文`
 
@@ -950,7 +950,7 @@
 
 ---
 
-## 60. CoT-based Synthesizer: EnhancingLLMPerformance through Answer Synthesis
+## 60. CoT-based Synthesizer: Enhancing LLM Performance through Answer Synthesis
 
 **类别**: `主会-长文`
 
@@ -975,14 +975,14 @@
 **ID**: 2025.acl-long.317
 
 **摘要(英文)**:
-> Language is not monolithic. While benchmarks, including those designed for multiple languages, are often used as proxies to evaluate the performance of Large Language Models (LLMs), they tend to overlook the nuances of within-language variation and thus fail to model the experience of speakers of non-standard dialects. Focusing on African American Vernacular English (AAVE), we present the first study aimed at objectively assessing the fairness and robustness of LLMs in handling dialects across canonical reasoning tasks, including algorithm, math, logic, and integrated reasoning. We introduce **ReDial** (**Re**asoning with **Dial**ect Queries), a benchmark containing 1.2K+ parallel query pairs in Standardized English and AAVE. We hire AAVE speakers, including experts with computer science backgrounds, to rewrite seven popular benchmarks,such as HumanEval and GSM8K. With ReDial, we evaluate widely used LLMs, including GPT, Claude, Llama, Mistral, and the Phi model families. Our findings reveal thatalmost all of these widely used models show significant brittleness and unfairness to queries in AAVE. Our work establishes a systematic and objective framework for analyzing LLM bias in dialectal queries. Moreover, it highlights how mainstream LLMs provide unfair service to dialect speakers in reasoning tasks, laying a critical foundation for future research.
+> Language is not monolithic. While benchmarks, including those designed for multiple languages, are often used as proxies to evaluate the performance of Large Language Models (LLMs), they tend to overlook the nuances of within-language variation and thus fail to model the experience of speakers of non-standard dialects. Focusing on African American Vernacular English (AAVE), we present the first study aimed at objectively assessing the fairness and robustness of LLMs in handling dialects across canonical reasoning tasks, including algorithm, math, logic, and integrated reasoning. We introduce **ReDial** (**Re**asoning with **Dial**ect Queries), a benchmark containing 1.2K+ parallel query pairs in Standardized English and AAVE. We hire AAVE speakers, including experts with computer science backgrounds, to rewrite seven popular benchmarks,such as HumanEval and GSM8K. With ReDial, we evaluate widely used LLMs, including GPT, Claude, Llama, Mistral, and the Phi model families. Our findings reveal that almost all of these widely used models show significant brittleness and unfairness to queries in AAVE. Our work establishes a systematic and objective framework for analyzing LLM bias in dialectal queries. Moreover, it highlights how mainstream LLMs provide unfair service to dialect speakers in reasoning tasks, laying a critical foundation for future research.
 
 **摘要(中文)**:
 > 语言不是铁板一块的。虽然基准（包括为多种语言设计的基准）经常被用作评估大型语言模型（LLM）性能的代理，但它们往往会忽略语言内变化的细微差别，因此无法对非标准方言使用者的体验进行建模。我们以非裔美国白话英语 (AAVE) 为重点，提出了第一项研究，旨在客观评估大语言模型在跨规范推理任务（包括算法、数学、逻辑和综合推理）处理方言方面的公平性和鲁棒性。我们推出 **ReDial**（**Re**asoning with **Dial**ect Queries），这是一个包含标准化英语和 AAVE 中 1.2K+ 并行查询对的基准测试。我们聘请了 AAVE 演讲者，包括具有计算机科学背景的专家，来重写七个流行的基准测试，例如 HumanEval 和 GSM8K。通过 ReDial，我们评估了广泛使用的 LLM，包括 GPT、Claude、Llama、Mistral 和 Phi 模型系列。我们的研究结果表明，几乎所有这些广泛使用的模型都对 AAVE 中的查询表现出严重的脆弱性和不公平性。我们的工作建立了一个系统且客观的框架来分析方言查询中的大语言模型偏差。此外，它还强调了主流大语言模型如何在推理任务中为方言使用者提供不公平的服务，为未来的研究奠定了重要的基础。
 
 ---
 
-## 62. Can Graph Descriptive Order Affect Solving Graph Problems withLLMs?
+## 62. Can Graph Descriptive Order Affect Solving Graph Problems with LLMs?
 
 **类别**: `主会-长文`
 
@@ -998,7 +998,7 @@
 
 ---
 
-## 63. FineReason: Evaluating and ImprovingLLMs’ Deliberate Reasoning through Reflective Puzzle Solving
+## 63. FineReason: Evaluating and Improving LLMs’ Deliberate Reasoning through Reflective Puzzle Solving
 
 **类别**: `主会-长文`
 
@@ -1014,7 +1014,7 @@
 
 ---
 
-## 64. Fairness through Difference Awareness: MeasuringDesiredGroup Discrimination inLLMs
+## 64. Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs
 
 **类别**: `主会-长文`
 
@@ -1030,7 +1030,7 @@
 
 ---
 
-## 65. Rolling theDICEon Idiomaticity: HowLLMs Fail to Grasp Context
+## 65. Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context
 
 **类别**: `主会-长文`
 
@@ -1046,7 +1046,7 @@
 
 ---
 
-## 66. MathFusion: Enhancing Mathematical Problem-solving ofLLMthrough Instruction Fusion
+## 66. MathFusion: Enhancing Mathematical Problem-solving of LLM through Instruction Fusion
 
 **类别**: `主会-长文`
 
@@ -1055,7 +1055,7 @@
 **ID**: 2025.acl-long.367
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have shown impressive progress in mathematical reasoning. While data augmentation is promising to enhance mathematical problem-solving ability, current approaches are predominantly limited to instance-level modifications—such as rephrasing or generating syntactic variations—which fail to capture and leverage the intrinsic relational structures inherent in mathematical knowledge. Inspired by human learning processes, where mathematical proficiency develops through systematic exposure to interconnected concepts, we introduceMathFusion, a novel framework that enhances mathematical reasoning through cross-problem instruction synthesis. MathFusion implements this through three fusion strategies: (1)sequential fusion, which chains related problems to model solution dependencies; (2)parallel fusion, which combines analogous problems to reinforce conceptual understanding; and (3)conditional fusion, which creates context-aware selective problems to enhance reasoning flexibility. By applying these strategies, we generate a new dataset,MathFusionQA, followed by fine-tuning models (DeepSeekMath-7B, Mistral-7B, Llama3-8B) on it. Experimental results demonstrate that MathFusion achieves substantial improvements in mathematical reasoning while maintaining high data efficiency, boosting performance by 18.0 points in accuracy across diverse benchmarks while requiring only 45K additional synthetic instructions, representing a substantial improvement over traditional single-instruction approaches.
+> Large Language Models (LLMs) have shown impressive progress in mathematical reasoning. While data augmentation is promising to enhance mathematical problem-solving ability, current approaches are predominantly limited to instance-level modifications—such as rephrasing or generating syntactic variations—which fail to capture and leverage the intrinsic relational structures inherent in mathematical knowledge. Inspired by human learning processes, where mathematical proficiency develops through systematic exposure to interconnected concepts, we introduce MathFusion, a novel framework that enhances mathematical reasoning through cross-problem instruction synthesis. MathFusion implements this through three fusion strategies: (1) sequential fusion, which chains related problems to model solution dependencies; (2) parallel fusion, which combines analogous problems to reinforce conceptual understanding; and (3) conditional fusion, which creates context-aware selective problems to enhance reasoning flexibility. By applying these strategies, we generate a new dataset, MathFusionQA, followed by fine-tuning models (DeepSeekMath-7B, Mistral-7B, Llama3-8B) on it. Experimental results demonstrate that MathFusion achieves substantial improvements in mathematical reasoning while maintaining high data efficiency, boosting performance by 18.0 points in accuracy across diverse benchmarks while requiring only 45K additional synthetic instructions, representing a substantial improvement over traditional single-instruction approaches.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）在数学推理方面取得了令人瞩目的进步。虽然数据增强有望提高数学问题解决能力，但当前的方法主要限于实例级修改（例如改写或生成句法变化），无法捕获和利用数学知识中固有的内在关系结构。受人类学习过程的启发，通过系统地接触相互关联的概念来提高数学能力，我们引入了 MathFusion，这是一种通过跨问题指令综合增强数学推理的新颖框架。 MathFusion 通过三种融合策略来实现这一点：（1）顺序融合，将相关问题链接到模型解决方案依赖关系； (2)并行融合，将类似问题结合起来，强化概念理解； (3)条件融合，创建上下文感知的选择性问题以增强推理灵活性。通过应用这些策略，我们生成一个新的数据集 MathFusionQA，然后对其模型进行微调（DeepSeekMath-7B、Mistral-7B、Llama3-8B）。实验结果表明，MathFusion 在保持高数据效率的同时，在数学推理方面取得了显着改进，在不同基准测试中的准确率提高了 18.0 个点，同时仅需要 45K 的额外合成指令，与传统的单指令方法相比有了显着改进。
@@ -1078,7 +1078,7 @@
 
 ---
 
-## 68. GAMEBoT: Transparent Assessment ofLLMReasoning in Games
+## 68. GAMEBoT: Transparent Assessment of LLM Reasoning in Games
 
 **类别**: `主会-长文`
 
@@ -1110,7 +1110,7 @@
 
 ---
 
-## 70. CER: Confidence Enhanced Reasoning inLLMs
+## 70. CER: Confidence Enhanced Reasoning in LLMs
 
 **类别**: `主会-长文`
 
@@ -1183,14 +1183,14 @@
 **ID**: 2025.acl-long.416
 
 **摘要(英文)**:
-> Content analysis breaks down complex and unstructured texts into theory-informed numerical categories. Particularly, in social science, this process usually relies on multiple rounds of manual annotation, domain expert discussion, and rule-based refinement. In this paper, we introduce SCALE, a novel multi-agent framework that effectively̲Simulates̲Content̲Analysis via̲Large language model (LLM) ag̲Ents. SCALE imitates key phases of content analysis, including text coding, collaborative discussion, and dynamic codebook evolution, capturing the reflective depth and adaptive discussions of human researchers. Furthermore, by integrating diverse modes of human intervention, SCALE is augmented with expert input to further enhance its performance. Extensive evaluations on real-world datasets demonstrate that SCALE achieves human-approximated performance across various complex content analysis tasks, offering an innovative potential for future social science research.
+> Content analysis breaks down complex and unstructured texts into theory-informed numerical categories. Particularly, in social science, this process usually relies on multiple rounds of manual annotation, domain expert discussion, and rule-based refinement. In this paper, we introduce SCALE, a novel multi-agent framework that effectively ̲Simulates ̲Content ̲Analysis via ̲Large language model (LLM) ag ̲Ents. SCALE imitates key phases of content analysis, including text coding, collaborative discussion, and dynamic codebook evolution, capturing the reflective depth and adaptive discussions of human researchers. Furthermore, by integrating diverse modes of human intervention, SCALE is augmented with expert input to further enhance its performance. Extensive evaluations on real-world datasets demonstrate that SCALE achieves human-approximated performance across various complex content analysis tasks, offering an innovative potential for future social science research.
 
 **摘要(中文)**:
 > 内容分析将复杂且非结构化的文本分解为基于理论的数字类别。特别是在社会科学中，这个过程通常依赖于多轮手动注释、领域专家讨论和基于规则的细化。在本文中，我们介绍了 SCALE，这是一种新颖的多智能体框架，可通过大型语言模型 (LLM) ag 有效地模拟内容分析。 SCALE 模仿内容分析的关键阶段，包括文本编码、协作讨论和动态码本演化，捕捉人类研究人员的反思深度和自适应讨论。此外，通过整合不同的人工干预模式，SCALE 得到了专家输入的增强，以进一步提高其性能。对现实世界数据集的广泛评估表明，SCALE 在各种复杂的内容分析任务中实现了接近人类的性能，为未来的社会科学研究提供了创新潜力。
 
 ---
 
-## 75. MultiAgentBench : Evaluating the Collaboration and Competition ofLLMagents
+## 75. MultiAgentBench : Evaluating the Collaboration and Competition of LLM agents
 
 **类别**: `主会-长文`
 
@@ -1199,14 +1199,14 @@
 **ID**: 2025.acl-long.421
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have shown remarkable capabilities as autonomous agents; yet existing benchmarks either focus on single-agent tasks or are confined to narrow domains, failing to capture the dynamics of multi-agent coordination and competition. In this paper, we introduceMultiAgentBench, a comprehensive benchmark designed to evaluate LLM-based multi-agent systems across diverse, interactive scenarios. Our framework measures not only task completion but also the quality of collaboration and competition using novel, milestone-based key performance indicators. Moreover, we evaluate various coordination protocols (including star, chain, tree, and graph topologies) and innovative strategies such as group discussion and cognitive planning. Notably, gpt-4o-mini reaches the average highest task score, graph structure performs the best among coordination protocols in the research scenario,and cognitive planning improves milestone achievement rates by 3%. Code and datasets are publicavailable athttps://github.com/ulab-uiuc/MARBLE.
+> Large Language Models (LLMs) have shown remarkable capabilities as autonomous agents; yet existing benchmarks either focus on single-agent tasks or are confined to narrow domains, failing to capture the dynamics of multi-agent coordination and competition. In this paper, we introduce MultiAgentBench, a comprehensive benchmark designed to evaluate LLM-based multi-agent systems across diverse, interactive scenarios. Our framework measures not only task completion but also the quality of collaboration and competition using novel, milestone-based key performance indicators. Moreover, we evaluate various coordination protocols (including star, chain, tree, and graph topologies) and innovative strategies such as group discussion and cognitive planning. Notably, gpt-4o-mini reaches the average highest task score, graph structure performs the best among coordination protocols in the research scenario,and cognitive planning improves milestone achievement rates by 3%. Code and datasets are publicavailable at https://github.com/ulab-uiuc/MARBLE.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）已显示出作为自主代理的卓越能力；然而，现有的基准要么专注于单智能体任务，要么局限于狭窄的领域，无法捕捉多智能体协调和竞争的动态。在本文中，我们介绍了 MultiAgentBench，这是一个综合基准测试，旨在跨不同的交互式场景评估基于 LLM 的多智能体系统。我们的框架不仅衡量任务完成情况，还使用新颖的、基于里程碑的关键绩效指标衡量协作和竞争的质量。此外，我们评估各种协调协议（包括星形、链形、树形和图拓扑）和创新策略，例如小组讨论和认知规划。值得注意的是，gpt-4o-mini 达到了平均最高任务得分，图结构在研究场景中的协调协议中表现最好，认知规划将里程碑达成率提高了 3%。代码和数据集可在 https://github.com/ulab-uiuc/MARBLE 上公开获取。
 
 ---
 
-## 76. SEUF: Is Unlearning One Expert Enough for Mixture-of-ExpertsLLMs?
+## 76. SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs?
 
 **类别**: `主会-长文`
 
@@ -1222,7 +1222,7 @@
 
 ---
 
-## 77. LocAgent: Graph-GuidedLLMAgents for Code Localization
+## 77. LocAgent: Graph-Guided LLM Agents for Code Localization
 
 **类别**: `主会-长文`
 
@@ -1231,14 +1231,14 @@
 **ID**: 2025.acl-long.426
 
 **摘要(英文)**:
-> Code localization–identifying precisely where in a codebase changes need to be made–is a fundamental yet challenging task in software maintenance. Existing approaches struggle to efficiently navigate complex codebases when identifying relevant code snippets.The challenge lies in bridging natural language problem descriptions with the target code elements, often requiring reasoning across hierarchical structures and multiple dependencies.We introduce LocAgent, a framework that addresses code localization through a graph-guided agent.By parsing codebases into directed heterogeneous graphs, LocAgent creates a lightweight representation that captures code structures and their dependencies, enabling LLM agents to effectively search and locate relevant entities through powerful multi-hop reasoning.Experimental results on real-world benchmarks demonstrate that our approach significantly enhances accuracy in code localization.Notably, our method with the fine-tuned Qwen-2.5-Coder-Instruct-32B model achieves comparable results to SOTA proprietary models at greatly reduced cost (approximately 86% reduction), reaching up to 92.7% accuracy on file-level localization while improving downstream GitHub issue resolution success rates by 12% for multiple attempts (Pass@10). Our code is available athttps://github.com/gersteinlab/LocAgent.
+> Code localization–identifying precisely where in a codebase changes need to be made–is a fundamental yet challenging task in software maintenance. Existing approaches struggle to efficiently navigate complex codebases when identifying relevant code snippets.The challenge lies in bridging natural language problem descriptions with the target code elements, often requiring reasoning across hierarchical structures and multiple dependencies.We introduce LocAgent, a framework that addresses code localization through a graph-guided agent.By parsing codebases into directed heterogeneous graphs, LocAgent creates a lightweight representation that captures code structures and their dependencies, enabling LLM agents to effectively search and locate relevant entities through powerful multi-hop reasoning.Experimental results on real-world benchmarks demonstrate that our approach significantly enhances accuracy in code localization.Notably, our method with the fine-tuned Qwen-2.5-Coder-Instruct-32B model achieves comparable results to SOTA proprietary models at greatly reduced cost (approximately 86% reduction), reaching up to 92.7% accuracy on file-level localization while improving downstream GitHub issue resolution success rates by 12% for multiple attempts (Pass@10). Our code is available at https://github.com/gersteinlab/LocAgent.
 
 **摘要(中文)**:
 > 代码本地化——准确识别代码库中需要更改的位置——是软件维护中的一项基本但具有挑战性的任务。现有的方法在识别相关代码片段时很难有效地导航复杂的代码库。挑战在于将自然语言问题描述与目标代码元素联系起来，通常需要跨层次结构和多个依赖关系进行推理。我们引入了 LocAgent，一个通过图引导代理解决代码本地化的框架。通过将代码库解析为有向异构图，LocAgent 创建了一个轻量级表示，可以捕获代码结构及其依赖关系，使 LLM 代理能够通过强大的多跳有效地搜索和定位相关实体现实世界基准的实验结果表明，我们的方法显着提高了代码本地化的准确性。值得注意的是，我们的方法采用经过微调的 Qwen-2.5-Coder-Instruct-32B 模型，以大大降低的成本（大约降低了 86%）实现了与 SOTA 专有模型相当的结果，文件级本地化准确率高达 92.7%，同时多次尝试将下游 GitHub 问题解决成功率提高了 12% （通过@10）。我们的代码可在 https://github.com/gersteinlab/LocAgent 获取。
 
 ---
 
-## 78. CKnowEdit: A NewChinese Knowledge Editing Dataset for Linguistics, Facts, and Logic Error Correction inLLMs
+## 78. CKnowEdit: A New Chinese Knowledge Editing Dataset for Linguistics, Facts, and Logic Error Correction in LLMs
 
 **类别**: `主会-长文`
 
@@ -1270,7 +1270,7 @@
 
 ---
 
-## 80. SkillVerse : Assessing and EnhancingLLMs with Tree Evaluation
+## 80. SkillVerse : Assessing and Enhancing LLMs with Tree Evaluation
 
 **类别**: `主会-长文`
 
@@ -1286,7 +1286,7 @@
 
 ---
 
-## 81. Improving Preference Extraction InLLMs By Identifying Latent Knowledge Through Classifying Probes
+## 81. Improving Preference Extraction In LLMs By Identifying Latent Knowledge Through Classifying Probes
 
 **类别**: `主会-长文`
 
@@ -1318,7 +1318,7 @@
 
 ---
 
-## 83. Bitnet.cpp: Efficient Edge Inference for TernaryLLMs
+## 83. Bitnet.cpp: Efficient Edge Inference for Ternary LLMs
 
 **类别**: `主会-长文`
 
@@ -1334,7 +1334,7 @@
 
 ---
 
-## 84. LLMs + Persona-Plug = PersonalizedLLMs
+## 84. LLMs + Persona-Plug = Personalized LLMs
 
 **类别**: `主会-长文`
 
@@ -1359,14 +1359,14 @@
 **ID**: 2025.acl-long.482
 
 **摘要(英文)**:
-> Large Language Models (LLMs) are cutting-edge generative AI models built on transformer architecture, which tend to be highly memory-intensive when performing real-time inference. Various strategies have been developed to enhance the end-to-end inference speed for LLMs, one of which is speculative decoding. This technique involves running a smaller LLM (draft model) for inference over a defined window size, denoted as𝛾, while simultaneously being validated by the larger LLM (target model). Choosing the optimal𝛾value and the draft model is essential for unlocking the potential of speculative decoding. But it is difficult to do due to the complicated influence from various factors, including the nature of the task, the hardware in use, and the combination of the large and small models. This paper introduces *on-the-fly adaption of speculative decoding*, a solution that dynamically adapts the choices to maximize the efficiency of speculative decoding for LLM inferences. As a drop-in solution, it needs no offline benchmarking or training. Experiments show that the solution can lead to 3.55-16.48% speed improvement over the standard speculative decoding, and 1.2-3.4×over the default LLMs.
+> Large Language Models (LLMs) are cutting-edge generative AI models built on transformer architecture, which tend to be highly memory-intensive when performing real-time inference. Various strategies have been developed to enhance the end-to-end inference speed for LLMs, one of which is speculative decoding. This technique involves running a smaller LLM (draft model) for inference over a defined window size, denoted as 𝛾, while simultaneously being validated by the larger LLM (target model). Choosing the optimal 𝛾 value and the draft model is essential for unlocking the potential of speculative decoding. But it is difficult to do due to the complicated influence from various factors, including the nature of the task, the hardware in use, and the combination of the large and small models. This paper introduces *on-the-fly adaption of speculative decoding*, a solution that dynamically adapts the choices to maximize the efficiency of speculative decoding for LLM inferences. As a drop-in solution, it needs no offline benchmarking or training. Experiments show that the solution can lead to 3.55-16.48% speed improvement over the standard speculative decoding, and 1.2-3.4× over the default LLMs.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 是基于 Transformer 架构构建的尖端生成式 AI 模型，在执行实时推理时往往会占用大量内存。人们已经开发了各种策略来提高大语言模型的端到端推理速度，其中之一是推测解码。该技术涉及运行较小的 LLM（草稿模型）以在定义的窗口大小（表示为𝛾）上进行推理，同时由较大的 LLM（目标模型）进行验证。选择最佳𝛾值和草稿模型对于释放推测解码的潜力至关重要。但由于任务性质、使用的硬件、大小模型的组合等多种因素的复杂影响，实现起来很困难。本文介绍了*推测性解码的动态调整*，这是一种动态调整选择以最大限度地提高 LLM 推理的推测性解码效率的解决方案。作为一种即插即用的解决方案，它不需要离线基准测试或培训。实验表明，该解决方案比标准推测解码速度提高了 3.55-16.48%，比默认 LLM 提高了 1.2-3.4 倍。
 
 ---
 
-## 86. The Lawyer That Never Thinks: Consistency and Fairness as Keys to ReliableAI
+## 86. The Lawyer That Never Thinks: Consistency and Fairness as Keys to Reliable AI
 
 **类别**: `主会-长文`
 
@@ -1382,7 +1382,7 @@
 
 ---
 
-## 87. Polishing Every Facet of theGEM: Testing Linguistic Competence ofLLMs and Humans inKorean
+## 87. Polishing Every Facet of the GEM: Testing Linguistic Competence of LLMs and Humans in Korean
 
 **类别**: `主会-长文`
 
@@ -1391,7 +1391,7 @@
 **ID**: 2025.acl-long.492
 
 **摘要(英文)**:
-> We introduce the̲Korean  ̲Grammar  ̲Evaluation Bench ̲Mark (KoGEM), designed to assess the linguistic competence of LLMs and humans in Korean. KoGEM consists of 1.5k multiple-choice QA pairs covering five main categories and 16 subcategories. The zero-shot evaluation of 27 LLMs of various sizes and types reveals that while LLMs perform remarkably well on straightforward tasks requiring primarily definitional knowledge, they struggle with tasks that demand the integration of real-world experiential knowledge, such as phonological rules and pronunciation. Furthermore, our in-depth analysis suggests that incorporating such experiential knowledge could enhance the linguistic competence of LLMs. With KoGEM, we not only highlight the limitations of current LLMs in linguistic competence but also uncover hidden facets of LLMs in linguistic competence, paving the way for enhancing comprehensive language understanding. Our code and dataset are available at: https://github.com/SungHo3268/KoGEM.
+> We introduce the ̲Korean  ̲Grammar  ̲Evaluation Bench ̲Mark (KoGEM), designed to assess the linguistic competence of LLMs and humans in Korean. KoGEM consists of 1.5k multiple-choice QA pairs covering five main categories and 16 subcategories. The zero-shot evaluation of 27 LLMs of various sizes and types reveals that while LLMs perform remarkably well on straightforward tasks requiring primarily definitional knowledge, they struggle with tasks that demand the integration of real-world experiential knowledge, such as phonological rules and pronunciation. Furthermore, our in-depth analysis suggests that incorporating such experiential knowledge could enhance the linguistic competence of LLMs. With KoGEM, we not only highlight the limitations of current LLMs in linguistic competence but also uncover hidden facets of LLMs in linguistic competence, paving the way for enhancing comprehensive language understanding. Our code and dataset are available at: https://github.com/SungHo3268/KoGEM.
 
 **摘要(中文)**:
 > 我们推出了韩语语法评估基准 (KoGEM)，旨在评估大语言模型和人类的韩语语言能力。 KoGEM 由 1.5k 个多项选择 QA 对组成，涵盖 5 个主要类别和 16 个子类别。对 27 名不同规模和类型的大语言模型的零样本评估表明，虽然大语言模型在主要需要定义知识的简单任务上表现得非常好，但他们在需要整合现实世界经验知识（例如语音规则和发音）的任务中表现不佳。此外，我们的深入分析表明，纳入此类经验知识可以提高大语言模型的语言能力。通过KoGEM，我们不仅强调了当前大语言模型在语言能力方面的局限性，而且还揭示了大语言模型在语言能力方面隐藏的方面，为增强全面的语言理解铺平了道路。我们的代码和数据集位于：https://github.com/SungHo3268/KoGEM。
@@ -1414,7 +1414,7 @@
 
 ---
 
-## 89. Exploring the Potential ofLLMs as Personalized Assistants: Dataset, Evaluation, and Analysis
+## 89. Exploring the Potential of LLMs as Personalized Assistants: Dataset, Evaluation, and Analysis
 
 **类别**: `主会-长文`
 
@@ -1526,7 +1526,7 @@
 
 ---
 
-## 96. MoQAE: Mixed-Precision Quantization for Long-ContextLLMInference via Mixture of Quantization-Aware Experts
+## 96. MoQAE: Mixed-Precision Quantization for Long-Context LLM Inference via Mixture of Quantization-Aware Experts
 
 **类别**: `主会-长文`
 
@@ -1551,7 +1551,7 @@
 **ID**: 2025.acl-long.533
 
 **摘要(英文)**:
-> The composition of pre-training datasets for large language models (LLMs) remains largely undisclosed, hindering transparency and efforts to optimize data quality—a critical driver of model performance. Current data selection methods, such as natural language quality assessments, diversity-based filters, and classifier-based approaches, are limited by single-dimensional evaluation or redundancy-focused strategies. To address these gaps, we propose four dimensions to evaluate data quality: professionalism, readability, reasoning, and cleanliness. We further introduceMeta-rater, a multi-dimensional data selection method that integrates these dimensions with existing quality metrics through learned optimal weightings. Meta-rater employs proxy models to train a regression model that predicts validation loss, enabling the identification of optimal combinations of quality scores. Experiments demonstrate that Meta-raterdoubles convergence speedfor 1.3B parameter models and improves downstream task performance by3.23%, with advantages that scale to models as large as 7.2B parameters. Our work establishes that holistic, multi-dimensional quality integration significantly outperforms conventional single-dimension approaches, offering a scalable paradigm for enhancing pre-training efficiency and model capability. To advance future research, we release scripts, data, and models athttps://github.com/opendatalab/Meta-rater.
+> The composition of pre-training datasets for large language models (LLMs) remains largely undisclosed, hindering transparency and efforts to optimize data quality—a critical driver of model performance. Current data selection methods, such as natural language quality assessments, diversity-based filters, and classifier-based approaches, are limited by single-dimensional evaluation or redundancy-focused strategies. To address these gaps, we propose four dimensions to evaluate data quality: professionalism, readability, reasoning, and cleanliness. We further introduce Meta-rater, a multi-dimensional data selection method that integrates these dimensions with existing quality metrics through learned optimal weightings. Meta-rater employs proxy models to train a regression model that predicts validation loss, enabling the identification of optimal combinations of quality scores. Experiments demonstrate that Meta-rater doubles convergence speed for 1.3B parameter models and improves downstream task performance by 3.23%, with advantages that scale to models as large as 7.2B parameters. Our work establishes that holistic, multi-dimensional quality integration significantly outperforms conventional single-dimension approaches, offering a scalable paradigm for enhancing pre-training efficiency and model capability. To advance future research, we release scripts, data, and models at https://github.com/opendatalab/Meta-rater.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 的预训练数据集的组成在很大程度上仍未公开，这阻碍了透明度和优化数据质量的努力——数据质量是模型性能的关键驱动因素。当前的数据选择方法，例如自然语言质量评估、基于多样性的过滤器和基于分类器的方法，受到单维评估或注重冗余的策略的限制。为了弥补这些差距，我们提出了四个维度来评估数据质量：专业性、可读性、推理性和清洁性。我们进一步介绍Meta-rater，一种多维数据选择方法，通过学习的最佳权重将这些维度与现有质量指标集成。 Meta-rater 采用代理模型来训练预测验证损失的回归模型，从而能够识别质量分数的最佳组合。实验表明，Meta-rater 将 1.3B 参数模型的收敛速度提高了一倍，并将下游任务性能提高了 3.23%，并具有扩展到 7.2B 参数大的模型的优势。我们的工作表明，整体的多维质量集成显着优于传统的单维方法，为提高预训练效率和模型能力提供了可扩展的范例。为了推进未来的研究，我们在 https://github.com/opendatalab/Meta-rater 发布了脚本、数据和模型。
@@ -1574,7 +1574,7 @@
 
 ---
 
-## 99. Towards Enhanced Immersion and Agency forLLM-based Interactive Drama
+## 99. Towards Enhanced Immersion and Agency for LLM-based Interactive Drama
 
 **类别**: `主会-长文`
 
@@ -1606,7 +1606,7 @@
 
 ---
 
-## 101. GuideBench: Benchmarking Domain-Oriented Guideline Following forLLMAgents
+## 101. GuideBench: Benchmarking Domain-Oriented Guideline Following for LLM Agents
 
 **类别**: `主会-长文`
 
@@ -1654,7 +1654,7 @@
 
 ---
 
-## 104. A Strategic Coordination Framework of SmallLMs Matches LargeLMs in Data Synthesis
+## 104. A Strategic Coordination Framework of Small LMs Matches Large LMs in Data Synthesis
 
 **类别**: `主会-长文`
 
@@ -1686,7 +1686,7 @@
 
 ---
 
-## 106. PaSa: AnLLMAgent for Comprehensive Academic Paper Search
+## 106. PaSa: An LLM Agent for Comprehensive Academic Paper Search
 
 **类别**: `主会-长文`
 
@@ -1750,7 +1750,7 @@
 
 ---
 
-## 110. Enhancing Interpretable Image Classification ThroughLLMAgents and Conditional Concept Bottleneck Models
+## 110. Enhancing Interpretable Image Classification Through LLM Agents and Conditional Concept Bottleneck Models
 
 **类别**: `主会-长文`
 
@@ -1782,7 +1782,7 @@
 
 ---
 
-## 112. TreeRL:LLMReinforcement Learning with On-Policy Tree Search
+## 112. TreeRL: LLM Reinforcement Learning with On-Policy Tree Search
 
 **类别**: `主会-长文`
 
@@ -1791,14 +1791,14 @@
 **ID**: 2025.acl-long.604
 
 **摘要(英文)**:
-> Reinforcement learning (RL) with tree search has demonstrated superior performance in traditional reasoning tasks. Compared to conventional independent chain sampling strategies with outcome supervision, tree search enables better exploration of the reasoning space and provides dense, on-policy process rewards during RL training but remains under-explored in On-Policy LLM RL. We propose TreeRL, a reinforcement learning framework that directly incorporates on-policy tree search for RL training. Our approach includes intermediate supervision and eliminates the need for separate reward model training. Existing approaches typically train a separate process reward model, which can suffer from distribution mismatch and reward hacking. We also introduce a cost-effective tree search approach that achieves higher search efficiency under the same generation token budget by strategically branching from high-uncertainty intermediate steps rather than using random branching. Experiments on challenging math and code reasoning benchmarks demonstrate that TreeRL achieves superior performance compared to traditional ChainRL, highlighting the potential of tree search for LLM. TreeRL is open-sourced athttps://github.com/THUDM/TreeRL.
+> Reinforcement learning (RL) with tree search has demonstrated superior performance in traditional reasoning tasks. Compared to conventional independent chain sampling strategies with outcome supervision, tree search enables better exploration of the reasoning space and provides dense, on-policy process rewards during RL training but remains under-explored in On-Policy LLM RL. We propose TreeRL, a reinforcement learning framework that directly incorporates on-policy tree search for RL training. Our approach includes intermediate supervision and eliminates the need for separate reward model training. Existing approaches typically train a separate process reward model, which can suffer from distribution mismatch and reward hacking. We also introduce a cost-effective tree search approach that achieves higher search efficiency under the same generation token budget by strategically branching from high-uncertainty intermediate steps rather than using random branching. Experiments on challenging math and code reasoning benchmarks demonstrate that TreeRL achieves superior performance compared to traditional ChainRL, highlighting the potential of tree search for LLM. TreeRL is open-sourced at https://github.com/THUDM/TreeRL.
 
 **摘要(中文)**:
 > 带有树搜索的强化学习（RL）在传统推理任务中表现出了卓越的性能。与具有结果监督的传统独立链采样策略相比，树搜索能够更好地探索推理空间，并在 RL 训练期间提供密集的、在策略过程奖励，但在在策略 LLM RL 中仍未得到充分探索。我们提出了 TreeRL，这是一种强化学习框架，直接结合策略树搜索进行 RL 训练。我们的方法包括中间监督，并且无需单独的奖励模型训练。现有的方法通常训练一个单独的过程奖励模型，该模型可能会受到分布不匹配和奖励黑客攻击的影响。我们还引入了一种经济有效的树搜索方法，通过策略性地从高不确定性中间步骤分支而不是使用随机分支，在相同的代币预算下实现更高的搜索效率。在具有挑战性的数学和代码推理基准上进行的实验表明，与传统的 ChainRL 相比，TreeRL 实现了卓越的性能，凸显了树搜索对于大语言模型的潜力。 TreeRL 在 https://github.com/THUDM/TreeRL 上开源。
 
 ---
 
-## 113. Can a Single Model Master Both Multi-turn Conversations and Tool Use?CoALM: A Unified Conversational Agentic Language Model
+## 113. Can a Single Model Master Both Multi-turn Conversations and Tool Use? CoALM: A Unified Conversational Agentic Language Model
 
 **类别**: `主会-长文`
 
@@ -1807,7 +1807,7 @@
 **ID**: 2025.acl-long.605
 
 **摘要(英文)**:
-> Large Language Models (LLMs) with API-calling capabilities enabled building effective Language Agents (LA), while also revolutionizing the conventional task-oriented dialogue (TOD) paradigm. However, current approaches face a critical dilemma: TOD systems are often trained on a limited set of target APIs, requiring new data to maintain their quality when interfacing with new services, while LAs are not trained to maintain user intent over multi-turn conversations. Because both robust multi-turn management and advanced function calling are crucial for effective conversational agents, we evaluate these skills on three popular benchmarks: MultiWOZ 2.4 (TOD), BFCL V3 (LA), and API-Bank (LA)—and our analyses reveal that specialized approaches excel in one domain but underperform in the other. To bridge this chasm, we introduceCoALM(ConversationalAgenticLanguageModel), a unified approach that integrates both conversational and agentic capabilities. We createdCoALM-IT, a carefully constructed multi-task dataset that interleave multi-turn ReAct reasoning with complex API usage. Using CoALM-IT, we train three modelsCoALM 8B,CoALM 70B, andCoALM 405B, which outperform top domain-specific models, including GPT-4o, across all three benchmarks. This demonstrates the feasibility of a single model approach for both TOD and LA, setting a new standard for conversational agents.
+> Large Language Models (LLMs) with API-calling capabilities enabled building effective Language Agents (LA), while also revolutionizing the conventional task-oriented dialogue (TOD) paradigm. However, current approaches face a critical dilemma: TOD systems are often trained on a limited set of target APIs, requiring new data to maintain their quality when interfacing with new services, while LAs are not trained to maintain user intent over multi-turn conversations. Because both robust multi-turn management and advanced function calling are crucial for effective conversational agents, we evaluate these skills on three popular benchmarks: MultiWOZ 2.4 (TOD), BFCL V3 (LA), and API-Bank (LA)—and our analyses reveal that specialized approaches excel in one domain but underperform in the other. To bridge this chasm, we introduce CoALM (Conversational Agentic Language Model), a unified approach that integrates both conversational and agentic capabilities. We created CoALM-IT, a carefully constructed multi-task dataset that interleave multi-turn ReAct reasoning with complex API usage. Using CoALM-IT, we train three models CoALM 8B, CoALM 70B, and CoALM 405B, which outperform top domain-specific models, including GPT-4o, across all three benchmarks. This demonstrates the feasibility of a single model approach for both TOD and LA, setting a new standard for conversational agents.
 
 **摘要(中文)**:
 > 具有 API 调用功能的大型语言模型 (LLM) 能够构建有效的语言代理 (LA)，同时也彻底改变了传统的面向任务的对话 (TOD) 范式。然而，当前的方法面临着一个严重的困境：TOD 系统通常在一组有限的目标 API 上进行训练，需要新数据在与新服务交互时保持其质量，而 LA 则没有经过训练来在多轮对话中保持用户意图。由于强大的多轮管理和高级函数调用对于有效的对话代理至关重要，因此我们根据三个流行的基准来评估这些技能：MultiWOZ 2.4 (TOD)、BFCL V3 (LA) 和 API-Bank (LA)，我们的分析表明，专门的方法在一个领域表现出色，但在另一个领域表现不佳。为了弥合这一鸿沟，我们引入了CoALM（ConversationalAgenticLanguageModel），这是一种集成了会话和代理功能的统一方法。我们创建了 CoALM-IT，这是一个精心构建的多任务数据集，它将多轮 ReAct 推理与复杂的 API 使用交织在一起。使用 CoALM-IT，我们训练了三个模型 CoALM 8B、CoALM 70B 和 CoALM 405B，它们在所有三个基准测试中均优于顶级特定领域模型（包括 GPT-4o）。这证明了 TOD 和 LA 单一模型方法的可行性，为会话代理设定了新标准。
@@ -1830,7 +1830,7 @@
 
 ---
 
-## 115. SURVEYFORGE: On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing
+## 115. SURVEYFORGE : On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing
 
 **类别**: `主会-长文`
 
@@ -1855,7 +1855,7 @@
 **ID**: 2025.acl-long.615
 
 **摘要(英文)**:
-> Iterative data generation and model retraining are widely used to align large language models (LLMs).It typically involves a policy model to generate on-policy responses and a reward model to guide training data selection. Direct Preference Optimization (DPO) further enhances this process by constructing preference pairs of chosen and rejected responses. In this work, we aim toscale upthe number of on-policy samples via repeated random sampling to improve alignment performance. Conventional practice selects the sample with the highest reward as chosen and the lowest as rejected for DPO. However, our experiments reveal that this strategy leads to adeclinein performance as the sample size increases. To address this, we investigate preference data construction through the lens of underlying normal distribution of sample rewards. We categorize the reward space into seven representative points and systematically explore all 21 (C72) pairwise combinations. Through evaluations on four models using AlpacaEval 2, we find that selecting the rejected response at reward position𝜇 - 2𝜎rather than the minimum reward, is crucial for optimal performance. We finally introduce a scalable preference data construction strategy that consistently enhances model performance as the sample scale increases.
+> Iterative data generation and model retraining are widely used to align large language models (LLMs).It typically involves a policy model to generate on-policy responses and a reward model to guide training data selection. Direct Preference Optimization (DPO) further enhances this process by constructing preference pairs of chosen and rejected responses. In this work, we aim to scale up the number of on-policy samples via repeated random sampling to improve alignment performance. Conventional practice selects the sample with the highest reward as chosen and the lowest as rejected for DPO. However, our experiments reveal that this strategy leads to a decline in performance as the sample size increases. To address this, we investigate preference data construction through the lens of underlying normal distribution of sample rewards. We categorize the reward space into seven representative points and systematically explore all 21 (C72) pairwise combinations. Through evaluations on four models using AlpacaEval 2, we find that selecting the rejected response at reward position 𝜇 - 2𝜎 rather than the minimum reward, is crucial for optimal performance. We finally introduce a scalable preference data construction strategy that consistently enhances model performance as the sample scale increases.
 
 **摘要(中文)**:
 > 迭代数据生成和模型再训练被广泛用于对齐大型语言模型（LLM）。它通常涉及生成符合策略响应的策略模型和指导训练数据选择的奖励模型。直接偏好优化 (DPO) 通过构建所选响应和拒绝响应的偏好对来进一步增强此过程。在这项工作中，我们的目标是通过重复随机采样来扩大策略样本的数量，以提高对齐性能。传统做法是选择奖励最高的样本作为 DPO 的选择，奖励最低的样本作为拒绝。然而，我们的实验表明，随着样本量的增加，这种策略会导致性能下降。为了解决这个问题，我们通过样本奖励的潜在正态分布的视角来研究偏好数据的构建。我们将奖励空间分为七个代表点，并系统地探索所有 21 (C72) 成对组合。通过使用 AlpacaEval 2 对四个模型进行评估，我们发现选择奖励位置𝜇 - 2𝜎处的拒绝响应而不是最小奖励对于最佳性能至关重要。最后，我们引入了一种可扩展的偏好数据构建策略，该策略随着样本规模的增加而不断增强模型性能。
@@ -1878,7 +1878,7 @@
 
 ---
 
-## 118. Nudging: Inference-time Alignment ofLLMs via Guided Decoding
+## 118. Nudging: Inference-time Alignment of LLMs via Guided Decoding
 
 **类别**: `主会-长文`
 
@@ -1910,7 +1910,7 @@
 
 ---
 
-## 120. Can Large Language Models UnderstandInternet Buzzwords Through User-Generated Content
+## 120. Can Large Language Models Understand Internet Buzzwords Through User-Generated Content
 
 **类别**: `主会-长文`
 
@@ -1942,7 +1942,7 @@
 
 ---
 
-## 122. Wizard of Shopping: Target-OrientedE-commerce Dialogue Generation with Decision Tree Branching
+## 122. Wizard of Shopping: Target-Oriented E-commerce Dialogue Generation with Decision Tree Branching
 
 **类别**: `主会-长文`
 
@@ -1967,7 +1967,7 @@
 **ID**: 2025.acl-long.647
 
 **摘要(英文)**:
-> Inference-time optimization scales computation to derive deliberate reasoning steps for effective performance. While previous search-based strategies address the short-sightedness of auto-regressive generation, the vast search space leads to excessive exploration and insufficient exploitation. To strike an efficient balance to derive the optimal step, we frame the decoding strategy as foresight sampling, leveraging simulated future steps to obtain globally optimal step estimation. Built on it, we propose a novel decoding strategy, named𝜙-Decoding. To provide a precise and expressive estimation of step value,𝜙-Decoding approximates two distributions via foresight and clustering. Sampling from the joint distribution, the optimal steps can be selected for exploitation. To support adaptive computation allocation, we propose in-width and in-depth pruning strategies, featuring a light-weight solution to achieve inference efficiency. Extensive experiments across seven benchmarks show𝜙-Decoding outperforms strong baselines in both performance and efficiency. Additional analysis demonstrates its generalization across various LLMs and scalability across a wide range of computing budgets.
+> Inference-time optimization scales computation to derive deliberate reasoning steps for effective performance. While previous search-based strategies address the short-sightedness of auto-regressive generation, the vast search space leads to excessive exploration and insufficient exploitation. To strike an efficient balance to derive the optimal step, we frame the decoding strategy as foresight sampling, leveraging simulated future steps to obtain globally optimal step estimation. Built on it, we propose a novel decoding strategy, named 𝜙-Decoding. To provide a precise and expressive estimation of step value, 𝜙-Decoding approximates two distributions via foresight and clustering. Sampling from the joint distribution, the optimal steps can be selected for exploitation. To support adaptive computation allocation, we propose in-width and in-depth pruning strategies, featuring a light-weight solution to achieve inference efficiency. Extensive experiments across seven benchmarks show 𝜙-Decoding outperforms strong baselines in both performance and efficiency. Additional analysis demonstrates its generalization across various LLMs and scalability across a wide range of computing budgets.
 
 **摘要(中文)**:
 > 推理时间优化可扩展计算量，以得出有效性能的深思熟虑的推理步骤。虽然以前基于搜索的策略解决了自回归生成的短视问题，但巨大的搜索空间导致过度探索和不足利用。为了取得有效的平衡来导出最佳步骤，我们将解码策略构建为前瞻采样，利用模拟的未来步骤来获得全局最佳步骤估计。在此基础上，我们提出了一种新颖的解码策略，名为𝜙-Decoding。为了提供精确且富有表现力的步值估计，𝜙-解码通过前瞻和聚类来近似两个分布。从联合分布中采样，可以选择最佳步骤进行开发。为了支持自适应计算分配，我们提出了宽度和深度修剪策略，以轻量级解决方案来实现推理效率。跨七个基准的广泛实验表明，解码在性能和效率方面均优于强大的基准。其他分析证明了其在各种大语言模型中的通用性以及在各种计算预算中的可扩展性。
@@ -2006,7 +2006,7 @@
 
 ---
 
-## 126. UnleashingLLMReasoning Capability via Scalable Question Synthesis from Scratch
+## 126. Unleashing LLM Reasoning Capability via Scalable Question Synthesis from Scratch
 
 **类别**: `主会-长文`
 
@@ -2022,7 +2022,7 @@
 
 ---
 
-## 127. SDBench: A Survey-based Domain-specificLLMBenchmarking and Optimization Framework
+## 127. SDBench: A Survey-based Domain-specific LLM Benchmarking and Optimization Framework
 
 **类别**: `主会-长文`
 
@@ -2086,7 +2086,7 @@
 
 ---
 
-## 131. Mimicking the Familiar: Dynamic Command Generation for Information Theft Attacks inLLMTool-Learning System
+## 131. Mimicking the Familiar: Dynamic Command Generation for Information Theft Attacks in LLM Tool-Learning System
 
 **类别**: `主会-长文`
 
@@ -2095,7 +2095,7 @@
 **ID**: 2025.acl-long.672
 
 **摘要(英文)**:
-> Information theft attacks pose a significant risk to Large Language Model (LLM) tool-learning systems. Adversaries can inject malicious commands through compromised tools, manipulating LLMs to send sensitive information to these tools, which leads to potential privacy breaches. However, existing attack approaches are black-box oriented and rely on static commands that cannot adapt flexibly to the changes in user queries and the invocation chain of tools. It makes malicious commands more likely to be detected by LLM and leads to attack failure. In this paper, we propose AutoCMD, a dynamic attack comment generation approach for information theft attacks in LLM tool-learning systems. Inspired by the concept of mimicking the familiar, AutoCMD is capable of inferring the information utilized by upstream tools in the toolchain through learning on open-source systems and reinforcement with target system examples, thereby generating more targeted commands for information theft. The evaluation results show that AutoCMD outperforms the baselines with +13.2%ASRTheft, and can be generalized to new tool-learning systems to expose their information leakage risks. We also design four defense methods to effectively protect tool-learning systems from the attack.
+> Information theft attacks pose a significant risk to Large Language Model (LLM) tool-learning systems. Adversaries can inject malicious commands through compromised tools, manipulating LLMs to send sensitive information to these tools, which leads to potential privacy breaches. However, existing attack approaches are black-box oriented and rely on static commands that cannot adapt flexibly to the changes in user queries and the invocation chain of tools. It makes malicious commands more likely to be detected by LLM and leads to attack failure. In this paper, we propose AutoCMD, a dynamic attack comment generation approach for information theft attacks in LLM tool-learning systems. Inspired by the concept of mimicking the familiar, AutoCMD is capable of inferring the information utilized by upstream tools in the toolchain through learning on open-source systems and reinforcement with target system examples, thereby generating more targeted commands for information theft. The evaluation results show that AutoCMD outperforms the baselines with +13.2% ASRTheft, and can be generalized to new tool-learning systems to expose their information leakage risks. We also design four defense methods to effectively protect tool-learning systems from the attack.
 
 **摘要(中文)**:
 > 信息盗窃攻击对大型语言模型 (LLM) 工具学习系统构成重大风险。攻击者可以通过受损的工具注入恶意命令，操纵 LLM 向这些工具发送敏感信息，从而导致潜在的隐私泄露。然而，现有的攻击方法都是面向黑盒的，依赖于静态命令，无法灵活适应用户查询和工具调用链的变化。它使得恶意命令更有可能被LLM检测到并导致攻击失败。在本文中，我们提出了 AutoCMD，一种用于 LLM 工具学习系统中信息盗窃攻击的动态攻击注释生成方法。受“模仿熟悉”概念的启发，AutoCMD能够通过对开源系统的学习和目标系统示例的强化来推断工具链中上游工具所利用的信息，从而生成更有针对性的信息窃取命令。评估结果表明，AutoCMD 以 +13.2% ASRTheft 的成绩优于基线，并且可以推广到新的工具学习系统以暴露其信息泄露风险。我们还设计了四种防御方法来有效保护工具学习系统免受攻击。
@@ -2118,7 +2118,7 @@
 
 ---
 
-## 133. A Training-freeLLM-based Approach to GeneralChinese Character Error Correction
+## 133. A Training-free LLM-based Approach to General Chinese Character Error Correction
 
 **类别**: `主会-长文`
 
@@ -2166,7 +2166,7 @@
 
 ---
 
-## 136. Innovative Image Fraud Detection with Cross-Sample Anomaly Analysis: The Power ofLLMs
+## 136. Innovative Image Fraud Detection with Cross-Sample Anomaly Analysis: The Power of LLMs
 
 **类别**: `主会-长文`
 
@@ -2230,7 +2230,7 @@
 
 ---
 
-## 140. ClusterAttn:KVCache Compression under Intrinsic Attention Clustering
+## 140. ClusterAttn: KV Cache Compression under Intrinsic Attention Clustering
 
 **类别**: `主会-长文`
 
@@ -2246,7 +2246,7 @@
 
 ---
 
-## 141. QDTSynth: Quality-Driven Formal Theorem Synthesis for Enhancing Proving Performance ofLLMs
+## 141. QDTSynth: Quality-Driven Formal Theorem Synthesis for Enhancing Proving Performance of LLMs
 
 **类别**: `主会-长文`
 
@@ -2262,7 +2262,7 @@
 
 ---
 
-## 142. Continual Gradient Low-Rank Projection Fine-Tuning forLLMs
+## 142. Continual Gradient Low-Rank Projection Fine-Tuning for LLMs
 
 **类别**: `主会-长文`
 
@@ -2271,14 +2271,14 @@
 **ID**: 2025.acl-long.721
 
 **摘要(英文)**:
-> Continual fine-tuning of Large Language Models (LLMs) is hampered by the trade-off between efficiency and expressiveness. Low-Rank Adaptation (LoRA) offers efficiency but constrains the model’s ability to learn new tasks and transfer knowledge due to its low-rank nature and reliance on explicit parameter constraints. We propose GORP (̲Gradient L̲Ow̲Rank̲Projection) for Continual Learning, a novel training strategy that overcomes these limitations by synergistically combining full and low-rank parameters and jointly updating within a unified low-rank gradient subspace. GORP expands the optimization space while preserving efficiency and mitigating catastrophic forgetting. Extensive experiments on continual learning benchmarks demonstrate GORP’s superior performance compared to existing state-of-the-art approaches. Code is available at https://github.com/Wcxwcxw/GORP.
+> Continual fine-tuning of Large Language Models (LLMs) is hampered by the trade-off between efficiency and expressiveness. Low-Rank Adaptation (LoRA) offers efficiency but constrains the model’s ability to learn new tasks and transfer knowledge due to its low-rank nature and reliance on explicit parameter constraints. We propose GORP ( ̲Gradient L ̲Ow ̲Rank ̲Projection) for Continual Learning, a novel training strategy that overcomes these limitations by synergistically combining full and low-rank parameters and jointly updating within a unified low-rank gradient subspace. GORP expands the optimization space while preserving efficiency and mitigating catastrophic forgetting. Extensive experiments on continual learning benchmarks demonstrate GORP’s superior performance compared to existing state-of-the-art approaches. Code is available at https://github.com/Wcxwcxw/GORP.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）的持续微调受到效率和表达能力之间的权衡的阻碍。低秩适应 (LoRA) 提供了效率，但由于其低秩性质和对显式参数约束的依赖，限制了模型学习新任务和传递知识的能力。我们提出了用于持续学习的 GORP（̲Gradient L̲Ow̲Rank̲Projection），这是一种新颖的训练策略，通过协同组合全参数和低秩参数并在统一的低秩梯度子空间内联合更新来克服这些限制。 GORP 扩展了优化空间，同时保持了效率并减少了灾难性遗忘。持续学习基准的大量实验证明了 GORP 与现有最先进方法相比具有卓越的性能。代码可在 https://github.com/Wcxwcxw/GORP 获取。
 
 ---
 
-## 143. Towards RobustESGAnalysis Against Greenwashing Risks: Aspect-Action Analysis with Cross-Category Generalization
+## 143. Towards Robust ESG Analysis Against Greenwashing Risks: Aspect-Action Analysis with Cross-Category Generalization
 
 **类别**: `主会-长文`
 
@@ -2287,14 +2287,14 @@
 **ID**: 2025.acl-long.723
 
 **摘要(英文)**:
-> Sustainability reports are key for evaluating companies’ environmental, social and governance (ESG) performance. To analyze these reports, NLP approaches can efficiently extract ESG insights at scale. However, even the most advanced NLP methods lack robustness against ESG content that is greenwashed – i.e. sustainability claims that are misleading, exaggerated, and fabricated. Accordingly, existing NLP approaches often extract insights that reflect misleading or exaggerated sustainability claims rather than objective ESG performance. To tackle this issue, we introduce A3CG -Aspect-ActionAnalysis with Cross-CategoryGeneralization, as a novel dataset to improve the robustness of ESG analysis amid the prevalence of greenwashing. By explicitly linking sustainability aspects with their associated actions, A3CG facilitates a more fine-grained and transparent evaluation of sustainability claims, ensuring that insights are grounded in verifiable actions rather than vague or misleading rhetoric. Additionally, A3CG emphasizes cross-category generalization. This ensures robust model performance in aspect-action analysis even when companies change their reports to selectively favor certain sustainability areas. Through experiments on A3CG, we analyze state-of-the-art supervised models and LLMs, uncovering their limitations and outlining key directions for future research.
+> Sustainability reports are key for evaluating companies’ environmental, social and governance (ESG) performance. To analyze these reports, NLP approaches can efficiently extract ESG insights at scale. However, even the most advanced NLP methods lack robustness against ESG content that is greenwashed – i.e. sustainability claims that are misleading, exaggerated, and fabricated. Accordingly, existing NLP approaches often extract insights that reflect misleading or exaggerated sustainability claims rather than objective ESG performance. To tackle this issue, we introduce A3CG - Aspect-Action Analysis with Cross-Category Generalization, as a novel dataset to improve the robustness of ESG analysis amid the prevalence of greenwashing. By explicitly linking sustainability aspects with their associated actions, A3CG facilitates a more fine-grained and transparent evaluation of sustainability claims, ensuring that insights are grounded in verifiable actions rather than vague or misleading rhetoric. Additionally, A3CG emphasizes cross-category generalization. This ensures robust model performance in aspect-action analysis even when companies change their reports to selectively favor certain sustainability areas. Through experiments on A3CG, we analyze state-of-the-art supervised models and LLMs, uncovering their limitations and outlining key directions for future research.
 
 **摘要(中文)**:
 > 可持续发展报告是评估公司环境、社会和治理 (ESG) 绩效的关键。为了分析这些报告，NLP 方法可以有效地大规模提取 ESG 见解。然而，即使是最先进的 NLP 方法也缺乏针对被“绿化”的 ESG 内容（即误导、夸大和捏造的可持续发展声明）的鲁棒性。因此，现有的 NLP 方法通常提取的见解反映了误导性或夸大的可持续发展主张，而不是客观的 ESG 绩效。为了解决这个问题，我们引入了 A3CG -Aspect-ActionAnalysis with Cross-CategoryGeneralization，作为一个新颖的数据集，以在洗绿盛行的情况下提高 ESG 分析的稳健性。通过明确地将可持续发展方面与其相关行动联系起来，A3CG 促进了对可持续发展声明的更细粒度和透明的评估，确保见解基于可验证的行动，而不是模糊或误导性的言论。此外，A3CG 强调跨类别泛化。即使公司更改其报告以有选择地支持某些可持续发展领域，这也可以确保方面行动分析中模型的稳健性能。通过 A3CG 的实验，我们分析了最先进的监督模型和大语言模型，揭示了它们的局限性并概述了未来研究的关键方向。
 
 ---
 
-## 144. CanLLMs Ground when they (Don’t) Know: A Study on Direct and Loaded Political Questions
+## 144. Can LLMs Ground when they (Don’t) Know: A Study on Direct and Loaded Political Questions
 
 **类别**: `主会-长文`
 
@@ -2326,7 +2326,7 @@
 
 ---
 
-## 146. Cheems: A Practical Guidance for Building and EvaluatingChinese Reward Models from Scratch
+## 146. Cheems: A Practical Guidance for Building and Evaluating Chinese Reward Models from Scratch
 
 **类别**: `主会-长文`
 
@@ -2358,7 +2358,7 @@
 
 ---
 
-## 148. Can External Validation Tools Improve Annotation Quality forLLM-as-a-Judge?
+## 148. Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?
 
 **类别**: `主会-长文`
 
@@ -2374,7 +2374,7 @@
 
 ---
 
-## 149. Com2: A Causal-Guided Benchmark for Exploring Complex Commonsense Reasoning in Large Language Models
+## 149. Com2 : A Causal-Guided Benchmark for Exploring Complex Commonsense Reasoning in Large Language Models
 
 **类别**: `主会-长文`
 
@@ -2383,14 +2383,14 @@
 **ID**: 2025.acl-long.785
 
 **摘要(英文)**:
-> Large language models (LLMs) have mastered abundant simple and explicit commonsense knowledge through pre-training, enabling them to achieve human-like performance in simple commonsense reasoning. Nevertheless, LLMs struggle to reason with complex and implicit commonsense knowledge that is derived from simple ones (such as understanding the long-term effects of certain events), an aspect humans tend to focus on more. Existing works focus on complex tasks like math and code, while complex commonsense reasoning remains underexplored due to its uncertainty and lack of structure. To fill this gap and align with real-world concerns, we propose a benchmark Com2focusing on complex commonsense reasoning. We first incorporate causal event graphs to serve as structured complex commonsense. Then we adopt causal theory (e.g., intervention) to modify the causal event graphs and obtain different scenarios that meet human concerns. Finally, an LLM is employed to synthesize examples with slow thinking, which is guided by the logical relationships in the modified causal graphs. Furthermore, we use detective stories to construct a more challenging subset. Experiments show that LLMs struggle in reasoning depth and breadth, while post-training and slow thinking can alleviate this. The code and data are available at https://github.com/Waste-Wood/Com2.
+> Large language models (LLMs) have mastered abundant simple and explicit commonsense knowledge through pre-training, enabling them to achieve human-like performance in simple commonsense reasoning. Nevertheless, LLMs struggle to reason with complex and implicit commonsense knowledge that is derived from simple ones (such as understanding the long-term effects of certain events), an aspect humans tend to focus on more. Existing works focus on complex tasks like math and code, while complex commonsense reasoning remains underexplored due to its uncertainty and lack of structure. To fill this gap and align with real-world concerns, we propose a benchmark Com2 focusing on complex commonsense reasoning. We first incorporate causal event graphs to serve as structured complex commonsense. Then we adopt causal theory (e.g., intervention) to modify the causal event graphs and obtain different scenarios that meet human concerns. Finally, an LLM is employed to synthesize examples with slow thinking, which is guided by the logical relationships in the modified causal graphs. Furthermore, we use detective stories to construct a more challenging subset. Experiments show that LLMs struggle in reasoning depth and breadth, while post-training and slow thinking can alleviate this. The code and data are available at https://github.com/Waste-Wood/Com2.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）通过预训练掌握了丰富的简单而明确的常识知识，使其能够在简单的常识推理中达到类似人类的表现。然而，大语言模型很难用复杂而隐含的常识知识进行推理，这些常识知识源自简单的知识（例如理解某些事件的长期影响），而人类往往更关注这一方面。现有的工作侧重于数学和代码等复杂任务，而复杂的常识推理由于其不确定性和缺乏结构而仍未得到充分探索。为了填补这一空白并与现实世界的关注点保持一致，我们提出了一个专注于复杂常识推理的基准 Com2。我们首先合并因果事件图作为结构化的复杂常识。然后我们采用因果理论（例如干预）来修改因果事件图并获得满足人类关注的不同场景。最后，采用大语言模型以慢速思维综合示例，以修改后的因果图中的逻辑关系为指导。此外，我们使用侦探故事来构建更具挑战性的子集。实验表明，大语言模型在推理深度和广度方面存在困难，而后训练和缓慢思维可以缓解这一问题。代码和数据可在 https://github.com/Waste-Wood/Com2 获取。
 
 ---
 
-## 150. EvolveBench: A Comprehensive Benchmark for Assessing Temporal Awareness inLLMs on Evolving Knowledge
+## 150. EvolveBench: A Comprehensive Benchmark for Assessing Temporal Awareness in LLMs on Evolving Knowledge
 
 **类别**: `主会-长文`
 
@@ -2438,7 +2438,7 @@
 
 ---
 
-## 153. Automatic Expert Discovery inLLMUpcycling via Sparse Interpolated Mixture-of-Experts
+## 153. Automatic Expert Discovery in LLM Upcycling via Sparse Interpolated Mixture-of-Experts
 
 **类别**: `主会-长文`
 
@@ -2534,7 +2534,7 @@
 
 ---
 
-## 159. Enhancing Open-Domain Task-Solving Capability ofLLMs via Autonomous Tool Integration fromGitHub
+## 159. Enhancing Open-Domain Task-Solving Capability of LLMs via Autonomous Tool Integration from GitHub
 
 **类别**: `主会-长文`
 
@@ -2550,7 +2550,7 @@
 
 ---
 
-## 160. Which Demographics doLLMs Default to During Annotation?
+## 160. Which Demographics do LLMs Default to During Annotation?
 
 **类别**: `主会-长文`
 
@@ -2623,7 +2623,7 @@
 **ID**: 2025.acl-long.877
 
 **摘要(英文)**:
-> Generative large language models are crucial in natural language processing, but they are vulnerable to backdoor attacks, where subtle triggers compromise their behavior. Although backdoor attacks against LLMs are constantly emerging, existing benchmarks remain limited in terms of sufficient coverage of attack, metric system integrity, backdoor attack alignment. And existing pre-trained backdoor attacks are idealized in practice due to resource access constraints. Therefore we establishELBA-Bench, a comprehensive and unified framework that allows attackers to inject backdoor through parameter efficient fine-tuning (e.g.,LoRA) or without fine-tuning techniques (e.g.,In-context-learning).ELBA-Benchprovides over 1300 experiments encompassing the implementations of 12 attack methods, 18 datasets, and 12 LLMs. Extensive experiments provide new invaluable findings into the strengths and limitations of various attack strategies. For instance, PEFT attack consistently outperform without fine-tuning approaches in classification tasks while showing strong cross-dataset generalization with optimized triggers boosting robustness; Task-relevant backdoor optimization techniques or attack prompts along with clean and adversarial demonstrations can enhance backdoor attack success while preserving model performance on clean samples. Additionally, we introduce a universal toolbox designed for standardized backdoor attack research at https://github.com/NWPUliuxx/ELBA_Bench, with the goal of propelling further progress in this vital area.
+> Generative large language models are crucial in natural language processing, but they are vulnerable to backdoor attacks, where subtle triggers compromise their behavior. Although backdoor attacks against LLMs are constantly emerging, existing benchmarks remain limited in terms of sufficient coverage of attack, metric system integrity, backdoor attack alignment. And existing pre-trained backdoor attacks are idealized in practice due to resource access constraints. Therefore we establish ELBA-Bench, a comprehensive and unified framework that allows attackers to inject backdoor through parameter efficient fine-tuning (e.g., LoRA) or without fine-tuning techniques (e.g., In-context-learning). ELBA-Bench provides over 1300 experiments encompassing the implementations of 12 attack methods, 18 datasets, and 12 LLMs. Extensive experiments provide new invaluable findings into the strengths and limitations of various attack strategies. For instance, PEFT attack consistently outperform without fine-tuning approaches in classification tasks while showing strong cross-dataset generalization with optimized triggers boosting robustness; Task-relevant backdoor optimization techniques or attack prompts along with clean and adversarial demonstrations can enhance backdoor attack success while preserving model performance on clean samples. Additionally, we introduce a universal toolbox designed for standardized backdoor attack research at https://github.com/NWPUliuxx/ELBA_Bench, with the goal of propelling further progress in this vital area.
 
 **摘要(中文)**:
 > 生成式大语言模型在自然语言处理中至关重要，但它们很容易受到后门攻击，其中微妙的触发因素会损害它们的行为。尽管针对 LLM 的后门攻击不断出现，但现有基准在攻击的充分覆盖范围、度量系统完整性、后门攻击对齐方面仍然有限。由于资源访问限制，现有的预训练后门攻击在实践中是理想化的。因此，我们建立了ELBA-Bench，一个全面且统一的框架，允许攻击者通过参数高效微调（例如LoRA）或无需微调技术（例如上下文学习）来注入后门。ELBA-Bench提供了超过1300个实验，涵盖12种攻击方法、18个数据集和12个LLM的实现。大量的实验为各种攻击策略的优点和局限性提供了宝贵的新发现。例如，PEFT 攻击在分类任务中无需微调方法的情况下始终表现出色，同时通过优化的触发器提高鲁棒性，表现出强大的跨数据集泛化能力；与任务相关的后门优化技术或攻击提示以及干净和对抗性演示可以提高后门攻击的成功率，同时保持干净样本上的模型性能。此外，我们还在 https://github.com/NWPUliuxx/ELBA_Bench 上引入了一个专为标准化后门攻击研究而设计的通用工具箱，目标是推动这一重要领域的进一步进展。
@@ -2655,7 +2655,7 @@
 **ID**: 2025.acl-long.888
 
 **摘要(英文)**:
-> Word segmentation stands as a cornerstone of Natural Language Processing (NLP). Based on the concept of “comprehend first, segment later”, we propose a new framework to explore the limit of unsupervised word segmentation with Large Language Models (LLMs) and evaluate the semantic understanding capabilities of LLMs based on word segmentation. We employ current mainstream LLMs to perform word segmentation across multiple languages to assess LLMs’ “comprehension”. Our findings reveal that LLMs are capable of following simple prompts to segment raw text into words. There is a trend suggesting that models with more parameters tend to perform better on multiple languages. Additionally, we introduce a novel unsupervised method, termed LLACA (LargeLanguage Model-InspiredAho-CorasickAutomaton). Leveraging the advanced pattern recognition capabilities of Aho-Corasick automata, LLACA innovatively combines these with the deep insights of well-pretrained LLMs. This approach not only enables the construction of a dynamicn-gram model that adjusts based on contextual information but also integrates the nuanced understanding of LLMs, offering significant improvements over traditional methods. Our source code is available at https://github.com/hkr04/LLACA
+> Word segmentation stands as a cornerstone of Natural Language Processing (NLP). Based on the concept of “comprehend first, segment later”, we propose a new framework to explore the limit of unsupervised word segmentation with Large Language Models (LLMs) and evaluate the semantic understanding capabilities of LLMs based on word segmentation. We employ current mainstream LLMs to perform word segmentation across multiple languages to assess LLMs’ “comprehension”. Our findings reveal that LLMs are capable of following simple prompts to segment raw text into words. There is a trend suggesting that models with more parameters tend to perform better on multiple languages. Additionally, we introduce a novel unsupervised method, termed LLACA (Large Language Model-Inspired Aho-Corasick Automaton). Leveraging the advanced pattern recognition capabilities of Aho-Corasick automata, LLACA innovatively combines these with the deep insights of well-pretrained LLMs. This approach not only enables the construction of a dynamic n-gram model that adjusts based on contextual information but also integrates the nuanced understanding of LLMs, offering significant improvements over traditional methods. Our source code is available at https://github.com/hkr04/LLACA
 
 **摘要(中文)**:
 > 分词是自然语言处理 (NLP) 的基石。基于“先理解，后分段”的概念，我们提出了一个新的框架来探索大型语言模型（LLM）无监督分词的局限性，并评估基于分词的LLM的语义理解能力。我们采用当前主流的LLM进行多种语言的分词，以评估LLM的“理解力”。我们的研究结果表明，大语言模型能够按照简单的提示将原始文本分割成单词。有一种趋势表明，具有更多参数的模型往往在多种语言上表现更好。此外，我们引入了一种新颖的无监督方法，称为 LLACA（LargeLanguage Model-InspiredAho-CorasickAutomaton）。 LLACA 利用 Aho-Corasick 自动机的先进模式识别功能，创新地将这些功能与经过良好训练的大语言模型的深刻见解相结合。这种方法不仅能够构建根据上下文信息进行调整的动态语法模型，而且还集成了对大语言模型的细致入微的理解，比传统方法有了显着的改进。我们的源代码位于 https://github.com/hkr04/LLACA
@@ -2726,7 +2726,7 @@
 
 ---
 
-## 171. ImPart: Importance-Aware Delta-Sparsification for Improved Model Compression and Merging inLLMs
+## 171. ImPart: Importance-Aware Delta-Sparsification for Improved Model Compression and Merging in LLMs
 
 **类别**: `主会-长文`
 
@@ -2735,7 +2735,7 @@
 **ID**: 2025.acl-long.921
 
 **摘要(英文)**:
-> With the proliferation of task-specific large language models, delta compression has emerged as a method to mitigate the resource challenges of deploying numerous such models by effectively compressing the delta model parameters. Previous delta-sparsification methods either remove parameters randomly or truncate singular vectors directly after singular value decomposition (SVD). However, these methods either disregard parameter importance entirely or evaluate it with too coarse a granularity. In this work, we introduce ImPart, a novel importance-aware delta sparsification approach. Leveraging SVD, it dynamically adjusts sparsity ratios of different singular vectors based on their importance, effectively retaining crucial task-specific knowledge even at high sparsity ratios. Experiments show that ImPart achieves state-of-the-art delta sparsification performance, demonstrating2×higher compression ratio than baselines at the same performance level. When integrated with existing methods, ImPart sets a new state-of-the-art on delta quantization and model merging.
+> With the proliferation of task-specific large language models, delta compression has emerged as a method to mitigate the resource challenges of deploying numerous such models by effectively compressing the delta model parameters. Previous delta-sparsification methods either remove parameters randomly or truncate singular vectors directly after singular value decomposition (SVD). However, these methods either disregard parameter importance entirely or evaluate it with too coarse a granularity. In this work, we introduce ImPart, a novel importance-aware delta sparsification approach. Leveraging SVD, it dynamically adjusts sparsity ratios of different singular vectors based on their importance, effectively retaining crucial task-specific knowledge even at high sparsity ratios. Experiments show that ImPart achieves state-of-the-art delta sparsification performance, demonstrating 2× higher compression ratio than baselines at the same performance level. When integrated with existing methods, ImPart sets a new state-of-the-art on delta quantization and model merging.
 
 **摘要(中文)**:
 > 随着特定于任务的大型语言模型的激增，增量压缩已成为一种通过有效压缩增量模型参数来缓解部署大量此类模型的资源挑战的方法。以前的增量稀疏化方法要么随机删除参数，要么在奇异值分解（SVD）后直接截断奇异向量。然而，这些方法要么完全忽略参数的重要性，要么以太粗的粒度对其进行评估。在这项工作中，我们引入了 ImPart，一种新颖的重要性感知增量稀疏方法。利用 SVD，它根据不同奇异向量的重要性动态调整其稀疏率，即使在高稀疏率下也能有效保留关键的特定任务知识。实验表明，ImPart 实现了最先进的增量稀疏化性能，在相同性能水平下，压缩比比基线高出 2 倍。当与现有方法集成时，ImPart 在增量量化和模型合并方面树立了新的最先进水平。
@@ -2790,7 +2790,7 @@
 
 ---
 
-## 175. ChineseSimpleQA: AChinese Factuality Evaluation for Large Language Models
+## 175. Chinese SimpleQA: A Chinese Factuality Evaluation for Large Language Models
 
 **类别**: `主会-长文`
 
@@ -2822,7 +2822,7 @@
 
 ---
 
-## 177. From Outcomes to Processes: GuidingPRMLearning fromORMfor Inference-Time Alignment
+## 177. From Outcomes to Processes: Guiding PRM Learning from ORM for Inference-Time Alignment
 
 **类别**: `主会-长文`
 
@@ -2831,7 +2831,7 @@
 **ID**: 2025.acl-long.946
 
 **摘要(英文)**:
-> Inference-time alignment methods have gained significant attention for their efficiency and effectiveness in aligning large language models (LLMs) with human preferences. However, existing dominant approaches using reward-guided search (RGS) primarily rely on outcome reward models (ORMs), which suffer from a critical granularity mismatch: ORMs are designed to provide outcome rewards for complete responses, while RGS methods rely on process rewards to guide the policy, leading to inconsistent scoring and suboptimal alignment. To address this challenge, we introduce process reward models (PRMs) into RGS and argue that an ideal PRM should satisfy two objectives: Score Consistency, ensuring coherent evaluation across partial and complete responses, and Preference Consistency, aligning partial sequence assessments with human preferences. Based on these, we proposeSP-PRM, a novel dual-consistency framework integrating score consistency-based and preference consistency-based partial evaluation modules without relying on human annotation. Extensive experiments on dialogue, summarization, and reasoning tasks demonstrate that SP-PRM substantially enhances existing RGS methods, achieving a 3.6%-10.3% improvement in GPT-4 evaluation scores across all tasks. Code is publicly available athttps://github.com/xiebin23/SP-PRM.
+> Inference-time alignment methods have gained significant attention for their efficiency and effectiveness in aligning large language models (LLMs) with human preferences. However, existing dominant approaches using reward-guided search (RGS) primarily rely on outcome reward models (ORMs), which suffer from a critical granularity mismatch: ORMs are designed to provide outcome rewards for complete responses, while RGS methods rely on process rewards to guide the policy, leading to inconsistent scoring and suboptimal alignment. To address this challenge, we introduce process reward models (PRMs) into RGS and argue that an ideal PRM should satisfy two objectives: Score Consistency, ensuring coherent evaluation across partial and complete responses, and Preference Consistency, aligning partial sequence assessments with human preferences. Based on these, we propose SP-PRM, a novel dual-consistency framework integrating score consistency-based and preference consistency-based partial evaluation modules without relying on human annotation. Extensive experiments on dialogue, summarization, and reasoning tasks demonstrate that SP-PRM substantially enhances existing RGS methods, achieving a 3.6%-10.3% improvement in GPT-4 evaluation scores across all tasks. Code is publicly available at https://github.com/xiebin23/SP-PRM.
 
 **摘要(中文)**:
 > 推理时间对齐方法因其在将大型语言模型 (LLM) 与人类偏好对齐方面的效率和有效性而受到广泛关注。然而，现有的使用奖励引导搜索 (RGS) 的主流方法主要依赖于结果奖励模型 (ORM)，该模型存在严重的粒度不匹配问题：ORM 旨在为完整响应提供结果奖励，而 RGS 方法依赖过程奖励来指导策略，从而导致评分不一致和次优对齐。为了应对这一挑战，我们将过程奖励模型（PRM）引入RGS，并认为理想的PRM应该满足两个目标：分数一致性，确保部分和完整响应的一致评估，以及偏好一致性，将部分序列评估与人类偏好保持一致。基于这些，我们提出了SP-PRM，一种新颖的双一致性框架，集成了基于分数一致性和基于偏好一致性的部分评估模块，而不依赖于人工注释。针对对话、总结和推理任务的大量实验表明，SP-PRM 极大地增强了现有的 RGS 方法，在所有任务中实现了 3.6%-10.3% 的 GPT-4 评估分数提高。代码可在 https://github.com/xiebin23/SP-PRM 上公开获取。
@@ -2870,7 +2870,7 @@
 
 ---
 
-## 180. PlanGenLLMs: A Modern Survey ofLLMPlanning Capabilities
+## 180. PlanGenLLMs: A Modern Survey of LLM Planning Capabilities
 
 **类别**: `主会-长文`
 
@@ -2886,7 +2886,7 @@
 
 ---
 
-## 181. From Tools to Teammates: EvaluatingLLMs in Multi-Session Coding Interactions
+## 181. From Tools to Teammates: Evaluating LLMs in Multi-Session Coding Interactions
 
 **类别**: `主会-长文`
 
@@ -2902,7 +2902,7 @@
 
 ---
 
-## 182. Safer or Luckier?LLMs as Safety Evaluators Are Not Robust to Artifacts
+## 182. Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts
 
 **类别**: `主会-长文`
 
@@ -2934,7 +2934,7 @@
 
 ---
 
-## 184. AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization inLLMs
+## 184. AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs
 
 **类别**: `主会-长文`
 
@@ -2943,7 +2943,7 @@
 **ID**: 2025.acl-long.990
 
 **摘要(英文)**:
-> When aligning large language models (LLMs), their performance across various tasks (such as being helpful, harmless, and honest) is heavily influenced by the composition of the training data. However, it is difficult to determine what mixture of data should be used to produce a model with strong performance across all tasks. Existing approaches rely on large ablation studies, heuristics, or human intuition, though these can be prohibitively expensive and suboptimal. We study this problem in the context of preference optimization via DPO and propose a novel and theoretically justified algorithm, AutoMixAlign (AMA), that adaptively mixes datasets during LLM training to balance performance across multiple tasks. AMA first trainsspecialist modelsfor each task to determine losses that corresponding to strong task performance. Next, AMA trains a generalist model using a novel minimax optimization that prioritizes tasks for which generalist model losses are furthest from specialist model losses. We introduce two algorithms to optimize this problem: (1) AMA-R adaptively reweights the objective to prioritize tasks, and (2) AMA-S adaptively adjusts how much data is sampled from each task to prioritize tasks. Both algorithms achieve a convergence rate ofO(1/√T)in the convex case. AMA-R’s convergence result immediately follows from Sagawa et. al, 2019, and we provide a convergence proof for AMA-S using techniques from online learning such as EXP3 (Auer et. al, 2002). We evaluate AMA on several multitask alignment setups, and observe that AMA outperforms the standard alignment approach which simply optimizes the total loss across all tasks and also outperforms model-merging methods.
+> When aligning large language models (LLMs), their performance across various tasks (such as being helpful, harmless, and honest) is heavily influenced by the composition of the training data. However, it is difficult to determine what mixture of data should be used to produce a model with strong performance across all tasks. Existing approaches rely on large ablation studies, heuristics, or human intuition, though these can be prohibitively expensive and suboptimal. We study this problem in the context of preference optimization via DPO and propose a novel and theoretically justified algorithm, AutoMixAlign (AMA), that adaptively mixes datasets during LLM training to balance performance across multiple tasks. AMA first trains specialist models for each task to determine losses that corresponding to strong task performance. Next, AMA trains a generalist model using a novel minimax optimization that prioritizes tasks for which generalist model losses are furthest from specialist model losses. We introduce two algorithms to optimize this problem: (1) AMA-R adaptively reweights the objective to prioritize tasks, and (2) AMA-S adaptively adjusts how much data is sampled from each task to prioritize tasks. Both algorithms achieve a convergence rate of O(1/√T) in the convex case. AMA-R’s convergence result immediately follows from Sagawa et. al, 2019, and we provide a convergence proof for AMA-S using techniques from online learning such as EXP3 (Auer et. al, 2002). We evaluate AMA on several multitask alignment setups, and observe that AMA outperforms the standard alignment approach which simply optimizes the total loss across all tasks and also outperforms model-merging methods.
 
 **摘要(中文)**:
 > 在调整大型语言模型 (LLM) 时，它们在各种任务中的表现（例如有帮助、无害和诚实）在很大程度上受到训练数据组成的影响。然而，很难确定应该使用哪种数据混合来生成在所有任务上都具有强大性能的模型。现有的方法依赖于大型消融研究、启发式或人类直觉，尽管这些方法可能非常昂贵且不是最理想的。我们在通过 DPO 进行偏好优化的背景下研究这个问题，并提出了一种新颖且理论上合理的算法 AutoMixAlign (AMA)，该算法在 LLM 训练期间自适应地混合数据集，以平衡多个任务的性能。 AMA 首先为每项任务训练专业模型，以确定与强任务表现相对应的损失。接下来，AMA 使用新颖的极小极大优化来训练通才模型，该优化会优先考虑通才模型损失与专业模型损失最远的任务。我们引入两种算法来优化这个问题：(1) AMA-R 自适应地重新加权目标以优先考虑任务，(2) AMA-S 自适应地调整从每个任务中采样的数据量以优先考虑任务。两种算法在凸情况下的收敛速度均为 O(1/√T)。 AMA-R 的收敛结果立即遵循 Sakawa 等人的观点。 al, 2019，我们使用 EXP3 等在线学习技术（Auer et. al, 2002）为 AMA-S 提供了收敛证明。我们在多个多任务对齐设置上评估 AMA，并观察到 ​​AMA 优于标准对齐方法，该方法简单地优化了所有任务的总损失，并且也优于模型合并方法。
@@ -2966,7 +2966,7 @@
 
 ---
 
-## 186. Amplifying Trans and Nonbinary Voices: A Community-Centred Harm Taxonomy forLLMs
+## 186. Amplifying Trans and Nonbinary Voices: A Community-Centred Harm Taxonomy for LLMs
 
 **类别**: `主会-长文`
 
@@ -2975,7 +2975,7 @@
 **ID**: 2025.acl-long.1001
 
 **摘要(英文)**:
-> We explore large language model (LLM) responses that may negatively impact the transgender and nonbinary (TGNB) community and introduce the Transing Transformers Toolkit,T3, which provides resources for identifying such harmful response behaviors. The heart ofT3is a community-centred taxonomy of harms, developed in collaboration with the TGNB community, which we complement with, amongst other guidance, suggested heuristics for evaluation. To develop the taxonomy, we adopted a multi-method approach that included surveys and focus groups with community experts. The contribution highlights the importance of community-centred approaches in mitigating harm, and outlines pathways for LLM developers to improve how their models handle TGNB-related topics.
+> We explore large language model (LLM) responses that may negatively impact the transgender and nonbinary (TGNB) community and introduce the Transing Transformers Toolkit, T3, which provides resources for identifying such harmful response behaviors. The heart of T3 is a community-centred taxonomy of harms, developed in collaboration with the TGNB community, which we complement with, amongst other guidance, suggested heuristics for evaluation. To develop the taxonomy, we adopted a multi-method approach that included surveys and focus groups with community experts. The contribution highlights the importance of community-centred approaches in mitigating harm, and outlines pathways for LLM developers to improve how their models handle TGNB-related topics.
 
 **摘要(中文)**:
 > 我们探索可能对跨性别者和非二元性别 (TGNB) 社区产生负面影响的大语言模型 (LLM) 响应，并引入 Transing Transformers Toolkit,T3，它为识别此类有害响应行为提供了资源。 T3 的核心是一个以社区为中心的危害分类法，是与 TGNB 社区合作开发的，除其他指导外，我们还补充了建议的评估启发式方法。为了制定分类法，我们采用了多种方法，包括调查和社区专家的焦点小组。该贡献强调了以社区为中心的方法在减轻伤害方面的重要性，并概述了 LLM 开发人员改进其模型处理 TGNB 相关主题的途径。
@@ -2991,14 +2991,14 @@
 **ID**: 2025.acl-long.1003
 
 **摘要(英文)**:
-> Statistical infographics are powerful tools that simplify complex data into visually engaging and easy-to-understand formats. Despite advancements in AI, particularly with LLMs, existing efforts have been limited to generating simple charts, with no prior work addressing the creation of complex infographics from text-heavy documents that demand a deep understanding of the content. We address this gap by introducing the task of generatingstatistical infographicscomposed of multiple sub-charts (e.g., line, bar, pie) that are contextually accurate, insightful, and visually aligned. To achieve this, we define infographic metadata, that includes its title and textual insights, along with sub-chart-specific details such as their corresponding data, alignment, etc. We also presentInfodat, the first benchmark dataset for text-to-infographic metadata generation, where each sample links a document to its metadata. We proposeInfogen, a two-stage framework where fine-tuned LLMs first generate metadata, which is then converted into infographic code. Extensive evaluations onInfodatdemonstrate thatInfogenachieves state-of-the-art performance, outperforming both closed and open-source LLMs in text-to-statistical infographic generation.
+> Statistical infographics are powerful tools that simplify complex data into visually engaging and easy-to-understand formats. Despite advancements in AI, particularly with LLMs, existing efforts have been limited to generating simple charts, with no prior work addressing the creation of complex infographics from text-heavy documents that demand a deep understanding of the content. We address this gap by introducing the task of generating statistical infographics composed of multiple sub-charts (e.g., line, bar, pie) that are contextually accurate, insightful, and visually aligned. To achieve this, we define infographic metadata, that includes its title and textual insights, along with sub-chart-specific details such as their corresponding data, alignment, etc. We also present Infodat, the first benchmark dataset for text-to-infographic metadata generation, where each sample links a document to its metadata. We propose Infogen, a two-stage framework where fine-tuned LLMs first generate metadata, which is then converted into infographic code. Extensive evaluations on Infodat demonstrate that Infogen achieves state-of-the-art performance, outperforming both closed and open-source LLMs in text-to-statistical infographic generation.
 
 **摘要(中文)**:
 > 统计信息图表是强大的工具，可以将复杂的数据简化为具有视觉吸引力且易于理解的格式。尽管人工智能取得了进步，特别是大语言模型，但现有的努力仅限于生成简单的图表，之前没有解决从需要深入理解内容的文本文档创建复杂信息图表的工作。我们通过引入生成由多个子图表（例如折线图、条形图、饼图）组成的统计信息图表的任务来解决这一差距，这些子图表上下文准确、富有洞察力且视觉上一致。为了实现这一目标，我们定义了信息图表元数据，其中包括其标题和文本见解，以及子图表特定的详细信息，例如其相应的数据、对齐方式等。我们还提出了Infodat，这是用于文本到信息图表元数据生成的第一个基准数据集，其中每个示例都将文档链接到其元数据。我们提出Infogen，这是一个两阶段框架，经过微调的大语言模型首先生成元数据，然后将其转换为信息图表代码。对 Infodat 的广泛评估表明，Infogen 实现了最先进的性能，在文本到统计信息图生成方面优于封闭式和开源大语言模型。
 
 ---
 
-## 188. CanLLMs Identify Critical Limitations within Scientific Research? A Systematic Evaluation onAIResearch Papers
+## 188. Can LLMs Identify Critical Limitations within Scientific Research? A Systematic Evaluation on AI Research Papers
 
 **类别**: `主会-长文`
 
@@ -3014,7 +3014,7 @@
 
 ---
 
-## 189. Navigating Rifts in Human-LLMGrounding: Study and Benchmark
+## 189. Navigating Rifts in Human-LLM Grounding: Study and Benchmark
 
 **类别**: `主会-长文`
 
@@ -3030,7 +3030,7 @@
 
 ---
 
-## 190. Open-World Planning via Lifted Regression withLLM-Inferred Affordances for Embodied Agents
+## 190. Open-World Planning via Lifted Regression with LLM-Inferred Affordances for Embodied Agents
 
 **类别**: `主会-长文`
 
@@ -3078,7 +3078,7 @@
 
 ---
 
-## 193. KatFishNet: DetectingLLM-GeneratedKorean Text through Linguistic Feature Analysis
+## 193. KatFishNet: Detecting LLM-Generated Korean Text through Linguistic Feature Analysis
 
 **类别**: `主会-长文`
 
@@ -3094,7 +3094,7 @@
 
 ---
 
-## 194. Veracity Bias and Beyond: UncoveringLLMs’ Hidden Beliefs in Problem-Solving Reasoning
+## 194. Veracity Bias and Beyond: Uncovering LLMs’ Hidden Beliefs in Problem-Solving Reasoning
 
 **类别**: `主会-长文`
 
@@ -3135,7 +3135,7 @@
 **ID**: 2025.acl-long.1047
 
 **摘要(英文)**:
-> Large Language Models (LLMs) offer a transparent brain with accessible parameters that encode extensive knowledge, which can be analyzed, located and transferred. Consequently, a key research challenge is to transcend traditional knowledge transfer paradigms rooted in symbolic language and achieve genuine Parametric Knowledge Transfer (PKT). Significantly, exploring effective methods for transferring knowledge across LLMs of different scales through parameters presents an intriguing and valuable research direction. In this paper, we first demonstrateAlignmentin parametric space is the fundamental prerequisite to achieve successful cross-scale PKT. We redefine the previously explored knowledge transfer as Post-Align PKT (PostPKT), which utilizes extracted parameters for LoRA initialization and requires subsequent fine-tune for alignment. Hence, to reduce cost for further fine-tuning, we introduce a novel Pre-Align PKT (PrePKT) paradigm and propose a solution calledLaTen(Locate-Then-Align) that aligns the parametric spaces of LLMs across scales only using several training steps without following training. Comprehensive experiments on four benchmarks demonstrate that both PostPKT and PrePKT face challenges in achieving consistently stable transfer. Through in-depth analysis, we identifyNeural Incompatibilityas the ethological and parametric structural differences between LLMs of varying scales, presenting fundamental challenges to achieving effective PKT. These findings provide fresh insights into the parametric architectures of LLMs and highlight promising directions for future research on efficient PKT. Our code is available at https://github.com/Trae1ounG/Neural_Incompatibility.
+> Large Language Models (LLMs) offer a transparent brain with accessible parameters that encode extensive knowledge, which can be analyzed, located and transferred. Consequently, a key research challenge is to transcend traditional knowledge transfer paradigms rooted in symbolic language and achieve genuine Parametric Knowledge Transfer (PKT). Significantly, exploring effective methods for transferring knowledge across LLMs of different scales through parameters presents an intriguing and valuable research direction. In this paper, we first demonstrate Alignment in parametric space is the fundamental prerequisite to achieve successful cross-scale PKT. We redefine the previously explored knowledge transfer as Post-Align PKT (PostPKT), which utilizes extracted parameters for LoRA initialization and requires subsequent fine-tune for alignment. Hence, to reduce cost for further fine-tuning, we introduce a novel Pre-Align PKT (PrePKT) paradigm and propose a solution called LaTen (Locate-Then-Align) that aligns the parametric spaces of LLMs across scales only using several training steps without following training. Comprehensive experiments on four benchmarks demonstrate that both PostPKT and PrePKT face challenges in achieving consistently stable transfer. Through in-depth analysis, we identify Neural Incompatibility as the ethological and parametric structural differences between LLMs of varying scales, presenting fundamental challenges to achieving effective PKT. These findings provide fresh insights into the parametric architectures of LLMs and highlight promising directions for future research on efficient PKT. Our code is available at https://github.com/Trae1ounG/Neural_Incompatibility.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）提供了一个透明的大脑，具有可访问的参数，这些参数编码了广泛的知识，可以分析、定位和转移。因此，一个关键的研究挑战是超越植根于符号语言的传统知识转移范式，实现真正的参数化知识转移（PKT）。值得注意的是，探索通过参数在不同规模的大语言模型之间转移知识的有效方法是一个有趣且有价值的研究方向。在本文中，我们首先证明参数空间中的对齐是实现成功的跨尺度PKT的基本前提。我们将之前探索的知识迁移重新定义为后对齐PKT（PostPKT），它利用提取的参数进行LoRA初始化，并需要后续微调进行对齐。因此，为了降低进一步微调的成本，我们引入了一种新颖的预对齐 PKT (PrePKT) 范例，并提出了一种名为 LaTen(Locate-Then-Align) 的解决方案，该解决方案仅使用几个训练步骤跨尺度对齐 LLM 的参数空间，而无需后续训练。对四个基准的综合实验表明，PostPKT 和 PrePKT 在实现一致稳定的传输方面都面临挑战。通过深入分析，我们将神经不相容性确定为不同规模的大语言模型之间的行为学和参数结构差异，为实现有效的 PKT 提出了根本挑战。这些发现为大语言模型的参数化架构提供了新的见解，并强调了高效 PKT 未来研究的有希望的方向。我们的代码可在 https://github.com/Trae1ounG/Neural_Incompatibility 获取。
@@ -3174,7 +3174,7 @@
 
 ---
 
-## 199. CanLLMs Reason About Program Semantics? A Comprehensive Evaluation ofLLMs on Formal Specification Inference
+## 199. Can LLMs Reason About Program Semantics? A Comprehensive Evaluation of LLMs on Formal Specification Inference
 
 **类别**: `主会-长文`
 
@@ -3190,7 +3190,7 @@
 
 ---
 
-## 200. IOPO: EmpoweringLLMs with Complex Instruction Following via Input-Output Preference Optimization
+## 200. IOPO: Empowering LLMs with Complex Instruction Following via Input-Output Preference Optimization
 
 **类别**: `主会-长文`
 
@@ -3206,7 +3206,7 @@
 
 ---
 
-## 201. Flipping Knowledge Distillation: Leveraging Small Models’ Expertise to EnhanceLLMs in Text Matching
+## 201. Flipping Knowledge Distillation: Leveraging Small Models’ Expertise to Enhance LLMs in Text Matching
 
 **类别**: `主会-长文`
 
@@ -3222,7 +3222,7 @@
 
 ---
 
-## 202. CoreEval: Automatically Building Contamination-Resilient Datasets with Real-World Knowledge toward ReliableLLMEvaluation
+## 202. CoreEval: Automatically Building Contamination-Resilient Datasets with Real-World Knowledge toward Reliable LLM Evaluation
 
 **类别**: `主会-长文`
 
@@ -3231,7 +3231,7 @@
 **ID**: 2025.acl-long.1085
 
 **摘要(英文)**:
-> Data contamination poses a significant challenge to the fairness of LLM evaluations in natural language processing tasks by inadvertently exposing models to test data during training.Current studies mitigate this issue by modifying existing datasets or generating new ones from freshly collected information. However, these methods fall short of ensuring contamination-resilient evaluation, as they fail to fully eliminate pre-existing knowledge from models or preserve the semantic complexity of the original datasets. To address these limitations, we proposeCoreEval, aContamination-resilientEvaluation strategy for automatically updating data with real-world knowledge. This approach begins by extracting entity relationships from the original data and leveraging the GDELT database to retrieve relevant and up-to-date knowledge. The retrieved knowledge is then recontextualized and integrated with the original data, which is refined and restructured to ensure semantic coherence and enhanced task relevance. Ultimately, a robust data reflection mechanism in a Chain-of-Thought manner to iteratively verify and refine labels, ensuring consistency between the updated and original datasets. Extensive experiments on updated datasets validate the robustness of CoreEval, demonstrating its effectiveness in mitigating performance overestimation caused by data contamination.
+> Data contamination poses a significant challenge to the fairness of LLM evaluations in natural language processing tasks by inadvertently exposing models to test data during training.Current studies mitigate this issue by modifying existing datasets or generating new ones from freshly collected information. However, these methods fall short of ensuring contamination-resilient evaluation, as they fail to fully eliminate pre-existing knowledge from models or preserve the semantic complexity of the original datasets. To address these limitations, we propose CoreEval, a Contamination-resilient Evaluation strategy for automatically updating data with real-world knowledge. This approach begins by extracting entity relationships from the original data and leveraging the GDELT database to retrieve relevant and up-to-date knowledge. The retrieved knowledge is then recontextualized and integrated with the original data, which is refined and restructured to ensure semantic coherence and enhanced task relevance. Ultimately, a robust data reflection mechanism in a Chain-of-Thought manner to iteratively verify and refine labels, ensuring consistency between the updated and original datasets. Extensive experiments on updated datasets validate the robustness of CoreEval, demonstrating its effectiveness in mitigating performance overestimation caused by data contamination.
 
 **摘要(中文)**:
 > 由于在训练期间无意中将模型暴露给测试数据，数据污染对自然语言处理任务中 LLM 评估的公平性构成了重大挑战。当前的研究通过修改现有数据集或从新收集的信息生成新数据集来缓解这一问题。然而，这些方法无法确保抗污染评估，因为它们无法完全消除模型中预先存在的知识或保留原始数据集的语义复杂性。为了解决这些限制，我们提出了 CoreEval，一种抗污染评估策略，用于利用现实世界的知识自动更新数据。这种方法首先从原始数据中提取实体关系，并利用 GDELT 数据库检索相关的最新知识。然后，检索到的知识将被重新上下文化并与原始数据集成，并对原始数据进行提炼和重组，以确保语义连贯性并增强任务相关性。最终，以思维链的方式建立强大的数据反映机制来迭代验证和细化标签，确保更新数据集和原始数据集之间的一致性。对更新数据集的大量实验验证了 CoreEval 的稳健性，证明了其在减轻数据污染引起的性能高估方面的有效性。
@@ -3254,7 +3254,7 @@
 
 ---
 
-## 204. BoostingLLM’s Molecular Structure Elucidation with Knowledge Enhanced Tree Search Reasoning
+## 204. Boosting LLM’s Molecular Structure Elucidation with Knowledge Enhanced Tree Search Reasoning
 
 **类别**: `主会-长文`
 
@@ -3270,7 +3270,7 @@
 
 ---
 
-## 205. S2R: TeachingLLMs to Self-verify and Self-correct via Reinforcement Learning
+## 205. S2R: Teaching LLMs to Self-verify and Self-correct via Reinforcement Learning
 
 **类别**: `主会-长文`
 
@@ -3286,7 +3286,7 @@
 
 ---
 
-## 206. XDAC:XAI-Driven Detection and Attribution ofLLM-Generated News Comments inKorean
+## 206. XDAC: XAI-Driven Detection and Attribution of LLM-Generated News Comments in Korean
 
 **类别**: `主会-长文`
 
@@ -3295,14 +3295,14 @@
 **ID**: 2025.acl-long.1108
 
 **摘要(英文)**:
-> Large language models (LLMs) generate human-like text, raising concerns about their misuse in creating deceptive content. Detecting LLM-generated comments (LGC) in online news is essential for preserving online discourse integrity and preventing opinion manipulation. However, effective detection faces two key challenges; the brevity and informality of news comments limit traditional methods, and the absence of a publicly available LGC dataset hinders model training, especially for languages other than English. To address these challenges, we propose a twofold approach. First, we develop an LGC generation framework to construct a high-quality dataset with diverse and complex examples. Second, we introduce XDAC (XAI-DrivenDetection andAttribution of LLM-GeneratedComments), a framework utilizing explainable AI, designed for the detection and attribution of short-form LGC in Korean news articles. XDAC leverages XAI to uncover distinguishing linguistic patterns at both token and character levels. We present the first large-scale benchmark dataset, comprising 1.3M human-written comments from Korean news platforms and 1M LLM-generated comments from 14 distinct models. XDAC outperforms existing methods, achieving a 98.5% F1 score in LGC detection with a relative improvement of 68.1%, and an 84.3% F1 score in attribution. To validate real-world applicability, we analyze 5.24M news comments from Naver, South Korea’s leading online news platform, identifying 27,029 potential LLM-generated comments.
+> Large language models (LLMs) generate human-like text, raising concerns about their misuse in creating deceptive content. Detecting LLM-generated comments (LGC) in online news is essential for preserving online discourse integrity and preventing opinion manipulation. However, effective detection faces two key challenges; the brevity and informality of news comments limit traditional methods, and the absence of a publicly available LGC dataset hinders model training, especially for languages other than English. To address these challenges, we propose a twofold approach. First, we develop an LGC generation framework to construct a high-quality dataset with diverse and complex examples. Second, we introduce XDAC (XAI-Driven Detection and Attribution of LLM-Generated Comments), a framework utilizing explainable AI, designed for the detection and attribution of short-form LGC in Korean news articles. XDAC leverages XAI to uncover distinguishing linguistic patterns at both token and character levels. We present the first large-scale benchmark dataset, comprising 1.3M human-written comments from Korean news platforms and 1M LLM-generated comments from 14 distinct models. XDAC outperforms existing methods, achieving a 98.5% F1 score in LGC detection with a relative improvement of 68.1%, and an 84.3% F1 score in attribution. To validate real-world applicability, we analyze 5.24M news comments from Naver, South Korea’s leading online news platform, identifying 27,029 potential LLM-generated comments.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）生成类似人类的文本，引发了人们对其滥用以创建欺骗性内容的担忧。检测在线新闻中大语言模型生成的评论（LGC）对于维护在线话语完整性和防止舆论操纵至关重要。然而，有效的检测面临两个关键挑战；新闻评论的简洁性和非正式性限制了传统方法，并且缺乏公开的 LGC 数据集阻碍了模型训练，特别是对于英语以外的语言。为了应对这些挑战，我们提出了双重方法。首先，我们开发了一个 LGC 生成框架，以构建具有多样化且复杂示例的高质量数据集。其次，我们介绍 XDAC（XAI 驱动的 LLM 生成评论的检测和归因），这是一个利用可解释的 AI 的框架，旨在检测和归因韩国新闻文章中的简短 LGC。 XDAC 利用 XAI 来揭示标记和字符级别的独特语言模式。我们提出了第一个大规模基准数据集，包括来自韩国新闻平台的 130 万条人工撰写的评论和来自 14 个不同模型的 100 万条 LLM 生成的评论。 XDAC 优于现有方法，在 LGC 检测中实现了 98.5% 的 F1 分数，相对改进了 68.1%，在归因中实现了 84.3% 的 F1 分数。为了验证现实世界的适用性，我们分析了韩国领先的在线新闻平台 Naver 的 524 万条新闻评论，识别出 27,029 条潜在的大语言模型生成的评论。
 
 ---
 
-## 207. Around the World in 24 Hours: ProbingLLMKnowledge of Time and Place
+## 207. Around the World in 24 Hours: Probing LLM Knowledge of Time and Place
 
 **类别**: `主会-长文`
 
@@ -3334,7 +3334,7 @@
 
 ---
 
-## 209. OneQuantLLMforALL: Fine-tuning QuantizedLLMs Once for Efficient Deployments
+## 209. One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments
 
 **类别**: `主会-长文`
 
@@ -3350,7 +3350,7 @@
 
 ---
 
-## 210. Data Whisperer: Efficient Data Selection for Task-SpecificLLMFine-Tuning via Few-Shot In-Context Learning
+## 210. Data Whisperer: Efficient Data Selection for Task-Specific LLM Fine-Tuning via Few-Shot In-Context Learning
 
 **类别**: `主会-长文`
 
@@ -3366,7 +3366,7 @@
 
 ---
 
-## 211. SoftCoT: Soft Chain-of-Thought for Efficient Reasoning withLLMs
+## 211. SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs
 
 **类别**: `主会-长文`
 
@@ -3414,7 +3414,7 @@
 
 ---
 
-## 214. Rubrik’s Cube: Testing a New Rubric for Evaluating Explanations on theCUBEdataset
+## 214. Rubrik’s Cube: Testing a New Rubric for Evaluating Explanations on the CUBE dataset
 
 **类别**: `主会-长文`
 
@@ -3446,7 +3446,7 @@
 
 ---
 
-## 216. Towards Dynamic Theory of Mind: EvaluatingLLMAdaptation to Temporal Evolution of Human States
+## 216. Towards Dynamic Theory of Mind: Evaluating LLM Adaptation to Temporal Evolution of Human States
 
 **类别**: `主会-长文`
 
@@ -3462,7 +3462,7 @@
 
 ---
 
-## 217. HalluLens:LLMHallucination Benchmark
+## 217. HalluLens: LLM Hallucination Benchmark
 
 **类别**: `主会-长文`
 
@@ -3478,7 +3478,7 @@
 
 ---
 
-## 218. Generate First, Then Sample: Enhancing Fake News Detection withLLM-Augmented Reinforced Sampling
+## 218. Generate First, Then Sample: Enhancing Fake News Detection with LLM-Augmented Reinforced Sampling
 
 **类别**: `主会-长文`
 
@@ -3487,7 +3487,7 @@
 **ID**: 2025.acl-long.1182
 
 **摘要(英文)**:
-> The spread of fake news on online platforms has long been a pressing concern. Considering this, extensive efforts have been made to develop fake news detectors. However, a major drawback of these models is their relatively low performance—lagging by more than 20%—in identifyingfakenews compared torealnews, making them less suitable for practical deployment. This gap is likely due to an imbalance in the dataset and the model’s inadequate understanding of data distribution on the targeted platform. In this work, we focus on improving the model’s effectiveness in detectingfakenews. To achieve this, wefirstadopt an LLM togeneratefake news in three different styles, which are later incorporated into the training set to augment the representation of fake news.Then, we apply Reinforcement Learning to dynamicallysamplefake news, allowing the model to learn the optimal real-to-fake news ratio for training an effective fake news detector on the targeted platform. This approach allows our model to perform effectively even with a limited amount of annotated news data and consistently improve detection accuracy across different platforms. Experimental results demonstrate that our approach achieves state-of-the-art performance on two benchmark datasets, improvingfakenews detection performance by 24.02% and 11.06% respectively.
+> The spread of fake news on online platforms has long been a pressing concern. Considering this, extensive efforts have been made to develop fake news detectors. However, a major drawback of these models is their relatively low performance—lagging by more than 20%—in identifying fake news compared to real news, making them less suitable for practical deployment. This gap is likely due to an imbalance in the dataset and the model’s inadequate understanding of data distribution on the targeted platform. In this work, we focus on improving the model’s effectiveness in detecting fake news. To achieve this, we first adopt an LLM to generate fake news in three different styles, which are later incorporated into the training set to augment the representation of fake news. Then, we apply Reinforcement Learning to dynamically sample fake news, allowing the model to learn the optimal real-to-fake news ratio for training an effective fake news detector on the targeted platform. This approach allows our model to perform effectively even with a limited amount of annotated news data and consistently improve detection accuracy across different platforms. Experimental results demonstrate that our approach achieves state-of-the-art performance on two benchmark datasets, improving fake news detection performance by 24.02% and 11.06% respectively.
 
 **摘要(中文)**:
 > 假新闻在网络平台上的传播长期以来一直是一个紧迫的问题。考虑到这一点，人们已经做出了广泛的努力来开发假新闻检测器。然而，这些模型的一个主要缺点是，与真实新闻相比，它们在识别假新闻方面的性能相对较低，落后了 20% 以上，这使得它们不太适合实际部署。这种差距可能是由于数据集不平衡以及模型对目标平台上的数据分布了解不足造成的。在这项工作中，我们专注于提高模型检测假新闻的有效性。为了实现这一目标，我们首先采用LLM来生成三种不同风格的假新闻，然后将其纳入训练集以增强假新闻的表示。然后，我们应用强化学习来动态采样假新闻，使模型能够学习最佳的真假新闻比率，以便在目标平台上训练有效的假新闻检测器。这种方法使我们的模型即使使用有限数量的带注释的新闻数据也能有效执行，并持续提高不同平台上的检测准确性。实验结果表明，我们的方法在两个基准数据集上实现了最先进的性能，将假新闻检测性能分别提高了 24.02% 和 11.06%。
@@ -3510,7 +3510,7 @@
 
 ---
 
-## 220. EvaluatingLLMs forPortuguese Sentence Simplification with Linguistic Insights
+## 220. Evaluating LLMs for Portuguese Sentence Simplification with Linguistic Insights
 
 **类别**: `主会-长文`
 
@@ -3526,7 +3526,7 @@
 
 ---
 
-## 221. Leveraging In-Context Learning for Political Bias Testing ofLLMs
+## 221. Leveraging In-Context Learning for Political Bias Testing of LLMs
 
 **类别**: `主会-长文`
 
@@ -3542,7 +3542,7 @@
 
 ---
 
-## 222. MultipleLLMAgents Debate for Equitable Cultural Alignment
+## 222. Multiple LLM Agents Debate for Equitable Cultural Alignment
 
 **类别**: `主会-长文`
 
@@ -3599,7 +3599,7 @@
 **ID**: 2025.acl-long.1225
 
 **摘要(英文)**:
-> Despite recent advancements, most computational methods for molecule optimization are constrained to single- or double-property optimization tasks and suffer from poor scalability and generalizability to novel optimization tasks. Meanwhile, Large Language Models (LLMs) demonstrate remarkable out-of-domain generalizability to novel tasks. To demonstrate LLMs’ potential for molecule optimization, we introduceMuMOInstruct, the first high-quality instruction-tuning dataset specifically focused on multi-property molecule optimization tasks. LeveragingMuMOInstruct, we developGeLLM³Os, a series of instruction-tuned LLMs for molecule optimization. Extensive evaluations across 5 in-domain and 5 out-of-domain tasks demonstrate thatGeLLM³Os consistently outperform state-of-the-art baselines.GeLLM³Os also exhibit outstanding zero-shot generalization to unseen tasks, significantly outperforming powerful closed-source LLMs. Such strong generalizability demonstrates the tremendous potential ofGeLLM³Os as foundational models for molecule optimization, thereby tackling novel optimization tasks without resource-intensive retraining.MuMOInstructand code are accessible throughhttps://github.com/ninglab/GeLLMO.
+> Despite recent advancements, most computational methods for molecule optimization are constrained to single- or double-property optimization tasks and suffer from poor scalability and generalizability to novel optimization tasks. Meanwhile, Large Language Models (LLMs) demonstrate remarkable out-of-domain generalizability to novel tasks. To demonstrate LLMs’ potential for molecule optimization, we introduce MuMOInstruct, the first high-quality instruction-tuning dataset specifically focused on multi-property molecule optimization tasks. Leveraging MuMOInstruct, we develop GeLLM³Os, a series of instruction-tuned LLMs for molecule optimization. Extensive evaluations across 5 in-domain and 5 out-of-domain tasks demonstrate that GeLLM³Os consistently outperform state-of-the-art baselines. GeLLM³Os also exhibit outstanding zero-shot generalization to unseen tasks, significantly outperforming powerful closed-source LLMs. Such strong generalizability demonstrates the tremendous potential of GeLLM³Os as foundational models for molecule optimization, thereby tackling novel optimization tasks without resource-intensive retraining. MuMOInstruct and code are accessible through https://github.com/ninglab/GeLLMO.
 
 **摘要(中文)**:
 > 尽管最近取得了进展，但大多数分子优化的计算方法仅限于单属性或双属性优化任务，并且对新的优化任务的可扩展性和泛化性较差。同时，大型语言模型（LLM）对新任务表现出卓越的域外泛化能力。为了展示大语言模型在分子优化方面的潜力，我们引入了 MuMOInstruct，这是第一个专门针对多属性分子优化任务的高质量指令调整数据集。利用 MuMOInstruct，我们开发了 GeLLM3O，这是一系列用于分子优化的指令调整的 LLM。对 5 个域内任务和 5 个域外任务的广泛评估表明，GeLLM3O 始终优于最先进的基线。GeLLM3O 还对未见过的任务表现出出色的零样本泛化能力，显着优于强大的闭源 LLM。如此强大的通用性证明了 GeLLM3O 作为分子优化基础模型的巨大潜力，从而无需资源密集型再训练即可解决新颖的优化任务。MuMO 指令和代码可通过 https://github.com/ninglab/GeLLMO 访问。
@@ -3615,14 +3615,14 @@
 **ID**: 2025.acl-long.1230
 
 **摘要(英文)**:
-> Process-level Reward Models (PRMs) are crucial for complex reasoning and decision-making tasks, where each intermediate step plays an important role in the reasoning process. Since language models are prone to various types of errors during the reasoning process, PRMs are required to possess nuanced capabilities for detecting various implicit error types in real-world scenarios. However, current benchmarks primarily focus on step correctness, failing to evaluate PRMs’ performance systematically. To address this gap, we introduce PRMBench, a process-level benchmark specifically designed to assess the fine-grained error detection capabilities of PRMs. PRMBench comprises 6,216 carefully designed problems and 83,456 step-level labels, evaluating models across multiple dimensions, includingsimplicity,soundness, andsensitivity. In our experiments on 25 models, spanning both open-source PRMs and closed-source large language models prompted as critic models, we uncover significant weaknesses in current PRMs. These findings underscore the challenges inherent in process-level evaluation and highlight key directions for future research, establishing PRMBench as a robust testbed for advancing research on PRM evaluation and development.
+> Process-level Reward Models (PRMs) are crucial for complex reasoning and decision-making tasks, where each intermediate step plays an important role in the reasoning process. Since language models are prone to various types of errors during the reasoning process, PRMs are required to possess nuanced capabilities for detecting various implicit error types in real-world scenarios. However, current benchmarks primarily focus on step correctness, failing to evaluate PRMs’ performance systematically. To address this gap, we introduce PRMBench, a process-level benchmark specifically designed to assess the fine-grained error detection capabilities of PRMs. PRMBench comprises 6,216 carefully designed problems and 83,456 step-level labels, evaluating models across multiple dimensions, including simplicity, soundness, and sensitivity. In our experiments on 25 models, spanning both open-source PRMs and closed-source large language models prompted as critic models, we uncover significant weaknesses in current PRMs. These findings underscore the challenges inherent in process-level evaluation and highlight key directions for future research, establishing PRMBench as a robust testbed for advancing research on PRM evaluation and development.
 
 **摘要(中文)**:
 > 过程级奖励模型（PRM）对于复杂的推理和决策任务至关重要，其中每个中间步骤在推理过程中都起着重要作用。由于语言模型在推理过程中容易出现各种类型的错误，因此 PRM 需要具备细微的能力来检测现实场景中的各种隐式错误类型。然而，当前的基准测试主要关注步骤正确性，未能系统地评估 PRM 的性能。为了弥补这一差距，我们引入了 PRMBench，这是一种流程级基准测试，专门用于评估 PRM 的细粒度错误检测能力。 PRMBench 包含 6,216 个精心设计的问题和 83,456 个步骤级标签，跨多个维度评估模型，包括简单性、健全性和敏感性。在我们对 25 个模型（涵盖开源 PRM 和作为批评模型提示的闭源大型语言模型）进行的实验中，我们发现了当前 PRM 的重大弱点。这些发现强调了过程级评估固有的挑战，并强调了未来研究的关键方向，将 PRMBench 建立为推进 PRM 评估和开发研究的强大测试平台。
 
 ---
 
-## 227. All That Glitters is Not Novel: Plagiarism inAIGenerated Research
+## 227. All That Glitters is Not Novel: Plagiarism in AI Generated Research
 
 **类别**: `主会-长文`
 
@@ -3638,7 +3638,7 @@
 
 ---
 
-## 228. ChatBench: From Static Benchmarks to Human-AIEvaluation
+## 228. ChatBench: From Static Benchmarks to Human-AI Evaluation
 
 **类别**: `主会-长文`
 
@@ -3654,7 +3654,7 @@
 
 ---
 
-## 229. Ranking Unraveled: Recipes forLLMRankings in Head-to-HeadAICombat
+## 229. Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat
 
 **类别**: `主会-长文`
 
@@ -3695,7 +3695,7 @@
 **ID**: 2025.acl-long.1281
 
 **摘要(英文)**:
-> We believe that analyzing attention is crucial for understanding bias in large language models (LLMs); in ambiguous comparative prompting frameworks, it provides insight into how the LLM distributes its focus across different entities, and how this contributes to biased decisions. To this end, we first introduce a metric to quantify the “entity preference” of an LLM. We then proposeATLAS, a technique to localize bias to specific layers of the LLM by analyzing attention scores and then reduce bias by scaling attention in these biased layers. To evaluate our method, we conduct extensive experiments across 3 datasets, 4 models, and 4 baseline approaches. Our experiments demonstrate that bias is concentrated in the later layers, typically around the last third. We also show howATLASeffectively mitigates bias through targeted interventions without compromising downstream performance and an average increase of only 0.34% in perplexity when the intervention is applied. We see an average improvement of 0.28 points in the bias score across all the datasets.
+> We believe that analyzing attention is crucial for understanding bias in large language models (LLMs); in ambiguous comparative prompting frameworks, it provides insight into how the LLM distributes its focus across different entities, and how this contributes to biased decisions. To this end, we first introduce a metric to quantify the “entity preference” of an LLM. We then propose ATLAS, a technique to localize bias to specific layers of the LLM by analyzing attention scores and then reduce bias by scaling attention in these biased layers. To evaluate our method, we conduct extensive experiments across 3 datasets, 4 models, and 4 baseline approaches. Our experiments demonstrate that bias is concentrated in the later layers, typically around the last third. We also show how ATLAS effectively mitigates bias through targeted interventions without compromising downstream performance and an average increase of only 0.34% in perplexity when the intervention is applied. We see an average improvement of 0.28 points in the bias score across all the datasets.
 
 **摘要(中文)**:
 > 我们认为，分析注意力对于理解大型语言模型（LLM）中的偏见至关重要；在模糊的比较提示框架中，它提供了关于大语言模型如何在不同实体之间分配其重点，以及这如何导致有偏见的决策的见解。为此，我们首先引入一个指标来量化大语言模型的“实体偏好”。然后，我们提出了 ATLAS，一种通过分析注意力分数将偏差定位到 LLM 特定层的技术，然后通过扩展这些偏差层中的注意力来减少偏差。为了评估我们的方法，我们在 3 个数据集、4 个模型和 4 种基线方法中进行了广泛的实验。我们的实验表明，偏差集中在后面的层，通常在最后三分之一左右。我们还展示了 ATLAS 如何通过有针对性的干预措施有效地减轻偏见，而不影响下游绩效，并且在应用干预措施时困惑度平均仅增加 0.34%。我们发现所有数据集的偏差分数平均提高了 0.28 分。
@@ -3718,7 +3718,7 @@
 
 ---
 
-## 233. InductionBench:LLMs Fail in the Simplest Complexity Class
+## 233. InductionBench: LLMs Fail in the Simplest Complexity Class
 
 **类别**: `主会-长文`
 
@@ -3727,7 +3727,7 @@
 **ID**: 2025.acl-long.1287
 
 **摘要(英文)**:
-> Large language models (LLMs) have shown remarkable improvements in reasoning and many existing benchmarks have been addressed by models such as o1 and o3 either fully or partially. However, a majority of these benchmarks emphasize deductive reasoning, including mathematical and coding tasks in which rules such as mathematical axioms or programming syntax are clearly defined, based on which LLMs can plan and apply these rules to arrive at a solution. In contrast,inductive reasoning, where one infers the underlying rules from observed data, remains less explored. Such inductive processes lie at the heart of scientific discovery, as they enable researchers to extract general principles from empirical observations. To assess whether LLMs possess this capacity, we introduceInductionBench, a new benchmark designed to evaluate the inductive reasoning ability of LLMs. Our experimental findings reveal that even the most advanced modelw available struggle to master the simplest complexity classes within the subregular hierarchy of functions, highlighting a notable deficiency in current LLMs’ inductive reasoning capabilities. Coda and data are availablehttps://anonymous.4open.science/r/inductive_reasoning_benchmark-BB2D.
+> Large language models (LLMs) have shown remarkable improvements in reasoning and many existing benchmarks have been addressed by models such as o1 and o3 either fully or partially. However, a majority of these benchmarks emphasize deductive reasoning, including mathematical and coding tasks in which rules such as mathematical axioms or programming syntax are clearly defined, based on which LLMs can plan and apply these rules to arrive at a solution. In contrast, inductive reasoning, where one infers the underlying rules from observed data, remains less explored. Such inductive processes lie at the heart of scientific discovery, as they enable researchers to extract general principles from empirical observations. To assess whether LLMs possess this capacity, we introduce InductionBench, a new benchmark designed to evaluate the inductive reasoning ability of LLMs. Our experimental findings reveal that even the most advanced modelw available struggle to master the simplest complexity classes within the subregular hierarchy of functions, highlighting a notable deficiency in current LLMs’ inductive reasoning capabilities. Coda and data are available https://anonymous.4open.science/r/inductive_reasoning_benchmark-BB2D.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在推理方面显示出显着的改进，并且 o1 和 o3 等模型已完全或部分解决了许多现有基准问题。然而，这些基准大多强调演绎推理，包括数学和编码任务，其中明确定义了数学公理或编程语法等规则，大语言模型可以根据这些规则规划和应用这些规则来得出解决方案。相比之下，归纳推理（即从观察到的数据中推断出基本规则）的探索仍然较少。这种归纳过程是科学发现的核心，因为它们使研究人员能够从经验观察中提取一般原理。为了评估大语言模型是否具备这种能力，我们引入了InductionBench，这是一个旨在评估大语言模型归纳推理能力的新基准。我们的实验结果表明，即使是最先进的模型也很难掌握次规则函数层次结构中最简单的复杂性类别，这凸显了当前大语言模型归纳推理能力的显着缺陷。尾声和数据可获取 https://anonymous.4open.science/r/inducing_reasoning_benchmark-BB2D。
@@ -3766,7 +3766,7 @@
 
 ---
 
-## 236. Colloquial SingaporeanEnglish Style Transfer with Fine-Grained Explainable Control
+## 236. Colloquial Singaporean English Style Transfer with Fine-Grained Explainable Control
 
 **类别**: `主会-长文`
 
@@ -3782,7 +3782,7 @@
 
 ---
 
-## 237. From Informal to Formal – Incorporating and EvaluatingLLMs on Natural Language Requirements to Verifiable Formal Proofs
+## 237. From Informal to Formal – Incorporating and Evaluating LLMs on Natural Language Requirements to Verifiable Formal Proofs
 
 **类别**: `主会-长文`
 
@@ -3798,7 +3798,7 @@
 
 ---
 
-## 238. Exposing the Achilles’ Heel: EvaluatingLLMs Ability to Handle Mistakes in Mathematical Reasoning
+## 238. Exposing the Achilles’ Heel: Evaluating LLMs Ability to Handle Mistakes in Mathematical Reasoning
 
 **类别**: `主会-长文`
 
@@ -3830,7 +3830,7 @@
 
 ---
 
-## 240. Just a Scratch: EnhancingLLMCapabilities for Self-harm Detection through Intent Differentiation and Emoji Interpretation
+## 240. Just a Scratch: Enhancing LLM Capabilities for Self-harm Detection through Intent Differentiation and Emoji Interpretation
 
 **类别**: `主会-长文`
 
@@ -3839,7 +3839,7 @@
 **ID**: 2025.acl-long.1330
 
 **摘要(英文)**:
-> Self-harm detection on social media is critical for early intervention and mental health support, yet remains challenging due to the subtle, context-dependent nature of such expressions. Identifying self-harm intent aids suicide prevention by enabling timely responses, but current large language models (LLMs) struggle to interpret implicit cues in casual language and emojis. This work enhances LLMs’ comprehension of self-harm by distinguishing intent through nuanced language–emoji interplay. We present theCentennialEmojiSensitivityMatrix (CESM-100)—a curated set of 100 emojis with contextual self-harm interpretations—and theSelf-HarmIdentification aNd intentExtraction withSupportive emoji sensitivity (SHINES) dataset, offering detailed annotations for self-harm labels, casual mentions (CMs), and serious intents (SIs). Our unified framework:a) enriches inputs using CESM-100;b) fine-tunes LLMs for multi-task learning—self-harm detection (primary) and CM/SI span detection (auxiliary);c) generate explainable rationales for self-harm predictions. We evaluate the framework on three state-of-the-art LLMs—Llama 3, Mental-Alpaca, and MentalLlama—across zero-shot, few-shot, and fine-tuned scenarios. By coupling intent differentiation with contextual cues, our approach commendably enhances LLM performance in both detection and explanation tasks, effectively addressing the inherent ambiguity in self-harm signals. TheSHINESdataset,CESM-100and codebase are publicly available at: https://www.iitp.ac.in/%7eai-nlp-ml/resources.html#SHINES
+> Self-harm detection on social media is critical for early intervention and mental health support, yet remains challenging due to the subtle, context-dependent nature of such expressions. Identifying self-harm intent aids suicide prevention by enabling timely responses, but current large language models (LLMs) struggle to interpret implicit cues in casual language and emojis. This work enhances LLMs’ comprehension of self-harm by distinguishing intent through nuanced language–emoji interplay. We present the Centennial Emoji Sensitivity Matrix (CESM-100)—a curated set of 100 emojis with contextual self-harm interpretations—and the Self-Harm Identification aNd intent Extraction with Supportive emoji sensitivity (SHINES) dataset, offering detailed annotations for self-harm labels, casual mentions (CMs), and serious intents (SIs). Our unified framework:a) enriches inputs using CESM-100;b) fine-tunes LLMs for multi-task learning—self-harm detection (primary) and CM/SI span detection (auxiliary);c) generate explainable rationales for self-harm predictions. We evaluate the framework on three state-of-the-art LLMs—Llama 3, Mental-Alpaca, and MentalLlama—across zero-shot, few-shot, and fine-tuned scenarios. By coupling intent differentiation with contextual cues, our approach commendably enhances LLM performance in both detection and explanation tasks, effectively addressing the inherent ambiguity in self-harm signals. The SHINES dataset, CESM-100 and codebase are publicly available at: https://www.iitp.ac.in/%7eai-nlp-ml/resources.html#SHINES
 
 **摘要(中文)**:
 > 社交媒体上的自我伤害检测对于早期干预和心理健康支持至关重要，但由于此类表达的微妙性、依赖于情境的性质，仍然具有挑战性。识别自残意图有助于及时做出反应，从而有助于预防自杀，但当前的大型语言模型 (LLM) 很难解释随意语言和表情符号中的隐含提示。这项工作通过微妙的语言与表情符号相互作用来区分意图，从而增强了大语言模型对自残的理解。我们提出了 CentennialEmojiSensitivityMatrix (CESM-100)——一组精选的 100 个表情符号，具有上下文自残解释——以及带有支持性表情符号敏感性的自残识别和意图提取 (SHINES) 数据集，为自残标签、随意提及 (CM) 和严重意图 (SI) 提供详细注释。我们的统一框架：a）使用CESM-100丰富输入；b）微调LLM以进行多任务学习——自残检测（主要）和CM/SI跨度检测（辅助）；c）为自残预测生成可解释的理由。我们在零样本、少样本和微调场景中评估了三个最先进的 Llama（Llama 3、Mental-Alpaca 和 MentalLlama）的框架。通过将意图区分与上下文线索相结合，我们的方法显着提高了大语言模型在检测和解释任务中的表现，有效解决了自残信号固有的模糊性。 SHINES 数据集、CESM-100 和代码库可公开获取：https://www.iitp.ac.in/%7eai-nlp-ml/resources.html#SHINES
@@ -3910,7 +3910,7 @@
 
 ---
 
-## 245. Rethinking the Role of Prompting Strategies inLLMTest-Time Scaling: A Perspective of Probability Theory
+## 245. Rethinking the Role of Prompting Strategies in LLM Test-Time Scaling: A Perspective of Probability Theory
 
 **类别**: `主会-长文`
 
@@ -3919,14 +3919,14 @@
 **ID**: 2025.acl-long.1356
 
 **摘要(英文)**:
-> Recently, scaling test-time compute on Large Language Models (LLM) has garnered wide attention. However, there has been limited investigation of how various reasoning prompting strategies perform as scaling. In this paper, we focus on a standard and realistic scaling setting: majority voting. We systematically conduct experiments on 6 LLMs×8 prompting strategies×6 benchmarks. Experiment results consistently show that as the sampling time and computational overhead increase, complicated prompting strategies with superior initial performance gradually fall behind simple Chain-of-Thought.We analyze this phenomenon and provide theoretical proofs. Additionally, we propose a probabilistic method to efficiently predict scaling performance and identify the best prompting strategy under large sampling times, eliminating the need for resource-intensive inference processes in practical applications.Furthermore, we introduce two ways derived from our theoretical analysis to significantly improve the scaling performance. We hope that our research can promote to re-examine the role of complicated prompting, unleash the potential of simple prompting strategies, and provide new insights for enhancing test-time scaling performance. Code is available at https://github.com/MraDonkey/rethinking_prompting.
+> Recently, scaling test-time compute on Large Language Models (LLM) has garnered wide attention. However, there has been limited investigation of how various reasoning prompting strategies perform as scaling. In this paper, we focus on a standard and realistic scaling setting: majority voting. We systematically conduct experiments on 6 LLMs × 8 prompting strategies × 6 benchmarks. Experiment results consistently show that as the sampling time and computational overhead increase, complicated prompting strategies with superior initial performance gradually fall behind simple Chain-of-Thought.We analyze this phenomenon and provide theoretical proofs. Additionally, we propose a probabilistic method to efficiently predict scaling performance and identify the best prompting strategy under large sampling times, eliminating the need for resource-intensive inference processes in practical applications.Furthermore, we introduce two ways derived from our theoretical analysis to significantly improve the scaling performance. We hope that our research can promote to re-examine the role of complicated prompting, unleash the potential of simple prompting strategies, and provide new insights for enhancing test-time scaling performance. Code is available at https://github.com/MraDonkey/rethinking_prompting.
 
 **摘要(中文)**:
 > 最近，大型语言模型（LLM）上的扩展测试时计算引起了广泛的关注。然而，对于各种推理提示策略如何发挥扩展作用的研究还很有限。在本文中，我们关注标准且现实的缩放设置：多数投票。我们系统地对6个大语言模型×8个激励策略×6个基准进行了实验。实验结果一致表明，随着采样时间和计算开销的增加，初始性能优越的复杂提示策略逐渐落后于简单的思维链。我们分析了这一现象并提供了理论证明。此外，我们提出了一种概率方法来有效预测扩展性能并确定大采样次数下的最佳提示策略，从而消除了实际应用中对资源密集型推理过程的需要。此外，我们介绍了从理论分析中得出的两种方法，以显着提高扩展性能。我们希望我们的研究能够促进重新审视复杂提示的作用，释放简单提示策略的潜力，并为提高测试时间扩展性能提供新的见解。代码可在 https://github.com/MraDonkey/rethinking_prompting 获取。
 
 ---
 
-## 246. Many Heads Are Better Than One: Improved Scientific Idea Generation by ALLM-Based Multi-Agent System
+## 246. Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System
 
 **类别**: `主会-长文`
 
@@ -3974,7 +3974,7 @@
 
 ---
 
-## 249. SpindleKV: A NovelKVCache Reduction Method Balancing Both Shallow and Deep Layers
+## 249. SpindleKV: A Novel KV Cache Reduction Method Balancing Both Shallow and Deep Layers
 
 **类别**: `主会-长文`
 
@@ -3999,7 +3999,7 @@
 **ID**: 2025.acl-long.1382
 
 **摘要(英文)**:
-> How can we quantize large language models while preserving accuracy? Quantization is essential for deploying large language models (LLMs) efficiently. Binary-coding quantization (BCQ) and uniform quantization (UQ) are promising quantization schemes that have strong expressiveness and optimizability, respectively. However, neither scheme leverages both advantages. In this paper, we propose UniQuanF(Unified Quantization with Flexible Mapping), an accurate quantization method for LLMs. UniQuanFharnesses both strong expressiveness and optimizability by unifying the flexible mapping technique in UQ and BCQ’s non-uniform quantization levels. We propose unified initialization, and local and periodic mapping techniques to optimize the parameters in UniQuanFprecisely. After optimization, our unification theorem removes computational and memory overhead, allowing us to utilize the superior accuracy of UniQuanFwithout extra deployment costs induced by the unification. Experimental results demonstrate that UniQuanFoutperforms existing UQ and BCQ methods, achieving up to 4.60% higher accuracy on GSM8K benchmark.
+> How can we quantize large language models while preserving accuracy? Quantization is essential for deploying large language models (LLMs) efficiently. Binary-coding quantization (BCQ) and uniform quantization (UQ) are promising quantization schemes that have strong expressiveness and optimizability, respectively. However, neither scheme leverages both advantages. In this paper, we propose UniQuanF (Unified Quantization with Flexible Mapping), an accurate quantization method for LLMs. UniQuanF harnesses both strong expressiveness and optimizability by unifying the flexible mapping technique in UQ and BCQ’s non-uniform quantization levels. We propose unified initialization, and local and periodic mapping techniques to optimize the parameters in UniQuanF precisely. After optimization, our unification theorem removes computational and memory overhead, allowing us to utilize the superior accuracy of UniQuanF without extra deployment costs induced by the unification. Experimental results demonstrate that UniQuanF outperforms existing UQ and BCQ methods, achieving up to 4.60% higher accuracy on GSM8K benchmark.
 
 **摘要(中文)**:
 > 我们如何在保持准确性的同时量化大型语言模型？量化对于高效部署大型语言模型 (LLM) 至关重要。二进制编码量化（BCQ）和均匀量化（UQ）是有前途的量化方案，分别具有很强的表现力和可优化性。然而，这两种方案都没有利用这两种优点。在本文中，我们提出了 UniQuanF（具有灵活映射的统一量化），这是一种针对 LLM 的精确量化方法。 UniQuanF通过统一 UQ 和 BCQ 的非均匀量化级别中的灵活映射技术，实现了强大的表现力和可优化性。我们提出统一初始化以及局部和周期性映射技术来精确优化 UniQuanF 中的参数。优化后，我们的统一定理消除了计算和内存开销，使我们能够利用 UniQuanF 的卓越准确性，而无需因统一而产生额外的部署成本。实验结果表明，UniQuanFout 优于现有的 UQ 和 BCQ 方法，在 GSM8K 基准上实现了高达 4.60% 的精度提升。
@@ -4038,7 +4038,7 @@
 
 ---
 
-## 253. PIPER: Benchmarking and Prompting Event Reasoning Boundary ofLLMs via Debiasing-Distillation Enhanced Tuning
+## 253. PIPER: Benchmarking and Prompting Event Reasoning Boundary of LLMs via Debiasing-Distillation Enhanced Tuning
 
 **类别**: `主会-长文`
 
@@ -4047,7 +4047,7 @@
 **ID**: 2025.acl-long.1389
 
 **摘要(英文)**:
-> While Large Language Models (LLMs) excel in diverse domains, their validity in event reasoning remains underexplored. Most existing works merely stagnate at assessing LLMs’ event reasoning with a single event relational type or reasoning format, failing to conduct a complete evaluation and provide a practical solution for capability enhancement. In this paper, we proposePIPER, the first comprehensive benchmark forProbingInto thePerformance boundary of LLMs inEventReasoning. Motivated by our evaluation observations and error patterns analysis, we meticulously craft 10K diverse instruction-tuning demonstrations to alleviate event reasoning-oriented data scarcity. Additionally, a novelDebiasing andDistillation-EnhancedSupervisedFine-Tuning (D2E-SFT) strategy is presented, which facilitates adhering to context and fixating significant contextual event information to elevate the event reasoning capability. Specifically,D2E-SFT removes the given sample’s context to construct an imagined sample, subtracting its logits to mitigate the bias of neglecting context and improve contextual faithfulness. To guide the model in emphasizing significant contextual event information,D2E-SFT employs a context-refined sample to achieve self-distillation with the alignment of logits. Extensive experimental results demonstrate the effectiveness of our data and strategy in expanding the performance boundary of event reasoning.
+> While Large Language Models (LLMs) excel in diverse domains, their validity in event reasoning remains underexplored. Most existing works merely stagnate at assessing LLMs’ event reasoning with a single event relational type or reasoning format, failing to conduct a complete evaluation and provide a practical solution for capability enhancement. In this paper, we propose PIPER, the first comprehensive benchmark for Probing Into the Performance boundary of LLMs in Event Reasoning. Motivated by our evaluation observations and error patterns analysis, we meticulously craft 10K diverse instruction-tuning demonstrations to alleviate event reasoning-oriented data scarcity. Additionally, a novel Debiasing and Distillation-Enhanced Supervised Fine-Tuning (D2E-SFT) strategy is presented, which facilitates adhering to context and fixating significant contextual event information to elevate the event reasoning capability. Specifically, D2E-SFT removes the given sample’s context to construct an imagined sample, subtracting its logits to mitigate the bias of neglecting context and improve contextual faithfulness. To guide the model in emphasizing significant contextual event information, D2E-SFT employs a context-refined sample to achieve self-distillation with the alignment of logits. Extensive experimental results demonstrate the effectiveness of our data and strategy in expanding the performance boundary of event reasoning.
 
 **摘要(中文)**:
 > 虽然大型语言模型 (LLM) 在多个领域表现出色，但其在事件推理中的有效性仍未得到充分探索。现有的研究大多停留在以单一的事件关系类型或推理格式来评估大语言模型的事件推理能力，未能进行完整的评估并为能力提升提供切实可行的解决方案。在本文中，我们提出了 PIPER，这是第一个用于探究事件推理大语言模型性能边界的综合基准。在我们的评估观察和错误模式分析的推动下，我们精心制作了 10K 个不同的指令调整演示，以缓解面向事件推理的数据稀缺性。此外，还提出了一种新颖的去偏和蒸馏增强监督微调（D2E-SFT）策略，该策略有助于遵守上下文并固定重要的上下文事件信息，以提升事件推理能力。具体来说，D2E-SFT 删除给定样本的上下文来构建想象的样本，减去其 logits 以减轻忽略上下文的偏差并提高上下文的忠实度。为了引导模型强调重要的上下文事件信息，D2E-SFT 采用上下文细化样本来实现逻辑对齐的自蒸馏。大量的实验结果证明了我们的数据和策略在扩展事件推理的性能边界方面的有效性。
@@ -4070,7 +4070,7 @@
 
 ---
 
-## 255. Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented ConversationalAIThrough Accountability Modeling
+## 255. Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling
 
 **类别**: `主会-长文`
 
@@ -4095,7 +4095,7 @@
 **ID**: 2025.acl-long.1404
 
 **摘要(英文)**:
-> Anonymizing text that contains sensitive information is crucial for a wide range of applications. Existing techniques face the emerging challenges of the re-identification ability of large language models (LLMs), which have shown advanced capability in memorizing detailed information and reasoning over dispersed pieces of patterns to draw conclusions. When defending against LLM-based re-identification, anonymization could jeopardize the utility of the resulting anonymized data in downstream tasks. In general, the interaction between anonymization and data utility requires a deeper understanding within the context of LLMs. In this paper, we propose a framework composed of three key LLM-based components:a privacy evaluator,a utility evaluatorandan optimization component, which work collaboratively to perform anonymization. Extensive experiments demonstrate that the proposed model outperforms existing baselines, showing robustness in reducing the risk of re-identification while preserving greater data utility in downstream tasks. We provide detailed studies on these core modules. To consider large-scale and real-time applications, we investigate the distillation of the anonymization capabilities into lightweight models. All of our code and datasets will be made publicly available at[Github URL].
+> Anonymizing text that contains sensitive information is crucial for a wide range of applications. Existing techniques face the emerging challenges of the re-identification ability of large language models (LLMs), which have shown advanced capability in memorizing detailed information and reasoning over dispersed pieces of patterns to draw conclusions. When defending against LLM-based re-identification, anonymization could jeopardize the utility of the resulting anonymized data in downstream tasks. In general, the interaction between anonymization and data utility requires a deeper understanding within the context of LLMs. In this paper, we propose a framework composed of three key LLM-based components: a privacy evaluator, a utility evaluator and an optimization component, which work collaboratively to perform anonymization. Extensive experiments demonstrate that the proposed model outperforms existing baselines, showing robustness in reducing the risk of re-identification while preserving greater data utility in downstream tasks. We provide detailed studies on these core modules. To consider large-scale and real-time applications, we investigate the distillation of the anonymization capabilities into lightweight models. All of our code and datasets will be made publicly available at [Github URL].
 
 **摘要(中文)**:
 > 对包含敏感信息的文本进行匿名化对于广泛的应用程序至关重要。现有技术面临着大型语言模型（LLM）重新识别能力的新挑战，该模型在记忆详细信息和对分散的模式片段进行推理以得出结论方面表现出了先进的能力。在防御基于 LLM 的重新识别时，匿名化可能会危及所得匿名数据在下游任务中的效用。一般来说，匿名化和数据效用之间的相互作用需要在大语言模型的背景下有更深入的理解。在本文中，我们提出了一个由三个基于 LLM 的关键组件组成的框架：隐私评估器、效用评估器和优化组件，它们协同工作以执行匿名化。大量实验表明，所提出的模型优于现有基线，显示出在降低重新识别风险方面的稳健性，同时在下游任务中保留更大的数据效用。我们提供对这些核心模块的详细研究。为了考虑大规模和实时应用，我们研究了将匿名化功能提炼为轻量级模型。我们所有的代码和数据集都将在 [Github URL] 上公开提供。
@@ -4118,7 +4118,7 @@
 
 ---
 
-## 258. Diversity Explains Inference Scaling Laws: Through a Case Study of MinimumBayes Risk Decoding
+## 258. Diversity Explains Inference Scaling Laws: Through a Case Study of Minimum Bayes Risk Decoding
 
 **类别**: `主会-长文`
 
@@ -4134,7 +4134,7 @@
 
 ---
 
-## 259. HowLLMs Comprehend Temporal Meaning in Narratives: A Case Study in Cognitive Evaluation ofLLMs
+## 259. How LLMs Comprehend Temporal Meaning in Narratives: A Case Study in Cognitive Evaluation of LLMs
 
 **类别**: `主会-长文`
 
@@ -4150,7 +4150,7 @@
 
 ---
 
-## 260. Data Caricatures: On the Representation ofAfricanAmerican Language in Pretraining Corpora
+## 260. Data Caricatures: On the Representation of African American Language in Pretraining Corpora
 
 **类别**: `主会-长文`
 
@@ -4166,7 +4166,7 @@
 
 ---
 
-## 261. DeepReview: ImprovingLLM-based Paper Review with Human-like Deep Thinking Process
+## 261. DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process
 
 **类别**: `主会-长文`
 
@@ -4207,7 +4207,7 @@
 **ID**: 2025.acl-long.1424
 
 **摘要(英文)**:
-> Detecting deviant language such as sexism, or nuanced language such as metaphors or sarcasm, is crucial for enhancing the safety, clarity, and interpretation of social interactions. While existing classifiers deliver strong results on these tasks, they often come with significant computational cost and high data demands. In this work, we proposeClassDistillation (ClaD), a novel training paradigm that targets the core challenge: distilling a small, well-defined target class from a highly diverse and heterogeneous background. ClaD integrates two key innovations: (i) a loss function informed by the structural properties of class distributions, based on Mahalanobis distance, and (ii) an interpretable decision algorithm optimized for class separation. Across three benchmark detection tasks – sexism, metaphor, and sarcasm – ClaD outperforms competitive baselines, and even with smaller language models and orders of magnitude fewer parameters, achieves performance comparable to several large language models. These results demonstrate ClaD as an efficient tool for pragmatic language understanding tasks that require gleaning a small target class from a larger heterogeneous background.
+> Detecting deviant language such as sexism, or nuanced language such as metaphors or sarcasm, is crucial for enhancing the safety, clarity, and interpretation of social interactions. While existing classifiers deliver strong results on these tasks, they often come with significant computational cost and high data demands. In this work, we propose Class Distillation (ClaD), a novel training paradigm that targets the core challenge: distilling a small, well-defined target class from a highly diverse and heterogeneous background. ClaD integrates two key innovations: (i) a loss function informed by the structural properties of class distributions, based on Mahalanobis distance, and (ii) an interpretable decision algorithm optimized for class separation. Across three benchmark detection tasks – sexism, metaphor, and sarcasm – ClaD outperforms competitive baselines, and even with smaller language models and orders of magnitude fewer parameters, achieves performance comparable to several large language models. These results demonstrate ClaD as an efficient tool for pragmatic language understanding tasks that require gleaning a small target class from a larger heterogeneous background.
 
 **摘要(中文)**:
 > 检测性别歧视等异常语言或隐喻或讽刺等微妙语言对于增强社交互动的安全性、清晰度和解释至关重要。虽然现有的分类器在这些任务上提供了很好的结果，但它们通常会带来巨大的计算成本和高数据需求。在这项工作中，我们提出了ClassDistillation（ClaD），这是一种针对核心挑战的新颖训练范式：从高度多样化和异构的背景中提取一个小的、定义明确的目标类。 ClaD 集成了两项关键创新：(i) 基于马哈拉诺比斯距离、由类分布的结构特性告知的损失函数，以及 (ii) 针对类分离优化的可解释决策算法。在性别歧视、隐喻和讽刺这三个基准检测任务中，ClaD 的表现优于竞争基准，即使使用较小的语言模型和数量级较少的参数，其性能也可与几种大型语言模型相媲美。这些结果表明 ClaD 是一种有效的工具，适用于需要从更大的异构背景中收集小目标类的语用语言理解任务。
@@ -4262,7 +4262,7 @@
 
 ---
 
-## 267. The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection inLLMAgents
+## 267. The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents
 
 **类别**: `主会-长文`
 
@@ -4310,7 +4310,7 @@
 
 ---
 
-## 270. FairITales: Evaluation of Fairness inIndian Contexts with a Focus on Bias and Stereotypes
+## 270. FairI Tales: Evaluation of Fairness in Indian Contexts with a Focus on Bias and Stereotypes
 
 **类别**: `主会-长文`
 
@@ -4342,7 +4342,7 @@
 
 ---
 
-## 272. ViGiL3D: A Linguistically Diverse Dataset for 3DVisual Grounding
+## 272. ViGiL3D: A Linguistically Diverse Dataset for 3D Visual Grounding
 
 **类别**: `主会-长文`
 
@@ -4367,14 +4367,14 @@
 **ID**: 2025.acl-long.1475
 
 **摘要(英文)**:
-> Large language models (LLMs) excel at few-shot in-context learning (ICL) without requiring parameter updates. However, as ICL demonstrations increase from a few to many, performance tends to plateau and eventually decline. We identify two primary causes for this trend: the suboptimal negative log-likelihood (NLL) optimization objective and the incremental data noise. To address these issues, we introduceDrICL, a novel optimization method that enhances model performance throughDifferentiatedandReweightingobjectives. Globally, DrICL utilizes differentiated learning to optimize the NLL objective, ensuring that many-shot performance surpasses zero-shot levels. Locally, it dynamically adjusts the weighting of many-shot demonstrations by leveraging cumulative advantages inspired by reinforcement learning, thereby mitigating the impact of noisy data.Recognizing the lack of multi-task datasets with diverse many-shot distributions, we develop theMany-Shot ICL Benchmark(ICL-50)-a large-scale benchmark of 50 tasks that cover shot numbers from 1 to 350 within sequences of up to 8,000 tokens-for both fine-tuning and evaluation purposes.Experimental results demonstrate that LLMs enhanced with DrICL achieve significant improvements in many-shot setups across various tasks, including both in-domain and out-of-domain scenarios.We release the code and dataset hoping to facilitate further research in many-shot ICL.
+> Large language models (LLMs) excel at few-shot in-context learning (ICL) without requiring parameter updates. However, as ICL demonstrations increase from a few to many, performance tends to plateau and eventually decline. We identify two primary causes for this trend: the suboptimal negative log-likelihood (NLL) optimization objective and the incremental data noise. To address these issues, we introduce DrICL, a novel optimization method that enhances model performance through Differentiated and Reweighting objectives. Globally, DrICL utilizes differentiated learning to optimize the NLL objective, ensuring that many-shot performance surpasses zero-shot levels. Locally, it dynamically adjusts the weighting of many-shot demonstrations by leveraging cumulative advantages inspired by reinforcement learning, thereby mitigating the impact of noisy data.Recognizing the lack of multi-task datasets with diverse many-shot distributions, we develop the Many-Shot ICL Benchmark (ICL-50)-a large-scale benchmark of 50 tasks that cover shot numbers from 1 to 350 within sequences of up to 8,000 tokens-for both fine-tuning and evaluation purposes.Experimental results demonstrate that LLMs enhanced with DrICL achieve significant improvements in many-shot setups across various tasks, including both in-domain and out-of-domain scenarios.We release the code and dataset hoping to facilitate further research in many-shot ICL.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 擅长少量上下文学习 (ICL)，无需更新参数。然而，随着 ICL 演示从少数增加到很多，性能趋于稳定并最终下降。我们确定了这种趋势的两个主要原因：次优负对数似然 (NLL) 优化目标和增量数据噪声。为了解决这些问题，我们引入了 DrICL，这是一种新颖的优化方法，可通过微分和重新加权目标来增强模型性能。在全球范围内，DrICL 利用差异化学习来优化 NLL 目标，确保多次射击性能超越零射击水平。在本地，它通过利用强化学习启发的累积优势来动态调整多镜头演示的权重，从而减轻噪声数据的影响。认识到缺乏具有不同多镜头分布的多任务数据集，我们开发了多镜头 ICL 基准 (ICL-50)——一个包含 50 个任务的大规模基准，涵盖最多 8,000 个标记的序列中从 1 到 350 的镜头数量——对于两者微调和评估目的。实验结果表明，使用 DrICL 增强的大语言模型在跨各种任务（包括域内和域外场景）的多镜头设置中实现了显着改进。我们发布代码和数据集，希望能够促进多镜头 ICL 的进一步研究。
 
 ---
 
-## 274. SubLIME: Subset Selection via Rank Correlation Prediction for Data-EfficientLLMEvaluation
+## 274. SubLIME: Subset Selection via Rank Correlation Prediction for Data-Efficient LLM Evaluation
 
 **类别**: `主会-长文`
 
@@ -4406,7 +4406,7 @@
 
 ---
 
-## 276. BenchmarkingLLMs andLLM-based Agents in Practical Vulnerability Detection for Code Repositories
+## 276. Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories
 
 **类别**: `主会-长文`
 
@@ -4431,7 +4431,7 @@
 **ID**: 2025.acl-long.1492
 
 **摘要(英文)**:
-> It is challenging to update Large language models (LLMs) since real-world knowledge evolves. While existing Lifelong Knowledge Editing (LKE) methods efficiently update sequentially incoming edits, they often struggle to precisely overwrite the outdated knowledge with the latest one, resulting in conflicts that hinder LLMs from determining the correct answer. To address thisSerialLifelongKnowledgeEditing (sLKE) problem, wepropose a novel Mixture-of-Knowledge-Experts scheme with anActivation-guidedRoutingMechanism (ARM), which assigns specialized experts to store domain-specific knowledge and ensures that each update completely overwrites old information with the latest data. Furthermore, we introduce a novel sLKE benchmark where answers to the same concept are updated repeatedly, to assess the ability of editing methods to refresh knowledge accurately. Experimental results on both LKE and sLKE benchmarks show that our ARM performs favorably against SOTA knowledge editing methods.
+> It is challenging to update Large language models (LLMs) since real-world knowledge evolves. While existing Lifelong Knowledge Editing (LKE) methods efficiently update sequentially incoming edits, they often struggle to precisely overwrite the outdated knowledge with the latest one, resulting in conflicts that hinder LLMs from determining the correct answer. To address this Serial Lifelong Knowledge Editing (sLKE) problem, wepropose a novel Mixture-of-Knowledge-Experts scheme with an Activation-guided Routing Mechanism (ARM), which assigns specialized experts to store domain-specific knowledge and ensures that each update completely overwrites old information with the latest data. Furthermore, we introduce a novel sLKE benchmark where answers to the same concept are updated repeatedly, to assess the ability of editing methods to refresh knowledge accurately. Experimental results on both LKE and sLKE benchmarks show that our ARM performs favorably against SOTA knowledge editing methods.
 
 **摘要(中文)**:
 > 由于现实世界的知识在不断发展，更新大型语言模型 (LLM) 具有挑战性。虽然现有的终身知识编辑（LKE）方法可以有效地更新连续传入的编辑，但它们通常很难用最新的知识精确地覆盖过时的知识，从而导致冲突，阻碍大语言模型确定正确的答案。为了解决串行终身知识编辑（seriallifelongknowledgeediting，sLKE）问题，我们提出了一种新颖的混合知识专家方案，具有激活引导路由机制（ARM），该方案分配专门的专家来存储特定领域的知识，并确保每次更新都用最新数据完全覆盖旧信息。此外，我们引入了一种新颖的 sLKE 基准，其中同一概念的答案会重复更新，以评估编辑方法准确刷新知识的能力。 LKE 和 sLKE 基准测试的实验结果表明，我们的 ARM 优于 SOTA 知识编辑方法。
@@ -4511,7 +4511,7 @@
 **ID**: 2025.acl-long.1511
 
 **摘要(英文)**:
-> Aerial vision-and-language navigation (VLN) — requiring drones to interpret natural language instructions and navigate complex urban environments — emerges as a critical embodied AI challenge that bridges human-robot interaction, 3D spatial reasoning, and real-world deployment. Although existing ground VLN agents achieved notable results in indoor and outdoor settings, they struggle in aerial VLN due to the absence of predefined navigation graphs and the exponentially expanding action space in long-horizon exploration. In this work, we proposeCityNavAgent, a large language model (LLM)-empowered agent that significantly reduces the navigation complexity for urban aerial VLN. Specifically, we design a hierarchical semantic planning module (HSPM) that decomposes the long-horizon task into sub-goals with different semantic levels. The agent reaches the target progressively by achieving sub-goals with different capacities of the LLM. Additionally, a global memory module storing historical trajectories into a topological graph is developed to simplify navigation for visited targets. Extensive benchmark experiments show that our method achieves state-of-the-art performance with significant improvement. Further experiments demonstrate the effectiveness of different modules of CityNavAgent for aerial VLN in continuous city environments.
+> Aerial vision-and-language navigation (VLN) — requiring drones to interpret natural language instructions and navigate complex urban environments — emerges as a critical embodied AI challenge that bridges human-robot interaction, 3D spatial reasoning, and real-world deployment. Although existing ground VLN agents achieved notable results in indoor and outdoor settings, they struggle in aerial VLN due to the absence of predefined navigation graphs and the exponentially expanding action space in long-horizon exploration. In this work, we propose CityNavAgent, a large language model (LLM)-empowered agent that significantly reduces the navigation complexity for urban aerial VLN. Specifically, we design a hierarchical semantic planning module (HSPM) that decomposes the long-horizon task into sub-goals with different semantic levels. The agent reaches the target progressively by achieving sub-goals with different capacities of the LLM. Additionally, a global memory module storing historical trajectories into a topological graph is developed to simplify navigation for visited targets. Extensive benchmark experiments show that our method achieves state-of-the-art performance with significant improvement. Further experiments demonstrate the effectiveness of different modules of CityNavAgent for aerial VLN in continuous city environments.
 
 **摘要(中文)**:
 > 空中视觉和语言导航（VLN）——要求无人机解释自然语言指令并在复杂的城市环境中导航——成为连接人机交互、3D 空间推理和现实世界部署的关键人工智能挑战。尽管现有的地面 VLN 智能体在室内和室外环境中取得了显着的成果，但由于缺乏预定义的导航图以及长视距探索中行动空间呈指数级扩展，它们在空中 VLN 中表现不佳。在这项工作中，我们提出了 CityNavAgent，这是一种大型语言模型 (LLM) 授权的代理，可显着降低城市航空 VLN 的导航复杂性。具体来说，我们设计了一个分层语义规划模块（HSPM），它将长期任务分解为具有不同语义级别的子目标。代理人通过大语言模型不同能力实现子目标，逐步达到目标。此外，还开发了将历史轨迹存储到拓扑图中的全局内存模块，以简化对访问目标的导航。大量的基准实验表明，我们的方法实现了最先进的性能，并取得了显着的改进。进一步的实验证明了 CityNavAgent 不同模块在连续城市环境中用于空中 VLN 的有效性。
@@ -4582,7 +4582,7 @@
 
 ---
 
-## 287. Unintended Harms of Value-AlignedLLMs: Psychological and Empirical Insights
+## 287. Unintended Harms of Value-Aligned LLMs: Psychological and Empirical Insights
 
 **类别**: `主会-长文`
 
@@ -4614,7 +4614,7 @@
 
 ---
 
-## 289. TiC-LM: A Web-Scale Benchmark for Time-ContinualLLMPretraining
+## 289. TiC-LM: A Web-Scale Benchmark for Time-Continual LLM Pretraining
 
 **类别**: `主会-长文`
 
@@ -4630,7 +4630,7 @@
 
 ---
 
-## 290. Low-Bit Quantization Favors UndertrainedLLMs
+## 290. Low-Bit Quantization Favors Undertrained LLMs
 
 **类别**: `主会-长文`
 
@@ -4639,7 +4639,7 @@
 **ID**: 2025.acl-long.1555
 
 **摘要(英文)**:
-> Low-bit quantization improves machine learning model efficiency but surprisingly favors undertrained large language models (LLMs). Larger models or those trained on fewer tokens exhibit less quantization-induced degradation (QiD), while smaller, well-trained models face significant performance losses. To gain deeper insights into this trend, we study over 1500+ quantized LLM checkpoints of various sizes and at different training levels (undertrained or fully trained) in a controlled setting, deriving scaling laws for understanding the relationship between QiD and factors: the number of training tokens, model size and bit width.With our derived scaling laws, we propose a novel perspective that we can use QiD to measure an LLM’s training levels and determine the number of training tokens required for fully training LLMs of various sizes. Moreover, we use the scaling laws to predict the quantization performance of different-sized LLMs trained with tokens. Our projection shows that the low-bit quantization performance of future models, which are expected to be trained with over\textcolor{red}{100~trillion}tokens, may NOT be desirable. This poses a potential challenge for low-bit quantization in the future and highlights the need for awareness of a model’s training level when evaluating low-bit quantization research. To facilitate future research on this problem, we release all the 1500+ quantized checkpoints used in this work at https://huggingface.co/Xu-Ouyang.
+> Low-bit quantization improves machine learning model efficiency but surprisingly favors undertrained large language models (LLMs). Larger models or those trained on fewer tokens exhibit less quantization-induced degradation (QiD), while smaller, well-trained models face significant performance losses. To gain deeper insights into this trend, we study over 1500+ quantized LLM checkpoints of various sizes and at different training levels (undertrained or fully trained) in a controlled setting, deriving scaling laws for understanding the relationship between QiD and factors: the number of training tokens, model size and bit width.With our derived scaling laws, we propose a novel perspective that we can use QiD to measure an LLM’s training levels and determine the number of training tokens required for fully training LLMs of various sizes. Moreover, we use the scaling laws to predict the quantization performance of different-sized LLMs trained with tokens. Our projection shows that the low-bit quantization performance of future models, which are expected to be trained with over \textcolor{red}{100~trillion} tokens, may NOT be desirable. This poses a potential challenge for low-bit quantization in the future and highlights the need for awareness of a model’s training level when evaluating low-bit quantization research. To facilitate future research on this problem, we release all the 1500+ quantized checkpoints used in this work at https://huggingface.co/Xu-Ouyang.
 
 **摘要(中文)**:
 > 低位量化提高了机器学习模型的效率，但令人惊讶的是，它有利于训练不足的大型语言模型 (LLM)。较大的模型或在较少标记上训练的模型表现出较少的量化引起的退化（QiD），而较小的、训练有素的模型则面临显着的性能损失。为了更深入地了解这一趋势，我们在受控环境中研究了超过 1500 个不同大小和不同训练水平（训练不足或完全训练）的量化 LLM 检查点，推导了缩放法则来理解 QiD 和因素之间的关系：训练令牌的数量、模型大小和位宽。通过我们导出的缩放法则，我们提出了一个新颖的视角，即我们可以使用 QiD 来衡量 LLM 的训练水平，并确定充分训练各种 LLM 所需的训练令牌数量。尺寸。此外，我们使用缩放定律来预测使用令牌训练的不同大小的 LLM 的量化性能。我们的预测表明，预计使用超过 \textcolor{red}{100~trillion} 令牌进行训练的未来模型的低位量化性能可能并不理想。这对未来的低比特量化提出了潜在的挑战，并强调在评估低比特量化研究时需要了解模型的训练水平。为了方便未来对该问题的研究，我们在 https://huggingface.co/Xu-Ouyang 上发布了本工作中使用的所有 1500 多个量化检查点。
@@ -4662,7 +4662,7 @@
 
 ---
 
-## 292. La Leaderboard: A Large Language Model Leaderboard forSpanish Varieties and Languages ofSpain andLatinAmerica
+## 292. La Leaderboard: A Large Language Model Leaderboard for Spanish Varieties and Languages of Spain and Latin America
 
 **类别**: `主会-长文`
 
@@ -4710,7 +4710,7 @@
 
 ---
 
-## 295. Palm: A Culturally Inclusive and Linguistically Diverse Dataset forArabicLLMs
+## 295. Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs
 
 **类别**: `主会-长文`
 
@@ -4783,14 +4783,14 @@
 **ID**: 2025.acl-long.1600
 
 **摘要(英文)**:
-> We explore the ability of large language models (LLMs) to engage in subtle deception through strategically phrasing and intentionally manipulating information. This harmful behavior can be hard to detect, unlike blatant lying or unintentional hallucination. We build a simple testbed mimicking a legislative environment where a corporatelobbyistmodule is proposing amendments to bills that benefit a specific company while evading identification of this benefactor. We use real-world legislative bills matched with potentially affected companies to ground these interactions. Our results show that LLM lobbyists can draft subtle phrasing to avoid such identification by strong LLM-based detectors. Further optimization of the phrasing using LLM-based re-planning and re-sampling increases deception rates by up to 40 percentage points.Our human evaluations to verify the quality of deceptive generations and their retention of self-serving intent show significant coherence with our automated metrics and also help in identifying certain strategies of deceptive phrasing.This study highlights the risk of LLMs’ capabilities for strategic phrasing through seemingly neutral language to attain self-serving goals. This calls for future research to uncover and protect against such subtle deception.
+> We explore the ability of large language models (LLMs) to engage in subtle deception through strategically phrasing and intentionally manipulating information. This harmful behavior can be hard to detect, unlike blatant lying or unintentional hallucination. We build a simple testbed mimicking a legislative environment where a corporate lobbyist module is proposing amendments to bills that benefit a specific company while evading identification of this benefactor. We use real-world legislative bills matched with potentially affected companies to ground these interactions. Our results show that LLM lobbyists can draft subtle phrasing to avoid such identification by strong LLM-based detectors. Further optimization of the phrasing using LLM-based re-planning and re-sampling increases deception rates by up to 40 percentage points.Our human evaluations to verify the quality of deceptive generations and their retention of self-serving intent show significant coherence with our automated metrics and also help in identifying certain strategies of deceptive phrasing.This study highlights the risk of LLMs’ capabilities for strategic phrasing through seemingly neutral language to attain self-serving goals. This calls for future research to uncover and protect against such subtle deception.
 
 **摘要(中文)**:
 > 我们探索大型语言模型（LLM）通过策略性措辞和有意操纵信息来进行微妙欺骗的能力。与公然撒谎或无意识的幻觉不同，这种有害行为很难被发现。我们构建了一个模拟立法环境的简单测试平台，其中企业游说模块提出对特定公司有利的法案修正案，同时避免识别该捐助者。我们使用与可能受影响的公司相匹配的现实世界立法法案来支撑这些互动。我们的结果表明，大语言模型游说者可以起草微妙的措辞，以避免被基于大语言模型的强大检测器识别。使用基于大语言模型的重新规划和重新采样对措辞进行进一步优化，可将欺骗率提高高达 40 个百分点。我们对欺骗性一代的质量及其对自私意图的保留进行的人工评估显示出与我们的自动化指标的显着一致性，并且还有助于识别某些欺骗性措辞策略。这项研究强调了大语言模型通过看似中性的语言进行战略措辞以实现自私目标的能力的风险。这就需要未来的研究来发现并防止这种微妙的欺骗。
 
 ---
 
-## 300. TowardsLLM-powered Attentive Listener: A Pragmatic Approach through Quantity Self-Repair
+## 300. Towards LLM-powered Attentive Listener: A Pragmatic Approach through Quantity Self-Repair
 
 **类别**: `主会-短文`
 
@@ -4838,7 +4838,7 @@
 
 ---
 
-## 303. Leveraging Human Production-Interpretation Asymmetries to TestLLMCognitive Plausibility
+## 303. Leveraging Human Production-Interpretation Asymmetries to Test LLM Cognitive Plausibility
 
 **类别**: `主会-短文`
 
@@ -4854,7 +4854,7 @@
 
 ---
 
-## 304. LLMs instead of Human Judges? A Large Scale Empirical Study across 20NLPEvaluation Tasks
+## 304. LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks
 
 **类别**: `主会-短文`
 
@@ -4879,7 +4879,7 @@
 **ID**: 2025.acl-short.21
 
 **摘要(英文)**:
-> Efficient preference optimization algorithms such as Direct Preference Optimization (DPO) have become a popular approach in aligning large language models (LLMs) with human preferences. These algorithms implicitly treat the LLM as a reward model, and focus on training it to correct misranked preference pairs. However, recent work (CITATION) empirically finds that DPO trainingrarely improves these misranked preference pairs, despite its gradient emphasizing on these cases. We introduce FocalPO, a DPO variant that insteaddown-weighsmisranked preference pairs and prioritizes enhancing the model’s understanding of pairs that it can already rank correctly. Inspired by Focal Loss used in vision tasks, FocalPO achieves this by adding a modulating factor to dynamically scale DPO loss. Our experiment demonstrates that FocalPO surpasses DPO and its variants on popular benchmarks like Alpaca Eval 2.0 and Arena-Hard using Mistral-Base-7B and Llama-3-Instruct-8B, with the introduced hyperparameter fixed. Additionally, we empirically reveals how FocalPO affects training on correct and incorrect sample groups, further underscoring its effectiveness.
+> Efficient preference optimization algorithms such as Direct Preference Optimization (DPO) have become a popular approach in aligning large language models (LLMs) with human preferences. These algorithms implicitly treat the LLM as a reward model, and focus on training it to correct misranked preference pairs. However, recent work (CITATION) empirically finds that DPO training rarely improves these misranked preference pairs, despite its gradient emphasizing on these cases. We introduce FocalPO, a DPO variant that instead down-weighs misranked preference pairs and prioritizes enhancing the model’s understanding of pairs that it can already rank correctly. Inspired by Focal Loss used in vision tasks, FocalPO achieves this by adding a modulating factor to dynamically scale DPO loss. Our experiment demonstrates that FocalPO surpasses DPO and its variants on popular benchmarks like Alpaca Eval 2.0 and Arena-Hard using Mistral-Base-7B and Llama-3-Instruct-8B, with the introduced hyperparameter fixed. Additionally, we empirically reveals how FocalPO affects training on correct and incorrect sample groups, further underscoring its effectiveness.
 
 **摘要(中文)**:
 > 直接偏好优化 (DPO) 等高效偏好优化算法已成为使大型语言模型 (LLM) 与人类偏好保持一致的流行方法。这些算法隐式地将 LLM 视为奖励模型，并专注于对其进行训练以纠正排名错误的偏好对。然而，最近的工作 (CITATION) 凭经验发现，DPO 训练很少改善这些排名错误的偏好对，尽管它的梯度强调这些情况。我们引入了 FocalPO，这是一种 DPO 变体，它会降低错误排名的偏好对的权重，并优先考虑增强模型对已经可以正确排名的偏好对的理解。受视觉任务中使用的 Focal Loss 的启发，FocalPO 通过添加调制因子来动态缩放 DPO 损失来实现这一目标。我们的实验表明，FocalPO 在使用 Mistral-Base-7B 和 Llama-3-Instruct-8B 的流行基准（如 Alpaca Eval 2.0 和 Arena-Hard）上超越了 DPO 及其变体，并固定了引入的超参数。此外，我们还根据经验揭示了 FocalPO 如何影响正确和错误样本组的训练，进一步强调了其有效性。
@@ -4934,7 +4934,7 @@
 
 ---
 
-## 309. GenKnowSub: Improving Modularity and Reusability ofLLMs through General Knowledge Subtraction
+## 309. GenKnowSub: Improving Modularity and Reusability of LLMs through General Knowledge Subtraction
 
 **类别**: `主会-短文`
 
@@ -4950,7 +4950,7 @@
 
 ---
 
-## 310. Mitigating Posterior Salience Attenuation in Long-ContextLLMs with Positional Contrastive Decoding
+## 310. Mitigating Posterior Salience Attenuation in Long-Context LLMs with Positional Contrastive Decoding
 
 **类别**: `主会-短文`
 
@@ -4966,7 +4966,7 @@
 
 ---
 
-## 311. TigerLLM- A Family ofBangla Large Language Models
+## 311. TigerLLM - A Family of Bangla Large Language Models
 
 **类别**: `主会-短文`
 
@@ -4982,7 +4982,7 @@
 
 ---
 
-## 312. RevisitingLLMs as Zero-Shot Time Series Forecasters: Small Noise Can Break Large Models
+## 312. Revisiting LLMs as Zero-Shot Time Series Forecasters: Small Noise Can Break Large Models
 
 **类别**: `主会-短文`
 
@@ -5014,7 +5014,7 @@
 
 ---
 
-## 314. CanLLMs Generate High-Quality Test Cases for Algorithm Problems?TestCase-Eval: A Systematic Evaluation of Fault Coverage and Exposure
+## 314. Can LLMs Generate High-Quality Test Cases for Algorithm Problems? TestCase-Eval: A Systematic Evaluation of Fault Coverage and Exposure
 
 **类别**: `主会-短文`
 
@@ -5030,7 +5030,7 @@
 
 ---
 
-## 315. TreeCut: A Synthetic Unanswerable Math Word Problem Dataset forLLMHallucination Evaluation
+## 315. TreeCut: A Synthetic Unanswerable Math Word Problem Dataset for LLM Hallucination Evaluation
 
 **类别**: `主会-短文`
 
@@ -5039,14 +5039,14 @@
 **ID**: 2025.acl-short.84
 
 **摘要(英文)**:
-> Large language models (LLMs) now achieve near-human performance on standard math word problem benchmarks (e.g., GSM8K), yet their true reasoning ability remains disputed. A key concern is that models often produce confident, yet unfounded, answers to unanswerable problems. We introduce TreeCut, a synthetic dataset that systematically generates infinite unanswerable math word problems and their answerable counterparts, by representing each question as a tree and removing chosen necessary conditions. Experiments show TreeCut effectively induce hallucinations in large language models, including GPT-4o and o3-mini, with rates of 64% and 44% in their respective worst-case scenarios under zero-shot setting. Further analysis highlights that deeper or more complex trees, composite item names, and removing necessary condition near the middle of a path all increase the likelihood of hallucinations, underscoring the persistent challenges LLMs face in identifying unanswerable math problems. The dataset generation code and sample data are available athttps://github.com/j-bagel/treecut-math.
+> Large language models (LLMs) now achieve near-human performance on standard math word problem benchmarks (e.g., GSM8K), yet their true reasoning ability remains disputed. A key concern is that models often produce confident, yet unfounded, answers to unanswerable problems. We introduce TreeCut, a synthetic dataset that systematically generates infinite unanswerable math word problems and their answerable counterparts, by representing each question as a tree and removing chosen necessary conditions. Experiments show TreeCut effectively induce hallucinations in large language models, including GPT-4o and o3-mini, with rates of 64% and 44% in their respective worst-case scenarios under zero-shot setting. Further analysis highlights that deeper or more complex trees, composite item names, and removing necessary condition near the middle of a path all increase the likelihood of hallucinations, underscoring the persistent challenges LLMs face in identifying unanswerable math problems. The dataset generation code and sample data are available at https://github.com/j-bagel/treecut-math.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 现在在标准数学应用题基准（例如 GSM8K）上实现了接近人类的表现，但其真正的推理能力仍然存在争议。一个关键问题是，模型通常会为无法回答的问题提供自信但毫无根据的答案。我们引入了 TreeCut，这是一个综合数据集，通过将每个问题表示为一棵树并删除选定的必要条件，系统地生成无限个无法回答的数学应用题及其可回答的对应问题。实验表明，TreeCut 在大型语言模型（包括 GPT-4o 和 o3-mini）中能够有效诱发幻觉，在零样本设置下，最坏情况下的幻觉率分别为 64% 和 44%。进一步的分析强调，更深或更复杂的树、复合项目名称以及删除路径中间附近的必要条件都会增加产生幻觉的可能性，强调大语言模型在识别无法解答的数学问题时面临的持续挑战。数据集生成代码和示例数据可在 https://github.com/j-bagel/treecut-math 获取。
 
 ---
 
-## 316. ShouldIBelieve in What MedicalAISays? AChinese Benchmark for Medication Based on Knowledge and Reasoning
+## 316. Should I Believe in What Medical AI Says? A Chinese Benchmark for Medication Based on Knowledge and Reasoning
 
 **类别**: `主会-短文`
 
@@ -5094,7 +5094,7 @@
 
 ---
 
-## 319. PEIRCE: Unifying Material and Formal Reasoning viaLLM-Driven Neuro-Symbolic Refinement
+## 319. PEIRCE: Unifying Material and Formal Reasoning via LLM-Driven Neuro-Symbolic Refinement
 
 **类别**: `系统演示`
 
@@ -5126,7 +5126,7 @@
 
 ---
 
-## 321. AutoAlign: Get YourLLMAligned with Minimal Annotations
+## 321. AutoAlign: Get Your LLM Aligned with Minimal Annotations
 
 **类别**: `系统演示`
 
@@ -5142,7 +5142,7 @@
 
 ---
 
-## 322. GenGOUltra: anLLM-poweredACLPaper Explorer
+## 322. GenGO Ultra: an LLM-powered ACL Paper Explorer
 
 **类别**: `系统演示`
 
@@ -5158,7 +5158,7 @@
 
 ---
 
-## 323. ADEPT-SQL: A High-performance Text-to-SQLApplication for Real-World Enterprise-Level Databases
+## 323. ADEPT-SQL: A High-performance Text-to-SQL Application for Real-World Enterprise-Level Databases
 
 **类别**: `系统演示`
 
@@ -5174,7 +5174,7 @@
 
 ---
 
-## 324. VeriMinder: Mitigating Analytical Vulnerabilities inNL2SQL
+## 324. VeriMinder: Mitigating Analytical Vulnerabilities in NL2SQL
 
 **类别**: `系统演示`
 
@@ -5238,7 +5238,7 @@
 
 ---
 
-## 328. Making Sense ofKorean Sentences: A Comprehensive Evaluation ofLLMs throughKoSEnd Dataset
+## 328. Making Sense of Korean Sentences: A Comprehensive Evaluation of LLMs through KoSEnd Dataset
 
 **类别**: `学生研讨会`
 
@@ -5254,7 +5254,7 @@
 
 ---
 
-## 329. A Dual-Layered Evaluation of Geopolitical and Cultural Bias inLLMs
+## 329. A Dual-Layered Evaluation of Geopolitical and Cultural Bias in LLMs
 
 **类别**: `学生研讨会`
 
@@ -5270,7 +5270,7 @@
 
 ---
 
-## 330. LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-SourceAILibraries
+## 330. LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries
 
 **类别**: `学生研讨会`
 
@@ -5286,7 +5286,7 @@
 
 ---
 
-## 331. Can a Large Language Model Keep My Secrets? A Study onLLM-Controlled Agents
+## 331. Can a Large Language Model Keep My Secrets? A Study on LLM-Controlled Agents
 
 **类别**: `学生研讨会`
 
@@ -5302,7 +5302,7 @@
 
 ---
 
-## 332. AreLLMs Truly Graph-Savvy? A Comprehensive Evaluation of Graph Generation
+## 332. Are LLMs Truly Graph-Savvy? A Comprehensive Evaluation of Graph Generation
 
 **类别**: `学生研讨会`
 
@@ -5334,7 +5334,7 @@
 
 ---
 
-## 334. BuildingJapanese Creativity Benchmarks and Applying them to EnhanceLLMCreativity
+## 334. Building Japanese Creativity Benchmarks and Applying them to Enhance LLM Creativity
 
 **类别**: `学生研讨会`
 
@@ -5350,7 +5350,7 @@
 
 ---
 
-## 335. GerMedIQ: A Resource for Simulated and Synthesized Anamnesis Interview Responses inGerman
+## 335. GerMedIQ: A Resource for Simulated and Synthesized Anamnesis Interview Responses in German
 
 **类别**: `学生研讨会`
 
@@ -5366,7 +5366,7 @@
 
 ---
 
-## 336. RusConText Benchmark: ARussian Language Evaluation Benchmark for Understanding Context
+## 336. RusConText Benchmark: A Russian Language Evaluation Benchmark for Understanding Context
 
 **类别**: `学生研讨会`
 
@@ -5382,7 +5382,7 @@
 
 ---
 
-## 337. Human-AICollaboration: HowAIs Augment Human Teammates
+## 337. Human-AI Collaboration: How AIs Augment Human Teammates
 
 **类别**: `教程`
 
@@ -5398,7 +5398,7 @@
 
 ---
 
-## 338. Speculative Reward Model Boosts Decision Making Ability ofLLMs Cost-Effectively
+## 338. Speculative Reward Model Boosts Decision Making Ability of LLMs Cost-Effectively
 
 **类别**: `工业Track`
 
@@ -5430,7 +5430,7 @@
 
 ---
 
-## 340. LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-StepE-Commerce Payment Fraud Risk Detection
+## 340. LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection
 
 **类别**: `工业Track`
 
@@ -5446,7 +5446,7 @@
 
 ---
 
-## 341. CoAlign: Uncertainty Calibration ofLLMfor Geospatial Repartition
+## 341. CoAlign: Uncertainty Calibration of LLM for Geospatial Repartition
 
 **类别**: `工业Track`
 
@@ -5471,7 +5471,7 @@
 **ID**: 2025.acl-industry.20
 
 **摘要(英文)**:
-> The vast portion of workloads employing LLMs involves answering questions grounded on PDF or scanned content. We introduce the Arctic-TILT achieving accuracy on par with models 1000×its size on these use cases. It can be finetuned and deployed on a single 24GB GPU, lowering operational costs while processing rich documents with up to 400k tokens. The model establishes state-of-the-art results on seven diverse Document Understanding benchmarks, as well as provides reliable confidence scores and quick inference, essential for processing files in large-scale or time-sensitive enterprise environments. We release Arctic-TILT weights and an efficient vLLM-based implementation on a permissive license.
+> The vast portion of workloads employing LLMs involves answering questions grounded on PDF or scanned content. We introduce the Arctic-TILT achieving accuracy on par with models 1000× its size on these use cases. It can be finetuned and deployed on a single 24GB GPU, lowering operational costs while processing rich documents with up to 400k tokens. The model establishes state-of-the-art results on seven diverse Document Understanding benchmarks, as well as provides reliable confidence scores and quick inference, essential for processing files in large-scale or time-sensitive enterprise environments. We release Arctic-TILT weights and an efficient vLLM-based implementation on a permissive license.
 
 **摘要(中文)**:
 > 使用大语言模型的大部分工作量涉及回答基于 PDF 或扫描内容的问题。我们推出的 Arctic-TILT 在这些用例中的精度与 1000 倍其尺寸的模型相当。它可以在单个 24GB GPU 上进行微调和部署，从而降低运营成本，同时处理具有多达 400k 令牌的丰富文档。该模型在七个不同的文档理解基准上建立了最先进的结果，并提供可靠的置信度评分和快速推理，这对于在大规模或时间敏感的企业环境中处理文件至关重要。我们在许可的基础上发布了 Arctic-TILT 权重和基于 vLLM 的高效实施。
@@ -5510,7 +5510,7 @@
 
 ---
 
-## 345. LexGenie: Automated Generation of Structured Reports forEuropean Court of Human Rights Case Law
+## 345. LexGenie: Automated Generation of Structured Reports for European Court of Human Rights Case Law
 
 **类别**: `工业Track`
 
@@ -5526,7 +5526,7 @@
 
 ---
 
-## 346. LEAP&LEAN: Look-ahead Planning and Agile Navigation forLLMAgents
+## 346. LEAP & LEAN: Look-ahead Planning and Agile Navigation for LLM Agents
 
 **类别**: `工业Track`
 
@@ -5542,7 +5542,7 @@
 
 ---
 
-## 347. EnhancingLLM-as-a-Judge through Active-Sampling-based Prompt Optimization
+## 347. Enhancing LLM-as-a-Judge through Active-Sampling-based Prompt Optimization
 
 **类别**: `工业Track`
 
@@ -5558,7 +5558,7 @@
 
 ---
 
-## 348. SQLGenie: A PracticalLLMbased System for Reliable and EfficientSQLGeneration
+## 348. SQLGenie: A Practical LLM based System for Reliable and Efficient SQL Generation
 
 **类别**: `工业Track`
 
@@ -5567,14 +5567,14 @@
 **ID**: 2025.acl-industry.71
 
 **摘要(英文)**:
-> Large Language Models (LLMs) enable natural language to SQL conversion, allowing users to query databases without SQL expertise. However, generating accurate, efficient queries is challenging due to ambiguous intent, domain knowledge requirements, and database constraints. Extensive reasoning improves SQL quality but increases computational costs and latency. We propose SQLGenie, a practical system for reliable SQL generation. It consists of three components: (1)Table Onboarder, which analyzes new tables, optimizes indexing, partitions data, identifies foreign key relationships, and stores schema details for SQL generation; (2)SQL Generator, an LLM-based system producing accurate SQL; and (3)Feedback Augmentation, which filters correct query-SQL pairs, leverages multiple LLM agents for complex SQL, and stores verified examples. SQLGenie achieves state-of-the-art performance on public benchmarks (92.8% execution accuracy on WikiSQL, 82.1% of Spider, 73.8% on BIRD) and internal datasets, surpassing the best single-LLM baseline by 21.5% and the strongest pipeline competitor by 5.3%. Its hybrid variant optimally balances accuracy and efficiency, reducing generation time by 64% compared to traditional multi-LLM approaches while maintaining competitive accuracy.
+> Large Language Models (LLMs) enable natural language to SQL conversion, allowing users to query databases without SQL expertise. However, generating accurate, efficient queries is challenging due to ambiguous intent, domain knowledge requirements, and database constraints. Extensive reasoning improves SQL quality but increases computational costs and latency. We propose SQLGenie, a practical system for reliable SQL generation. It consists of three components: (1) Table Onboarder, which analyzes new tables, optimizes indexing, partitions data, identifies foreign key relationships, and stores schema details for SQL generation; (2) SQL Generator, an LLM-based system producing accurate SQL; and (3) Feedback Augmentation, which filters correct query-SQL pairs, leverages multiple LLM agents for complex SQL, and stores verified examples. SQLGenie achieves state-of-the-art performance on public benchmarks (92.8% execution accuracy on WikiSQL, 82.1% of Spider, 73.8% on BIRD) and internal datasets, surpassing the best single-LLM baseline by 21.5% and the strongest pipeline competitor by 5.3%. Its hybrid variant optimally balances accuracy and efficiency, reducing generation time by 64% compared to traditional multi-LLM approaches while maintaining competitive accuracy.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 支持自然语言到 SQL 的转换，允许用户在没有 SQL 专业知识的情况下查询数据库。然而，由于意图不明确、领域知识要求和数据库限制，生成准确、高效的查询具有挑战性。广泛推理可提高 SQL 质量，但会增加计算成本和延迟。我们提出 SQLGenie，一个用于可靠 SQL 生成的实用系统。它由三个组件组成：（1）Table Onboarder，分析新表、优化索引、分区数据、识别外键关系并存储用于 SQL 生成的架构详细信息； (2)SQL Generator，一个基于LLM的系统，生成准确的SQL； (3)反馈增强，过滤正确的查询-SQL对，利用多个LLM代理来处理复杂的SQL，并存储经过验证的示例。 SQLGenie 在公共基准测试（WikiSQL 上的执行准确度为 92.8%、Spider 的执行准确度为 82.1%、BIRD 的执行准确度为 73.8%）和内部数据集上实现了最先进的性能，比最好的单一 LLM 基准高出 21.5%，比最强的管道竞争对手高出 5.3%。其混合变体最佳地平衡了准确性和效率，与传统的多 LLM 方法相比，生成时间减少了 64%，同时保持了有竞争力的准确性。
 
 ---
 
-## 349. Domain Adaptation of FoundationLLMs for e-Commerce
+## 349. Domain Adaptation of Foundation LLMs for e-Commerce
 
 **类别**: `工业Track`
 
@@ -5590,7 +5590,7 @@
 
 ---
 
-## 350. OccuTriage: AnAIAgent Orchestration Framework for Occupational Health Triage Prediction
+## 350. OccuTriage: An AI Agent Orchestration Framework for Occupational Health Triage Prediction
 
 **类别**: `工业Track`
 
@@ -5622,7 +5622,7 @@
 
 ---
 
-## 352. ENGinius: A BilingualLLMOptimized for Plant Construction Engineering
+## 352. ENGinius: A Bilingual LLM Optimized for Plant Construction Engineering
 
 **类别**: `工业Track`
 
@@ -5638,7 +5638,7 @@
 
 ---
 
-## 353. TaDA: Training-free recipe for Decoding with AdaptiveKVCache Compression and Mean-centering
+## 353. TaDA: Training-free recipe for Decoding with Adaptive KV Cache Compression and Mean-centering
 
 **类别**: `工业Track`
 
@@ -5654,7 +5654,7 @@
 
 ---
 
-## 354. Unveiling Dual Quality in Product Reviews: AnNLP-Based Approach
+## 354. Unveiling Dual Quality in Product Reviews: An NLP-Based Approach
 
 **类别**: `工业Track`
 
@@ -5686,7 +5686,7 @@
 
 ---
 
-## 356. Detecting and Mitigating Challenges in Zero-Shot Video Summarization with VideoLLMs
+## 356. Detecting and Mitigating Challenges in Zero-Shot Video Summarization with Video LLMs
 
 **类别**: `Findings`
 
@@ -5750,7 +5750,7 @@
 
 ---
 
-## 360. Distance between Relevant Information Pieces Causes Bias in Long-ContextLLMs
+## 360. Distance between Relevant Information Pieces Causes Bias in Long-Context LLMs
 
 **类别**: `Findings`
 
@@ -5782,7 +5782,7 @@
 
 ---
 
-## 362. PARSQL: Enhancing Text-to-SQLthroughSQLParsing and Reasoning
+## 362. PARSQL: Enhancing Text-to-SQL through SQL Parsing and Reasoning
 
 **类别**: `Findings`
 
@@ -5910,7 +5910,7 @@
 
 ---
 
-## 370. EXECUTE: A Multilingual Benchmark forLLMToken Understanding
+## 370. EXECUTE: A Multilingual Benchmark for LLM Token Understanding
 
 **类别**: `Findings`
 
@@ -5990,7 +5990,7 @@
 
 ---
 
-## 375. Adaptive-VP: A Framework forLLM-Based Virtual Patients that Adapts to Trainees’ Dialogue to Facilitate Nurse Communication Training
+## 375. Adaptive-VP: A Framework for LLM-Based Virtual Patients that Adapts to Trainees’ Dialogue to Facilitate Nurse Communication Training
 
 **类别**: `Findings`
 
@@ -6038,7 +6038,7 @@
 
 ---
 
-## 378. ARC‘Challenge’ Is Not That Challenging
+## 378. ARC ‘Challenge’ Is Not That Challenging
 
 **类别**: `Findings`
 
@@ -6079,7 +6079,7 @@
 **ID**: 2025.findings-acl.154
 
 **摘要(英文)**:
-> Due to the large number of parameters, the inference phase of Large Language Models (LLMs) is resource-intensive. Unlike traditional model compression, which needs retraining, recent dynamic computation methods show that not all components are required for inference, enabling a training-free pipeline.In this paper, we focus on the dynamic depth of LLM generation. A token-position aware layer skipping framework is proposed to save 1.5x times operations efficiently while maintaining performance.We first observed that tokens predicted later have lower perplexity and thus require less computation. Then, we propose a training-free algorithm called Position-AwareDepthDecayDecoding (), which leverages a power-law decay function,⌊ L × (𝛼i) ⌋, to determine the number of layers to retain when generating tokenTi. Remarkably, without any retraining, the achieves success across a wide range of generation tasks for the first time.Experiments on large language models (the Llama) with7 ∼ 70billion parameters show that can achieve an average 1.5x speedup compared with the full-inference pipeline while maintaining comparable performance with nearly no performance drop (<1%) on the GSM8K and BBH benchmarks.
+> Due to the large number of parameters, the inference phase of Large Language Models (LLMs) is resource-intensive. Unlike traditional model compression, which needs retraining, recent dynamic computation methods show that not all components are required for inference, enabling a training-free pipeline.In this paper, we focus on the dynamic depth of LLM generation. A token-position aware layer skipping framework is proposed to save 1.5x times operations efficiently while maintaining performance.We first observed that tokens predicted later have lower perplexity and thus require less computation. Then, we propose a training-free algorithm called Position-Aware Depth Decay Decoding (), which leverages a power-law decay function, ⌊ L × (𝛼i) ⌋, to determine the number of layers to retain when generating token Ti. Remarkably, without any retraining, the achieves success across a wide range of generation tasks for the first time.Experiments on large language models (the Llama) with 7 ∼ 70 billion parameters show that can achieve an average 1.5x speedup compared with the full-inference pipeline while maintaining comparable performance with nearly no performance drop (<1%) on the GSM8K and BBH benchmarks.
 
 **摘要(中文)**:
 > 由于参数数量较多，大型语言模型（LLM）的推理阶段需要占用大量资源。与需要重新训练的传统模型压缩不同，最近的动态计算方法表明，并非所有组件都需要进行推理，从而实现了免训练管道。在本文中，我们重点关注 LLM 生成的动态深度。提出了令牌位置感知层跳跃框架，以在保持性能的同时有效地节省 1.5 倍的操作。我们首先观察到稍后预测的令牌具有较低的复杂度，因此需要更少的计算。然后，我们提出了一种名为 Position-AwareDepthDecayDecoding () 的免训练算法，该算法利用幂律衰减函数⌊ L × (𝛼i) ⌋ 来确定生成 tokenTi 时要保留的层数。值得注意的是，在没有任何重新训练的情况下，该方法首次在广泛的生成任务中取得了成功。对具有 7 ∼ 700 亿个参数的大型语言模型（Llama）的实验表明，与全推理管道相比，该模型可以实现平均 1.5 倍的加速，同时保持相当的性能，在 GSM8K 和 BBH 基准上几乎没有性能下降（<1%）。
@@ -6118,7 +6118,7 @@
 
 ---
 
-## 383. ScalingLLMs’ Social Reasoning: Sprinkle Cognitive “Aha Moment” into Fundamental Long-thought Logical Capabilities
+## 383. Scaling LLMs’ Social Reasoning: Sprinkle Cognitive “Aha Moment” into Fundamental Long-thought Logical Capabilities
 
 **类别**: `Findings`
 
@@ -6143,14 +6143,14 @@
 **ID**: 2025.findings-acl.164
 
 **摘要(英文)**:
-> Knowledge editing emerges as a promising approach for updating target knowledge in Large Language Models (LLMs) in a timely manner, thereby preventing undesirable behaviors stemming from outdated, inaccurate, or incomplete knowledge. However, existing methods mainly focus on instance-level editing, which is prone to over-editing risk featuring knowledge degradation and general ability deterioration, due to redundant instance-specific modifications for knowledge. To mitigate the over-editing risk, we explore the rule-level editing problem that avoids case-by-case modification by generalizing rule-level knowledge to update rule-derived instances. We further construct a benchmark calledRuleEditfor systematic evaluation on rule-level editing. Moreover, we propose a Rule-Transfer Editing (RTE) method to facilitate effective updates and generalizations of rule-level knowledge in LLMs. Experimental results highlight our significant improvements, with the enhancements of 28.1% in portability and 8.1% in average performance over the best-performing baselines for LLaMA-2-7B onRULEmix.
+> Knowledge editing emerges as a promising approach for updating target knowledge in Large Language Models (LLMs) in a timely manner, thereby preventing undesirable behaviors stemming from outdated, inaccurate, or incomplete knowledge. However, existing methods mainly focus on instance-level editing, which is prone to over-editing risk featuring knowledge degradation and general ability deterioration, due to redundant instance-specific modifications for knowledge. To mitigate the over-editing risk, we explore the rule-level editing problem that avoids case-by-case modification by generalizing rule-level knowledge to update rule-derived instances. We further construct a benchmark called RuleEdit for systematic evaluation on rule-level editing. Moreover, we propose a Rule-Transfer Editing (RTE) method to facilitate effective updates and generalizations of rule-level knowledge in LLMs. Experimental results highlight our significant improvements, with the enhancements of 28.1% in portability and 8.1% in average performance over the best-performing baselines for LLaMA-2-7B on RULEmix.
 
 **摘要(中文)**:
 > 知识编辑成为一种及时更新大型语言模型（LLM）中目标知识的有前途的方法，从而防止由于过时、不准确或不完整的知识而产生的不良行为。然而，现有的方法主要集中在实例级编辑，由于对知识进行冗余的特定于实例的修改，很容易出现过度编辑风险，即知识退化和通用能力下降。为了减轻过度编辑风险，我们探索规则级编辑问题，通过概括规则级知识来更新规则派生实例，从而避免逐例修改。我们进一步构建了一个名为RuleEdit的基准，用于对规则级编辑进行系统评估。此外，我们提出了一种规则转移编辑（RTE）方法，以促进大语言模型中规则级知识的有效更新和泛化。实验结果突显了我们的显着改进，与 LLaMA-2-7B onRULEmix 的最佳性能基准相比，可移植性提高了 28.1%，平均性能提高了 8.1%。
 
 ---
 
-## 385. Domaino1s: GuidingLLMReasoning for Explainable Answers in High-Stakes Domains
+## 385. Domaino1s: Guiding LLM Reasoning for Explainable Answers in High-Stakes Domains
 
 **类别**: `Findings`
 
@@ -6159,14 +6159,14 @@
 **ID**: 2025.findings-acl.171
 
 **摘要(英文)**:
-> Large Language Models (LLMs) are widely applied to downstream domains. However, current LLMs for high-stakes domain tasks, such as financial investment and legal QA, typically generate brief answers without reasoning processes and explanations. This limits users’ confidence in making decisions based on their responses. While original CoT shows promise, it lacks self-correction mechanisms during reasoning. This work introduces Domaino1s, which enhances LLMs’ reasoning capabilities on domain tasks through supervised fine-tuning and tree search. We construct CoT-stock-2k and CoT-legal-2k datasets for fine-tuning models that activate domain-specific reasoning steps based on their judgment. Additionally, we propose Selective Tree Exploration to spontaneously explore solution spaces and sample optimal reasoning paths to improve performance. We also introduce PROOF-Score, a new metric for evaluating domain models’ explainability, complementing traditional accuracy metrics with richer assessment dimensions. Extensive experiments on stock investment recommendation and legal reasoning QA tasks demonstrate Domaino1s’s leading performance and explainability. Our code is available athttps://anonymous.4open.science/r/Domaino1s-006F/.
+> Large Language Models (LLMs) are widely applied to downstream domains. However, current LLMs for high-stakes domain tasks, such as financial investment and legal QA, typically generate brief answers without reasoning processes and explanations. This limits users’ confidence in making decisions based on their responses. While original CoT shows promise, it lacks self-correction mechanisms during reasoning. This work introduces Domaino1s, which enhances LLMs’ reasoning capabilities on domain tasks through supervised fine-tuning and tree search. We construct CoT-stock-2k and CoT-legal-2k datasets for fine-tuning models that activate domain-specific reasoning steps based on their judgment. Additionally, we propose Selective Tree Exploration to spontaneously explore solution spaces and sample optimal reasoning paths to improve performance. We also introduce PROOF-Score, a new metric for evaluating domain models’ explainability, complementing traditional accuracy metrics with richer assessment dimensions. Extensive experiments on stock investment recommendation and legal reasoning QA tasks demonstrate Domaino1s’s leading performance and explainability. Our code is available at https://anonymous.4open.science/r/Domaino1s-006F/.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）广泛应用于下游领域。然而，当前针对高风险领域任务（例如金融投资和法律质量保证）的大语言模型通常会生成简短的答案，而无需推理过程和解释。这限制了用户根据自己的回答做出决策的信心。虽然最初的 CoT 表现出了希望，但它在推理过程中缺乏自我纠正机制。这项工作引入了 Domaino1s，它通过监督微调和树搜索增强了大语言模型在领域任务上的推理能力。我们构建了 CoT-stock-2k 和 CoT-legal-2k 数据集，用于微调模型，这些模型根据判断激活特定领域的推理步骤。此外，我们提出选择性树探索来自发地探索解决方案空间并采样最佳推理路径以提高性能。我们还引入了 PROOF-Score，这是一种用于评估领域模型可解释性的新指标，以更丰富的评估维度补充了传统的准确性指标。在股票投资推荐和法律推理 QA 任务上的大量实验证明了 Domaino1s 的领先性能和可解释性。我们的代码可在 https://anonymous.4open.science/r/Domaino1s-006F/ 获取。
 
 ---
 
-## 386. MakingRALMRobust to Irrelevant Contexts via Layer Knowledge Guided Attention
+## 386. Making RALM Robust to Irrelevant Contexts via Layer Knowledge Guided Attention
 
 **类别**: `Findings`
 
@@ -6198,7 +6198,7 @@
 
 ---
 
-## 388. The Two Paradigms ofLLMDetection: Authorship Attribution vs. Authorship Verification
+## 388. The Two Paradigms of LLM Detection: Authorship Attribution vs. Authorship Verification
 
 **类别**: `Findings`
 
@@ -6262,7 +6262,7 @@
 
 ---
 
-## 392. ComparisonQA: Evaluating Factuality Robustness ofLLMs Through Knowledge Frequency Control and Uncertainty
+## 392. ComparisonQA: Evaluating Factuality Robustness of LLMs Through Knowledge Frequency Control and Uncertainty
 
 **类别**: `Findings`
 
@@ -6278,7 +6278,7 @@
 
 ---
 
-## 393. Fraud-R1 : A Multi-Round Benchmark for Assessing the Robustness ofLLMAgainst Augmented Fraud and Phishing Inducements
+## 393. Fraud-R1 : A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements
 
 **类别**: `Findings`
 
@@ -6310,7 +6310,7 @@
 
 ---
 
-## 395. Arbiters of Ambivalence: Challenges of usingLLMs in No-Consensus tasks
+## 395. Arbiters of Ambivalence: Challenges of using LLMs in No-Consensus tasks
 
 **类别**: `Findings`
 
@@ -6326,7 +6326,7 @@
 
 ---
 
-## 396. Efficient but Vulnerable: Benchmarking and DefendingLLMBatch Prompting Attack
+## 396. Efficient but Vulnerable: Benchmarking and Defending LLM Batch Prompting Attack
 
 **类别**: `Findings`
 
@@ -6342,7 +6342,7 @@
 
 ---
 
-## 397. MegaAgent: A Large-Scale AutonomousLLM-based Multi-Agent System Without PredefinedSOPs
+## 397. MegaAgent: A Large-Scale Autonomous LLM-based Multi-Agent System Without Predefined SOPs
 
 **类别**: `Findings`
 
@@ -6351,7 +6351,7 @@
 **ID**: 2025.findings-acl.259
 
 **摘要(英文)**:
-> LLM-based multi-agent systems (MAS) have shown promise in tackling complex tasks. However, existing solutions often suffer from limited agent coordination and heavy reliance on predefined Standard Operating Procedures (SOPs), which demand extensive human input. To address these limitations, we proposeMegaAgent, a large-scale autonomous LLM-based multi-agent system.MegaAgentgenerates agents based on task complexity and enables dynamic task decomposition, parallel execution, efficient communication, and comprehensive system monitoring of agents. In evaluations,MegaAgentdemonstrates exceptional performance, successfully developing a Gobang game within 800 seconds and scaling up to 590 agents in a national policy simulation to generate multi-domain policies. It significantly outperforms existing systems, such as MetaGPT, in both task completion efficiency and scalability. By eliminating the need for predefined SOPs,MegaAgentdemonstrates exceptional scalability and autonomy, setting a foundation for advancing true autonomy in MAS.
+> LLM-based multi-agent systems (MAS) have shown promise in tackling complex tasks. However, existing solutions often suffer from limited agent coordination and heavy reliance on predefined Standard Operating Procedures (SOPs), which demand extensive human input. To address these limitations, we propose MegaAgent, a large-scale autonomous LLM-based multi-agent system. MegaAgent generates agents based on task complexity and enables dynamic task decomposition, parallel execution, efficient communication, and comprehensive system monitoring of agents. In evaluations, MegaAgent demonstrates exceptional performance, successfully developing a Gobang game within 800 seconds and scaling up to 590 agents in a national policy simulation to generate multi-domain policies. It significantly outperforms existing systems, such as MetaGPT, in both task completion efficiency and scalability. By eliminating the need for predefined SOPs, MegaAgent demonstrates exceptional scalability and autonomy, setting a foundation for advancing true autonomy in MAS.
 
 **摘要(中文)**:
 > 基于 LLM 的多智能体系统 (MAS) 在处理复杂任务方面表现出了良好的前景。然而，现有的解决方案通常受到代理协调有限和严重依赖预定义的标准操作程序 (SOP) 的困扰，而这需要大量的人力投入。为了解决这些限制，我们提出了MegaAgent，一种基于LLM的大规模自治多智能体系统。MegaAgent根据任务复杂度生成智能体，并实现智能体的动态任务分解、并行执行、高效通信和全面的系统监控。在评估中，MegaAgent表现出了出色的性能，在800秒内成功开发了五子棋游戏，并在国家政策模拟中扩展到590个代理以生成多域政策。它在任务完成效率和可扩展性方面都明显优于 MetaGPT 等现有系统。通过消除对预定义 SOP 的需求，MegaAgent 展示了卓越的可扩展性和自主性，为推进 MAS 的真正自主性奠定了基础。
@@ -6383,14 +6383,14 @@
 **ID**: 2025.findings-acl.271
 
 **摘要(英文)**:
-> Hallucination occurs when large language models exhibit behavior that deviates from the boundaries of their knowledge during response generation. To address this critical issue, previous learning-based methods attempt to finetune models but are limited by off-policy sampling and coarse-grained feedback. In this paper, we presentReinforcement Learning for Hallucination(RLFH), an on-policy self-alignment approach that enables LLMs to actively explore their knowledge boundaries and self-correct generation behavior through fine-grained feedback signals. RLFH introduces a self-assessment framework where the policy serves as its own judge. Through this framework, responses are automatically decomposed into atomic facts and their truthfulness and informativeness are assessed against external knowledge sources. The resulting fine-grained feedback at the statement level are then converted into token-level dense reward signals. This enables online reinforcement learning to achieve precise and timely optimization without human intervention. Comprehensive evaluations on HotpotQA, SQuADv2, and Biography benchmarks validate RLFH’s effectiveness in hallucination mitigation.
+> Hallucination occurs when large language models exhibit behavior that deviates from the boundaries of their knowledge during response generation. To address this critical issue, previous learning-based methods attempt to finetune models but are limited by off-policy sampling and coarse-grained feedback. In this paper, we present Reinforcement Learning for Hallucination (RLFH), an on-policy self-alignment approach that enables LLMs to actively explore their knowledge boundaries and self-correct generation behavior through fine-grained feedback signals. RLFH introduces a self-assessment framework where the policy serves as its own judge. Through this framework, responses are automatically decomposed into atomic facts and their truthfulness and informativeness are assessed against external knowledge sources. The resulting fine-grained feedback at the statement level are then converted into token-level dense reward signals. This enables online reinforcement learning to achieve precise and timely optimization without human intervention. Comprehensive evaluations on HotpotQA, SQuADv2, and Biography benchmarks validate RLFH’s effectiveness in hallucination mitigation.
 
 **摘要(中文)**:
 > 当大型语言模型在响应生成过程中表现出偏离其知识边界的行为时，就会出现幻觉。为了解决这个关键问题，以前的基于学习的方法试图微调模型，但受到离策略采样和粗粒度反馈的限制。在本文中，我们提出了幻觉强化学习（RLFH），这是一种策略上的自我调整方法，使大语言模型能够通过细粒度的反馈信号积极探索其知识边界并自我纠正生成行为。 RLFH 引入了一个自我评估框架，其中政策充当自己的法官。通过这个框架，响应会自动分解为原子事实，并根据外部知识源评估其真实性和信息性。然后，在语句级别产生的细粒度反馈将转换为代币级别的密集奖励信号。这使得在线强化学习能够在无需人工干预的情况下实现精确及时的优化。对 HotpotQA、SQuADv2 和 Biography 基准的综合评估验证了 RLFH 在缓解幻觉方面的有效性。
 
 ---
 
-## 400. StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-WorldAPIs
+## 400. StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs
 
 **类别**: `Findings`
 
@@ -6406,7 +6406,7 @@
 
 ---
 
-## 401. A Survey on PersonalizedAlignment—The Missing Piece for Large Language Models in Real-World Applications
+## 401. A Survey on Personalized Alignment—The Missing Piece for Large Language Models in Real-World Applications
 
 **类别**: `Findings`
 
@@ -6447,7 +6447,7 @@
 **ID**: 2025.findings-acl.282
 
 **摘要(英文)**:
-> The alignment of Large Language Models (LLMs) is crucial for ensuring their safety and reliability in practical applications. Direct Preference Optimization (DPO) has emerged as an efficient method that directly optimizes models using preference pairs, significantly reducing resource demands. However, the effectiveness of DPO heavily depends on the data quality, which is frequently compromised by noise. In this work, we propose𝛾-PO, a dynamic target margin preference optimization algorithm that adjust reward margins at the pairwise level. By introducing instance-specific margin calibration,𝛾-PO strategically prioritizes high-confidence pairs (those demonstrating higher reward margins) while suppressing potential noise from ambiguous pairs. Moreover,𝛾-PO is a plug-and-play method, compatible with variants of DPO that rely on reward margin between preference pairs. Across benchmarks such as AlpacaEval2 and Arena-Hard,𝛾-PO achieves an average 4.4% improvement over other baselines, setting new benchmarks for state-of-the-art performance. Additionally,𝛾-PO requires minimal code changes and has a negligible impact on training efficiency, making it a robust solution for enhancing LLMs alignment. Our codes are available at https://github.com/sunjie279/gammaPO.
+> The alignment of Large Language Models (LLMs) is crucial for ensuring their safety and reliability in practical applications. Direct Preference Optimization (DPO) has emerged as an efficient method that directly optimizes models using preference pairs, significantly reducing resource demands. However, the effectiveness of DPO heavily depends on the data quality, which is frequently compromised by noise. In this work, we propose 𝛾-PO, a dynamic target margin preference optimization algorithm that adjust reward margins at the pairwise level. By introducing instance-specific margin calibration, 𝛾-PO strategically prioritizes high-confidence pairs (those demonstrating higher reward margins) while suppressing potential noise from ambiguous pairs. Moreover, 𝛾-PO is a plug-and-play method, compatible with variants of DPO that rely on reward margin between preference pairs. Across benchmarks such as AlpacaEval2 and Arena-Hard, 𝛾-PO achieves an average 4.4% improvement over other baselines, setting new benchmarks for state-of-the-art performance. Additionally, 𝛾-PO requires minimal code changes and has a negligible impact on training efficiency, making it a robust solution for enhancing LLMs alignment. Our codes are available at https://github.com/sunjie279/gammaPO.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）的一致性对于确保其在实际应用中的安全性和可靠性至关重要。直接偏好优化 (DPO) 已成为一种有效的方法，可使用偏好对直接优化模型，从而显着减少资源需求。然而，DPO 的有效性在很大程度上取决于数据质量，而数据质量经常受到噪声的影响。在这项工作中，我们提出了𝛾-PO，一种动态目标利润偏好优化算法，可以在成对水平上调整奖励利润。通过引入特定于实例的边际校准，𝛾-PO 战略性地优先考虑高置信度对（那些表现出更高奖励边际的），同时抑制模糊对的潜在噪音。此外，𝛾-PO 是一种即插即用的方法，与依赖于偏好对之间奖励裕度的 DPO 变体兼容。在 AlpacaEval2 和 Arena-Hard 等基准测试中，𝛾-PO 比其他基准平均提高了 4.4%，为最先进的性能树立了新的基准。此外，𝛾-PO 需要最少的代码更改，并且对训练效率的影响可以忽略不计，使其成为增强大语言模型一致性的强大解决方案。我们的代码可在 https://github.com/sunjie279/gammaPO 获取。
@@ -6486,7 +6486,7 @@
 
 ---
 
-## 406. IsLLMan Overconfident Judge? Unveiling the Capabilities ofLLMs in Detecting Offensive Language with Annotation Disagreement
+## 406. Is LLM an Overconfident Judge? Unveiling the Capabilities of LLMs in Detecting Offensive Language with Annotation Disagreement
 
 **类别**: `Findings`
 
@@ -6511,7 +6511,7 @@
 **ID**: 2025.findings-acl.300
 
 **摘要(英文)**:
-> User profile embedded in the prompt template of personalized recommendation agents play a crucial role in shaping their decision-making process. High-quality user profiles are essential for aligning agent behavior with real user interests. Typically, these profiles are constructed by leveraging LLMs for user profile modeling (LLM-UM). However, this process faces several challenges: (1) LLMs struggle with long user behaviors due to context length limitations and performance degradation. (2) Existing methods often extract only partial segments from full historical behavior sequence, inevitably discarding diverse user interests embedded in the omitted content, leading to incomplete modeling and suboptimal profiling. (3) User profiling is often tightly coupled with the inference context, requiring online processing, which introduces significant latency overhead.In this paper, we propose PersonaX, an agent-agnostic LLM-UM framework to address these challenges. It augments downstream recommendation agents to achieve better recommendation performance and inference efficiency.PersonaX (a) segments complete historical behaviors into clustered groups, (b) selects multiple sub-behavior sequences (SBS) with a balance of prototypicality and diversity to form a high-quality core set, (c) performs offline multi-persona profiling to capture diverse user interests and generate fine-grained, cached textual personas, and (d) decouples user profiling from online inference, enabling profile retrieval instead of real-time generation.Extensive experiments demonstrate its effectiveness: using only 30–50% of behavioral data (sequence length 480), PersonaX enhances AgentCF by 3–11% and Agent4Rec by 10–50%.As a scalable and model-agnostic LLM-UM solution, PersonaX sets a new benchmark in scalable user modeling. The code is available at URL .
+> User profile embedded in the prompt template of personalized recommendation agents play a crucial role in shaping their decision-making process. High-quality user profiles are essential for aligning agent behavior with real user interests. Typically, these profiles are constructed by leveraging LLMs for user profile modeling (LLM-UM). However, this process faces several challenges: (1) LLMs struggle with long user behaviors due to context length limitations and performance degradation. (2) Existing methods often extract only partial segments from full historical behavior sequence, inevitably discarding diverse user interests embedded in the omitted content, leading to incomplete modeling and suboptimal profiling. (3) User profiling is often tightly coupled with the inference context, requiring online processing, which introduces significant latency overhead. In this paper, we propose PersonaX, an agent-agnostic LLM-UM framework to address these challenges. It augments downstream recommendation agents to achieve better recommendation performance and inference efficiency. PersonaX (a) segments complete historical behaviors into clustered groups, (b) selects multiple sub-behavior sequences (SBS) with a balance of prototypicality and diversity to form a high-quality core set, (c) performs offline multi-persona profiling to capture diverse user interests and generate fine-grained, cached textual personas, and (d) decouples user profiling from online inference, enabling profile retrieval instead of real-time generation. Extensive experiments demonstrate its effectiveness: using only 30–50% of behavioral data (sequence length 480), PersonaX enhances AgentCF by 3–11% and Agent4Rec by 10–50%. As a scalable and model-agnostic LLM-UM solution, PersonaX sets a new benchmark in scalable user modeling. The code is available at URL .
 
 **摘要(中文)**:
 > 嵌入在个性化推荐代理提示模板中的用户配置文件在塑造其决策过程中发挥着至关重要的作用。高质量的用户配置文件对于使座席行为与真实用户兴趣保持一致至关重要。通常，这些配置文件是通过利用大语言模型进行用户配置文件建模 (LLM-UM) 来构建的。然而，这个过程面临着几个挑战：（1）由于上下文长度限制和性能下降，大语言模型很难应对长时间的用户行为。 （2）现有方法通常只从完整的历史行为序列中提取部分片段，不可避免地丢弃了被省略内容中嵌入的不同用户兴趣，导致建模不完整和分析不理想。 (3) 用户分析通常与推理上下文紧密耦合，需要在线处理，这会带来显着的延迟开销。在本文中，我们提出了 PersonaX，一种与代理无关的 LLM-UM 框架来解决这些挑战。它增强了下游推荐代理，以实现更好的推荐性能和推理效率。PersonaX（a）将完整的历史行为分割成聚类组，（b）选择具有原型性和多样性平衡的多个子行为序列（SBS）以形成高质量的核心集，（c）执行离线多角色分析以捕获不同的用户兴趣并生成细粒度的缓存文本角色，以及（d）将用户分析与在线解耦大量实验证明了其有效性：仅使用 30-50% 的行为数据（序列长度 480），PersonaX 将 AgentCF 增强了 3-11%，将 Agent4Rec 增强了 10-50%。作为可扩展且与模型无关的 LLM-UM 解决方案，PersonaX 在可扩展用户建模方面树立了新基准。该代码可从 URL 获取。
@@ -6534,7 +6534,7 @@
 
 ---
 
-## 409. An Empirical Study ofLLM-as-a-Judge forLLMEvaluation: Fine-tuned Judge Model is not a General Substitute forGPT-4
+## 409. An Empirical Study of LLM-as-a-Judge for LLM Evaluation: Fine-tuned Judge Model is not a General Substitute for GPT-4
 
 **类别**: `Findings`
 
@@ -6550,7 +6550,7 @@
 
 ---
 
-## 410. CipherBank: Exploring the Boundary ofLLMReasoning Capabilities through Cryptography Challenge
+## 410. CipherBank: Exploring the Boundary of LLM Reasoning Capabilities through Cryptography Challenge
 
 **类别**: `Findings`
 
@@ -6559,7 +6559,7 @@
 **ID**: 2025.findings-acl.309
 
 **摘要(英文)**:
-> Large language models (LLMs) have demonstrated remarkable capabilities, especially the recent advancements in reasoning, such as o1 and o3, pushing the boundaries of AI. Despite these impressive achievements in mathematics and coding, the reasoning abilities of LLMs in domains requiring cryptographic expertise remain underexplored. In this paper, we introduce CipherBank, a comprehensive benchmark designed to evaluate the reasoning capabilities of LLMs in cryptographic decryption tasks. CipherBank comprises 2,358 meticulously crafted problems, covering 262 unique plaintexts across 5 domains and 14 subdomains, with a focus on privacy-sensitive and real-world scenarios that necessitate encryption. From a cryptographic perspective, CipherBank incorporates 3 major categories of encryption methods, spanning9 distinct algorithms, ranging from classical ciphers to custom cryptographic techniques. We evaluate state-of-the-art LLMs on CipherBank, e.g., GPT-4o, DeepSeek-V3, and cutting-edge reasoning-focused models such as o1 and DeepSeek-R1. Our results reveal significant gaps in reasoning abilities not only between general-purpose chat LLMs and reasoning-focused LLMs but also in the performance of current reasoning-focused models when applied to classical cryptographic decryption tasks, highlighting the challenges these models face in understanding and manipulating encrypted data. Through detailed analysis and error investigations, we provide several key observations that shed light on the limitations and potential improvement areas for LLMs in cryptographic reasoning.These findings underscore the need for continuous advancements in LLM reasoning capabilities.
+> Large language models (LLMs) have demonstrated remarkable capabilities, especially the recent advancements in reasoning, such as o1 and o3, pushing the boundaries of AI. Despite these impressive achievements in mathematics and coding, the reasoning abilities of LLMs in domains requiring cryptographic expertise remain underexplored. In this paper, we introduce CipherBank, a comprehensive benchmark designed to evaluate the reasoning capabilities of LLMs in cryptographic decryption tasks. CipherBank comprises 2,358 meticulously crafted problems, covering 262 unique plaintexts across 5 domains and 14 subdomains, with a focus on privacy-sensitive and real-world scenarios that necessitate encryption. From a cryptographic perspective, CipherBank incorporates 3 major categories of encryption methods, spanning 9 distinct algorithms, ranging from classical ciphers to custom cryptographic techniques. We evaluate state-of-the-art LLMs on CipherBank, e.g., GPT-4o, DeepSeek-V3, and cutting-edge reasoning-focused models such as o1 and DeepSeek-R1. Our results reveal significant gaps in reasoning abilities not only between general-purpose chat LLMs and reasoning-focused LLMs but also in the performance of current reasoning-focused models when applied to classical cryptographic decryption tasks, highlighting the challenges these models face in understanding and manipulating encrypted data. Through detailed analysis and error investigations, we provide several key observations that shed light on the limitations and potential improvement areas for LLMs in cryptographic reasoning.These findings underscore the need for continuous advancements in LLM reasoning capabilities.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 已展现出非凡的能力，尤其是最近在推理方面的进步，例如 o1 和 o3，突破了人工智能的界限。尽管在数学和编码方面取得了这些令人印象深刻的成就，但大语言模型在需要密码专业知识的领域的推理能力仍未得到充分开发。在本文中，我们介绍了 CipherBank，这是一个综合基准测试，旨在评估 LLM 在密码解密任务中的推理能力。 CipherBank 包含 2,358 个精心设计的问题，涵盖 5 个域和 14 个子域的 262 个独特明文，重点关注隐私敏感和需要加密的现实场景。从密码学的角度来看，CipherBank 包含 3 个主要类别的加密方法，涵盖 9 种不同的算法，从经典密码到自定义密码技术。我们评估 CipherBank 上最先进的大语言模型，例如 GPT-4o、DeepSeek-V3，以及 o1 和 DeepSeek-R1 等尖端推理模型。我们的结果揭示了推理能力上的显着差距，不仅在通用聊天大语言模型和以推理为重点的大语言模型之间，而且在当前以推理为中心的模型应用于经典密码解密任务时的性能上也存在显着差距，突显了这些模型在理解和操作加密数据方面面临的挑战。通过详细的分析和错误调查，我们提供了一些关键的观察结果，阐明了大语言模型在密码学推理方面的局限性和潜在的改进领域。这些发现强调了大语言模型推理能力不断进步的必要性。
@@ -6598,7 +6598,7 @@
 
 ---
 
-## 413. Mitigate Position Bias inLLMs via Scaling a Single Hidden States Channel
+## 413. Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel
 
 **类别**: `Findings`
 
@@ -6614,7 +6614,7 @@
 
 ---
 
-## 414. Beyond Reactive Safety: Risk-AwareLLMAlignment via Long-Horizon Simulation
+## 414. Beyond Reactive Safety: Risk-Aware LLM Alignment via Long-Horizon Simulation
 
 **类别**: `Findings`
 
@@ -6630,7 +6630,7 @@
 
 ---
 
-## 415. Probability-Consistent Preference Optimization for EnhancedLLMReasoning
+## 415. Probability-Consistent Preference Optimization for Enhanced LLM Reasoning
 
 **类别**: `Findings`
 
@@ -6678,7 +6678,7 @@
 
 ---
 
-## 418. MiniELM: A Lightweight and Adaptive Query Rewriting Framework forE-Commerce Search Optimization
+## 418. MiniELM: A Lightweight and Adaptive Query Rewriting Framework for E-Commerce Search Optimization
 
 **类别**: `Findings`
 
@@ -6726,7 +6726,7 @@
 
 ---
 
-## 421. OpenHuEval: Evaluating Large Language Model onHungarian Specifics
+## 421. OpenHuEval: Evaluating Large Language Model on Hungarian Specifics
 
 **类别**: `Findings`
 
@@ -6790,7 +6790,7 @@
 
 ---
 
-## 425. MECoT:Markov Emotional Chain-of-Thought for Personality-Consistent Role-Playing
+## 425. MECoT: Markov Emotional Chain-of-Thought for Personality-Consistent Role-Playing
 
 **类别**: `Findings`
 
@@ -6799,14 +6799,14 @@
 **ID**: 2025.findings-acl.435
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have shown remarkable capabilities in role-playing dialogues, yet they often struggle to maintain emotionally consistent and psychologically plausible character personalities. We present MECoT (Markov Emotional Chain-of-Thought), a framework that enhances LLMs’ ability to generate authentic personality-driven dialogues through stochastic emotional transitions. Inspired by dual-process theory, MECoT combines a Markov-chain-driven emotional processor for intuitive responses with an LLM-based reasoning mechanism for rational regulation, mapped onto a 12-dimensional Emotion Circumplex Model. The framework dynamically adjusts emotional transitions using personality-weighted matrices and historical context, ensuring both emotional coherence and character consistency. We introduce the Role-playing And Personality Dialogue (RAPD) dataset, featuring diverse character interactions with fine-grained emotional annotations, along with novel metrics for evaluating emotional authenticity and personality alignment. Experimental results demonstrate MECoT’s effectiveness, achieving 93.3% emotional accuracy on RAPD and substantially outperforming existing approaches. Our analysis reveals optimal emotional granularity (12-16 categories) and validates our data-driven personality optimization approach. Code and data are available athttps://anonymous.4open.science/r/MECoT
+> Large Language Models (LLMs) have shown remarkable capabilities in role-playing dialogues, yet they often struggle to maintain emotionally consistent and psychologically plausible character personalities. We present MECoT (Markov Emotional Chain-of-Thought), a framework that enhances LLMs’ ability to generate authentic personality-driven dialogues through stochastic emotional transitions. Inspired by dual-process theory, MECoT combines a Markov-chain-driven emotional processor for intuitive responses with an LLM-based reasoning mechanism for rational regulation, mapped onto a 12-dimensional Emotion Circumplex Model. The framework dynamically adjusts emotional transitions using personality-weighted matrices and historical context, ensuring both emotional coherence and character consistency. We introduce the Role-playing And Personality Dialogue (RAPD) dataset, featuring diverse character interactions with fine-grained emotional annotations, along with novel metrics for evaluating emotional authenticity and personality alignment. Experimental results demonstrate MECoT’s effectiveness, achieving 93.3% emotional accuracy on RAPD and substantially outperforming existing approaches. Our analysis reveals optimal emotional granularity (12-16 categories) and validates our data-driven personality optimization approach. Code and data are available at https://anonymous.4open.science/r/MECoT
 
 **摘要(中文)**:
 > 大型语言模型（LLM）在角色扮演对话中表现出了非凡的能力，但他们常常难以保持情感上的一致和心理上合理的角色个性。我们提出 MECoT（马尔可夫情感思维链），这是一个框架，可增强大语言模型通过随机情感转变生成真实的个性驱动对话的能力。受双过程理论的启发，MECoT 将用于直观响应的马尔可夫链驱动的情感处理器与用于理性调节的基于 LLM 的推理机制相结合，映射到 12 维情感循环模型。该框架使用个性加权矩阵和历史背景动态调整情感转变，确保情感连贯性和性格一致性。我们引入了角色扮演和个性对话（RAPD）数据集，该数据集具有多种角色交互和细粒度的情感注释，以及用于评估情感真实性和个性一致性的新颖指标。实验结果证明了 MECoT 的有效性，在 RAPD 上实现了 93.3% 的情绪准确率，并且大大优于现有方法。我们的分析揭示了最佳的情感粒度（12-16 个类别）并验证了我们的数据驱动的个性优化方法。代码和数据可在 https://anonymous.4open.science/r/MECoT 获取
 
 ---
 
-## 426. Problem-Solving Logic Guided Curriculum In-Context Learning forLLMs Complex Reasoning
+## 426. Problem-Solving Logic Guided Curriculum In-Context Learning for LLMs Complex Reasoning
 
 **类别**: `Findings`
 
@@ -6870,7 +6870,7 @@
 
 ---
 
-## 430. Supervised Optimism Correction: Be Confident WhenLLMs Are Sure
+## 430. Supervised Optimism Correction: Be Confident When LLMs Are Sure
 
 **类别**: `Findings`
 
@@ -6879,14 +6879,14 @@
 **ID**: 2025.findings-acl.463
 
 **摘要(英文)**:
-> In this work, we establish a novel theoretical connection between supervised fine-tuning and offline reinforcement learning under the token-level Markov decision process, revealing that large language models indeed learn an implicitQ-function for inference.Through this theoretical lens, we demonstrate that the widely used beam search method suffers from unacceptable over-optimism, where inference errors are inevitably amplified due to inflatedQ-value estimations of suboptimal steps. To address this limitation, we propose **S**upervised **O**ptimism **C**orrection (SOC), which introduces a simple yet effective auxiliary loss for token-levelQ-value estimations during supervised fine-tuning. Specifically, the auxiliary loss employs implicit value regularizationto boost model confidence in expert-demonstrated responses, thereby suppressing over-optimism toward insufficiently supervised responses.Extensive experiments on mathematical reasoning benchmarks, including GSM8K, MATH, and GAOKAO, showcase the superiority of the proposed SOC with beam search across a series of open-source models.
+> In this work, we establish a novel theoretical connection between supervised fine-tuning and offline reinforcement learning under the token-level Markov decision process, revealing that large language models indeed learn an implicit Q-function for inference.Through this theoretical lens, we demonstrate that the widely used beam search method suffers from unacceptable over-optimism, where inference errors are inevitably amplified due to inflated Q-value estimations of suboptimal steps. To address this limitation, we propose **S**upervised **O**ptimism **C**orrection (SOC), which introduces a simple yet effective auxiliary loss for token-level Q-value estimations during supervised fine-tuning. Specifically, the auxiliary loss employs implicit value regularizationto boost model confidence in expert-demonstrated responses, thereby suppressing over-optimism toward insufficiently supervised responses.Extensive experiments on mathematical reasoning benchmarks, including GSM8K, MATH, and GAOKAO, showcase the superiority of the proposed SOC with beam search across a series of open-source models.
 
 **摘要(中文)**:
 > 在这项工作中，我们在标记级马尔可夫决策过程下建立了监督微调和离线强化学习之间的新颖理论联系，揭示了大型语言模型确实学习了用于推理的隐式 Q 函数。通过这一理论视角，我们证明了广泛使用的波束搜索方法存在不可接受的过度乐观，其中由于次优步骤的夸大 Q 值估计，推理错误不可避免地被放大。为了解决这个限制，我们提出**S**监督**O**乐观**C**C**校正（SOC），它在监督微调期间为令牌级Q值估计引入了一种简单而有效的辅助损失。具体来说，辅助损失采用隐值正则化来提高模型对专家演示的响应的置信度，从而抑制对监督不足的响应的过度乐观。在数学推理基准（包括 GSM8K、MATH 和 GAOKAO）上进行的大量实验，展示了所提出的 SOC 在一系列开源模型中采用波束搜索的优越性。
 
 ---
 
-## 431. Offline Reinforcement Learning forLLMMulti-step Reasoning
+## 431. Offline Reinforcement Learning for LLM Multi-step Reasoning
 
 **类别**: `Findings`
 
@@ -6911,14 +6911,14 @@
 **ID**: 2025.findings-acl.465
 
 **摘要(英文)**:
-> Large Language Models (LLMs) are trained on large-scale web data, which makes it difficult to grasp the contribution of each text. This poses the risk of leaking inappropriate data such as benchmarks, personal information, and copyrighted texts in the training data. Membership Inference Attacks (MIA), which determine whether a given text is included in the model’s training data, have been attracting attention. Previous studies of MIAs revealed that likelihood-based classification is effective for detecting leaks in LLMs. However, the existing likelihood-based methods cannot be applied to some proprietary models like ChatGPT or Claude 3 because the likelihood for input text is unavailable to the user. In this study, we propose a Sampling-based Pseudo-Likelihood (SPL) method for MIA (SaMIA) that calculates SPL using only the text generated by an LLM to detect leaks. The SaMIA treats the target text as the reference text and multiple outputs from the LLM as text samples, calculates the degree ofn-gram match as SPL, and determines the membership of the text in the training data. Even without likelihoods, SaMIA performed on par with existing likelihood-based methods.
+> Large Language Models (LLMs) are trained on large-scale web data, which makes it difficult to grasp the contribution of each text. This poses the risk of leaking inappropriate data such as benchmarks, personal information, and copyrighted texts in the training data. Membership Inference Attacks (MIA), which determine whether a given text is included in the model’s training data, have been attracting attention. Previous studies of MIAs revealed that likelihood-based classification is effective for detecting leaks in LLMs. However, the existing likelihood-based methods cannot be applied to some proprietary models like ChatGPT or Claude 3 because the likelihood for input text is unavailable to the user. In this study, we propose a Sampling-based Pseudo-Likelihood (SPL) method for MIA (SaMIA) that calculates SPL using only the text generated by an LLM to detect leaks. The SaMIA treats the target text as the reference text and multiple outputs from the LLM as text samples, calculates the degree of n-gram match as SPL, and determines the membership of the text in the training data. Even without likelihoods, SaMIA performed on par with existing likelihood-based methods.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）是在大规模网络数据上进行训练的，这使得很难掌握每个文本的贡献。这带来了泄露不适当数据的风险，例如训练数据中的基准、个人信息和受版权保护的文本。成员推理攻击（MIA），它确定给定的文本是否包含在模型的训练数据中，一直引起人们的关注。之前对 MIA 的研究表明，基于可能性的分类对于检测大语言模型的泄漏是有效的。然而，现有的基于可能性的方法不能应用于某些专有模型，如 ChatGPT 或 Claude 3，因为用户无法获得输入文本的可能性。在本研究中，我们提出了一种基于采样的 MIA (SaMIA) 伪似然 (SPL) 方法，该方法仅使用大语言模型生成的文本来计算 SPL，以检测泄漏。 SaMIA将目标文本视为参考文本，将LLM的多个输出视为文本样本，计算n-gram匹配度作为SPL，并确定文本在训练数据中的隶属度。即使没有似然性，SaMIA 的表现也与现有的基于似然性的方法相当。
 
 ---
 
-## 433. HellaSwag-Pro: A Large-Scale Bilingual Benchmark for Evaluating the Robustness ofLLMs in Commonsense Reasoning
+## 433. HellaSwag-Pro: A Large-Scale Bilingual Benchmark for Evaluating the Robustness of LLMs in Commonsense Reasoning
 
 **类别**: `Findings`
 
@@ -6934,7 +6934,7 @@
 
 ---
 
-## 434. DecodingLLMPersonality Measurement: Forced-Choice vs.Likert
+## 434. Decoding LLM Personality Measurement: Forced-Choice vs. Likert
 
 **类别**: `Findings`
 
@@ -6950,7 +6950,7 @@
 
 ---
 
-## 435. EtiCor++: Towards Understanding Etiquettical Bias inLLMs
+## 435. EtiCor++: Towards Understanding Etiquettical Bias in LLMs
 
 **类别**: `Findings`
 
@@ -6998,7 +6998,7 @@
 
 ---
 
-## 438. “Well, Keep Thinking”: EnhancingLLMReasoning with Adaptive Injection Decoding
+## 438. “Well, Keep Thinking”: Enhancing LLM Reasoning with Adaptive Injection Decoding
 
 **类别**: `Findings`
 
@@ -7014,7 +7014,7 @@
 
 ---
 
-## 439. STATEToxiCN: A Benchmark for Span-level Target-Aware Toxicity Extraction inChinese Hate Speech Detection
+## 439. STATE ToxiCN: A Benchmark for Span-level Target-Aware Toxicity Extraction in Chinese Hate Speech Detection
 
 **类别**: `Findings`
 
@@ -7062,7 +7062,7 @@
 
 ---
 
-## 442. TableLLM: Enabling Tabular Data Manipulation byLLMs in Real Office Usage Scenarios
+## 442. TableLLM: Enabling Tabular Data Manipulation by LLMs in Real Office Usage Scenarios
 
 **类别**: `Findings`
 
@@ -7078,7 +7078,7 @@
 
 ---
 
-## 443. Enhancing Transformation from Natural Language to Signal Temporal Logic UsingLLMs with Diverse External Knowledge
+## 443. Enhancing Transformation from Natural Language to Signal Temporal Logic Using LLMs with Diverse External Knowledge
 
 **类别**: `Findings`
 
@@ -7126,7 +7126,7 @@
 
 ---
 
-## 446. WirelessMathBench: A Mathematical Modeling Benchmark forLLMs in Wireless Communications
+## 446. WirelessMathBench: A Mathematical Modeling Benchmark for LLMs in Wireless Communications
 
 **类别**: `Findings`
 
@@ -7190,7 +7190,7 @@
 
 ---
 
-## 450. Awes, Laws, and Flaws From Today’sLLMResearch
+## 450. Awes, Laws, and Flaws From Today’s LLM Research
 
 **类别**: `Findings`
 
@@ -7206,7 +7206,7 @@
 
 ---
 
-## 451. LAMSIMULATOR: Advancing Data Generation for Large Action Model Training via Online Exploration and Trajectory Feedback
+## 451. LAM SIMULATOR: Advancing Data Generation for Large Action Model Training via Online Exploration and Trajectory Feedback
 
 **类别**: `Findings`
 
@@ -7254,7 +7254,7 @@
 
 ---
 
-## 454. ACCESSDENIEDINC: The First Benchmark Environment for Sensitivity Awareness
+## 454. ACCESS DENIED INC: The First Benchmark Environment for Sensitivity Awareness
 
 **类别**: `Findings`
 
@@ -7302,7 +7302,7 @@
 
 ---
 
-## 457. EnigmaToM: ImproveLLMs’ Theory-of-Mind Reasoning Capabilities with Neural Knowledge Base of Entity States
+## 457. EnigmaToM: Improve LLMs’ Theory-of-Mind Reasoning Capabilities with Neural Knowledge Base of Entity States
 
 **类别**: `Findings`
 
@@ -7366,7 +7366,7 @@
 
 ---
 
-## 461. CausalAbstain: Enhancing MultilingualLLMs with Causal Reasoning for Trustworthy Abstention
+## 461. CausalAbstain: Enhancing Multilingual LLMs with Causal Reasoning for Trustworthy Abstention
 
 **类别**: `Findings`
 
@@ -7375,7 +7375,7 @@
 **ID**: 2025.findings-acl.723
 
 **摘要(英文)**:
-> Large Language Models (LLMs) often exhibit knowledge disparities across languages. Encouraging LLMs toabstainwhen faced with knowledge gaps is a promising strategy to reduce hallucinations in multilingual settings. Current abstention strategies for multilingual scenarios primarily rely on generating feedback in various languages using LLMs and performing self-reflection. However, these methods can be adversely impacted by inaccuracies and biases in the generated feedback. To address this, from a causal perspective, we introduceCausalAbstain, a method that helps LLMs determine whether to utilize multiple generated feedback responses and how to identify the most useful ones. Extensive experiments demonstrate thatCausalAbstaineffectively selects helpful feedback and enhances abstention decisions with interpretability in both native language (Casual-native) and multilingual (Causal-multi) settings, outperforming strong baselines on two benchmark datasets covering encyclopedic and commonsense knowledge QA tasks.
+> Large Language Models (LLMs) often exhibit knowledge disparities across languages. Encouraging LLMs to abstain when faced with knowledge gaps is a promising strategy to reduce hallucinations in multilingual settings. Current abstention strategies for multilingual scenarios primarily rely on generating feedback in various languages using LLMs and performing self-reflection. However, these methods can be adversely impacted by inaccuracies and biases in the generated feedback. To address this, from a causal perspective, we introduce CausalAbstain, a method that helps LLMs determine whether to utilize multiple generated feedback responses and how to identify the most useful ones. Extensive experiments demonstrate that CausalAbstain effectively selects helpful feedback and enhances abstention decisions with interpretability in both native language (Casual-native) and multilingual (Causal-multi) settings, outperforming strong baselines on two benchmark datasets covering encyclopedic and commonsense knowledge QA tasks.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 通常会表现出跨语言的知识差异。鼓励大语言模型在面临知识差距时戒酒是减少多语言环境中幻觉的一个有前途的策略。目前针对多语言场景的弃权策略主要依赖于使用大语言模型以各种语言生成反馈并进行自我反思。然而，这些方法可能会受到生成反馈的不准确性和偏差的不利影响。为了解决这个问题，从因果角度来看，我们引入了CausalAbstain，这是一种帮助大语言模型确定是否利用多个生成的反馈响应以及如何识别最有用的反馈响应的方法。大量实验表明，CausalAbstain 可以有效地选择有用的反馈，并在母语（Casual-native）和多语言（Causal-multi）设置中增强可解释性的弃权决策，在涵盖百科全书和常识知识 QA 任务的两个基准数据集上表现优于强大的基线。
@@ -7407,14 +7407,14 @@
 **ID**: 2025.findings-acl.733
 
 **摘要(英文)**:
-> Locate-then-Edit Knowledge Editing (LEKE) is a key technique for updating large language models (LLMs) without full retraining. However, existing methods assume a single-user setting and become inefficient in real-world multi-client scenarios, where decentralized organizations (e.g., hospitals, financial institutions) independently update overlapping knowledge, leading to redundant mediator knowledge vector (MKV) computations and privacy concerns.To address these challenges, we introduceFederatedLocate-then-EditKnowledgeEditing (FedLEKE), a novel task that enables multiple clients to collaboratively perform LEKE while preserving privacy and reducing computational overhead. To achieve this, we propose FedEdit, a two-stage framework that optimizes MKV selection and reuse.In the first stage, clients locally apply LEKE and upload the computed MKVs. In the second stage, rather than relying solely on server-based MKV sharing, FedLEKE allows clients retrieve relevant MKVs based on cosine similarity, enabling knowledge re-edit and minimizing redundant computations.Experimental results on two benchmark datasets demonstrate that FedEdit retains over 96% of the performance of non-federated LEKE while significantly outperforming a FedAvg-based baseline by approximately twofold. Besides, we find that MEMIT performs more consistently than PMET in the FedLEKE task with our FedEdit framework. Our code is available at https://github.com/zongkaiz/FedLEKE.
+> Locate-then-Edit Knowledge Editing (LEKE) is a key technique for updating large language models (LLMs) without full retraining. However, existing methods assume a single-user setting and become inefficient in real-world multi-client scenarios, where decentralized organizations (e.g., hospitals, financial institutions) independently update overlapping knowledge, leading to redundant mediator knowledge vector (MKV) computations and privacy concerns.To address these challenges, we introduce Federated Locate-then-Edit Knowledge Editing (FedLEKE), a novel task that enables multiple clients to collaboratively perform LEKE while preserving privacy and reducing computational overhead. To achieve this, we propose FedEdit, a two-stage framework that optimizes MKV selection and reuse.In the first stage, clients locally apply LEKE and upload the computed MKVs. In the second stage, rather than relying solely on server-based MKV sharing, FedLEKE allows clients retrieve relevant MKVs based on cosine similarity, enabling knowledge re-edit and minimizing redundant computations.Experimental results on two benchmark datasets demonstrate that FedEdit retains over 96% of the performance of non-federated LEKE while significantly outperforming a FedAvg-based baseline by approximately twofold. Besides, we find that MEMIT performs more consistently than PMET in the FedLEKE task with our FedEdit framework. Our code is available at https://github.com/zongkaiz/FedLEKE.
 
 **摘要(中文)**:
 > 定位然后编辑知识编辑 (LEKE) 是无需完全重新训练即可更新大型语言模型 (LLM) 的关键技术。然而，现有方法假设单用户设置，在现实多客户端场景中变得低效，其中去中心化组织（例如医院、金融机构）独立更新重叠知识，导致冗余中介知识向量（MKV）计算和隐私问题。为了解决这些挑战，我们引入了FederatedLocate-then-EditKnowledgeEditing（FedLEKE），这是一项新颖的任务，使多个客户端能够协作执行LEKE，同时保护隐私并减少计算开销。为了实现这一目标，我们提出了 FedEdit，这是一个优化 MKV 选择和重用的两阶段框架。在第一阶段，客户端在本地应用 LEKE 并上传计算出的 MKV。在第二阶段，FedLEKE 不再仅仅依赖于基于服务器的 MKV 共享，而是允许客户端基于余弦相似度检索相关 MKV，从而实现知识重新编辑并最大限度地减少冗余计算。两个基准数据集上的实验结果表明，FedEdit 保留了非联邦 LEKE 96% 以上的性能，同时显着优于基于 FedAvg 的基线约两倍。此外，我们发现 MEMIT 在使用我们的 FedEdit 框架执行 FedLEKE 任务时比 PMET 表现更一致。我们的代码可在 https://github.com/zongkaiz/FedLEKE 获取。
 
 ---
 
-## 464. DiSCo: Device-Server CollaborativeLLM-based Text Streaming Services
+## 464. DiSCo: Device-Server Collaborative LLM-based Text Streaming Services
 
 **类别**: `Findings`
 
@@ -7430,7 +7430,7 @@
 
 ---
 
-## 465. Customizing In-context Learning for Dynamic Interest Adaption inLLM-based Recommendation
+## 465. Customizing In-context Learning for Dynamic Interest Adaption in LLM-based Recommendation
 
 **类别**: `Findings`
 
@@ -7439,7 +7439,7 @@
 **ID**: 2025.findings-acl.735
 
 **摘要(英文)**:
-> Frequently updating Large Language Model (LLM)-based recommender systems to adapt to dynamic user interests—as done for traditional ones—is impractical due to high training costs, even with acceleration methods. This work explores the possibility of adapting the model to dynamic user interests without any model-level updates via In-context Learning (ICL), which enables adaptation through few-shot examples within input prompts. While using recent user interactions as ICL demonstrations offers a potential solution for dynamic interest adaptation, existing LLM-based recommenders face critical limitations: recommendation-specific tuning often diminishes the model’s in-context learning ability, and the original LLM’s ICL lacks task-specific optimization for recommendations. To bridge this gap, we introduce RecICL, a framework that establishes recommendation-oriented in-context learning by structuring recent user interactions and current inputs into ICL formats. RecICL achieves dual objectives: (1) preserving fundamental ICL capabilities during recommendation adaptation and (2) dynamically capturing user preference evolution through the most recent interactions. Extensive experiments across multiple benchmarks demonstrate RecICL’s superior performance, achieving better results without model updates. Our implementation is publicly available athttps://anonymous.4open.science/r/RecICL-8003.
+> Frequently updating Large Language Model (LLM)-based recommender systems to adapt to dynamic user interests—as done for traditional ones—is impractical due to high training costs, even with acceleration methods. This work explores the possibility of adapting the model to dynamic user interests without any model-level updates via In-context Learning (ICL), which enables adaptation through few-shot examples within input prompts. While using recent user interactions as ICL demonstrations offers a potential solution for dynamic interest adaptation, existing LLM-based recommenders face critical limitations: recommendation-specific tuning often diminishes the model’s in-context learning ability, and the original LLM’s ICL lacks task-specific optimization for recommendations. To bridge this gap, we introduce RecICL, a framework that establishes recommendation-oriented in-context learning by structuring recent user interactions and current inputs into ICL formats. RecICL achieves dual objectives: (1) preserving fundamental ICL capabilities during recommendation adaptation and (2) dynamically capturing user preference evolution through the most recent interactions. Extensive experiments across multiple benchmarks demonstrate RecICL’s superior performance, achieving better results without model updates. Our implementation is publicly available at https://anonymous.4open.science/r/RecICL-8003.
 
 **摘要(中文)**:
 > 由于训练成本高昂，即使采用加速方法，频繁更新基于大型语言模型 (LLM) 的推荐系统以适应动态用户兴趣（如传统推荐系统所做的那样）也是不切实际的。这项工作探索了通过上下文学习（ICL）使模型适应动态用户兴趣的可能性，而无需进行任何模型级更新，从而可以通过输入提示中的少量示例进行适应。虽然使用最近的用户交互作为 ICL 演示为动态兴趣适应提供了潜在的解决方案，但现有的基于 LLM 的推荐器面临着严重的局限性：特定于推荐的调整通常会削弱模型的上下文学习能力，并且原始 LLM 的 ICL 缺乏针对特定任务的推荐优化。为了弥补这一差距，我们引入了 RecICL，这是一个框架，通过将最近的用户交互和当前输入结构化为 ICL 格式，建立面向推荐的上下文学习。 RecICL 实现了双重目标：(1) 在推荐适应期间保留基本的 ICL 功能；(2) 通过最近的交互动态捕获用户偏好的演变。跨多个基准的大量实验证明了 RecICL 的卓越性能，无需更新模型即可获得更好的结果。我们的实现可在 https://anonymous.4open.science/r/RecICL-8003 上公开获取。
@@ -7478,7 +7478,7 @@
 
 ---
 
-## 468. EvoBench: Towards Real-worldLLM-Generated Text Detection Benchmarking for Evolving Large Language Models
+## 468. EvoBench: Towards Real-world LLM-Generated Text Detection Benchmarking for Evolving Large Language Models
 
 **类别**: `Findings`
 
@@ -7503,14 +7503,14 @@
 **ID**: 2025.findings-acl.774
 
 **摘要(英文)**:
-> Large Language Model (LLM) agents have demonstrated impressive capabilities in handling complex interactive problems. Existing LLM agents mainly generate natural language plans to guide reasoning, which is verbose and inefficient. NL plans are also tailored to specific tasks and restrict agents’ ability to generalize across similar tasks. To this end, we explore pseudocode-style plans (P-code Plan) to capture the structural logic of reasoning. We find that P-code Plan empowers LLM agents with stronger generalization ability and more efficiency. Inspired by this finding, we propose a pseudocode-style̲Planning̲Guided̲Preference̲Optimization method called PGPO for effective agent learning. With two planning-oriented rewards, PGPO further enhances LLM agents’ ability to generate high-quality P-code Plans and subsequent reasoning. Experiments show that PGPO achieves superior performance on representative agent benchmarks and outperforms the current leading baselines. Analyses reveal the advantage of PGPO in reducing action errors and omissions during reasoning.
+> Large Language Model (LLM) agents have demonstrated impressive capabilities in handling complex interactive problems. Existing LLM agents mainly generate natural language plans to guide reasoning, which is verbose and inefficient. NL plans are also tailored to specific tasks and restrict agents’ ability to generalize across similar tasks. To this end, we explore pseudocode-style plans (P-code Plan) to capture the structural logic of reasoning. We find that P-code Plan empowers LLM agents with stronger generalization ability and more efficiency. Inspired by this finding, we propose a pseudocode-style ̲Planning ̲Guided ̲Preference ̲Optimization method called PGPO for effective agent learning. With two planning-oriented rewards, PGPO further enhances LLM agents’ ability to generate high-quality P-code Plans and subsequent reasoning. Experiments show that PGPO achieves superior performance on representative agent benchmarks and outperforms the current leading baselines. Analyses reveal the advantage of PGPO in reducing action errors and omissions during reasoning.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）代理在处理复杂的交互问题方面表现出了令人印象深刻的能力。现有的LLM智能体主要生成自然语言计划来指导推理，冗长且低效。 NL 计划还针对特定任务量身定制，并限制智能体泛化类似任务的能力。为此，我们探索伪代码式计划（P-code Plan）来捕获推理的结构逻辑。我们发现P-code Plan使LLM代理具有更强的泛化能力和更高的效率。受这一发现的启发，我们提出了一种伪代码风格̲Planning̲Guided̲Preference̲优化方法，称为PGPO，用于有效的代理学习。通过两项以计划为导向的奖励，PGPO 进一步增强了 LLM 代理人生成高质量 P 代码计划和后续推理的能力。实验表明，PGPO 在代表性代理基准上实现了卓越的性能，并且优于当前领先的基准。分析揭示了PGPO在减少推理过程中动作错误和遗漏方面的优势。
 
 ---
 
-## 470. PredictaBoard: BenchmarkingLLMScore Predictability
+## 470. PredictaBoard: Benchmarking LLM Score Predictability
 
 **类别**: `Findings`
 
@@ -7526,7 +7526,7 @@
 
 ---
 
-## 471. Nunchi-Bench: Benchmarking Language Models on Cultural Reasoning with a Focus onKorean Superstition
+## 471. Nunchi-Bench: Benchmarking Language Models on Cultural Reasoning with a Focus on Korean Superstition
 
 **类别**: `Findings`
 
@@ -7542,7 +7542,7 @@
 
 ---
 
-## 472. daDPO: Distribution-AwareDPOfor Distilling Conversational Abilities
+## 472. daDPO: Distribution-Aware DPO for Distilling Conversational Abilities
 
 **类别**: `Findings`
 
@@ -7558,7 +7558,7 @@
 
 ---
 
-## 473. How Far areLLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation
+## 473. How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation
 
 **类别**: `Findings`
 
@@ -7615,7 +7615,7 @@
 **ID**: 2025.findings-acl.819
 
 **摘要(英文)**:
-> Conceptual abstraction and analogy-making are crucial for human learning, reasoning, and adapting to unfamiliar domains. Recently, large language models (LLMs) have made the synthesis of analogical data possible, which, however, still heavily relies on extensive human efforts to be annotated. This paper empirically examines the LLMs’ capability to annotate story-level analogical data. Specifically, we propose a novel multi-stage progressive reasoning prompt frameworkA3E(Automated Analogy Annotation Expert), which is based on the structure mapping theory from cognitive psychology and efficiently annotates candidate story pairs across six fine-grained categories. We useA3Eto evaluate how well the state-of-the-art LLMs can serve as analogy annotators. Experimental results demonstrate that our proposedA3Eachieves an average performance gain of + 73% across a range of prompting baselines and base LLMs. The code and data is available at https://github.com/zhangxjohn/A3E.
+> Conceptual abstraction and analogy-making are crucial for human learning, reasoning, and adapting to unfamiliar domains. Recently, large language models (LLMs) have made the synthesis of analogical data possible, which, however, still heavily relies on extensive human efforts to be annotated. This paper empirically examines the LLMs’ capability to annotate story-level analogical data. Specifically, we propose a novel multi-stage progressive reasoning prompt framework A3E (Automated Analogy Annotation Expert), which is based on the structure mapping theory from cognitive psychology and efficiently annotates candidate story pairs across six fine-grained categories. We use A3E to evaluate how well the state-of-the-art LLMs can serve as analogy annotators. Experimental results demonstrate that our proposed A3E achieves an average performance gain of + 73% across a range of prompting baselines and base LLMs. The code and data is available at https://github.com/zhangxjohn/A3E.
 
 **摘要(中文)**:
 > 概念抽象和类比对于人类学习、推理和适应不熟悉的领域至关重要。最近，大型语言模型（LLM）使得类比数据的合成成为可能，然而，这仍然严重依赖于大量的人类注释工作。本文实证检验了大语言模型注释故事级类比数据的能力。具体来说，我们提出了一种新颖的多阶段渐进推理提示框架A3E（自动类比注释专家），它基于认知心理学的结构映射理论，可以有效地注释六个细粒度类别的候选故事对。我们使用 A3E 来评估最先进的大语言模型作为类比注释器的效果。实验结果表明，我们提出的 A3E 在一系列提示基线和基础大语言模型中实现了 + 73% 的平均性能增益。代码和数据可在 https://github.com/zhangxjohn/A3E 获取。
@@ -7654,7 +7654,7 @@
 
 ---
 
-## 479. Do Large Language Models Know Folktales? A Case Study of Yokai inJapanese Folktales
+## 479. Do Large Language Models Know Folktales? A Case Study of Yokai in Japanese Folktales
 
 **类别**: `Findings`
 
@@ -7686,7 +7686,7 @@
 
 ---
 
-## 481. EvaluatingLLMs’ Assessment of Mixed-Context Hallucination Through the Lens of Summarization
+## 481. Evaluating LLMs’ Assessment of Mixed-Context Hallucination Through the Lens of Summarization
 
 **类别**: `Findings`
 
@@ -7702,7 +7702,7 @@
 
 ---
 
-## 482. LoFTI: Localization and Factuality Transfer toIndian Locales
+## 482. LoFTI: Localization and Factuality Transfer to Indian Locales
 
 **类别**: `Findings`
 
@@ -7734,7 +7734,7 @@
 
 ---
 
-## 484. Automatic Transmission forLLMTiers: Optimizing Cost and Accuracy in Large Language Models
+## 484. Automatic Transmission for LLM Tiers: Optimizing Cost and Accuracy in Large Language Models
 
 **类别**: `Findings`
 
@@ -7750,7 +7750,7 @@
 
 ---
 
-## 485. In theLLMera, Word Sense Induction remains unsolved
+## 485. In the LLM era, Word Sense Induction remains unsolved
 
 **类别**: `Findings`
 
@@ -7766,7 +7766,7 @@
 
 ---
 
-## 486. Navigating the Political Compass: Evaluating MultilingualLLMs across Languages and Nationalities
+## 486. Navigating the Political Compass: Evaluating Multilingual LLMs across Languages and Nationalities
 
 **类别**: `Findings`
 
@@ -7782,7 +7782,7 @@
 
 ---
 
-## 487. A Law Reasoning Benchmark forLLMwith Tree-Organized Structures including Factum Probandum, Evidence and Experiences
+## 487. A Law Reasoning Benchmark for LLM with Tree-Organized Structures including Factum Probandum, Evidence and Experiences
 
 **类别**: `Findings`
 
@@ -7862,7 +7862,7 @@
 
 ---
 
-## 492. PersonaLens: A Benchmark for Personalization Evaluation in ConversationalAIAssistants
+## 492. PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants
 
 **类别**: `Findings`
 
@@ -7910,7 +7910,7 @@
 
 ---
 
-## 495. Understanding and Meeting Practitioner Needs When Measuring Representational Harms Caused byLLM-Based Systems
+## 495. Understanding and Meeting Practitioner Needs When Measuring Representational Harms Caused by LLM-Based Systems
 
 **类别**: `Findings`
 
@@ -7935,7 +7935,7 @@
 **ID**: 2025.findings-acl.962
 
 **摘要(英文)**:
-> Recent smaller language models such Phi-3.5 and Phi-4 rely on synthetic data generated using larger Language models. Questions remain about leveraging synthetic data for other use cases, such as adapting LLMs to specific domains. A key limitation of synthetic data islow diversity, which negatively impacts its downstream applicability for improving other models. To address this, we propose MetaSynth, a method for generating synthetic data that enhances diversity through meta-prompting, where a language model orchestrates multiple “expert” LLMagentsto collaboratively generate data. Using only25 milliontokens of synthetic data generated with MetaSynth, we successfully adapt a well-trained LLM (Mistral-7B) to two specialized domains–Finance and Biomedicine–without compromising the capabilities of the resulting model in general tasks. In addition, we evaluate the diversity of our synthetic data using seven automated metrics, and find that it approaches the diversity of LLM pre-training corpora.Continually pre-training Mistral-7B with MetaSynth notably outperforms the base LLM, showing improvements of up to 4.08% in Finance and 13.75% in Biomedicine. The same model shows degraded performance when trained on data generated using a template-based prompt, even when the template includes prior generations and varying In-Context exemplars of real data. Our findings suggest that a few million tokens of diverse synthetic data without mixing any real data, is sufficient for effective domain adaptation when using MetaSynth.
+> Recent smaller language models such Phi-3.5 and Phi-4 rely on synthetic data generated using larger Language models. Questions remain about leveraging synthetic data for other use cases, such as adapting LLMs to specific domains. A key limitation of synthetic data is low diversity, which negatively impacts its downstream applicability for improving other models. To address this, we propose MetaSynth, a method for generating synthetic data that enhances diversity through meta-prompting, where a language model orchestrates multiple “expert” LLM agents to collaboratively generate data. Using only 25 million tokens of synthetic data generated with MetaSynth, we successfully adapt a well-trained LLM (Mistral-7B) to two specialized domains–Finance and Biomedicine–without compromising the capabilities of the resulting model in general tasks. In addition, we evaluate the diversity of our synthetic data using seven automated metrics, and find that it approaches the diversity of LLM pre-training corpora.Continually pre-training Mistral-7B with MetaSynth notably outperforms the base LLM, showing improvements of up to 4.08% in Finance and 13.75% in Biomedicine. The same model shows degraded performance when trained on data generated using a template-based prompt, even when the template includes prior generations and varying In-Context exemplars of real data. Our findings suggest that a few million tokens of diverse synthetic data without mixing any real data, is sufficient for effective domain adaptation when using MetaSynth.
 
 **摘要(中文)**:
 > 最近的较小语言模型（例如 Phi-3.5 和 Phi-4）依赖于使用较大语言模型生成的合成数据。关于将合成数据用于其他用例的问题仍然存在，例如使大语言模型适应特定领域。合成数据的一个关键限制是多样性低，这对其下游改进其他模型的适用性产生了负面影响。为了解决这个问题，我们提出了 MetaSynth，一种生成合成数据的方法，通过元提示增强多样性，其中语言模型协调多个“专家”LLM 代理来协作生成数据。仅使用 MetaSynth 生成的 2500 万个合成数据，我们成功地将训练有素的 LLM (Mistral-7B) 应用于两个专业领域——金融和生物医学——而不会影响所得模型在一般任务中的能力。此外，我们使用七个自动化指标评估合成数据的多样性，发现它接近 LLM 预训练语料库的多样性。使用 MetaSynth 持续预训练 Mistral-7B 显着优于基础 LLM，在金融方面提高了 4.08%，在生物医学方面提高了 13.75%。当使用基于模板的提示生成的数据进行训练时，即使模板包含前几代和真实数据的不同上下文样本，同一模型也会表现出性能下降。我们的研究结果表明，在使用 MetaSynth 时，数百万个不同合成数据的标记（无需混合任何真实数据）足以实现有效的领域适应。
@@ -7958,7 +7958,7 @@
 
 ---
 
-## 498. TReMu: Towards Neuro-Symbolic Temporal Reasoning forLLM-Agents with Memory in Multi-Session Dialogues
+## 498. TReMu: Towards Neuro-Symbolic Temporal Reasoning for LLM-Agents with Memory in Multi-Session Dialogues
 
 **类别**: `Findings`
 
@@ -7967,14 +7967,14 @@
 **ID**: 2025.findings-acl.972
 
 **摘要(英文)**:
-> Temporal reasoning in multi-session dialogues presents a significant challenge which has been under-studied in previous temporal reasoning benchmarks. To bridge this gap, we propose a new evaluation task for temporal reasoning in multi-session dialogues and introduce an approach to construct a new benchmark by augmenting dialogues from LoCoMo and creating multi-choice QAs. Furthermore, we present TReMu, a new framework aimed at enhancing the temporal reasoning capabilities of LLM-agents in this context. Specifically, the framework employstime-aware memorizationthrough timeline summarization, generating retrievable memory by summarizing events in each dialogue session with their inferred dates. Additionally, we integrateneuro-symbolic temporal reasoning, where LLMs generate Python code to perform temporal calculations and select answers. Experimental evaluations on popular LLMs demonstrate that our benchmark is challenging, and the proposed framework significantly improves temporal reasoning performance compared to baseline methods, raising from 29.83 on GPT-4o via standard prompting to 77.67 via our approach and highlighting its effectiveness in addressing temporal reasoning in multi-session dialogues.
+> Temporal reasoning in multi-session dialogues presents a significant challenge which has been under-studied in previous temporal reasoning benchmarks. To bridge this gap, we propose a new evaluation task for temporal reasoning in multi-session dialogues and introduce an approach to construct a new benchmark by augmenting dialogues from LoCoMo and creating multi-choice QAs. Furthermore, we present TReMu, a new framework aimed at enhancing the temporal reasoning capabilities of LLM-agents in this context. Specifically, the framework employs time-aware memorization through timeline summarization, generating retrievable memory by summarizing events in each dialogue session with their inferred dates. Additionally, we integrate neuro-symbolic temporal reasoning, where LLMs generate Python code to perform temporal calculations and select answers. Experimental evaluations on popular LLMs demonstrate that our benchmark is challenging, and the proposed framework significantly improves temporal reasoning performance compared to baseline methods, raising from 29.83 on GPT-4o via standard prompting to 77.67 via our approach and highlighting its effectiveness in addressing temporal reasoning in multi-session dialogues.
 
 **摘要(中文)**:
 > 多会话对话中的时间推理提出了一个重大挑战，在之前的时间推理基准中尚未充分研究这一挑战。为了弥补这一差距，我们提出了一种新的多会话对话中时间推理评估任务，并引入了一种通过增强 LoCoMo 的对话和创建多选择 QA 来构建新基准的方法。此外，我们提出了 TReMu，一个新的框架，旨在增强 LLM 代理在这种情况下的时间推理能力。具体来说，该框架通过时间线总结采用时间感知记忆，通过总结每个对话会话中的事件及其推断的日期来生成可检索的记忆。此外，我们还集成了神经符号时间推理，其中大语言模型生成 Python 代码来执行时间计算并选择答案。对流行的 LLM 的实验评估表明，我们的基准具有挑战性，并且与基线方法相比，所提出的框架显着提高了时间推理性能，通过我们的方法从 GPT-4o 上通过标准提示的 29.83 提高到 77.67，并强调了其在解决多会话对话中的时间推理方面的有效性。
 
 ---
 
-## 499. Hypothetical Documents or Knowledge Leakage? RethinkingLLM-based Query Expansion
+## 499. Hypothetical Documents or Knowledge Leakage? Rethinking LLM-based Query Expansion
 
 **类别**: `Findings`
 
@@ -7999,7 +7999,7 @@
 **ID**: 2025.findings-acl.983
 
 **摘要(英文)**:
-> This study intends to systematically disentangle pure logic reasoning and text understanding by investigating the contrast across abstract and contextualized logical problems from a comprehensive set of domains. We explore whether LLMs demonstrate genuine reasoning capabilities across various domains when the underlying logical structure remains constant. We focus on two main questions (1) Can abstract logical problems alone accurately benchmark LLMs’ reasoning ability in real-world scenarios, disentangled from contextual support in practical settings? (2) Does fine-tuning LLMs on abstract logic problems generalize to contextualized logic problems and vice versa? To investigate these questions, we focus on standard propositional logic, specifically propositional deductive and abductive logic reasoning. We construct datasets for both reasoning types with four difficulty levels across 12 distinct domains based on the Wikipedia categorization in addition to those with purely abstract variables. Our experiments aim to provide insights into disentangling context in logical reasoning, the genuine reasoning capabilities of LLMs, and their generalization potential. Coda and data are available athttps://anonymous.4open.science/r/ContextHub-957E.
+> This study intends to systematically disentangle pure logic reasoning and text understanding by investigating the contrast across abstract and contextualized logical problems from a comprehensive set of domains. We explore whether LLMs demonstrate genuine reasoning capabilities across various domains when the underlying logical structure remains constant. We focus on two main questions (1) Can abstract logical problems alone accurately benchmark LLMs’ reasoning ability in real-world scenarios, disentangled from contextual support in practical settings? (2) Does fine-tuning LLMs on abstract logic problems generalize to contextualized logic problems and vice versa? To investigate these questions, we focus on standard propositional logic, specifically propositional deductive and abductive logic reasoning. We construct datasets for both reasoning types with four difficulty levels across 12 distinct domains based on the Wikipedia categorization in addition to those with purely abstract variables. Our experiments aim to provide insights into disentangling context in logical reasoning, the genuine reasoning capabilities of LLMs, and their generalization potential. Coda and data are available at https://anonymous.4open.science/r/ContextHub-957E.
 
 **摘要(中文)**:
 > 本研究旨在通过研究来自一组综合领域的抽象逻辑问题和情境化逻辑问题之间的对比，系统地解开纯逻辑推理和文本理解。我们探讨当底层逻辑结构保持不变时，大语言模型是否表现出跨各个领域的真正推理能力。我们关注两个主要问题（1）脱离实际环境中的上下文支持，单独抽象逻辑问题能否准确地衡量大语言模型在现实场景中的推理能力？ (2) 大语言模型在抽象逻辑问题上的微调是否可以推广到情境逻辑问题，反之亦然？为了研究这些问题，我们关注标准命题逻辑，特别是命题演绎和演绎逻辑推理。除了具有纯抽象变量的数据集之外，我们还基于维基百科分类为这两种推理类型构建了跨 12 个不同领域的四个难度级别的数据集。我们的实验旨在深入了解逻辑推理中的解开上下文、大语言模型的真正推理能力及其泛化潜力。尾声和数据可在 https://anonymous.4open.science/r/ContextHub-957E 获取。
@@ -8038,7 +8038,7 @@
 
 ---
 
-## 503. MemBench: Towards More Comprehensive Evaluation on the Memory ofLLM-based Agents
+## 503. MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
 
 **类别**: `Findings`
 
@@ -8047,7 +8047,7 @@
 **ID**: 2025.findings-acl.989
 
 **摘要(英文)**:
-> Recent works have highlighted the significance of memory mechanisms in LLM-based agents, which enable them to store observed information and adapt to dynamic environments. However, evaluating their memory capabilities still remains challenges. Previous evaluations are commonly limited by the diversity of memory levels and interactive scenarios. They also lack comprehensive metrics to reflect the memory capabilities from multiple aspects. To address these problems, in this paper, we construct a more comprehensive dataset and benchmark to evaluate the memory capability of LLM-based agents. Our dataset incorporates factual memory and reflective memory as different levels, and proposes participation and observation as various interactive scenarios. Based on our dataset, we present a benchmark, named MemBench, to evaluate the memory capability of LLM-based agents from multiple aspects, including their effectiveness, efficiency, and capacity. To benefit the research community, we release our dataset and project athttps://github.com/import-myself/Membench.
+> Recent works have highlighted the significance of memory mechanisms in LLM-based agents, which enable them to store observed information and adapt to dynamic environments. However, evaluating their memory capabilities still remains challenges. Previous evaluations are commonly limited by the diversity of memory levels and interactive scenarios. They also lack comprehensive metrics to reflect the memory capabilities from multiple aspects. To address these problems, in this paper, we construct a more comprehensive dataset and benchmark to evaluate the memory capability of LLM-based agents. Our dataset incorporates factual memory and reflective memory as different levels, and proposes participation and observation as various interactive scenarios. Based on our dataset, we present a benchmark, named MemBench, to evaluate the memory capability of LLM-based agents from multiple aspects, including their effectiveness, efficiency, and capacity. To benefit the research community, we release our dataset and project at https://github.com/import-myself/Membench.
 
 **摘要(中文)**:
 > 最近的工作强调了基于 LLM 的代理中记忆机制的重要性，这使它们能够存储观察到的信息并适应动态环境。然而，评估他们的记忆能力仍然是挑战。以前的评估通常受到记忆水平和交互场景多样性的限制。它们还缺乏从多个方面反映记忆能力的综合指标。为了解决这些问题，在本文中，我们构建了一个更全面的数据集和基准来评估基于 LLM 的代理的记忆能力。我们的数据集将事实记忆和反思记忆作为不同的层次，并提出参与和观察作为各种交互场景。基于我们的数据集，我们提出了一个名为 MemBench 的基准，从多个方面评估基于 LLM 的代理的记忆能力，包括其有效性、效率和容量。为了使研究社区受益，我们在 https://github.com/import-myself/Membench 发布了我们的数据集和项目。
@@ -8070,7 +8070,7 @@
 
 ---
 
-## 505. Outlier-weighed Layerwise Sampling forLLMFine-tuning
+## 505. Outlier-weighed Layerwise Sampling for LLM Fine-tuning
 
 **类别**: `Findings`
 
@@ -8086,7 +8086,7 @@
 
 ---
 
-## 506. Direct Behavior Optimization: Unlocking the Potential of LightweightLLMs
+## 506. Direct Behavior Optimization: Unlocking the Potential of Lightweight LLMs
 
 **类别**: `Findings`
 
@@ -8102,7 +8102,7 @@
 
 ---
 
-## 507. WhetherLLMs Know If They Know: Identifying Knowledge Boundaries via Debiased Historical In-Context Learning
+## 507. Whether LLMs Know If They Know: Identifying Knowledge Boundaries via Debiased Historical In-Context Learning
 
 **类别**: `Findings`
 
@@ -8118,7 +8118,7 @@
 
 ---
 
-## 508. Out-of-Distribution Detection viaLLM-Guided Outlier Generation for Text-attributed Graph
+## 508. Out-of-Distribution Detection via LLM-Guided Outlier Generation for Text-attributed Graph
 
 **类别**: `Findings`
 
@@ -8150,7 +8150,7 @@
 
 ---
 
-## 510. Patterns Over Principles: The Fragility of Inductive Reasoning inLLMs under Noisy Observations
+## 510. Patterns Over Principles: The Fragility of Inductive Reasoning in LLMs under Noisy Observations
 
 **类别**: `Findings`
 
@@ -8175,7 +8175,7 @@
 **ID**: 2025.findings-acl.1015
 
 **摘要(英文)**:
-> Large language models (LLMs) can explain grammatical rules, yet they often fail to apply those rules when judging sentence acceptability. We presentgrammar prompting, an explain-then-process paradigm: a large LLM first produces a concise explanation of the relevant syntactic phenomenon, then that explanation is fed back as additional context to thetarget model– either an LLM or a smaller language model (SLM) – before deciding which sentence of a minimal pair is grammatical. On the English BLiMP, Chinese SLING, and Russian RuBLiMP benchmarks, this simple prompt design yields substantial improvements over strong baselines across a wide range of syntactic phenomena. Feeding an LLM’s metalinguistic explanation back to the target model bridges the gap betweenknowinga rule andusingit. On SLMs, grammar prompting alone trims the average LLM-SLM accuracy gap by 20%, and when paired with chain-of-thought, by 56% (13.0 pp→5.8 pp), all at negligible cost. The lightweight, language-agnostic cue lets low-cost SLMs approach frontier-LLM performance in multilingual settings.
+> Large language models (LLMs) can explain grammatical rules, yet they often fail to apply those rules when judging sentence acceptability. We present grammar prompting, an explain-then-process paradigm: a large LLM first produces a concise explanation of the relevant syntactic phenomenon, then that explanation is fed back as additional context to the target model – either an LLM or a smaller language model (SLM) – before deciding which sentence of a minimal pair is grammatical. On the English BLiMP, Chinese SLING, and Russian RuBLiMP benchmarks, this simple prompt design yields substantial improvements over strong baselines across a wide range of syntactic phenomena. Feeding an LLM’s metalinguistic explanation back to the target model bridges the gap between knowing a rule and using it. On SLMs, grammar prompting alone trims the average LLM-SLM accuracy gap by 20%, and when paired with chain-of-thought, by 56% (13.0 pp → 5.8 pp), all at negligible cost. The lightweight, language-agnostic cue lets low-cost SLMs approach frontier-LLM performance in multilingual settings.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）可以解释语法规则，但在判断句子可接受性时通常无法应用这些规则。我们提出了语法提示，一种先解释后处理的范式：大型大语言模型首先对相关句法现象进行简明解释，然后将该解释作为附加上下文反馈到目标模型（大语言模型或较小的语言模型（SLM）），然后再确定最小对中的哪个句子符合语法。在英语 BLiMP、中文 SLING 和俄语 RuBLiMP 基准上，这种简单的提示设计在广泛的句法现象中比强大的基线产生了显着的改进。将大语言模型的元语言解释反馈给目标模型可以弥补了解规则和使用规则之间的差距。在 SLM 上，单独的语法提示可以将 LLM-SLM 的平均准确率差距缩小 20%，与思维链配合使用时，可以缩小 56%（13.0 pp→5.8 pp），而所有这些成本都可以忽略不计。轻量级、与语言无关的提示让低成本的 SLM 在多语言环境中接近前沿大语言模型的性能。
@@ -8214,7 +8214,7 @@
 
 ---
 
-## 514. None of the Above, Less of the Right Parallel Patterns in Human andLLMPerformance on Multi-Choice Questions Answering
+## 514. None of the Above, Less of the Right Parallel Patterns in Human and LLM Performance on Multi-Choice Questions Answering
 
 **类别**: `Findings`
 
@@ -8278,7 +8278,7 @@
 
 ---
 
-## 518. TailorKV: A Hybrid Framework for Long-Context Inference via TailoredKVCache Optimization
+## 518. TailorKV: A Hybrid Framework for Long-Context Inference via Tailored KV Cache Optimization
 
 **类别**: `Findings`
 
@@ -8294,7 +8294,7 @@
 
 ---
 
-## 519. DAST: Context-Aware Compression inLLMs via Dynamic Allocation of Soft Tokens
+## 519. DAST: Context-Aware Compression in LLMs via Dynamic Allocation of Soft Tokens
 
 **类别**: `Findings`
 
@@ -8310,7 +8310,7 @@
 
 ---
 
-## 520. MWPO: EnhancingLLMs Performance through Multi-Weight Preference Strength and Length Optimization
+## 520. MWPO: Enhancing LLMs Performance through Multi-Weight Preference Strength and Length Optimization
 
 **类别**: `Findings`
 
@@ -8326,7 +8326,7 @@
 
 ---
 
-## 521. Assessing the Reasoning Capabilities ofLLMs in the context of Evidence-based Claim Verification
+## 521. Assessing the Reasoning Capabilities of LLMs in the context of Evidence-based Claim Verification
 
 **类别**: `Findings`
 
@@ -8390,7 +8390,7 @@
 
 ---
 
-## 525. APT: Improving SpecialistLLMPerformance with Weakness Case Acquisition and Iterative Preference Training
+## 525. APT: Improving Specialist LLM Performance with Weakness Case Acquisition and Iterative Preference Training
 
 **类别**: `Findings`
 
@@ -8415,7 +8415,7 @@
 **ID**: 2025.findings-acl.1088
 
 **摘要(英文)**:
-> Direct Preference Optimization (DPO) has become a prominent method for aligning Large Language Models (LLMs) with human preferences. While DPO has enabled significant progress in aligning English LLMs, multilingual preference alignment is hampered by data scarcity. To address this, we propose a novel approach thatcaptureslearned preferences from well-aligned English models by implicit rewards andtransfersthem to other languages through iterative training. Specifically, we derive an implicit reward model from the logits of an English DPO-aligned model and its corresponding reference model. This reward model is then leveraged to annotate preference relations in cross-lingual instruction-following pairs, using English instructions to evaluate multilingual responses. The annotated data is subsequently used for multilingual DPO fine-tuning, facilitating preference knowledge transfer from English to other languages. Fine-tuning Llama3 for two iterations resulted in a 12.72% average improvement in Win Rate and a 5.97% increase in Length Control Win Rate across all training languages on the X-AlpacaEval leaderboard. Our findings demonstrate that leveraging existing English-aligned models can enable efficient and effective multilingual preference alignment, significantly reducing the need for extensive multilingual preference data.
+> Direct Preference Optimization (DPO) has become a prominent method for aligning Large Language Models (LLMs) with human preferences. While DPO has enabled significant progress in aligning English LLMs, multilingual preference alignment is hampered by data scarcity. To address this, we propose a novel approach that captures learned preferences from well-aligned English models by implicit rewards and transfers them to other languages through iterative training. Specifically, we derive an implicit reward model from the logits of an English DPO-aligned model and its corresponding reference model. This reward model is then leveraged to annotate preference relations in cross-lingual instruction-following pairs, using English instructions to evaluate multilingual responses. The annotated data is subsequently used for multilingual DPO fine-tuning, facilitating preference knowledge transfer from English to other languages. Fine-tuning Llama3 for two iterations resulted in a 12.72% average improvement in Win Rate and a 5.97% increase in Length Control Win Rate across all training languages on the X-AlpacaEval leaderboard. Our findings demonstrate that leveraging existing English-aligned models can enable efficient and effective multilingual preference alignment, significantly reducing the need for extensive multilingual preference data.
 
 **摘要(中文)**:
 > 直接偏好优化 (DPO) 已成为使大型语言模型 (LLM) 与人类偏好保持一致的重要方法。虽然 DPO 在调整英语大语言模型方面取得了重大进展，但多语言偏好调整却因数据稀缺而受到阻碍。为了解决这个问题，我们提出了一种新颖的方法，通过隐式奖励从一致的英语模型中捕获学习偏好，并通过迭代训练将它们转移到其他语言。具体来说，我们从英语 DPO 对齐模型及其相应参考模型的 logits 中推导出隐式奖励模型。然后利用该奖励模型来注释跨语言指令跟随对中的偏好关系，使用英语指令来评估多语言响应。带注释的数据随后用于多语言 DPO 微调，促进偏好知识从英语到其他语言的迁移。对 Llama3 进行两次迭代微调，X-AlpacaEval 排行榜上所有训练语言的胜率平均提高了 12.72%，长度控制胜率提高了 5.97%。我们的研究结果表明，利用现有的英语对齐模型可以实现高效且有效的多语言偏好对齐，从而显着减少对大量多语言偏好数据的需求。
@@ -8454,7 +8454,7 @@
 
 ---
 
-## 529. Beyond Single-Value Metrics: Evaluating and EnhancingLLMUnlearning with Cognitive Diagnosis
+## 529. Beyond Single-Value Metrics: Evaluating and Enhancing LLM Unlearning with Cognitive Diagnosis
 
 **类别**: `Findings`
 
@@ -8534,7 +8534,7 @@
 
 ---
 
-## 534. Brevity is the soul of sustainability: CharacterizingLLMresponse lengths
+## 534. Brevity is the soul of sustainability: Characterizing LLM response lengths
 
 **类别**: `Findings`
 
@@ -8550,7 +8550,7 @@
 
 ---
 
-## 535. AL-QASIDA: AnalyzingLLMQuality and Accuracy Systematically in DialectalArabic
+## 535. AL-QASIDA: Analyzing LLM Quality and Accuracy Systematically in Dialectal Arabic
 
 **类别**: `Findings`
 
@@ -8582,7 +8582,7 @@
 
 ---
 
-## 537. CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-AgentLLMInteractions Through Sycophancy Mitigation
+## 537. CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation
 
 **类别**: `Findings`
 
@@ -8614,7 +8614,7 @@
 
 ---
 
-## 539. Unilogit: Robust Machine Unlearning forLLMs Using Uniform-Target Self-Distillation
+## 539. Unilogit: Robust Machine Unlearning for LLMs Using Uniform-Target Self-Distillation
 
 **类别**: `Findings`
 
@@ -8639,7 +8639,7 @@
 **ID**: 2025.findings-acl.1177
 
 **摘要(英文)**:
-> Slice discovery refers to identifying systematic biases in the mistakes of pre-trained vision models. Current slice discovery methods in computer vision rely on converting input images into sets of attributes and then testing hypotheses about configurations of these pre-computed attributes associated with elevated error patterns. However, such methods face several limitations: 1) they are restricted by the predefined attribute bank; 2) they lack thecommon sensereasoning and domain-specific knowledge often required for specialized fields radiology; 3) at best, they can only identify biases in image attributes while overlooking those introduced during preprocessing or data preparation. We hypothesize that bias-inducing variables leave traces in the form of language (logs), which can be captured as unstructured text. Thus, we introduce ladder, which leverages the reasoning capabilities and latent domain knowledge of Large Language Models (LLMs) to generate hypotheses about these mistakes. Specifically, we project the internal activations of a pre-trained model into text using a retrieval approach and prompt the LLM to propose potential bias hypotheses. To detect biases from preprocessing pipelines, we convert the preprocessing data into text and prompt the LLM. Finally, ladder generates pseudo-labels for each identified bias, thereby mitigating all biases without requiring expensive attribute annotations.Rigorous evaluations on 3 natural and 3 medical imaging datasets, 200+ classifiers, and 4 LLMs with varied architectures and pretraining strategies – demonstrate that ladder consistently outperforms current methods. Code is available:https://github.com/batmanlab/Ladder.
+> Slice discovery refers to identifying systematic biases in the mistakes of pre-trained vision models. Current slice discovery methods in computer vision rely on converting input images into sets of attributes and then testing hypotheses about configurations of these pre-computed attributes associated with elevated error patterns. However, such methods face several limitations: 1) they are restricted by the predefined attribute bank; 2) they lack the common sense reasoning and domain-specific knowledge often required for specialized fields radiology; 3) at best, they can only identify biases in image attributes while overlooking those introduced during preprocessing or data preparation. We hypothesize that bias-inducing variables leave traces in the form of language (logs), which can be captured as unstructured text. Thus, we introduce ladder, which leverages the reasoning capabilities and latent domain knowledge of Large Language Models (LLMs) to generate hypotheses about these mistakes. Specifically, we project the internal activations of a pre-trained model into text using a retrieval approach and prompt the LLM to propose potential bias hypotheses. To detect biases from preprocessing pipelines, we convert the preprocessing data into text and prompt the LLM. Finally, ladder generates pseudo-labels for each identified bias, thereby mitigating all biases without requiring expensive attribute annotations.Rigorous evaluations on 3 natural and 3 medical imaging datasets, 200+ classifiers, and 4 LLMs with varied architectures and pretraining strategies – demonstrate that ladder consistently outperforms current methods. Code is available: https://github.com/batmanlab/Ladder.
 
 **摘要(中文)**:
 > 切片发现是指识别预训练视觉模型错误中的系统偏差。当前计算机视觉中的切片发现方法依赖于将输入图像转换为属性集，然后测试有关与升高的错误模式相关的这些预先计算的属性的配置的假设。然而，此类方法面临一些局限性：1）它们受到预定义属性库的限制； 2）他们缺乏放射学专业领域通常所需的常识推理和特定领域知识； 3）充其量，他们只能识别图像属性中的偏差，而忽略在预处理或数据准备过程中引入的偏差。我们假设引起偏差的变量以语言（日志）的形式留下痕迹，这些痕迹可以作为非结构化文本捕获。因此，我们引入了梯子，它利用大型语言模型（LLM）的推理能力和潜在领域知识来生成关于这些错误的假设。具体来说，我们使用检索方法将预训练模型的内部激活投影到文本中，并提示大语言模型提出潜在的偏见假设。为了检测预处理流程中的偏差，我们将预处理数据转换为文本并提示 LLM。最后，ladder 为每个识别的偏差生成伪标签，从而减轻所有偏差，而不需要昂贵的属性注释。对 3 个自然和 3 个医学成像数据集、200 多个分类器以及 4 个具有不同架构和预训练策略的 LLM 进行严格评估，证明了ladder 始终优于当前方法。代码可用：https://github.com/batmanlab/Ladder。
@@ -8662,7 +8662,7 @@
 
 ---
 
-## 542. Edit Once, Update Everywhere: A Simple Framework for Cross-Lingual Knowledge Synchronization inLLMs
+## 542. Edit Once, Update Everywhere: A Simple Framework for Cross-Lingual Knowledge Synchronization in LLMs
 
 **类别**: `Findings`
 
@@ -8678,7 +8678,7 @@
 
 ---
 
-## 543. Un-considering Contextual Information: AssessingLLMs’ Understanding of Indexical Elements
+## 543. Un-considering Contextual Information: Assessing LLMs’ Understanding of Indexical Elements
 
 **类别**: `Findings`
 
@@ -8719,7 +8719,7 @@
 **ID**: 2025.findings-acl.1218
 
 **摘要(英文)**:
-> Pragmatics, the ability to infer meaning beyond literal interpretation, is crucial for social cognition and communication. While LLMs have been benchmarked for their pragmatic understanding, improving their performance remains underexplored. Existing methods rely on annotated labels but overlook the reasoning process humans naturally use to interpret implicit meaning. To bridge this gap, we introduce a novel pragmatic datasetImpliedMeaningPreferencethat includesexplicit reasoning (‘thoughts’)for both correct and incorrect interpretations. Through preference-tuning and supervised fine-tuning, we demonstrate that thought-based learning significantly enhances LLMs’ pragmatic understanding, improving accuracy by 11.12% across model families. We further discuss a transfer-learning study where we evaluate the performance ofthought-based training for the other tasks of pragmatics (presupposition, deixis) that are not seen during the training time and observe an improvement of 16.10% compared tolabeltrained models.
+> Pragmatics, the ability to infer meaning beyond literal interpretation, is crucial for social cognition and communication. While LLMs have been benchmarked for their pragmatic understanding, improving their performance remains underexplored. Existing methods rely on annotated labels but overlook the reasoning process humans naturally use to interpret implicit meaning. To bridge this gap, we introduce a novel pragmatic dataset ImpliedMeaningPreference that includes explicit reasoning (‘thoughts’) for both correct and incorrect interpretations. Through preference-tuning and supervised fine-tuning, we demonstrate that thought-based learning significantly enhances LLMs’ pragmatic understanding, improving accuracy by 11.12% across model families. We further discuss a transfer-learning study where we evaluate the performance of thought-based training for the other tasks of pragmatics (presupposition, deixis) that are not seen during the training time and observe an improvement of 16.10% compared to label trained models.
 
 **摘要(中文)**:
 > 语用学是超越字面解释来推断意义的能力，对于社会认知和交流至关重要。虽然大语言模型因其务实的理解力而成为基准，但提高其表现的方法仍未得到充分探索。现有的方法依赖于带注释的标签，但忽略了人类自然用来解释隐含含义的推理过程。为了弥补这一差距，我们引入了一种新颖的实用数据集 ImpliedMeaningPreference，其中包括正确和错误解释的显式推理（“想法”）。通过偏好调整和监督微调，我们证明基于思想的学习显着增强了大语言模型的实用理解，将模型系列的准确性提高了 11.12%。我们进一步讨论了一项迁移学习研究，其中我们评估了基于思维的训练对训练期间未见的其他语用学任务（预设、指示语）的表现，并观察到与标签训练模型相比提高了 16.10%。
@@ -8774,7 +8774,7 @@
 
 ---
 
-## 549. AreLLMs Rational Investors? A Study on the Financial Bias inLLMs
+## 549. Are LLMs Rational Investors? A Study on the Financial Bias in LLMs
 
 **类别**: `Findings`
 
@@ -8790,7 +8790,7 @@
 
 ---
 
-## 550. A rebuttal of two common deflationary stances againstLLMcognition
+## 550. A rebuttal of two common deflationary stances against LLM cognition
 
 **类别**: `Findings`
 
@@ -8822,7 +8822,7 @@
 
 ---
 
-## 552. Do Emotions Really Affect Argument Convincingness? A Dynamic Approach withLLM-based Manipulation Checks
+## 552. Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks
 
 **类别**: `Findings`
 
@@ -8854,7 +8854,7 @@
 
 ---
 
-## 554. When Benchmarks Talk: Re-Evaluating CodeLLMs with Interactive Feedback
+## 554. When Benchmarks Talk: Re-Evaluating Code LLMs with Interactive Feedback
 
 **类别**: `Findings`
 
@@ -8870,7 +8870,7 @@
 
 ---
 
-## 555. HPSS: Heuristic Prompting Strategy Search forLLMEvaluators
+## 555. HPSS: Heuristic Prompting Strategy Search for LLM Evaluators
 
 **类别**: `Findings`
 
@@ -8902,7 +8902,7 @@
 
 ---
 
-## 557. Reason from Future: Reverse Thought Chain EnhancesLLMReasoning
+## 557. Reason from Future: Reverse Thought Chain Enhances LLM Reasoning
 
 **类别**: `Findings`
 
@@ -8934,7 +8934,7 @@
 
 ---
 
-## 559. Beyond Generation: LeveragingLLMCreativity to Overcome Label Bias in Classification
+## 559. Beyond Generation: Leveraging LLM Creativity to Overcome Label Bias in Classification
 
 **类别**: `Findings`
 
@@ -8950,7 +8950,7 @@
 
 ---
 
-## 560. Just Put a Human in the Loop? InvestigatingLLM-Assisted Annotation for Subjective Tasks
+## 560. Just Put a Human in the Loop? Investigating LLM-Assisted Annotation for Subjective Tasks
 
 **类别**: `Findings`
 
@@ -9014,7 +9014,7 @@
 
 ---
 
-## 564. LLM-as-an-Interviewer: Beyond Static Testing Through DynamicLLMEvaluation
+## 564. LLM-as-an-Interviewer: Beyond Static Testing Through Dynamic LLM Evaluation
 
 **类别**: `Findings`
 
@@ -9078,7 +9078,7 @@
 
 ---
 
-## 568. Tore-Klose: Record Scorer, Goal Hunter, Machine? Human Association Norms forGerman Personal Name Compounds
+## 568. Tore-Klose: Record Scorer, Goal Hunter, Machine? Human Association Norms for German Personal Name Compounds
 
 **类别**: `Workshop-AnalogyAngle`
 
@@ -9094,7 +9094,7 @@
 
 ---
 
-## 569. Prompting Metaphoricity: Soft Labeling with Large Language Models in Popular Communication of Science Tweets inSpanish
+## 569. Prompting Metaphoricity: Soft Labeling with Large Language Models in Popular Communication of Science Tweets in Spanish
 
 **类别**: `Workshop-AnalogyAngle`
 
@@ -9110,7 +9110,7 @@
 
 ---
 
-## 570. HATS:Hindi Analogy Test Set for Evaluating Reasoning in Large Language Models
+## 570. HATS : Hindi Analogy Test Set for Evaluating Reasoning in Large Language Models
 
 **类别**: `Workshop-AnalogyAngle`
 
@@ -9126,7 +9126,7 @@
 
 ---
 
-## 571. Can Stories HelpLLMs Reason? Curating Information Space Through Narrative
+## 571. Can Stories Help LLMs Reason? Curating Information Space Through Narrative
 
 **类别**: `Workshop-AnalogyAngle`
 
@@ -9142,7 +9142,7 @@
 
 ---
 
-## 572. Multi-AgentLLMDebate Unveils the Premise Left Unsaid
+## 572. Multi-Agent LLM Debate Unveils the Premise Left Unsaid
 
 **类别**: `Workshop-ArgMining`
 
@@ -9158,7 +9158,7 @@
 
 ---
 
-## 573. CriticalBrew atCQs-Gen 2025: Collaborative Multi-Agent Generation and Evaluation of Critical Questions for Arguments
+## 573. CriticalBrew at CQs-Gen 2025: Collaborative Multi-Agent Generation and Evaluation of Critical Questions for Arguments
 
 **类别**: `Workshop-ArgMining`
 
@@ -9167,14 +9167,14 @@
 **ID**: 2025.argmining-1.30
 
 **摘要(英文)**:
-> This paper presents theCriticalBrewsubmission to the CQs-Gen 2025 shared task, which focuses on generating critical questions (CQs) for a given argument. Our approach employs a multi-agent framework containing two sequential components: 1)Generation: machine society simulation for generating CQs and 2)Evaluation: LLM-based evaluation for selecting the top three questions. The first models collaboration as a sequence of thinking patterns (e.g.,debate→reflect). The second assesses the generated questions using zero-shot prompting, evaluating them against several criteria (e.g., depth). Experiments with different open-weight LLMs (small vs. large) consistently outperformed the baseline, a single LLM with zero-shot prompting. Two configurations, agent count and thinking patterns, significantly impacted the performance in the shared task’s CQ-usefulness evaluation, whereas different LLM-based evaluation strategies (e.g., scoring) had no impact. Our code is available on GitHub.
+> This paper presents the CriticalBrew submission to the CQs-Gen 2025 shared task, which focuses on generating critical questions (CQs) for a given argument. Our approach employs a multi-agent framework containing two sequential components: 1) Generation: machine society simulation for generating CQs and 2) Evaluation: LLM-based evaluation for selecting the top three questions. The first models collaboration as a sequence of thinking patterns (e.g., debate → reflect). The second assesses the generated questions using zero-shot prompting, evaluating them against several criteria (e.g., depth). Experiments with different open-weight LLMs (small vs. large) consistently outperformed the baseline, a single LLM with zero-shot prompting. Two configurations, agent count and thinking patterns, significantly impacted the performance in the shared task’s CQ-usefulness evaluation, whereas different LLM-based evaluation strategies (e.g., scoring) had no impact. Our code is available on GitHub.
 
 **摘要(中文)**:
 > 本文介绍了 CriticalBrew 对 CQs-Gen 2025 共享任务的提交，该任务侧重于为给定的论点生成关键问题 (CQ)。我们的方法采用包含两个连续组件的多代理框架：1）生成：用于生成 CQ 的机器社会模拟和 2）评估：基于 LLM 的评估，用于选择前三个问题。第一个将协作建模为一系列思维模式（例如，辩论→反思）。第二个使用零样本提示评估生成的问题，根据几个标准（例如深度）对其进行评估。不同开放权重大语言模型（小型与大型）的实验始终优于基线，即具有零样本提示的单一大语言模型。代理数量和思维模式这两种配置显着影响了共享任务的 CQ 有用性评估的性能，而不同的基于 LLM 的评估策略（例如评分）则没有影响。我们的代码可以在 GitHub 上找到。
 
 ---
 
-## 574. TriLLaMa atCQs-Gen 2025: A Two-StageLLM-Based System for Critical Question Generation
+## 574. TriLLaMa at CQs-Gen 2025: A Two-Stage LLM-Based System for Critical Question Generation
 
 **类别**: `Workshop-ArgMining`
 
@@ -9190,7 +9190,7 @@
 
 ---
 
-## 575. Comparing human andLLMproofreading inL2 writing: Impact on lexical and syntactic features
+## 575. Comparing human and LLM proofreading in L2 writing: Impact on lexical and syntactic features
 
 **类别**: `Workshop-BEA`
 
@@ -9206,7 +9206,7 @@
 
 ---
 
-## 576. Alignment Drift inCEFR-promptedLLMs for InteractiveSpanish Tutoring
+## 576. Alignment Drift in CEFR-prompted LLMs for Interactive Spanish Tutoring
 
 **类别**: `Workshop-BEA`
 
@@ -9238,7 +9238,7 @@
 
 ---
 
-## 578. LookAlike: Consistent Distractor Generation in MathMCQs
+## 578. LookAlike: Consistent Distractor Generation in Math MCQs
 
 **类别**: `Workshop-BEA`
 
@@ -9254,7 +9254,7 @@
 
 ---
 
-## 579. AutomatedL2 Proficiency Scoring: Weak Supervision, Large Language Models, and Statistical Guarantees
+## 579. Automated L2 Proficiency Scoring: Weak Supervision, Large Language Models, and Statistical Guarantees
 
 **类别**: `Workshop-BEA`
 
@@ -9270,7 +9270,7 @@
 
 ---
 
-## 580. Costs and Benefits ofAI-Enabled Topic Modeling inP-20 Research: The Case of School Improvement Plans
+## 580. Costs and Benefits of AI-Enabled Topic Modeling in P-20 Research: The Case of School Improvement Plans
 
 **类别**: `Workshop-BEA`
 
@@ -9286,7 +9286,7 @@
 
 ---
 
-## 581. Exploiting theEnglish Vocabulary Profile forL2 word-level vocabulary assessment withLLMs
+## 581. Exploiting the English Vocabulary Profile for L2 word-level vocabulary assessment with LLMs
 
 **类别**: `Workshop-BEA`
 
@@ -9302,7 +9302,7 @@
 
 ---
 
-## 582. Name of Thrones: How DoLLMs Rank Student Names in Status Hierarchies Based on Race and Gender?
+## 582. Name of Thrones: How Do LLMs Rank Student Names in Status Hierarchies Based on Race and Gender?
 
 **类别**: `Workshop-BEA`
 
@@ -9318,7 +9318,7 @@
 
 ---
 
-## 583. Exploring task formulation strategies to evaluate the coherence of classroom discussions withGPT-4o
+## 583. Exploring task formulation strategies to evaluate the coherence of classroom discussions with GPT-4o
 
 **类别**: `Workshop-BEA`
 
@@ -9382,7 +9382,7 @@
 
 ---
 
-## 587. STAIR-AIG: Optimizing the Automated Item Generation Process through Human-AICollaboration for Critical Thinking Assessment
+## 587. STAIR-AIG: Optimizing the Automated Item Generation Process through Human-AI Collaboration for Critical Thinking Assessment
 
 **类别**: `Workshop-BEA`
 
@@ -9398,7 +9398,7 @@
 
 ---
 
-## 588. CanGPTZero’sAIVocabulary Distinguish BetweenLLM-Generated and Student-Written Essays?
+## 588. Can GPTZero’s AI Vocabulary Distinguish Between LLM-Generated and Student-Written Essays?
 
 **类别**: `Workshop-BEA`
 
@@ -9414,7 +9414,7 @@
 
 ---
 
-## 589. End-to-End Automated Item Generation and Scoring for AdaptiveEnglish Writing Assessment with Large Language Models
+## 589. End-to-End Automated Item Generation and Scoring for Adaptive English Writing Assessment with Large Language Models
 
 **类别**: `Workshop-BEA`
 
@@ -9430,7 +9430,7 @@
 
 ---
 
-## 590. MSAatBEA2025 Shared Task: Disagreement-Aware Instruction Tuning for Multi-Dimensional Evaluation ofLLMs as Math Tutors
+## 590. MSA at BEA 2025 Shared Task: Disagreement-Aware Instruction Tuning for Multi-Dimensional Evaluation of LLMs as Math Tutors
 
 **类别**: `Workshop-BEA`
 
@@ -9446,7 +9446,7 @@
 
 ---
 
-## 591. Two Outliers atBEA2025 Shared Task: Tutor Identity Classification usingDiReC, a Two-Stage Disentangled Contrastive Representation
+## 591. Two Outliers at BEA 2025 Shared Task: Tutor Identity Classification using DiReC, a Two-Stage Disentangled Contrastive Representation
 
 **类别**: `Workshop-BEA`
 
@@ -9462,7 +9462,7 @@
 
 ---
 
-## 592. CaseReportCollective: A Large-ScaleLLM-Extracted Dataset for Structured Medical Case Reports
+## 592. CaseReportCollective: A Large-Scale LLM-Extracted Dataset for Structured Medical Case Reports
 
 **类别**: `Workshop-BioNLP`
 
@@ -9478,7 +9478,7 @@
 
 ---
 
-## 593. VirtualCRISPR: CanLLMs PredictCRISPRScreen Results?
+## 593. Virtual CRISPR: Can LLMs Predict CRISPR Screen Results?
 
 **类别**: `Workshop-BioNLP`
 
@@ -9494,7 +9494,7 @@
 
 ---
 
-## 594. GigaEmbeddings — EfficientRussian Language Embedding Model
+## 594. GigaEmbeddings — Efficient Russian Language Embedding Model
 
 **类别**: `Workshop-BSNLP`
 
@@ -9510,7 +9510,7 @@
 
 ---
 
-## 595. PL-Guard: Benchmarking Language Model Safety forPolish
+## 595. PL-Guard: Benchmarking Language Model Safety for Polish
 
 **类别**: `Workshop-BSNLP`
 
@@ -9526,7 +9526,7 @@
 
 ---
 
-## 596. Bridging the Gap withRedSQL: ARussian Text-to-SQLBenchmark for Domain-Specific Applications
+## 596. Bridging the Gap with RedSQL: A Russian Text-to-SQL Benchmark for Domain-Specific Applications
 
 **类别**: `Workshop-BSNLP`
 
@@ -9558,7 +9558,7 @@
 
 ---
 
-## 598. BridgingAIand Carbon Capture: A Dataset forLLMs in Ionic Liquids andCBEResearch
+## 598. Bridging AI and Carbon Capture: A Dataset for LLMs in Ionic Liquids and CBE Research
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -9574,7 +9574,7 @@
 
 ---
 
-## 599. Applying the Character-Role Narrative Framework withLLMs to Investigate Environmental Narratives in Scientific Editorials and Tweets
+## 599. Applying the Character-Role Narrative Framework with LLMs to Investigate Environmental Narratives in Scientific Editorials and Tweets
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -9599,14 +9599,14 @@
 **ID**: 2025.climatenlp-1.20
 
 **摘要(英文)**:
-> Personal Carbon Footprint (PCF) Estimation is crucial for raising individual environmental awareness by linking daily activities to their environmental impact. However, existing tools are limited by fragmented scenarios and labor-intensive manual data entry. We present PCCT, an LLM-powered system that combines conversational understanding with emission knowledge grounding for PCF Estimation. We address two key challenges: (1) resolving incomplete activity information across turns through knowledge-guided and context-aware tracking, and (2) accurately mapping emission factors using multi-step LLM inference and vector-based similarity search. The system dynamically combines knowledge-guided activity extraction, and context-aware memory management, generating accurate carbon footprint estimates. We validate the effectiveness with theCarbonDialog-1Kbenchmark, comprising 1,028 annotated user activity narratives. Experimental results demonstrate that our method outperforms baseline systems in accuracy, while subjective evaluations show superior appropriateness, usability, efficiency, and naturalness.
+> Personal Carbon Footprint (PCF) Estimation is crucial for raising individual environmental awareness by linking daily activities to their environmental impact. However, existing tools are limited by fragmented scenarios and labor-intensive manual data entry. We present PCCT, an LLM-powered system that combines conversational understanding with emission knowledge grounding for PCF Estimation. We address two key challenges: (1) resolving incomplete activity information across turns through knowledge-guided and context-aware tracking, and (2) accurately mapping emission factors using multi-step LLM inference and vector-based similarity search. The system dynamically combines knowledge-guided activity extraction, and context-aware memory management, generating accurate carbon footprint estimates. We validate the effectiveness with the CarbonDialog-1K benchmark, comprising 1,028 annotated user activity narratives. Experimental results demonstrate that our method outperforms baseline systems in accuracy, while subjective evaluations show superior appropriateness, usability, efficiency, and naturalness.
 
 **摘要(中文)**:
 > 个人碳足迹 (PCF) 估算对于通过将日常活动与其环境影响联系起来来提高个人环境意识至关重要。然而，现有工具受到碎片化场景和劳动密集型手动数据输入的限制。我们介绍 PCCT，这是一个由大语言模型支持的系统，它将对话理解与 PCF 估算的排放知识基础相结合。我们解决了两个关键挑战：（1）通过知识引导和上下文感知跟踪解决不完整的活动信息，以及（2）使用多步骤 LLM 推理和基于向量的相似性搜索准确映射排放因子。该系统动态地结合了知识引导的活动提取和上下文感知内存管理，生成准确的碳足迹估计。我们使用 CarbonDialog-1K 基准测试验证了有效性，该基准测试包含 1,028 个带注释的用户活动叙述。实验结果表明，我们的方法在准确性方面优于基线系统，而主观评估则显示出优越的适用性、可用性、效率和自然性。
 
 ---
 
-## 601. Can ReasoningLLMs Synthesize Complex Climate Statements?
+## 601. Can Reasoning LLMs Synthesize Complex Climate Statements?
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -9622,7 +9622,7 @@
 
 ---
 
-## 602. WinoWhat: A Parallel Corpus of ParaphrasedWinoGrande Sentences with Common Sense Categorization
+## 602. WinoWhat: A Parallel Corpus of Paraphrased WinoGrande Sentences with Common Sense Categorization
 
 **类别**: `Workshop-CoNLL`
 
@@ -9654,7 +9654,7 @@
 
 ---
 
-## 604. Human-likeness ofLLMs in the Mental Lexicon
+## 604. Human-likeness of LLMs in the Mental Lexicon
 
 **类别**: `Workshop-CoNLL`
 
@@ -9670,7 +9670,7 @@
 
 ---
 
-## 605. Correcting Hallucinations in News Summaries: Exploration of Self-CorrectingLLMMethods with External Knowledge
+## 605. Correcting Hallucinations in News Summaries: Exploration of Self-Correcting LLM Methods with External Knowledge
 
 **类别**: `Workshop-FEVER`
 
@@ -9686,7 +9686,7 @@
 
 ---
 
-## 606. KazBench-KK: A Cultural-Knowledge Benchmark forKazakh
+## 606. KazBench-KK: A Cultural-Knowledge Benchmark for Kazakh
 
 **类别**: `Workshop-FieldMatters`
 
@@ -9702,7 +9702,7 @@
 
 ---
 
-## 607. Assessing the Reliability ofLLMs Annotations in the Context of Demographic Bias and Model Explanation
+## 607. Assessing the Reliability of LLMs Annotations in the Context of Demographic Bias and Model Explanation
 
 **类别**: `Workshop-GEBNLP`
 
@@ -9750,7 +9750,7 @@
 
 ---
 
-## 610. The Fellowship of theLLMs: Multi-Model Workflows for Synthetic Preference Optimization Dataset Generation
+## 610. The Fellowship of the LLMs: Multi-Model Workflows for Synthetic Preference Optimization Dataset Generation
 
 **类别**: `Workshop-GEM`
 
@@ -9759,7 +9759,7 @@
 **ID**: 2025.gem-1.4
 
 **摘要(英文)**:
-> This paper presents a novel methodology for generating synthetic Preference Optimization (PO) datasets using multi-model workflows. We evaluate the effectiveness and potential of these workflows in automating and enhancing the dataset generation process. PO dataset generation requires two modules: (1)response evaluation, and (2)response generation. In theresponse evaluationmodule, the responses from Large Language Models (LLMs) are evaluated and ranked - a task typically carried out by human annotators that we automate using LLMs. We assess the response evaluation module in a 2 step process. In step 1, we assess LLMs as evaluators using three distinct prompting strategies. In step 2, we apply the winning prompting strategy to compare the performance of LLM-as-a-Judge, LLMs-as-a-Jury, and LLM Debate. Our evaluation shows that GPT-4o-as-a-Judge is more consistent across all datasets. For theresponse generationmodule, we use the identified LLM evaluator configuration and compare different configurations of the LLM Feedback Loop. We use the win rate to determine the best multi-model configuration for generation. Experimenting with various configurations, we find that the LLM Feedback Loop, with Llama as the generator and Gemma as the reviewer, achieves a notable 71.8% and 73.8% win rate over single-model Llama and Gemma, respectively. After identifying the best configurations for both modules, we generate our PO datasets using the above pipeline.
+> This paper presents a novel methodology for generating synthetic Preference Optimization (PO) datasets using multi-model workflows. We evaluate the effectiveness and potential of these workflows in automating and enhancing the dataset generation process. PO dataset generation requires two modules: (1) response evaluation, and (2) response generation. In the response evaluation module, the responses from Large Language Models (LLMs) are evaluated and ranked - a task typically carried out by human annotators that we automate using LLMs. We assess the response evaluation module in a 2 step process. In step 1, we assess LLMs as evaluators using three distinct prompting strategies. In step 2, we apply the winning prompting strategy to compare the performance of LLM-as-a-Judge, LLMs-as-a-Jury, and LLM Debate. Our evaluation shows that GPT-4o-as-a-Judge is more consistent across all datasets. For the response generation module, we use the identified LLM evaluator configuration and compare different configurations of the LLM Feedback Loop. We use the win rate to determine the best multi-model configuration for generation. Experimenting with various configurations, we find that the LLM Feedback Loop, with Llama as the generator and Gemma as the reviewer, achieves a notable 71.8% and 73.8% win rate over single-model Llama and Gemma, respectively. After identifying the best configurations for both modules, we generate our PO datasets using the above pipeline.
 
 **摘要(中文)**:
 > 本文提出了一种使用多模型工作流程生成综合偏好优化（PO）数据集的新颖方法。我们评估这些工作流程在自动化和增强数据集生成过程方面的有效性和潜力。 PO 数据集生成需要两个模块：(1) 响应评估和 (2) 响应生成。在响应评估模块中，对大型语言模型 (LLM) 的响应进行评估和排名 - 这项任务通常由人类注释者执行，我们使用 LLM 实现自动化。我们通过两步过程评估响应评估模块。在第一步中，我们使用三种不同的提示策略作为评估者对大语言模型进行评估。在步骤 2 中，我们应用获胜提示策略来比较大语言模型作为法官、大语言模型作为陪审团和大语言模型辩论的表现。我们的评估表明，GPT-4o-as-a-Judge 在所有数据集上都更加一致。对于响应生成模块，我们使用已识别的 LLM 评估器配置并比较 LLM 反馈循环的不同配置。我们使用获胜率来确定生成的最佳多模型配置。通过对各种配置进行试验，我们发现以 Llama 作为生成器、Gemma 作为审核者的 LLM 反馈循环比单模型 Llama 和 Gemma 分别获得了 71.8% 和 73.8% 的显着胜率。在确定两个模块的最佳配置后，我们使用上述管道生成 PO 数据集。
@@ -9782,7 +9782,7 @@
 
 ---
 
-## 612. EvaluatingLLMs with Multiple Problems at once
+## 612. Evaluating LLMs with Multiple Problems at once
 
 **类别**: `Workshop-GEM`
 
@@ -9814,7 +9814,7 @@
 
 ---
 
-## 614. UsingLLMJudgements for Sanity Checking Results and Reproducibility of Human Evaluations inNLP
+## 614. Using LLM Judgements for Sanity Checking Results and Reproducibility of Human Evaluations in NLP
 
 **类别**: `Workshop-GEM`
 
@@ -9823,14 +9823,14 @@
 **ID**: 2025.gem-1.30
 
 **摘要(英文)**:
-> Human-like evaluation by LLMs of NLP systems is currently attracting a lot of interest, and correlations with human reference evaluations are often remarkably strong. However, this is not always the case, for unclear reasons which means that without also meta-evaluating against human evaluations (incurring the very cost automatic evaluation is intended to avoid), we don’t know if an LLM-as-judge evaluation is reliable or not. In this paper, we explore a type of evaluation scenario where this may not matter, because it comes with a built-in reliability check. We apply different LLM-as-judge methods to sets of three comparable human evaluations: (i) an original human evaluation, and (ii) two reproductions of it which produce contradicting reproducibility results. We find that in each case, the different LLM-as-judge methods (i) strongly agree with each other, and (ii) strongly agree with the results of one reproduction, while strongly disagreeing with the other. In combination, we take this to mean that a set of LLMs can be used to sanity check contradictory reproducibility resultsifthe LLMs agree with each other,andthe agreement of the LLMs with one set of results, and the disagreement with the other, are both strong.
+> Human-like evaluation by LLMs of NLP systems is currently attracting a lot of interest, and correlations with human reference evaluations are often remarkably strong. However, this is not always the case, for unclear reasons which means that without also meta-evaluating against human evaluations (incurring the very cost automatic evaluation is intended to avoid), we don’t know if an LLM-as-judge evaluation is reliable or not. In this paper, we explore a type of evaluation scenario where this may not matter, because it comes with a built-in reliability check. We apply different LLM-as-judge methods to sets of three comparable human evaluations: (i) an original human evaluation, and (ii) two reproductions of it which produce contradicting reproducibility results. We find that in each case, the different LLM-as-judge methods (i) strongly agree with each other, and (ii) strongly agree with the results of one reproduction, while strongly disagreeing with the other. In combination, we take this to mean that a set of LLMs can be used to sanity check contradictory reproducibility results if the LLMs agree with each other, and the agreement of the LLMs with one set of results, and the disagreement with the other, are both strong.
 
 **摘要(中文)**:
 > NLP 系统的大语言模型进行的类人评估目前吸引了很多人的兴趣，并且与人类参考评估的相关性通常非常强。然而，情况并非总是如此，原因不明，这意味着如果不针对人类评估进行元评估（旨在避免产生自动评估的成本），我们不知道大语言模型作为法官的评估是否可靠。在本文中，我们探讨了一种评估场景，在该场景中这可能并不重要，因为它带有内置的可靠性检查。我们将不同的大语言模型作为法官方法应用于三个可比较的人类评估集：（i）原始人类评估，以及（ii）它的两个复制品，产生相互矛盾的再现性结果。我们发现，在每种情况下，不同的大语言模型作为判断方法（i）彼此强烈同意，（ii）强烈同意一种复制的结果，而强烈反对另一种复制的结果。结合起来，我们认为这意味着如果大语言模型彼此一致，并且大语言模型与一组结果的一致性和与另一组结果的分歧都很强，则一组大语言模型可以用于健全性检查矛盾的再现性结果。
 
 ---
 
-## 615. HuGME: A benchmark system for evaluatingHungarian generativeLLMs
+## 615. HuGME: A benchmark system for evaluating Hungarian generative LLMs
 
 **类别**: `Workshop-GEM`
 
@@ -9846,7 +9846,7 @@
 
 ---
 
-## 616. Judging the Judges: Evaluating Alignment and Vulnerabilities inLLMs-as-Judges
+## 616. Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges
 
 **类别**: `Workshop-GEM`
 
@@ -9862,7 +9862,7 @@
 
 ---
 
-## 617. PapersPlease: A Benchmark for Evaluating Motivational Values of Large Language Models Based onERGTheory
+## 617. PapersPlease: A Benchmark for Evaluating Motivational Values of Large Language Models Based on ERG Theory
 
 **类别**: `Workshop-GEM`
 
@@ -9942,7 +9942,7 @@
 
 ---
 
-## 622. Single- vs. Dual-Prompt Dialogue Generation withLLMs for Job Interviews in Human Resources
+## 622. Single- vs. Dual-Prompt Dialogue Generation with LLMs for Job Interviews in Human Resources
 
 **类别**: `Workshop-GEM`
 
@@ -9958,7 +9958,7 @@
 
 ---
 
-## 623. The 2025ReproNLPShared Task on Reproducibility of Evaluations inNLP: Overview and Results
+## 623. The 2025 ReproNLP Shared Task on Reproducibility of Evaluations in NLP: Overview and Results
 
 **类别**: `Workshop-GEM`
 
@@ -9974,7 +9974,7 @@
 
 ---
 
-## 624. Reasoning or Memorization? InvestigatingLLMs’ Capability in RestoringChineseInternet Homophones
+## 624. Reasoning or Memorization? Investigating LLMs’ Capability in Restoring Chinese Internet Homophones
 
 **类别**: `Workshop-KnowLLM`
 
@@ -9990,7 +9990,7 @@
 
 ---
 
-## 625. Better Aligned with Survey Respondents or Training Data? Unveiling Political Leanings ofLLMs onU.S.SupremeCourt Cases
+## 625. Better Aligned with Survey Respondents or Training Data? Unveiling Political Leanings of LLMs on U.S. Supreme Court Cases
 
 **类别**: `Workshop-L2M2`
 
@@ -10022,7 +10022,7 @@
 
 ---
 
-## 627. Expanding theUNSCConflicts Corpus by Incorporating Domain Expert Annotations andLLMExperiments
+## 627. Expanding the UNSC Conflicts Corpus by Incorporating Domain Expert Annotations and LLM Experiments
 
 **类别**: `Workshop-LAW`
 
@@ -10038,7 +10038,7 @@
 
 ---
 
-## 628. ArithmAttack: Evaluating Robustness ofLLMs to Noisy Context in Math Problem Solving
+## 628. ArithmAttack: Evaluating Robustness of LLMs to Noisy Context in Math Problem Solving
 
 **类别**: `Workshop-LLMSec`
 
@@ -10054,7 +10054,7 @@
 
 ---
 
-## 629. 1-2-3 Check: Enhancing Contextual Privacy inLLMvia Multi-Agent Reasoning
+## 629. 1-2-3 Check: Enhancing Contextual Privacy in LLM via Multi-Agent Reasoning
 
 **类别**: `Workshop-LLMSec`
 
@@ -10086,7 +10086,7 @@
 
 ---
 
-## 631. Tracking Green Industrial Policies withLLMs: A Demonstration
+## 631. Tracking Green Industrial Policies with LLMs: A Demonstration
 
 **类别**: `Workshop-NLP4PI`
 
@@ -10095,14 +10095,14 @@
 **ID**: 2025.nlp4pi-1.1
 
 **摘要(英文)**:
-> Green industrial policies (GIPs) are government interventions that support environmentally sustainable economic growth through targeted incentives, regulations, and investments in clean technologies. As the backbone of climate mitigation and adaptation, GIPs deserve systematic documentation and analysis. However, two major hurdles impede this systematic documentation. First, unlike other climate policy documents, such as Nationally Determined Contributions (NDCs) which are centrally curated, GIPs are scattered across numerous government legislation and policy announcements. Second, extracting information from these diverse documents is expensive when relying on expert annotation. We address this gap by proposingGreenSpyder, an LLM-based workflow that actively monitors, classifies, and annotates GIPs from open-source information. As a demonstration, we benchmark LLM performance in classifying and annotating GIPs on a small expert-curated dataset. Our results show that LLMs can be quite effective for classification and coarse annotation tasks, though they still need improvement for more nuanced classification. Finally, as a real-world application, we applyGreenSpyderto U.S. Legislative Records from the 117th Congress, paving the way for more comprehensive LLM-based GIP documentation in the future.
+> Green industrial policies (GIPs) are government interventions that support environmentally sustainable economic growth through targeted incentives, regulations, and investments in clean technologies. As the backbone of climate mitigation and adaptation, GIPs deserve systematic documentation and analysis. However, two major hurdles impede this systematic documentation. First, unlike other climate policy documents, such as Nationally Determined Contributions (NDCs) which are centrally curated, GIPs are scattered across numerous government legislation and policy announcements. Second, extracting information from these diverse documents is expensive when relying on expert annotation. We address this gap by proposing GreenSpyder, an LLM-based workflow that actively monitors, classifies, and annotates GIPs from open-source information. As a demonstration, we benchmark LLM performance in classifying and annotating GIPs on a small expert-curated dataset. Our results show that LLMs can be quite effective for classification and coarse annotation tasks, though they still need improvement for more nuanced classification. Finally, as a real-world application, we apply GreenSpyder to U.S. Legislative Records from the 117th Congress, paving the way for more comprehensive LLM-based GIP documentation in the future.
 
 **摘要(中文)**:
 > 绿色产业政策（GIP）是政府的干预措施，通过有针对性的激励措施、监管和清洁技术投资来支持环境上可持续的经济增长。作为减缓和适应气候变化的支柱，全球投资计划值得系统记录和分析。然而，有两个主要障碍阻碍了这种系统化的记录。首先，与其他气候政策文件（例如集中策划的国家自主贡献（NDC））不同，GIP 分散在众多政府立法和政策公告中。其次，当依赖专家注释时，从这些不同的文档中提取信息的成本很高。我们通过提出 GreenSpyder 来解决这一差距，这是一种基于 LLM 的工作流程，可以主动监控、分类和注释开源信息中的 GIP。作为演示，我们对 LLM 在专家管理的小型数据集上分类和注释 GIP 的性能进行了基准测试。我们的结果表明，大语言模型对于分类和粗略注释任务非常有效，尽管它们仍然需要改进以实现更细致的分类。最后，作为现实世界的应用程序，我们将 GreenSpyder 应用到第 117 届国会的美国立法记录中，为未来更全面的基于 LLM 的 GIP 文档铺平了道路。
 
 ---
 
-## 632. AITools Can Generate Misculture Visuals! Detecting Prompts Generating Misculture Visuals For Prevention
+## 632. AI Tools Can Generate Misculture Visuals! Detecting Prompts Generating Misculture Visuals For Prevention
 
 **类别**: `Workshop-NLP4PI`
 
@@ -10118,7 +10118,7 @@
 
 ---
 
-## 633. A Multi-AIAgent System for Autonomous Optimization of AgenticAISolutions via Iterative Refinement andLLM-Driven Feedback Loops
+## 633. A Multi-AI Agent System for Autonomous Optimization of Agentic AI Solutions via Iterative Refinement and LLM-Driven Feedback Loops
 
 **类别**: `Workshop-ReALM`
 
@@ -10150,7 +10150,7 @@
 
 ---
 
-## 635. Inherent and emergent liability issues inLLM-based agentic systems: a principal-agent perspective
+## 635. Inherent and emergent liability issues in LLM-based agentic systems: a principal-agent perspective
 
 **类别**: `Workshop-ReALM`
 
@@ -10182,7 +10182,7 @@
 
 ---
 
-## 637. ToolReflection: Improving Large Language Models for Real-WorldAPICalls with Self-Generated Data
+## 637. ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data
 
 **类别**: `Workshop-ReALM`
 
@@ -10214,7 +10214,7 @@
 
 ---
 
-## 639. Data Gatherer:LLM-Powered Dataset Reference Extraction from Scientific Literature
+## 639. Data Gatherer: LLM-Powered Dataset Reference Extraction from Scientific Literature
 
 **类别**: `Workshop-SDP`
 
@@ -10230,7 +10230,7 @@
 
 ---
 
-## 640. ComparingLLMs andBERT-based Classifiers for Resource-Sensitive Claim Verification in Social Media
+## 640. Comparing LLMs and BERT-based Classifiers for Resource-Sensitive Claim Verification in Social Media
 
 **类别**: `Workshop-SDP`
 
@@ -10262,7 +10262,7 @@
 
 ---
 
-## 642. UZHatSemEval-2025 Task 3: Token-Level Self-Consistency for Hallucination Detection
+## 642. UZH at SemEval-2025 Task 3: Token-Level Self-Consistency for Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -10278,7 +10278,7 @@
 
 ---
 
-## 643. NlpUned atSemEval-2025 Task 10: Beyond Training: A Taxonomy-Guided Approach to Role Classification UsingLLMs
+## 643. NlpUned at SemEval-2025 Task 10: Beyond Training: A Taxonomy-Guided Approach to Role Classification Using LLMs
 
 **类别**: `Workshop-SemEval`
 
@@ -10294,7 +10294,7 @@
 
 ---
 
-## 644. DUTIR831 atSemEval-2025 Task 5: A Multi-StageLLMApproach toGNDSubject Assignment forTIBKATRecords
+## 644. DUTIR831 at SemEval-2025 Task 5: A Multi-Stage LLM Approach to GND Subject Assignment for TIBKAT Records
 
 **类别**: `Workshop-SemEval`
 
@@ -10310,7 +10310,7 @@
 
 ---
 
-## 645. Cyber forAIatSemEval-2025 Task 4: Forgotten but Not Lost: The Balancing Act of Selective Unlearning in Large Language Models
+## 645. Cyber for AI at SemEval-2025 Task 4: Forgotten but Not Lost: The Balancing Act of Selective Unlearning in Large Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -10326,7 +10326,7 @@
 
 ---
 
-## 646. RACAIatSemEval-2025 Task 7: Efficient adaptation of Large Language Models for Multilingual and Crosslingual Fact-Checked Claim Retrieval
+## 646. RACAI at SemEval-2025 Task 7: Efficient adaptation of Large Language Models for Multilingual and Crosslingual Fact-Checked Claim Retrieval
 
 **类别**: `Workshop-SemEval`
 
@@ -10342,7 +10342,7 @@
 
 ---
 
-## 647. TeamQUSTatSemEval-2025 Task 10: Evaluating Large Language Models in Multiclass Multi-label Classification of News Entity Framing
+## 647. Team QUST at SemEval-2025 Task 10: Evaluating Large Language Models in Multiclass Multi-label Classification of News Entity Framing
 
 **类别**: `Workshop-SemEval`
 
@@ -10358,7 +10358,7 @@
 
 ---
 
-## 648. GUIRatSemEval-2025 Task 4: Adaptive Weight Tuning with Gradual Negative Matching forLLMUnlearning
+## 648. GUIR at SemEval-2025 Task 4: Adaptive Weight Tuning with Gradual Negative Matching for LLM Unlearning
 
 **类别**: `Workshop-SemEval`
 
@@ -10374,7 +10374,7 @@
 
 ---
 
-## 649. iShumei-Chinchunmei atSemEval-2025 Task 4: A balanced forgetting and retention multi-task framework using effective unlearning loss
+## 649. iShumei-Chinchunmei at SemEval-2025 Task 4: A balanced forgetting and retention multi-task framework using effective unlearning loss
 
 **类别**: `Workshop-SemEval`
 
@@ -10390,7 +10390,7 @@
 
 ---
 
-## 650. CAISAatSemEval-2025 Task 7: Multilingual and Cross-lingual Fact-Checked Claim Retrieval
+## 650. CAISA at SemEval-2025 Task 7: Multilingual and Cross-lingual Fact-Checked Claim Retrieval
 
 **类别**: `Workshop-SemEval`
 
@@ -10406,7 +10406,7 @@
 
 ---
 
-## 651. HalluSearch atSemEval-2025 Task 3: A Search-EnhancedRAGPipeline for Hallucination Detection
+## 651. HalluSearch at SemEval-2025 Task 3: A Search-Enhanced RAG Pipeline for Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -10422,7 +10422,7 @@
 
 ---
 
-## 652. GIL-IIMASUNAMatSemEval-2025 Task 4:LA-Min(E):LLMUnlearning Approaches Under Function Minimizing Evaluation Constraints
+## 652. GIL-IIMAS UNAM at SemEval-2025 Task 4: LA-Min(E): LLM Unlearning Approaches Under Function Minimizing Evaluation Constraints
 
 **类别**: `Workshop-SemEval`
 
@@ -10438,7 +10438,7 @@
 
 ---
 
-## 653. Fane atSemEval-2025 Task 10: Zero-Shot Entity Framing with Large Language Models
+## 653. Fane at SemEval-2025 Task 10: Zero-Shot Entity Framing with Large Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -10470,7 +10470,7 @@
 
 ---
 
-## 655. SemEval-2025 Task 5:LLMs4Subjects -LLM-based Automated Subject Tagging for a National Technical Library’s Open-Access Catalog
+## 655. SemEval-2025 Task 5: LLMs4Subjects - LLM-based Automated Subject Tagging for a National Technical Library’s Open-Access Catalog
 
 **类别**: `Workshop-SemEval`
 
@@ -10486,7 +10486,7 @@
 
 ---
 
-## 656. Prompt Refinement or Fine-tuning? Best Practices for usingLLMs in Computational Social Science Tasks
+## 656. Prompt Refinement or Fine-tuning? Best Practices for using LLMs in Computational Social Science Tasks
 
 **类别**: `Workshop-SiCON`
 
@@ -10502,7 +10502,7 @@
 
 ---
 
-## 657. ShouldIgo vegan: Evaluating the Persuasiveness ofLLMs in Persona-Grounded Dialogues
+## 657. Should I go vegan: Evaluating the Persuasiveness of LLMs in Persona-Grounded Dialogues
 
 **类别**: `Workshop-SiCON`
 
@@ -10534,7 +10534,7 @@
 
 ---
 
-## 659. Too Polite to be Human: EvaluatingLLMEmpathy inKorean Conversations via aDCT-Based Framework
+## 659. Too Polite to be Human: Evaluating LLM Empathy in Korean Conversations via a DCT-Based Framework
 
 **类别**: `Workshop-SiCON`
 
@@ -10566,7 +10566,7 @@
 
 ---
 
-## 661. Extended Abstract: Probing-Guided Parameter-Efficient Fine-Tuning for Balancing Linguistic Adaptation and Safety inLLM-based Social Influence Systems
+## 661. Extended Abstract: Probing-Guided Parameter-Efficient Fine-Tuning for Balancing Linguistic Adaptation and Safety in LLM-based Social Influence Systems
 
 **类别**: `Workshop-SiCON`
 
@@ -10614,7 +10614,7 @@
 
 ---
 
-## 664. SQLong: EnhancedNL2SQLfor Longer Contexts withLLMs
+## 664. SQLong: Enhanced NL2SQL for Longer Contexts with LLMs
 
 **类别**: `Workshop-TRL`
 
@@ -10630,7 +10630,7 @@
 
 ---
 
-## 665. Ask Me LikeI’m Human:LLM-based Evaluation with For-Human Instructions Correlates Better with Human Evaluations than Human Judges
+## 665. Ask Me Like I’m Human: LLM-based Evaluation with For-Human Instructions Correlates Better with Human Evaluations than Human Judges
 
 **类别**: `Workshop-TRL`
 
@@ -10646,7 +10646,7 @@
 
 ---
 
-## 666. LLM-Mixer: Multiscale Mixing inLLMs for Time Series Forecasting
+## 666. LLM-Mixer: Multiscale Mixing in LLMs for Time Series Forecasting
 
 **类别**: `Workshop-TRL`
 
@@ -10662,7 +10662,7 @@
 
 ---
 
-## 667. Sparks of Tabular Reasoning viaText2SQLReinforcement Learning
+## 667. Sparks of Tabular Reasoning via Text2SQL Reinforcement Learning
 
 **类别**: `Workshop-TRL`
 
@@ -10678,7 +10678,7 @@
 
 ---
 
-## 668. How well doLLMs reason over tabular data, really?
+## 668. How well do LLMs reason over tabular data, really?
 
 **类别**: `Workshop-TRL`
 
@@ -10694,7 +10694,7 @@
 
 ---
 
-## 669. FromEnglish-Centric to Effective Bilingual:LLMs with Custom Tokenizers for Underrepresented Languages
+## 669. From English-Centric to Effective Bilingual: LLMs with Custom Tokenizers for Underrepresented Languages
 
 **类别**: `Workshop-UNLP`
 
@@ -10742,7 +10742,7 @@
 
 ---
 
-## 672. Think Like a Person Before Responding: A Multi-Faceted Evaluation of Persona-GuidedLLMs for Countering Hate Speech.
+## 672. Think Like a Person Before Responding: A Multi-Faceted Evaluation of Persona-Guided LLMs for Countering Hate Speech.
 
 **类别**: `Workshop-WOAH`
 
@@ -10758,7 +10758,7 @@
 
 ---
 
-## 673. Debunking with Dialogue? ExploringAI-Generated Counterspeech to Challenge Conspiracy Theories
+## 673. Debunking with Dialogue? Exploring AI-Generated Counterspeech to Challenge Conspiracy Theories
 
 **类别**: `Workshop-WOAH`
 
@@ -10774,7 +10774,7 @@
 
 ---
 
-## 674. Exploring Hate Speech Detection Models forLithuanian Language
+## 674. Exploring Hate Speech Detection Models for Lithuanian Language
 
 **类别**: `Workshop-WOAH`
 
@@ -10806,7 +10806,7 @@
 
 ---
 
-## 676. Towards Fairness Assessment ofDutch Hate Speech Detection
+## 676. Towards Fairness Assessment of Dutch Hate Speech Detection
 
 **类别**: `Workshop-WOAH`
 
@@ -10822,7 +10822,7 @@
 
 ---
 
-## 677. Can PromptingLLMs Unlock Hate Speech Detection across Languages? A Zero-shot and Few-shot Study
+## 677. Can Prompting LLMs Unlock Hate Speech Detection across Languages? A Zero-shot and Few-shot Study
 
 **类别**: `Workshop-WOAH`
 
@@ -10838,7 +10838,7 @@
 
 ---
 
-## 678. A Modular Taxonomy for Hate Speech Definitions and Its Impact on Zero-ShotLLMClassification Performance
+## 678. A Modular Taxonomy for Hate Speech Definitions and Its Impact on Zero-Shot LLM Classification Performance
 
 **类别**: `Workshop-WOAH`
 
@@ -10886,7 +10886,7 @@
 
 ---
 
-## 681. LLMSR@XLLM25: An Empirical Study ofLLMfor Structural Reasoning
+## 681. LLMSR@XLLM25: An Empirical Study of LLM for Structural Reasoning
 
 **类别**: `Workshop-XLLM`
 
@@ -10895,7 +10895,7 @@
 **ID**: 2025.xllm-1.30
 
 **摘要(英文)**:
-> We present Team asdfo123’s submission to the XLLM@ACL 2025–LLM-SR shared task, which evaluates large language models on producing fine-grained, controllable, and interpretable reasoning processes. Systems must extract all problem conditions, decompose a chain of thought into statement–evidence pairs, and verify the logical validity of each pair. Leveraging only the off-the-shelf Meta-Llama-3-8B-Instruct, we craft a concise few-shot, multi-turn prompt that first enumerates all conditions and then guides the model to label, cite, and adjudicate every reasoning step. A lightweight post-processor based on regular expressions normalises spans and enforces the official JSON schema. Without fine-tuning, external retrieval, or ensembling, our method ranks 5th overall, achieving macro-F1scores on par with substantially more complex and resource-consuming pipelines. We conclude by analysing the strengths and limitations of our approach and outlining directions for future research in structural reasoning with LLMs. Our code is available at https://github.com/asdfo123/LLMSR-asdfo123
+> We present Team asdfo123’s submission to the XLLM@ACL 2025–LLM-SR shared task, which evaluates large language models on producing fine-grained, controllable, and interpretable reasoning processes. Systems must extract all problem conditions, decompose a chain of thought into statement–evidence pairs, and verify the logical validity of each pair. Leveraging only the off-the-shelf Meta-Llama-3-8B-Instruct, we craft a concise few-shot, multi-turn prompt that first enumerates all conditions and then guides the model to label, cite, and adjudicate every reasoning step. A lightweight post-processor based on regular expressions normalises spans and enforces the official JSON schema. Without fine-tuning, external retrieval, or ensembling, our method ranks 5th overall, achieving macro-F1 scores on par with substantially more complex and resource-consuming pipelines. We conclude by analysing the strengths and limitations of our approach and outlining directions for future research in structural reasoning with LLMs. Our code is available at https://github.com/asdfo123/LLMSR-asdfo123
 
 **摘要(中文)**:
 > 我们展示了 asdfo123 团队提交的 XLLM@ACL 2025–LLM-SR 共享任务，该任务评估大型语言模型生成细粒度、可控和可解释的推理过程。系统必须提取所有问题条件，将思维链分解为陈述-证据对，并验证每对的逻辑有效性。仅利用现成的 Meta-Llama-3-8B-Instruct，我们精心设计了一个简洁的多轮提示，首先枚举所有条件，然后指导模型标记、引用和裁决每个推理步骤。基于正则表达式的轻量级后处理器规范化跨度并强制执行官方 JSON 模式。在没有微调、外部检索或集成的情况下，我们的方法总体排名第五，实现了与更加复杂和资源消耗的管道相当的宏观 F1 分数。最后，我们分析了我们方法的优点和局限性，并概述了大语言模型结构推理未来研究的方向。我们的代码位于 https://github.com/asdfo123/LLMSR-asdfo123
@@ -11000,7 +11000,7 @@
 
 ---
 
-## 688. LazyReview: A Dataset for Uncovering Lazy Thinking inNLPPeer Reviews
+## 688. LazyReview: A Dataset for Uncovering Lazy Thinking in NLP Peer Reviews
 
 **类别**: `主会-长文`
 
@@ -11009,14 +11009,14 @@
 **ID**: 2025.acl-long.165
 
 **摘要(英文)**:
-> Peer review is a cornerstone of quality control in scientific publishing. With the increasing workload, the unintended use of ‘quick’ heuristics, referred to aslazy thinking, has emerged as a recurring issue compromising review quality. Automated methods to detect such heuristics can help improve the peer-reviewing process. However, there is limited NLP research on this issue, and no real-world dataset exists to support the development of detection tools. This work introducesLazyReview, a dataset of peer-review sentences annotated with fine-grainedlazy thinkingcategories. Our analysis reveals that Large Language Models (LLMs) struggle to detect these instances in a zero-shot setting. However, instruction-based fine-tuning on our dataset significantly boosts performance by 10-20 performance points, highlighting the importance of high-quality training data. Furthermore, a controlled experiment demonstrates that reviews revised withlazy thinkingfeedback are more comprehensive and actionable than those written without such feedback. We will release our dataset and the enhanced guidelines that can be used to train junior reviewers in the community.
+> Peer review is a cornerstone of quality control in scientific publishing. With the increasing workload, the unintended use of ‘quick’ heuristics, referred to as lazy thinking, has emerged as a recurring issue compromising review quality. Automated methods to detect such heuristics can help improve the peer-reviewing process. However, there is limited NLP research on this issue, and no real-world dataset exists to support the development of detection tools. This work introduces LazyReview, a dataset of peer-review sentences annotated with fine-grained lazy thinking categories. Our analysis reveals that Large Language Models (LLMs) struggle to detect these instances in a zero-shot setting. However, instruction-based fine-tuning on our dataset significantly boosts performance by 10-20 performance points, highlighting the importance of high-quality training data. Furthermore, a controlled experiment demonstrates that reviews revised with lazy thinking feedback are more comprehensive and actionable than those written without such feedback. We will release our dataset and the enhanced guidelines that can be used to train junior reviewers in the community.
 
 **摘要(中文)**:
 > 同行评审是科学出版质量控制的基石。随着工作量的增加，无意中使用“快速”启发法（称为懒惰思维）已成为一个反复出现的问题，影响审稿质量。检测此类启发式的自动化方法可以帮助改进同行评审过程。然而，关于这个问题的 NLP 研究有限，并且不存在现实世界的数据集来支持检测工具的开发。这项工作引入了 LazyReview，这是一个用细粒度惰性思维类别注释的同行评审句子数据集。我们的分析表明，大型语言模型 (LLM) 很难在零样本设置中检测这些实例。然而，对我们的数据集进行基于指令的微调可将性能显着提高 10-20 个性能点，凸显了高质量训练数据的重要性。此外，一项对照实验表明，经过懒惰思考反馈修改的评论比没有此类反馈的评论更全面、更具有可操作性。我们将发布我们的数据集和增强的指南，可用于培训社区中的初级审稿人。
 
 ---
 
-## 689. LongReward: Improving Long-context Large Language Models withAIFeedback
+## 689. LongReward: Improving Long-context Large Language Models with AI Feedback
 
 **类别**: `主会-长文`
 
@@ -11025,7 +11025,7 @@
 **ID**: 2025.acl-long.187
 
 **摘要(英文)**:
-> Though significant advancements have been achieved in developing long-context large language models (LLMs), the compromised quality of LLM-synthesized data for supervised fine-tuning (SFT) often affects the long-context performance of SFT models and leads to inherent limitations. In principle, reinforcement learning (RL) with appropriate reward signals can further enhance models’ capacities. However, how to obtain reliable rewards in long-context scenarios remains unexplored. To this end, we proposeLongReward, a novel method that utilizes an off-the-shelf LLM to provide rewards for long-context model responses from four human-valued dimensions: helpfulness, logicality, faithfulness, and completeness, each with a carefully designed assessment pipeline. By combining LongReward and offline RL algorithm DPO, we are able to effectively improve long-context SFT models. Our experiments indicate that LongReward not only significantly improves models’ long-context performance but also enhances their ability to follow short instructions. We also find that long-context DPO with LongReward and conventional short-context DPO can be used together without hurting either one’s performance.
+> Though significant advancements have been achieved in developing long-context large language models (LLMs), the compromised quality of LLM-synthesized data for supervised fine-tuning (SFT) often affects the long-context performance of SFT models and leads to inherent limitations. In principle, reinforcement learning (RL) with appropriate reward signals can further enhance models’ capacities. However, how to obtain reliable rewards in long-context scenarios remains unexplored. To this end, we propose LongReward, a novel method that utilizes an off-the-shelf LLM to provide rewards for long-context model responses from four human-valued dimensions: helpfulness, logicality, faithfulness, and completeness, each with a carefully designed assessment pipeline. By combining LongReward and offline RL algorithm DPO, we are able to effectively improve long-context SFT models. Our experiments indicate that LongReward not only significantly improves models’ long-context performance but also enhances their ability to follow short instructions. We also find that long-context DPO with LongReward and conventional short-context DPO can be used together without hurting either one’s performance.
 
 **摘要(中文)**:
 > 尽管在开发长上下文大语言模型 (LLM) 方面取得了重大进展，但用于监督微调 (SFT) 的 LLM 合成数据质量的下降往往会影响 SFT 模型的长上下文性能并导致固有的局限性。原则上，具有适当奖励信号的强化学习（RL）可以进一步增强模型的能力。然而，如何在长上下文场景中获得可靠的奖励仍有待探索。为此，我们提出了LongReward，这是一种利用现成的LLM从四个人类价值维度为长上下文模型响应提供奖励的新方法：有用性、逻辑性、忠实性和完整性，每个维度都有精心设计的评估流程。通过结合 LongReward 和离线 RL 算法 DPO，我们能够有效改进长上下文 SFT 模型。我们的实验表明，LongReward 不仅显着提高了模型的长上下文性能，而且还增强了模型遵循简短指令的能力。我们还发现，具有 LongReward 的长上下文 DPO 和传统的短上下文 DPO 可以一起使用，而不会损害任何一方的性能。
@@ -11057,7 +11057,7 @@
 **ID**: 2025.acl-long.207
 
 **摘要(英文)**:
-> Tokenization serves as a foundational step for Large Language Models (LLMs) to process text. In new domains or languages, the inefficiency of the tokenizer will slow down the training and generation of LLM. The mismatch in vocabulary also hinders deep knowledge transfer between LLMs like token-level distillation. To mitigate this gap, we propose an efficient method named **TokAlign** to replace the vocabulary of LLM from the token co-occurrences view, and further transfer the token-level knowledge between models. It first aligns the source vocabulary to the target one by learning a one-to-one mapping matrix for token IDs. Model parameters, including embeddings, are rearranged and progressively fine-tuned for the new vocabulary. Our method significantly improves multilingual text compression rates and vocabulary initialization for LLMs, decreasing the perplexity from3.4e2of strong baseline methods to1.2e2after initialization. Experimental results on models across multiple parameter scales demonstrate the effectiveness and generalization of TokAlign, which costs as few as 5k steps to restore the performance of the vanilla model. After unifying vocabularies between LLMs, token-level distillation can remarkably boost (+4.4% than sentence-level distillation) the base model, costing only 235M tokens.
+> Tokenization serves as a foundational step for Large Language Models (LLMs) to process text. In new domains or languages, the inefficiency of the tokenizer will slow down the training and generation of LLM. The mismatch in vocabulary also hinders deep knowledge transfer between LLMs like token-level distillation. To mitigate this gap, we propose an efficient method named **TokAlign** to replace the vocabulary of LLM from the token co-occurrences view, and further transfer the token-level knowledge between models. It first aligns the source vocabulary to the target one by learning a one-to-one mapping matrix for token IDs. Model parameters, including embeddings, are rearranged and progressively fine-tuned for the new vocabulary. Our method significantly improves multilingual text compression rates and vocabulary initialization for LLMs, decreasing the perplexity from 3.4e2 of strong baseline methods to 1.2e2 after initialization. Experimental results on models across multiple parameter scales demonstrate the effectiveness and generalization of TokAlign, which costs as few as 5k steps to restore the performance of the vanilla model. After unifying vocabularies between LLMs, token-level distillation can remarkably boost (+4.4% than sentence-level distillation) the base model, costing only 235M tokens.
 
 **摘要(中文)**:
 > 标记化是大型语言模型 (LLM) 处理文本的基础步骤。在新的领域或语言中，分词器的低效率会减慢LLM的训练和生成速度。词汇的不匹配也阻碍了大语言模型之间的深度知识转移，例如代币级别的蒸馏。为了弥补这一差距，我们提出了一种名为 **TokAlign** 的有效方法，从 token 共现的角度替换 LLM 的词汇，并进一步在模型之间转移 token 级别的知识。它首先通过学习令牌 ID 的一对一映射矩阵，将源词汇表与目标词汇表对齐。模型参数（包括嵌入）针对新词汇进行了重新排列和逐步微调。我们的方法显着提高了大语言模型的多语言文本压缩率和词汇初始化，将复杂度从强基线方法的 3.4e2 降低到初始化后的 1.2e2。跨多个参数尺度的模型的实验结果证明了 TokAlign 的有效性和泛化性，只需 5k 步即可恢复普通模型的性能。在统一 LLM 之间的词汇后，令牌级蒸馏可以显着提升（比句子级蒸馏+4.4%）基础模型，仅花费 2.35 亿令牌。
@@ -11112,7 +11112,7 @@
 
 ---
 
-## 695. GIFT-SW:Gaussian noise Injected Fine-Tuning of Salient Weights forLLMs
+## 695. GIFT-SW: Gaussian noise Injected Fine-Tuning of Salient Weights for LLMs
 
 **类别**: `主会-长文`
 
@@ -11144,7 +11144,7 @@
 
 ---
 
-## 697. The Cross-linguistic Role ofAnimacy in Grammar Structures
+## 697. The Cross-linguistic Role of Animacy in Grammar Structures
 
 **类别**: `主会-长文`
 
@@ -11192,7 +11192,7 @@
 
 ---
 
-## 700. NexusSum: HierarchicalLLMAgents for Long-Form Narrative Summarization
+## 700. NexusSum: Hierarchical LLM Agents for Long-Form Narrative Summarization
 
 **类别**: `主会-长文`
 
@@ -11208,7 +11208,7 @@
 
 ---
 
-## 701. Beware of Your Po! Measuring and MitigatingAISafety Risks in Role-Play Fine-Tuning ofLLMs
+## 701. Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs
 
 **类别**: `主会-长文`
 
@@ -11240,7 +11240,7 @@
 
 ---
 
-## 703. ACECODER: Acing CoderRLvia Automated Test-Case Synthesis
+## 703. ACECODER: Acing Coder RL via Automated Test-Case Synthesis
 
 **类别**: `主会-长文`
 
@@ -11304,7 +11304,7 @@
 
 ---
 
-## 707. Debiasing the Fine-Grained Classification Task inLLMs with Bias-AwarePEFT
+## 707. Debiasing the Fine-Grained Classification Task in LLMs with Bias-Aware PEFT
 
 **类别**: `主会-长文`
 
@@ -11320,7 +11320,7 @@
 
 ---
 
-## 708. Towards Objective Fine-tuning: HowLLMs’ Prior Knowledge Causes Potential Poor Calibration?
+## 708. Towards Objective Fine-tuning: How LLMs’ Prior Knowledge Causes Potential Poor Calibration?
 
 **类别**: `主会-长文`
 
@@ -11361,7 +11361,7 @@
 **ID**: 2025.acl-long.794
 
 **摘要(英文)**:
-> During the preference optimization of large language models (LLMs), distribution shifts may arise between newly generated model samples and the data used to train the reward model (RM). This shift reduces the efficacy of the RM, which in turn negatively impacts the performance of the policy model (PM). To address this challenge, we proposeMutual-Taught, a self-training method that iteratively improves both the PM and RM without requiring additional human annotation. Our approach mirrors the expectation-maximization (EM) algorithm. In the E-step, the PM is updated using feedback from the current RM, guiding the PM toward a better approximation of the latent optimal preference distribution.In the M-step, we update the RM by constructing training data from the outputs of the PM before and after the E-step update. This process ensures that the RM adapts to the evolving policy distribution. Experimental results demonstrate that this iterative approach leads to consistent improvements in both models. Specifically, our 8B policy model, LLaMA-3-8B-Instruct-MT, achieves a length-controlled win rate of 54.1% on AlpacaEval-2, while our 8B reward model, FsfairX-LLaMA3-RM-MT, performs on par with GPT-4o-2024-08-06 on RewardBench.
+> During the preference optimization of large language models (LLMs), distribution shifts may arise between newly generated model samples and the data used to train the reward model (RM). This shift reduces the efficacy of the RM, which in turn negatively impacts the performance of the policy model (PM). To address this challenge, we propose Mutual-Taught, a self-training method that iteratively improves both the PM and RM without requiring additional human annotation. Our approach mirrors the expectation-maximization (EM) algorithm. In the E-step, the PM is updated using feedback from the current RM, guiding the PM toward a better approximation of the latent optimal preference distribution.In the M-step, we update the RM by constructing training data from the outputs of the PM before and after the E-step update. This process ensures that the RM adapts to the evolving policy distribution. Experimental results demonstrate that this iterative approach leads to consistent improvements in both models. Specifically, our 8B policy model, LLaMA-3-8B-Instruct-MT, achieves a length-controlled win rate of 54.1% on AlpacaEval-2, while our 8B reward model, FsfairX-LLaMA3-RM-MT, performs on par with GPT-4o-2024-08-06 on RewardBench.
 
 **摘要(中文)**:
 > 在大型语言模型（LLM）的偏好优化过程中，新生成的模型样本和用于训练奖励模型（RM）的数据之间可能会出现分布变化。这种转变降低了 RM 的效率，进而对政策模型 (PM) 的绩效产生负面影响。为了应对这一挑战，我们提出了 Mutual-Taught，一种自我训练方法，可以迭代地改进 PM 和 RM，而不需要额外的人工注释。我们的方法反映了期望最大化（EM）算法。在E步中，使用当前RM的反馈来更新PM，引导PM更好地逼近潜在最优偏好分布。在M步中，我们通过在E步更新之前和之后根据PM的输出构建训练数据来更新RM。此过程确保 RM 适应不断变化的策略分配。实验结果表明，这种迭代方法可以使两个模型得到一致的改进。具体来说，我们的 8B 策略模型 LLaMA-3-8B-Instruct-MT 在 AlpacaEval-2 上实现了 54.1% 的长度控制胜率，而我们的 8B 奖励模型 FsfairX-LLaMA3-RM-MT 在 RewardBench 上的表现与 GPT-4o-2024-08-06 相当。
@@ -11441,7 +11441,7 @@
 **ID**: 2025.acl-long.972
 
 **摘要(英文)**:
-> In modern large language models (LLMs), LLM alignment is of crucial importance and is typically achieved through methods such as reinforcement learning from human feedback (RLHF) and direct preference optimization (DPO). However, in most existing methods for LLM alignment, all tokens in the response are optimized using a sparse, response-level reward or preference annotation. The ignorance of token-level rewards may erroneously punish high-quality tokens or encourage low-quality tokens, resulting in suboptimal performance and slow convergence speed. To address this issue, we proposeAlignDistil, a RLHF-equivalent distillation method for token-level reward optimization. Specifically, we introduce the reward learned by DPO into the RLHF objective and theoretically prove the equivalence between this objective and a token-level distillation process, where the teacher distribution linearly combines the logits from the DPO model and a reference model. On this basis, we further bridge the accuracy gap between the reward from the DPO model and the pure reward model, by building a contrastive DPO reward with a normal and a reverse DPO model. Moreover, to avoid under- and over-optimization on different tokens, we design a token adaptive logit extrapolation mechanism to construct an appropriate teacher distribution for each token. Experimental results demonstrate the superiority of our AlignDistil over existing methods and showcase fast convergence due to its token-level distributional reward optimization.
+> In modern large language models (LLMs), LLM alignment is of crucial importance and is typically achieved through methods such as reinforcement learning from human feedback (RLHF) and direct preference optimization (DPO). However, in most existing methods for LLM alignment, all tokens in the response are optimized using a sparse, response-level reward or preference annotation. The ignorance of token-level rewards may erroneously punish high-quality tokens or encourage low-quality tokens, resulting in suboptimal performance and slow convergence speed. To address this issue, we propose AlignDistil, a RLHF-equivalent distillation method for token-level reward optimization. Specifically, we introduce the reward learned by DPO into the RLHF objective and theoretically prove the equivalence between this objective and a token-level distillation process, where the teacher distribution linearly combines the logits from the DPO model and a reference model. On this basis, we further bridge the accuracy gap between the reward from the DPO model and the pure reward model, by building a contrastive DPO reward with a normal and a reverse DPO model. Moreover, to avoid under- and over-optimization on different tokens, we design a token adaptive logit extrapolation mechanism to construct an appropriate teacher distribution for each token. Experimental results demonstrate the superiority of our AlignDistil over existing methods and showcase fast convergence due to its token-level distributional reward optimization.
 
 **摘要(中文)**:
 > 在现代大语言模型 (LLM) 中，LLM 对齐至关重要，通常通过人类反馈强化学习 (RLHF) 和直​​接偏好优化 (DPO) 等方法来实现。然而，在大多数现有的 LLM 对齐方法中，响应中的所有标记都使用稀疏的响应级别奖励或偏好注释进行优化。对代币级别奖励的无知可能会错误地惩罚高质量代币或鼓励低质量代币，从而导致性能不佳和收敛速度缓慢。为了解决这个问题，我们提出了 AlignDistil，一种用于代币级别奖励优化的 RLHF 等效蒸馏方法。具体来说，我们将 DPO 学到的奖励引入 RLHF 目标中，并从理论上证明该目标与代币级蒸馏过程之间的等价性，其中教师分布线性组合来自 DPO 模型和参考模型的 logits。在此基础上，我们通过构建与正向和反向 DPO 模型对比的 DPO 奖励，进一步缩小了 DPO 模型奖励和纯奖励模型之间的准确性差距。此外，为了避免对不同令牌的优化不足和过度优化，我们设计了令牌自适应逻辑外推机制来为每个令牌构建适当的教师分布。实验结果证明了我们的 AlignDistil 相对于现有方法的优越性，并展示了由于其代币级分配奖励优化而实现的快速收敛。
@@ -11457,14 +11457,14 @@
 **ID**: 2025.acl-long.1012
 
 **摘要(英文)**:
-> Current LLM pipelines account for only one possible tokenization for a given string, ignoring exponentially many alternative tokenizations during training and inference. For example, theLlama3standard tokenization of penguin is[p,enguin], yet[peng,uin]is another perfectly valid alternative. In this paper, we show that despite LLMs being trained solely on one tokenization, they still retain semantic understanding of other tokenizations, raising questions about their implications in LLM safety. Put succinctly, we answer the following question: can we adversarially tokenize an obviously malicious string to evade safety and alignment restrictions? We show that not only is adversarial tokenization an effective yet previously neglected axis of attack, but it is also competitive against existing state-of-the-art adversarial approaches without changing the text of the harmful request. We empirically validate this exploit across three state-of-the-art LLMs and adversarial datasets, revealing a previously unknown vulnerability in subword models.
+> Current LLM pipelines account for only one possible tokenization for a given string, ignoring exponentially many alternative tokenizations during training and inference. For example, the Llama3 standard tokenization of penguin is [p,enguin], yet [peng,uin] is another perfectly valid alternative. In this paper, we show that despite LLMs being trained solely on one tokenization, they still retain semantic understanding of other tokenizations, raising questions about their implications in LLM safety. Put succinctly, we answer the following question: can we adversarially tokenize an obviously malicious string to evade safety and alignment restrictions? We show that not only is adversarial tokenization an effective yet previously neglected axis of attack, but it is also competitive against existing state-of-the-art adversarial approaches without changing the text of the harmful request. We empirically validate this exploit across three state-of-the-art LLMs and adversarial datasets, revealing a previously unknown vulnerability in subword models.
 
 **摘要(中文)**:
 > 当前的 LLM 管道仅考虑给定字符串的一种可能的标记化，在训练和推理过程中忽略了指数级的许多替代标记化。例如，penguin 的 Llama3 标准标记化是 [p,enguin]，但 [peng,uin] 是另一个完全有效的替代方案。在本文中，我们表明，尽管大语言模型仅接受一种标记化的训练，但它们仍然保留对其他标记化的语义理解，这引发了关于它们对大语言模型安全性的影响的问题。简而言之，我们回答以下问题：我们是否可以对抗性地标记明显恶意的字符串以逃避安全和对齐限制？我们证明，对抗性标记化不仅是一种有效但之前被忽视的攻击轴，而且在不改变有害请求文本的情况下，它也可以与现有最先进的对抗方法相竞争。我们在三个最先进的大语言模型和对抗性数据集上实证验证了这一漏洞，揭示了子词模型中以前未知的漏洞。
 
 ---
 
-## 717. TESS2: A Large-Scale Generalist Diffusion Language Model
+## 717. TESS 2: A Large-Scale Generalist Diffusion Language Model
 
 **类别**: `主会-长文`
 
@@ -11489,14 +11489,14 @@
 **ID**: 2025.acl-long.1035
 
 **摘要(英文)**:
-> Direct Preference Optimization (DPO) has emerged as a promising framework for aligning Large Language Models (LLMs) with human preferences by directly optimizing the log-likelihood difference between chosen and rejected responses. However, existing methods assign equal importance to all tokens in the response, while humans focus on more meaningful parts. This leads to suboptimal preference optimization, as irrelevant or noisy tokens disproportionately influence DPO loss. To address this limitation, we proposeOptimalTransport-based token weighting scheme for enhancing directPreferenceOptimization (OTPO). By emphasizing semantically meaningful token pairs and de-emphasizing less relevant ones, our method introduces a context-aware token weighting scheme that yields a more contrastive reward difference estimate. This adaptive weighting enhances reward stability, improves interpretability, and ensures that preference optimization focuses on meaningful differences between responses. Extensive experiments have validated OTPO’s effectiveness in improving instruction-following ability across various settings.
+> Direct Preference Optimization (DPO) has emerged as a promising framework for aligning Large Language Models (LLMs) with human preferences by directly optimizing the log-likelihood difference between chosen and rejected responses. However, existing methods assign equal importance to all tokens in the response, while humans focus on more meaningful parts. This leads to suboptimal preference optimization, as irrelevant or noisy tokens disproportionately influence DPO loss. To address this limitation, we propose Optimal Transport-based token weighting scheme for enhancing direct Preference Optimization (OTPO). By emphasizing semantically meaningful token pairs and de-emphasizing less relevant ones, our method introduces a context-aware token weighting scheme that yields a more contrastive reward difference estimate. This adaptive weighting enhances reward stability, improves interpretability, and ensures that preference optimization focuses on meaningful differences between responses. Extensive experiments have validated OTPO’s effectiveness in improving instruction-following ability across various settings.
 
 **摘要(中文)**:
 > 直接偏好优化 (DPO) 已成为一种很有前途的框架，通过直接优化所选响应和拒绝响应之间的对数似然差异，使大型语言模型 (LLM) 与人类偏好保持一致。然而，现有的方法对响应中的所有标记赋予同等的重要性，而人类则关注更有意义的部分。这会导致偏好优化不理想，因为不相关或有噪音的代币会不成比例地影响 DPO 损失。为了解决这个限制，我们提出了基于 OptimalTransport 的令牌加权方案来增强 directPreferenceOptimization (OTPO)。通过强调语义上有意义的标记对并淡化不太相关的标记对，我们的方法引入了上下文感知标记加权方案，该方案产生更具对比性的奖励差异估计。这种自适应权重增强了奖励稳定性，提高了可解释性，并确保偏好优化侧重于响应之间有意义的差异。大量实验验证了 OTPO 在提高各种设置下的指令遵循能力方面的有效性。
 
 ---
 
-## 719. K/DA: Automated Data Generation Pipeline for Detoxifying Implicitly Offensive Language inKorean
+## 719. K/DA: Automated Data Generation Pipeline for Detoxifying Implicitly Offensive Language in Korean
 
 **类别**: `主会-长文`
 
@@ -11528,7 +11528,7 @@
 
 ---
 
-## 721. Condor: EnhanceLLMAlignment with Knowledge-Driven Data Synthesis and Refinement
+## 721. Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement
 
 **类别**: `主会-长文`
 
@@ -11585,7 +11585,7 @@
 **ID**: 2025.acl-long.1141
 
 **摘要(英文)**:
-> Large language models (LLMs) may exhibit unintended or undesirable behaviors. Recent works have concentrated on aligning LLMs to mitigate harmful outputs. Despite these efforts, some anomalies indicate that even a well-conducted alignment process can be easily circumvented, whether intentionally or accidentally. Does alignment fine-tuning yield have robust effects on models, or are its impacts merely superficial? In this work, we make the first exploration of this phenomenon from both theoretical and empirical perspectives. Empirically, we demonstrate theelasticityof post-alignment models, i.e., the tendency to revert to the behavior distribution formed during the pre-training phase upon further fine-tuning. Leveraging compression theory, we formally deduce that fine-tuning disproportionately undermines alignment relative to pre-training, potentially by orders of magnitude. We validate the presence of elasticity through experiments on models of varying types and scales. Specifically, we find that model performance declines rapidly before reverting to the pre-training distribution, after which the rate of decline drops significantly. Furthermore, we further reveal that elasticity positively correlates with the increased model size and the expansion of pre-training data. Our findings underscore the need to address the inherent elasticity of LLMs to mitigate their resistance to alignment.
+> Large language models (LLMs) may exhibit unintended or undesirable behaviors. Recent works have concentrated on aligning LLMs to mitigate harmful outputs. Despite these efforts, some anomalies indicate that even a well-conducted alignment process can be easily circumvented, whether intentionally or accidentally. Does alignment fine-tuning yield have robust effects on models, or are its impacts merely superficial? In this work, we make the first exploration of this phenomenon from both theoretical and empirical perspectives. Empirically, we demonstrate the elasticity of post-alignment models, i.e., the tendency to revert to the behavior distribution formed during the pre-training phase upon further fine-tuning. Leveraging compression theory, we formally deduce that fine-tuning disproportionately undermines alignment relative to pre-training, potentially by orders of magnitude. We validate the presence of elasticity through experiments on models of varying types and scales. Specifically, we find that model performance declines rapidly before reverting to the pre-training distribution, after which the rate of decline drops significantly. Furthermore, we further reveal that elasticity positively correlates with the increased model size and the expansion of pre-training data. Our findings underscore the need to address the inherent elasticity of LLMs to mitigate their resistance to alignment.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 可能会表现出意外或不良行为。最近的工作集中在调整大语言模型以减少有害产出。尽管做出了这些努力，但一些异常情况表明，即使是进行良好的对齐过程也可以很容易地被规避，无论是有意还是无意。对齐微调产量是否对模型有强大的影响，或者它的影响仅仅是表面的？在这项工作中，我们首次从理论和实证的角度对这一现象进行了探索。根据经验，我们证明了对齐后模型的弹性，即在进一步微调时恢复到预训练阶段形成的行为分布的趋势。利用压缩理论，我们正式推断出微调会不成比例地破坏相对于预训练的对齐，可能会破坏几个数量级。我们通过对不同类型和规模的模型进行实验来验证弹性的存在。具体来说，我们发现模型性能在恢复到训练前分布之前迅速下降，之后下降率显着下降。此外，我们进一步揭示弹性与模型大小的增加和预训练数据的扩展呈正相关。我们的研究结果强调需要解决大语言模型固有的弹性问题，以减轻其对一致性的抵制。
@@ -11665,7 +11665,7 @@
 **ID**: 2025.acl-long.1196
 
 **摘要(英文)**:
-> In this work, we investigate an important task named instruction-following text embedding, which generates dynamic text embeddings that adapt to user instructions, highlighting specific attributes of text. Despite recent advancements, existing approaches suffer from significant computational overhead, as they require re-encoding the entire corpus for each new instruction. To address this challenge, we propose GSTransform, a novel instruction-following text embedding framework based on Guided Space Transformation. Our key observation is that instruction-relevant information is inherently encoded in generic embeddings but remains underutilized. Instead of repeatedly encoding the corpus for each instruction, GSTransform is a lightweight transformation mechanism that adapts pre-computed embeddings in real time to align with user instructions, guided by a small amount of text data with instruction-focused label annotation. We conduct extensive experiments on three instruction-awareness downstream tasks across nine real-world datasets, demonstrating that GSTransform improves instruction-following text embedding quality over state-of-the-art methods while achieving dramatic speedups of 6~300×in real-time processing on large-scale datasets. The source code is available at https://github.com/YingchaojieFeng/GSTransform.
+> In this work, we investigate an important task named instruction-following text embedding, which generates dynamic text embeddings that adapt to user instructions, highlighting specific attributes of text. Despite recent advancements, existing approaches suffer from significant computational overhead, as they require re-encoding the entire corpus for each new instruction. To address this challenge, we propose GSTransform, a novel instruction-following text embedding framework based on Guided Space Transformation. Our key observation is that instruction-relevant information is inherently encoded in generic embeddings but remains underutilized. Instead of repeatedly encoding the corpus for each instruction, GSTransform is a lightweight transformation mechanism that adapts pre-computed embeddings in real time to align with user instructions, guided by a small amount of text data with instruction-focused label annotation. We conduct extensive experiments on three instruction-awareness downstream tasks across nine real-world datasets, demonstrating that GSTransform improves instruction-following text embedding quality over state-of-the-art methods while achieving dramatic speedups of 6~300× in real-time processing on large-scale datasets. The source code is available at https://github.com/YingchaojieFeng/GSTransform.
 
 **摘要(中文)**:
 > 在这项工作中，我们研究了一项名为指令跟随文本嵌入的重要任务，它生成适应用户指令的动态文本嵌入，突出显示文本的特定属性。尽管最近取得了进展，但现有方法仍面临着巨大的计算开销，因为它们需要为每条新指令重新编码整个语料库。为了应对这一挑战，我们提出了 GSTransform，一种基于引导空间变换的新型指令跟踪文本嵌入框架。我们的主要观察结果是，与指令相关的信息本质上被编码在通用嵌入中，但仍未得到充分利用。 GSTransform 不是为每条指令重复编码语料库，而是一种轻量级转换机制，它通过少量文本数据和以指令为中心的标签注释来引导，实时调整预先计算的嵌入以与用户指令保持一致。我们对九个真实世界数据集的三个指令感知下游任务进行了广泛的实验，证明 GSTransform 比最先进的方法提高了指令跟踪文本嵌入质量，同时在大规模数据集的实时处理中实现了 6~300 倍的显着加速。源代码位于https://github.com/YingchaojieFeng/GSTransform。
@@ -11745,7 +11745,7 @@
 **ID**: 2025.acl-long.1407
 
 **摘要(英文)**:
-> Attributed text generation aims to enhance the reliability of content generated from large language models by providing citations for each claim, which thereby enables users to easily verify the correctness of the responses.However, the scarcity of high-quality training samples presents a significant challenge in aligning large language models to generate texts with citations, revealing considerable room for improvement in existing attribution systems.Besides, existing approaches of aligning large language models to follow user instructions can lead to an undue emphasis on irrelevant documents, which in turn reduces the quality of responses.To address the above problems, we proposeAutomaticAlignment Framework forAttributed Text Generation (𝒜3), a novel framework designed to automatically generate high-quality attributed query-response pairs for both supervised fine-tuning and preference optimization stages without human annotation.With the help of𝒜3, Mistral-7B can achieve a citation recall of84.4and a precision of87.0precision on ASQA, which notably surpasses GPT-4’s citation recall of73.0and precision of76.5.
+> Attributed text generation aims to enhance the reliability of content generated from large language models by providing citations for each claim, which thereby enables users to easily verify the correctness of the responses. However, the scarcity of high-quality training samples presents a significant challenge in aligning large language models to generate texts with citations, revealing considerable room for improvement in existing attribution systems. Besides, existing approaches of aligning large language models to follow user instructions can lead to an undue emphasis on irrelevant documents, which in turn reduces the quality of responses. To address the above problems, we propose Automatic Alignment Framework for Attributed Text Generation (𝒜3), a novel framework designed to automatically generate high-quality attributed query-response pairs for both supervised fine-tuning and preference optimization stages without human annotation. With the help of 𝒜3, Mistral-7B can achieve a citation recall of 84.4 and a precision of 87.0 precision on ASQA, which notably surpasses GPT-4’s citation recall of 73.0 and precision of 76.5.
 
 **摘要(中文)**:
 > 归因文本生成旨在通过为每个声明提供引用来增强从大型语言模型生成的内容的可靠性，从而使用户能够轻松验证响应的正确性。然而，高质量训练样本的稀缺给对齐大型语言模型以生成带有引用的文本提出了重大挑战，揭示了现有归因系统的巨大改进空间。此外，现有的对齐大型语言模型以遵循用户指令的方法可能会导致过度强调不相关的文档，从而反过来减少为了解决上述问题，我们提出了属性文本生成自动对齐框架（𝒜3），这是一种新颖的框架，旨在自动生成高质量的属性查询-响应对，用于监督微调和偏好优化阶段，无需人工注释。在𝒜3的帮助下，Mistral-7B在ASQA上可以实现84.4的引用召回率和87.0的精度，明显超过了GPT-4的引用召回率 73.0，准确率 76.5。
@@ -11768,7 +11768,7 @@
 
 ---
 
-## 736. BFS-Prover: Scalable Best-First Tree Search forLLM-based Automatic Theorem Proving
+## 736. BFS-Prover: Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving
 
 **类别**: `主会-长文`
 
@@ -11800,7 +11800,7 @@
 
 ---
 
-## 738. LlamaDuo:LLMOps Pipeline for Seamless Migration from ServiceLLMs to Small-Scale LocalLLMs
+## 738. LlamaDuo: LLMOps Pipeline for Seamless Migration from Service LLMs to Small-Scale Local LLMs
 
 **类别**: `主会-长文`
 
@@ -11816,7 +11816,7 @@
 
 ---
 
-## 739. Human Alignment: How Much Do We Adapt toLLMs?
+## 739. Human Alignment: How Much Do We Adapt to LLMs?
 
 **类别**: `主会-短文`
 
@@ -11873,7 +11873,7 @@
 **ID**: 2025.acl-industry.96
 
 **摘要(英文)**:
-> Modern digital platforms rely on related search query recommendations to enhance engagement, yet existing methods fail to reconcile click-through rate (CTR) optimization with topic expansion. We propose **CMAQ**, a **C**onsistent **M**ulti-Objective **A**ligned **Q**uery generation framework that harmonizes these goals through three components: (1) reward modeling to quantify objectives, (2) style alignment for format compliance, and (3) consistency-aware optimization to coordinate joint improvements. CMAQ employs adaptive𝛽-scaled DPO with geometric mean rewards, balancing CTR and expansion while mitigating objective conflicts. Extensive offline and online evaluations in a large-scale industrial setting demonstrate CMAQ’s superiority, achieving significant CTR gains (+2.3%) and higher human-rated query quality compared to state-of-the-art methods. Our approach enables high-quality query generation while sustaining user engagement and platform ecosystem health.
+> Modern digital platforms rely on related search query recommendations to enhance engagement, yet existing methods fail to reconcile click-through rate (CTR) optimization with topic expansion. We propose **CMAQ**, a **C**onsistent **M**ulti-Objective **A**ligned **Q**uery generation framework that harmonizes these goals through three components: (1) reward modeling to quantify objectives, (2) style alignment for format compliance, and (3) consistency-aware optimization to coordinate joint improvements. CMAQ employs adaptive 𝛽-scaled DPO with geometric mean rewards, balancing CTR and expansion while mitigating objective conflicts. Extensive offline and online evaluations in a large-scale industrial setting demonstrate CMAQ’s superiority, achieving significant CTR gains (+2.3%) and higher human-rated query quality compared to state-of-the-art methods. Our approach enables high-quality query generation while sustaining user engagement and platform ecosystem health.
 
 **摘要(中文)**:
 > 现代数字平台依靠相关搜索查询推荐来提高参与度，但现有方法无法协调点击率 (CTR) 优化与主题扩展。我们提出**CMAQ**，一个**C**一致的**多目标**A**对齐的**Q**查询生成框架，它通过三个组件协调这些目标：(1) 奖励建模以量化目标，(2) 风格对齐以确保格式合规性，(3) 一致性感知优化以协调联合改进。 CMAQ 采用具有几何平均奖励的自适应𝛽缩放 DPO，平衡点击率和扩展，同时减轻目标冲突。大规模工业环境中的广泛离线和在线评估证明了 CMAQ 的优越性，与最先进的方法相比，CTR 显着提高 (+2.3%) 并获得更高的人工评价查询质量。我们的方法可以生成高质量的查询，同时保持用户参与度和平台生态系统的健康。
@@ -11912,7 +11912,7 @@
 
 ---
 
-## 745. Alleviating Hallucinations in Large Language Models via Truthfulness-driven Rank-adaptiveLoRA
+## 745. Alleviating Hallucinations in Large Language Models via Truthfulness-driven Rank-adaptive LoRA
 
 **类别**: `Findings`
 
@@ -11928,7 +11928,7 @@
 
 ---
 
-## 746. AMEX: Android Multi-annotation Expo Dataset for MobileGUIAgents
+## 746. AMEX: Android Multi-annotation Expo Dataset for Mobile GUI Agents
 
 **类别**: `Findings`
 
@@ -11976,7 +11976,7 @@
 
 ---
 
-## 749. Unlearning Backdoor Attacks forLLMs with Weak-to-Strong Knowledge Distillation
+## 749. Unlearning Backdoor Attacks for LLMs with Weak-to-Strong Knowledge Distillation
 
 **类别**: `Findings`
 
@@ -12017,7 +12017,7 @@
 **ID**: 2025.findings-acl.473
 
 **摘要(英文)**:
-> The key to effective alignment lies in high-quality preference data. Recent research has focused on automated alignment, which involves developing alignment systems with minimal human intervention. However, prior research has predominantly focused on developing data generation methods, while insufficient attention has been paid to quality control mechanisms and often produces inaccurate and unhelpful data, leading to unpredictable benefits during iterative optimization. In this paper, we present Self-Steering Optimization (SSO), an algorithm that autonomously generates high-quality preference data, eliminating manual annotation requirements.SSOemploys a specialized optimization objective to build a data generator from the policy model itself, which is used to produce accurate and on-policy data. We demonstrateSSO‘s effectiveness through comprehensive experiments on two series of models: Llama 3 and Qwen 2. Our evaluation across diverse benchmarks shows thatSSOconsistently outperforms baselines in human preference alignment and reward optimization. Further analysis validatesSSOas a scalable framework for preference optimization, benefiting the advancement in automated alignment techniques.
+> The key to effective alignment lies in high-quality preference data. Recent research has focused on automated alignment, which involves developing alignment systems with minimal human intervention. However, prior research has predominantly focused on developing data generation methods, while insufficient attention has been paid to quality control mechanisms and often produces inaccurate and unhelpful data, leading to unpredictable benefits during iterative optimization. In this paper, we present Self-Steering Optimization (SSO), an algorithm that autonomously generates high-quality preference data, eliminating manual annotation requirements. SSO employs a specialized optimization objective to build a data generator from the policy model itself, which is used to produce accurate and on-policy data. We demonstrate SSO‘s effectiveness through comprehensive experiments on two series of models: Llama 3 and Qwen 2. Our evaluation across diverse benchmarks shows that SSO consistently outperforms baselines in human preference alignment and reward optimization. Further analysis validates SSO as a scalable framework for preference optimization, benefiting the advancement in automated alignment techniques.
 
 **摘要(中文)**:
 > 有效对接的关键在于高质量的偏好数据。最近的研究重点是自动对准，其中涉及开发以最少的人为干预的对准系统。然而，先前的研究主要集中在开发数据生成方法，而对质量控制机制关注不够，常常产生不准确和无用的数据，导致迭代优化过程中出现不可预测的效益。在本文中，我们提出了自引导优化（SSO），这是一种自动生成高质量偏好数据的算法，消除了手动注释需求。SSO采用专门的优化目标从策略模型本身构建数据生成器，用于生成准确且符合策略的数据。我们通过对 Llama 3 和 Qwen 2 两个系列模型的综合实验证明了 SSO 的有效性。我们对不同基准的评估表明，SSO 在人类偏好调整和奖励优化方面始终优于基线。进一步的分析验证了 SSO 作为偏好优化的可扩展框架，有利于自动对齐技术的进步。
@@ -12040,7 +12040,7 @@
 
 ---
 
-## 753. Bayesian Optimization for Controlled Image Editing viaLLMs
+## 753. Bayesian Optimization for Controlled Image Editing via LLMs
 
 **类别**: `Findings`
 
@@ -12056,7 +12056,7 @@
 
 ---
 
-## 754. Learning to Play Like Humans: A Framework forLLMAdaptation in Interactive Fiction Games
+## 754. Learning to Play Like Humans: A Framework for LLM Adaptation in Interactive Fiction Games
 
 **类别**: `Findings`
 
@@ -12088,7 +12088,7 @@
 
 ---
 
-## 756. Self-Improvement TowardsPareto Optimality: Mitigating Preference Conflicts in Multi-Objective Alignment
+## 756. Self-Improvement Towards Pareto Optimality: Mitigating Preference Conflicts in Multi-Objective Alignment
 
 **类别**: `Findings`
 
@@ -12120,7 +12120,7 @@
 
 ---
 
-## 758. Slamming: Training a Speech Language Model on OneGPUin a Day
+## 758. Slamming: Training a Speech Language Model on One GPU in a Day
 
 **类别**: `Findings`
 
@@ -12168,7 +12168,7 @@
 
 ---
 
-## 761. Reward Generalization inRLHF: A Topological Perspective
+## 761. Reward Generalization in RLHF: A Topological Perspective
 
 **类别**: `Findings`
 
@@ -12177,7 +12177,7 @@
 **ID**: 2025.findings-acl.820
 
 **摘要(英文)**:
-> Existing alignment methods share a common topology of information flow, where reward information is collected from humans, modeled with preference learning, and used to tune language models. However, this shared topology has not been systematically characterized, nor have its alternatives been thoroughly explored, leaving the problems of low data efficiency and unreliable generalization unaddressed. As a solution, we introduce a theory of **reward generalization** in reinforcement learning from human feedback (RLHF), focusing on the **topology of information flow** at both macro and micro levels. At the macro level, we portray the RLHF information flow as an autoencoding process over behavior distributions, formalizing the RLHF objective of distributional consistency between human preference and model behavior. At the micro level, we present *induced Bayesian networks* to model the impact of dataset topologies on reward generalization. Combining analysis on both levels, we propose **reward modeling from tree-structured preference information**. It is shown to reduce reward uncertainty by up to𝛩(logn/loglogn)times compared to baselines, wherenis the dataset size. Validation on three NLP tasks shows that it achieves an average win rate of 65% against baselines, thus improving reward generalization *for free* via topology design, while *reducing* the amount of data requiring annotation.
+> Existing alignment methods share a common topology of information flow, where reward information is collected from humans, modeled with preference learning, and used to tune language models. However, this shared topology has not been systematically characterized, nor have its alternatives been thoroughly explored, leaving the problems of low data efficiency and unreliable generalization unaddressed. As a solution, we introduce a theory of **reward generalization** in reinforcement learning from human feedback (RLHF), focusing on the **topology of information flow** at both macro and micro levels. At the macro level, we portray the RLHF information flow as an autoencoding process over behavior distributions, formalizing the RLHF objective of distributional consistency between human preference and model behavior. At the micro level, we present *induced Bayesian networks* to model the impact of dataset topologies on reward generalization. Combining analysis on both levels, we propose **reward modeling from tree-structured preference information**. It is shown to reduce reward uncertainty by up to 𝛩(log n/loglog n) times compared to baselines, where n is the dataset size. Validation on three NLP tasks shows that it achieves an average win rate of 65% against baselines, thus improving reward generalization *for free* via topology design, while *reducing* the amount of data requiring annotation.
 
 **摘要(中文)**:
 > 现有的对齐方法共享一个共同的信息流拓扑，其中奖励信息是从人类收集的，通过偏好学习进行建模，并用于调整语言模型。然而，这种共享拓扑尚未得到系统的表征，也没有对其替代方案进行彻底的探索，导致数据效率低和泛化不可靠的问题没有得到解决。作为解决方案，我们在人类反馈强化学习（RLHF）中引入了**奖励泛化**理论，重点关注宏观和微观层面的**信息流拓扑**。在宏观层面上，我们将 RLHF 信息流描述为行为分布的自动编码过程，将人类偏好和模型行为之间的分布一致性的 RLHF 目标形式化。在微观层面上，我们提出“诱导贝叶斯网络”来模拟数据集拓扑对奖励泛化的影响。结合两个层面的分析，我们提出**从树结构偏好信息进行奖励建模**。与基线相比，它可以将奖励不确定性降低高达 𝛩(logn/loglogn) 倍，其中是数据集大小。对三个 NLP 任务的验证表明，它相对于基线的平均胜率达到 65%，从而通过拓扑设计“免费”提高奖励泛化，同时“减少”需要注释的数据量。
@@ -12216,7 +12216,7 @@
 
 ---
 
-## 764. MONTROSE:LLM-drivenMonteCarlo Tree Search Self-Refinement for Cross-Domain Rumor Detection
+## 764. MONTROSE: LLM-driven Monte Carlo Tree Search Self-Refinement for Cross-Domain Rumor Detection
 
 **类别**: `Findings`
 
@@ -12232,7 +12232,7 @@
 
 ---
 
-## 765. Robustness and Confounders in the Demographic Alignment ofLLMs with Human Perceptions of Offensiveness
+## 765. Robustness and Confounders in the Demographic Alignment of LLMs with Human Perceptions of Offensiveness
 
 **类别**: `Findings`
 
@@ -12248,7 +12248,7 @@
 
 ---
 
-## 766. GSQ-Tuning: Group-Shared Exponents Integer in Fully Quantized Training forLLMs On-Device Fine-tuning
+## 766. GSQ-Tuning: Group-Shared Exponents Integer in Fully Quantized Training for LLMs On-Device Fine-tuning
 
 **类别**: `Findings`
 
@@ -12312,7 +12312,7 @@
 
 ---
 
-## 770. Is Lunch Free Yet? Overcoming the Cold-Start Problem in Supervised Content Scoring using Zero-ShotLLM-Generated Training Data
+## 770. Is Lunch Free Yet? Overcoming the Cold-Start Problem in Supervised Content Scoring using Zero-Shot LLM-Generated Training Data
 
 **类别**: `Workshop-BEA`
 
@@ -12328,7 +12328,7 @@
 
 ---
 
-## 771. BDA-UC3M@BioLaySumm: Efficient Lay Summarization with Small-ScaleSoTALLMs
+## 771. BDA-UC3M @ BioLaySumm: Efficient Lay Summarization with Small-Scale SoTA LLMs
 
 **类别**: `Workshop-BioNLP`
 
@@ -12344,7 +12344,7 @@
 
 ---
 
-## 772. When the Dictionary Strikes Back: A Case Study onSlovak Migration Location Term Extraction andNERvia Rule-Based vs.LLMMethods
+## 772. When the Dictionary Strikes Back: A Case Study on Slovak Migration Location Term Extraction and NER via Rule-Based vs. LLM Methods
 
 **类别**: `Workshop-BSNLP`
 
@@ -12376,7 +12376,7 @@
 
 ---
 
-## 774. Adapting Psycholinguistic Research forLLMs: Gender-inclusive Language in a Coreference Context
+## 774. Adapting Psycholinguistic Research for LLMs: Gender-inclusive Language in a Coreference Context
 
 **类别**: `Workshop-GEBNLP`
 
@@ -12424,7 +12424,7 @@
 
 ---
 
-## 777. UTF: Under-trained Tokens as Fingerprints —— a Novel Approach toLLMIdentification
+## 777. UTF: Under-trained Tokens as Fingerprints —— a Novel Approach to LLM Identification
 
 **类别**: `Workshop-LLMSec`
 
@@ -12440,7 +12440,7 @@
 
 ---
 
-## 778. Guardians of Trust: Risks and Opportunities forLLMs in Mental Health
+## 778. Guardians of Trust: Risks and Opportunities for LLMs in Mental Health
 
 **类别**: `Workshop-NLP4PI`
 
@@ -12456,7 +12456,7 @@
 
 ---
 
-## 779. SmurfCat atSemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection
+## 779. SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -12472,7 +12472,7 @@
 
 ---
 
-## 780. TUM-MiKaNi atSemEval-2025 Task 3: Towards Multilingual and Knowledge-Aware Non-factual Hallucination Identification
+## 780. TUM-MiKaNi at SemEval-2025 Task 3: Towards Multilingual and Knowledge-Aware Non-factual Hallucination Identification
 
 **类别**: `Workshop-SemEval`
 
@@ -12488,7 +12488,7 @@
 
 ---
 
-## 781. WordWiz atSemEval-2025 Task 10: Optimizing Narrative Extraction in Multilingual News via Fine-Tuned Language Models
+## 781. WordWiz at SemEval-2025 Task 10: Optimizing Narrative Extraction in Multilingual News via Fine-Tuned Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -12504,7 +12504,7 @@
 
 ---
 
-## 782. LCTeam atSemEval-2025 Task 3: Multilingual Detection of Hallucinations and Overgeneration Mistakes UsingXLM-RoBERTa
+## 782. LCTeam at SemEval-2025 Task 3: Multilingual Detection of Hallucinations and Overgeneration Mistakes Using XLM-RoBERTa
 
 **类别**: `Workshop-SemEval`
 
@@ -12520,7 +12520,7 @@
 
 ---
 
-## 783. Atyaephyra atSemEval-2025 Task 4: Low-Rank Negative Preference Optimization
+## 783. Atyaephyra at SemEval-2025 Task 4: Low-Rank Negative Preference Optimization
 
 **类别**: `Workshop-SemEval`
 
@@ -12536,7 +12536,7 @@
 
 ---
 
-## 784. Team Cantharellus atSemEval-2025 Task 3: Hallucination Span Detection with Fine Tuning on Weakly Supervised Synthetic Data
+## 784. Team Cantharellus at SemEval-2025 Task 3: Hallucination Span Detection with Fine Tuning on Weakly Supervised Synthetic Data
 
 **类别**: `Workshop-SemEval`
 
@@ -12552,7 +12552,7 @@
 
 ---
 
-## 785. NLPARTatSemEval-2025 Task 4: Forgetting is harder than Learning
+## 785. NLPART at SemEval-2025 Task 4: Forgetting is harder than Learning
 
 **类别**: `Workshop-SemEval`
 
@@ -12568,7 +12568,7 @@
 
 ---
 
-## 786. RUCTeam atSemEval-2025 Task 5: Fast Automated Subject Indexing: A Method Based on Similar Records Matching and Related Subject Ranking
+## 786. RUC Team at SemEval-2025 Task 5: Fast Automated Subject Indexing: A Method Based on Similar Records Matching and Related Subject Ranking
 
 **类别**: `Workshop-SemEval`
 
@@ -12616,7 +12616,7 @@
 
 ---
 
-## 789. UsingLLMs and Preference Optimization for Agreement-AwareHateWiCClassification
+## 789. Using LLMs and Preference Optimization for Agreement-Aware HateWiC Classification
 
 **类别**: `Workshop-WOAH`
 
@@ -12650,7 +12650,7 @@
 
 ---
 
-## 791. Nemotron-CC: TransformingCommonCrawl into a Refined Long-Horizon Pretraining Dataset
+## 791. Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset
 
 **类别**: `主会-长文`
 
@@ -12682,7 +12682,7 @@
 
 ---
 
-## 793. PreP-OCR: A Complete Pipeline for Document Image Restoration and EnhancedOCRAccuracy
+## 793. PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy
 
 **类别**: `主会-长文`
 
@@ -12730,7 +12730,7 @@
 
 ---
 
-## 796. Abacus-SQL: A Text-to-SQLSystem Empowering Cross-Domain and Open-Domain Database Retrieval
+## 796. Abacus-SQL: A Text-to-SQL System Empowering Cross-Domain and Open-Domain Database Retrieval
 
 **类别**: `系统演示`
 
@@ -12746,7 +12746,7 @@
 
 ---
 
-## 797. Bel Esprit: Multi-Agent Framework for BuildingAIModel Pipelines
+## 797. Bel Esprit: Multi-Agent Framework for Building AI Model Pipelines
 
 **类别**: `系统演示`
 
@@ -12787,7 +12787,7 @@
 **ID**: 2025.findings-acl.607
 
 **摘要(英文)**:
-> Sarcasm is a complex form of sentiment expression widely used in human daily life. Previous work primarily defines sarcasm as a form of verbal irony, which covers only a subset of real-world sarcastic expressions. However, sarcasm serves multifaceted functions and manifests itself through various rhetorical devices, such as echoic mention, rhetorical question and hyperbole. To fully capture its complexity, this paper investigates fine-grained sarcasm classification through the lens of rhetorical devices, and introducesRedSD, aRhEtoricalDevice-AwareSarcasmDataset with counterfactually augmented data.To construct the dataset, we extract sarcastic dialogues from situation comedies (i.e., sitcoms), and summarize nine rhetorical devices commonly employed in sarcasm. We then propose a rhetorical device-aware counterfactual data generation pipeline facilitated by both Large Language Models (LLMs) and human revision. Additionally, we propose duplex counterfactual augmentation that generates counterfactuals for both sarcastic and non-sarcastic dialogues, to further enhance the scale and diversity of the dataset.Experimental results on the dataset demonstrate that fine-tuned models exhibit a more balanced performance compared to zero-shot models, including GPT-3.5 and LLaMA 3.1, underscoring the importance of integrating various rhetorical devices in sarcasm detection. Our dataset is avaliable at https://github.com/qqHong73/RedSD.
+> Sarcasm is a complex form of sentiment expression widely used in human daily life. Previous work primarily defines sarcasm as a form of verbal irony, which covers only a subset of real-world sarcastic expressions. However, sarcasm serves multifaceted functions and manifests itself through various rhetorical devices, such as echoic mention, rhetorical question and hyperbole. To fully capture its complexity, this paper investigates fine-grained sarcasm classification through the lens of rhetorical devices, and introduces RedSD, a RhEtorical Device-Aware Sarcasm Dataset with counterfactually augmented data.To construct the dataset, we extract sarcastic dialogues from situation comedies (i.e., sitcoms), and summarize nine rhetorical devices commonly employed in sarcasm. We then propose a rhetorical device-aware counterfactual data generation pipeline facilitated by both Large Language Models (LLMs) and human revision. Additionally, we propose duplex counterfactual augmentation that generates counterfactuals for both sarcastic and non-sarcastic dialogues, to further enhance the scale and diversity of the dataset.Experimental results on the dataset demonstrate that fine-tuned models exhibit a more balanced performance compared to zero-shot models, including GPT-3.5 and LLaMA 3.1, underscoring the importance of integrating various rhetorical devices in sarcasm detection. Our dataset is avaliable at https://github.com/qqHong73/RedSD.
 
 **摘要(中文)**:
 > 讽刺是人类日常生活中广泛使用的一种复杂的情感表达形式。之前的工作主要将讽刺定义为言语讽刺的一种形式，仅涵盖现实世界讽刺表达的一部分。然而，讽刺具有多方面的功能，并通过各种修辞手段表现出来，例如回声提及、反问和夸张。为了充分捕捉其复杂性，本文从修辞手段的角度研究了细粒度讽刺分类，并引入了RedSD，一个具有反事实增强数据的RhEtoricalDevice-AwareSarcasm数据集。为了构建该数据集，我们从情景喜剧（即情景喜剧）中提取讽刺对话，并总结了讽刺中常用的九种修辞手段。然后，我们提出了一种由大型语言模型（LLM）和人工修订共同促进的修辞设备感知的反事实数据生成管道。此外，我们提出了双重反事实增强，为讽刺和非讽刺对话生成反事实，以进一步增强数据集的规模和多样性。数据集的实验结果表明，与零样本模型（包括 GPT-3.5 和 LLaMA 3.1）相比，微调模型表现出更平衡的性能，强调了在讽刺检测中集成各种修辞手段的重要性。我们的数据集可在 https://github.com/qqHong73/RedSD 获取。
@@ -12810,7 +12810,7 @@
 
 ---
 
-## 801. A Classifier of Word-Level Variants in Witnesses of BiblicalHebrew Manuscripts
+## 801. A Classifier of Word-Level Variants in Witnesses of Biblical Hebrew Manuscripts
 
 **类别**: `Findings`
 
@@ -12842,7 +12842,7 @@
 
 ---
 
-## 803. Model-Dependent Moderation: Inconsistencies in Hate Speech Detection AcrossLLM-based Systems
+## 803. Model-Dependent Moderation: Inconsistencies in Hate Speech Detection Across LLM-based Systems
 
 **类别**: `Findings`
 
@@ -12874,7 +12874,7 @@
 
 ---
 
-## 805. Building A Proof-Oriented Programmer That Is 64% Better ThanGPT-4o Under Data Scarcity
+## 805. Building A Proof-Oriented Programmer That Is 64% Better Than GPT-4o Under Data Scarcity
 
 **类别**: `Findings`
 
@@ -12890,7 +12890,7 @@
 
 ---
 
-## 806. TeamINSAntive atSlavicNLP-2025 Shared Task: Data Augmentation and Enhancement via Explanations for Persuasion Technique Classification
+## 806. Team INSAntive at SlavicNLP-2025 Shared Task: Data Augmentation and Enhancement via Explanations for Persuasion Technique Classification
 
 **类别**: `Workshop-BSNLP`
 
@@ -12906,7 +12906,7 @@
 
 ---
 
-## 807. Anastasia atSemEval-2025 Task 9: Subtask 1, Ensemble Learning with Data Augmentation and Focal Loss for Food Risk Classification.
+## 807. Anastasia at SemEval-2025 Task 9: Subtask 1, Ensemble Learning with Data Augmentation and Focal Loss for Food Risk Classification.
 
 **类别**: `Workshop-SemEval`
 
@@ -12922,7 +12922,7 @@
 
 ---
 
-## 808. tinaal atSemEval-2025 Task 11: Enhancing Perceived Emotion Intensity Prediction with Boosting Fine-Tuned Transformers
+## 808. tinaal at SemEval-2025 Task 11: Enhancing Perceived Emotion Intensity Prediction with Boosting Fine-Tuned Transformers
 
 **类别**: `Workshop-SemEval`
 
@@ -12938,7 +12938,7 @@
 
 ---
 
-## 809. DUTtask10 atSemEval-2025 Task 10:ThoughtFlow: Hierarchical Narrative Classification via Stepwise Prompting
+## 809. DUTtask10 at SemEval-2025 Task 10: ThoughtFlow: Hierarchical Narrative Classification via Stepwise Prompting
 
 **类别**: `Workshop-SemEval`
 
@@ -12954,7 +12954,7 @@
 
 ---
 
-## 810. BrightCookies atSemEval-2025 Task 9: Exploring Data Augmentation for Food Hazard Classification
+## 810. BrightCookies at SemEval-2025 Task 9: Exploring Data Augmentation for Food Hazard Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -12970,7 +12970,7 @@
 
 ---
 
-## 811. Tuebingen atSemEval-2025 Task 10: Class Weighting, External Knowledge and Data Augmentation inBERTModels
+## 811. Tuebingen at SemEval-2025 Task 10: Class Weighting, External Knowledge and Data Augmentation in BERT Models
 
 **类别**: `Workshop-SemEval`
 
@@ -12986,7 +12986,7 @@
 
 ---
 
-## 812. Habib University atSemEval-2025 Task 9: Using Ensemble Models for Food Hazard Detection
+## 812. Habib University at SemEval-2025 Task 9: Using Ensemble Models for Food Hazard Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -13002,7 +13002,7 @@
 
 ---
 
-## 813. NarrativeNexus atSemEval-2025 Task 10: Entity Framing and Narrative Extraction usingBART
+## 813. NarrativeNexus at SemEval-2025 Task 10: Entity Framing and Narrative Extraction using BART
 
 **类别**: `Workshop-SemEval`
 
@@ -13018,7 +13018,7 @@
 
 ---
 
-## 814. Ustnlp16 atSemEval-2025 Task 9: Improving Model Performance through Imbalance Handling and Focal Loss
+## 814. Ustnlp16 at SemEval-2025 Task 9: Improving Model Performance through Imbalance Handling and Focal Loss
 
 **类别**: `Workshop-SemEval`
 
@@ -13034,7 +13034,7 @@
 
 ---
 
-## 815. PATeam atSemEval-2025 Task 10: Two-stage News Analytical Framework: Target-oriented Semantic Segmentation and Sequence GenerationLLMs for Cross-Lingual Entity and Narrative Analysis
+## 815. PATeam at SemEval-2025 Task 10: Two-stage News Analytical Framework: Target-oriented Semantic Segmentation and Sequence Generation LLMs for Cross-Lingual Entity and Narrative Analysis
 
 **类别**: `Workshop-SemEval`
 
@@ -13084,7 +13084,7 @@
 
 ---
 
-## 818. How to Enable Effective Cooperation Between Humans andNLPModels: A Survey of Principles, Formalizations, and Beyond
+## 818. How to Enable Effective Cooperation Between Humans and NLP Models: A Survey of Principles, Formalizations, and Beyond
 
 **类别**: `主会-长文`
 
@@ -13100,7 +13100,7 @@
 
 ---
 
-## 819. Context-Aware Sentiment Forecasting viaLLM-based Multi-Perspective Role-Playing Agents
+## 819. Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents
 
 **类别**: `主会-长文`
 
@@ -13141,14 +13141,14 @@
 **ID**: 2025.acl-long.619
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have achieved considerable performance across various agentic planning tasks. However, traditional approaches adopt a “flood irrigation” methodology that indiscriminately injects gold trajectories, external feedback, and domain knowledge into agent models. This practice overlooks the fundamental human cognitive principle of self-awareness - the ability to dynamically assess situational demands and strategically employ resources during decision-making. We proposeAgentic Knowledgeable Self-awarenessto address this gap, a novel paradigm enabling LLM-based agents to autonomously regulate knowledge utilization. Specifically, we proposeKnowSelf, a data-centric approach that applies agents withknowledgeableself-awareness like humans. Concretely, we devise a heuristic situation judgement criterion to mark special tokens on the agent’s self-explored trajectories for collecting training data. Through a two-stage training process, the agent model can switch between different situations by generating specific special tokens, achieving optimal planning effects with minimal costs. Our experiments demonstrate that can outperform various strong baselines on different tasks and models with minimal use of external knowledge.
+> Large Language Models (LLMs) have achieved considerable performance across various agentic planning tasks. However, traditional approaches adopt a “flood irrigation” methodology that indiscriminately injects gold trajectories, external feedback, and domain knowledge into agent models. This practice overlooks the fundamental human cognitive principle of self-awareness - the ability to dynamically assess situational demands and strategically employ resources during decision-making. We propose Agentic Knowledgeable Self-awareness to address this gap, a novel paradigm enabling LLM-based agents to autonomously regulate knowledge utilization. Specifically, we propose KnowSelf, a data-centric approach that applies agents with knowledgeable self-awareness like humans. Concretely, we devise a heuristic situation judgement criterion to mark special tokens on the agent’s self-explored trajectories for collecting training data. Through a two-stage training process, the agent model can switch between different situations by generating specific special tokens, achieving optimal planning effects with minimal costs. Our experiments demonstrate that can outperform various strong baselines on different tasks and models with minimal use of external knowledge.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在各种代理规划任务中取得了相当大的性能。然而，传统方法采用“大水漫灌”的方法，不加区别地将黄金轨迹、外部反馈和领域知识注入智能体模型中。这种做法忽视了人类自我意识的基本认知原则——动态评估情境需求并在决策过程中战略性地利用资源的能力。我们提出代理知识性自我意识来解决这一差距，这是一种新的范式，使基于 LLM 的代理能够自主调节知识的利用。具体来说，我们提出了 KnowSelf，一种以数据为中心的方法，它应用像人类一样具有知识丰富的自我意识的代理。具体来说，我们设计了一种启发式情况判断标准，在智能体自我探索的轨迹上标记特殊标记，以收集训练数据。通过两阶段的训练过程，代理模型可以通过生成特定的特殊令牌在不同的情况之间进行切换，以最小的成本达到最优的规划效果。我们的实验表明，在使用最少的外部知识的情况下，它可以在不同的任务和模型上超越各种强大的基线。
 
 ---
 
-## 822. CanLLMWatermarks Robustly Prevent Unauthorized Knowledge Distillation?
+## 822. Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?
 
 **类别**: `主会-长文`
 
@@ -13164,7 +13164,7 @@
 
 ---
 
-## 823. MasRouter: Learning to RouteLLMs for Multi-Agent Systems
+## 823. MasRouter: Learning to Route LLMs for Multi-Agent Systems
 
 **类别**: `主会-长文`
 
@@ -13173,14 +13173,14 @@
 **ID**: 2025.acl-long.757
 
 **摘要(英文)**:
-> Multi-agent systems (MAS) powered by Large Language Models (LLMs) have been demonstrated to push the boundaries of LLM capabilities, yet they often incur significant costs and face challenges in dynamic LLM selection. Current LLM routing methods effectively reduce overhead in single-agent scenarios by customizing LLM selection for each query, but they overlook the critical decisions regarding collaboration modes and agent roles in MAS. In response to this challenge, we first introduce the problem ofMulti-Agent System Routing (MASR), which integrates all components of MAS into a unified routing framework. Toward this goal, we propose MasRouter, the first high-performing, cost-effective, and inductiveMASRsolution. MasRouter employs collaboration mode determination, role allocation, and LLM routing through a cascaded controller network, progressively constructing a MAS that balances effectiveness and efficiency. Extensive experiments demonstrate that MasRouter is(1) high-performing, achieving a 1.8 improvement over the state-of-the-art method on MBPP;(2) economical, reducing overhead by up to 52.07 compared to SOTA methods on HumanEval; and(3) plug-and-play, seamlessly integrating with mainstream MAS frameworks, reducing overhead by 17.21 via customized routing.
+> Multi-agent systems (MAS) powered by Large Language Models (LLMs) have been demonstrated to push the boundaries of LLM capabilities, yet they often incur significant costs and face challenges in dynamic LLM selection. Current LLM routing methods effectively reduce overhead in single-agent scenarios by customizing LLM selection for each query, but they overlook the critical decisions regarding collaboration modes and agent roles in MAS. In response to this challenge, we first introduce the problem of Multi-Agent System Routing (MASR), which integrates all components of MAS into a unified routing framework. Toward this goal, we propose MasRouter, the first high-performing, cost-effective, and inductive MASR solution. MasRouter employs collaboration mode determination, role allocation, and LLM routing through a cascaded controller network, progressively constructing a MAS that balances effectiveness and efficiency. Extensive experiments demonstrate that MasRouter is (1) high-performing, achieving a 1.8 improvement over the state-of-the-art method on MBPP; (2) economical, reducing overhead by up to 52.07 compared to SOTA methods on HumanEval; and (3) plug-and-play, seamlessly integrating with mainstream MAS frameworks, reducing overhead by 17.21 via customized routing.
 
 **摘要(中文)**:
 > 由大型语言模型 (LLM) 支持的多代理系统 (MAS) 已被证明可以突破 LLM 能力的界限，但它们通常会产生巨大的成本，并面临动态 LLM 选择的挑战。当前的 LLM 路由方法通过为每个查询定制 LLM 选择，有效地减少了单代理场景中的开销，但它们忽略了有关 MAS 中协作模式和代理角色的关键决策。针对这一挑战，我们首先引入多代理系统路由（MASR）问题，它将MAS的所有组件集成到一个统一的路由框架中。为了实现这一目标，我们提出了 MasRouter，这是第一个高性能、经济高效的感应 MASR 解决方案。 MasRouter通过级联控制器网络采用协作模式确定、角色分配和LLM路由，逐步构建平衡有效性和效率的MAS。大量实验表明，MasRouter 具有（1）高性能，比 MBPP 上最先进的方法提高了 1.8 倍；（2）经济，与 HumanEval 上的 SOTA 方法相比，开销减少了 52.07 倍； （3）即插即用，与主流MAS框架无缝集成，通过定制路由减少17.21的开销。
 
 ---
 
-## 824. TunableLLM-based Proactive Recommendation Agent
+## 824. Tunable LLM-based Proactive Recommendation Agent
 
 **类别**: `主会-长文`
 
@@ -13196,7 +13196,7 @@
 
 ---
 
-## 825. IAM: Efficient Inference through Attention Mapping between Different-scaleLLMs
+## 825. IAM: Efficient Inference through Attention Mapping between Different-scale LLMs
 
 **类别**: `主会-长文`
 
@@ -13285,7 +13285,7 @@
 **ID**: 2025.findings-acl.150
 
 **摘要(英文)**:
-> Large language models (LLMs) have fueled significant progress in intelligent Multi-agent Systems (MAS), with expanding academic and industrial applications. However, safeguarding these systems from malicious queries receives relatively little attention, while methods for single-agent safety are challenging to transfer. In this paper, we explore MAS safety from a topological perspective, aiming at identifying structural properties that enhance security. To this end, we propose NetSafe framework, unifying diverse MAS workflows via iterative RelCom interactions to enable generalized analysis. We identify several critical phenomena for MAS under attacks (misinformation, bias, and harmful content), termed asAgent Hallucination,Aggregation SafetyandSecurity Bottleneck. Furthermore, we verify that highly connected and larger systems are more vulnerable to adversarial spread, with task performance in a Star Graph Topology decreasing by 29.7%. In conclusion, our work introduces a new perspective on MAS safety and discovers unreported phenomena, offering insights and posing challenges to the community.
+> Large language models (LLMs) have fueled significant progress in intelligent Multi-agent Systems (MAS), with expanding academic and industrial applications. However, safeguarding these systems from malicious queries receives relatively little attention, while methods for single-agent safety are challenging to transfer. In this paper, we explore MAS safety from a topological perspective, aiming at identifying structural properties that enhance security. To this end, we propose NetSafe framework, unifying diverse MAS workflows via iterative RelCom interactions to enable generalized analysis. We identify several critical phenomena for MAS under attacks (misinformation, bias, and harmful content), termed as Agent Hallucination, Aggregation Safety and Security Bottleneck. Furthermore, we verify that highly connected and larger systems are more vulnerable to adversarial spread, with task performance in a Star Graph Topology decreasing by 29.7%. In conclusion, our work introduces a new perspective on MAS safety and discovers unreported phenomena, offering insights and posing challenges to the community.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 推动了智能多智能体系统 (MAS) 的重大进步，并扩大了学术和工业应用。然而，保护这些系统免受恶意查询的关注相对较少，而单代理安全的方法很难转移。在本文中，我们从拓扑角度探讨 MAS 安全性，旨在识别增强安全性的结构特性。为此，我们提出 NetSafe 框架，通过迭代 RelCom 交互来统一不同的 MAS 工作流程，以实现广义分析。我们确定了 MAS 受到攻击的几个关键现象（错误信息、偏见和有害内容），称为特工幻觉、聚合安全和安全瓶颈。此外，我们验证了高度连接和较大的系统更容易受到对抗性传播的影响，星图拓扑中的任务性能下降了 29.7%。总之，我们的工作引入了有关 MAS 安全的新视角，并发现了未报告的现象，为社区提供了见解并提出了挑战。
@@ -13308,7 +13308,7 @@
 
 ---
 
-## 832. iAgent:LLMAgent as a Shield between User and Recommender Systems
+## 832. iAgent: LLM Agent as a Shield between User and Recommender Systems
 
 **类别**: `Findings`
 
@@ -13324,7 +13324,7 @@
 
 ---
 
-## 833. Act2P:LLM-Driven Online Dialogue Act Classification for Power Analysis
+## 833. Act2P: LLM-Driven Online Dialogue Act Classification for Power Analysis
 
 **类别**: `Findings`
 
@@ -13349,14 +13349,14 @@
 **ID**: 2025.findings-acl.1191
 
 **摘要(英文)**:
-> Open-world planning poses a significant challenge for general artificial intelligence due to environmental complexity and task diversity, especially in long-term tasks and lifelong learning. Inspired by cognitive theories, we propose M2PA, an open-world multi-memory planning agent. M2PA innovates by combining Large Language Models (LLMs) with human-like multi-memory systems, aiming to fully leverage the strengths of both while mitigating their respective limitations. By integrating the expansive world knowledge and language processing capabilities of LLMs with the perception and experience accumulation abilities of the human memory system, M2PA exhibits situation awareness, and experience generalization capabilities, as well as the potential for lifelong learning. In experiments, M2PA significantly outperforms current state-of-the-art agents across 50 Minecraft tasks in zero-shot learning. In exploratory lifelong learning experiments, M2PA demonstrates its continuous learning ability, achieving a38.33%success rate in the “ObtainDiamond” task. Our findings provide a novel paradigm for constructing more effective agents in open-world environments.
+> Open-world planning poses a significant challenge for general artificial intelligence due to environmental complexity and task diversity, especially in long-term tasks and lifelong learning. Inspired by cognitive theories, we propose M2PA, an open-world multi-memory planning agent. M2PA innovates by combining Large Language Models (LLMs) with human-like multi-memory systems, aiming to fully leverage the strengths of both while mitigating their respective limitations. By integrating the expansive world knowledge and language processing capabilities of LLMs with the perception and experience accumulation abilities of the human memory system, M2PA exhibits situation awareness, and experience generalization capabilities, as well as the potential for lifelong learning. In experiments, M2PA significantly outperforms current state-of-the-art agents across 50 Minecraft tasks in zero-shot learning. In exploratory lifelong learning experiments, M2PA demonstrates its continuous learning ability, achieving a 38.33% success rate in the “ObtainDiamond” task. Our findings provide a novel paradigm for constructing more effective agents in open-world environments.
 
 **摘要(中文)**:
 > 由于环境复杂性和任务多样性，特别是在长期任务和终身学习方面，开放世界规划对通用人工智能提出了重大挑战。受认知理论的启发，我们提出了 M2PA，一种开放世界的多记忆规划代理。 M2PA 通过将大型语言模型 (LLM) 与类人多记忆系统相结合进行创新，旨在充分利用两者的优势，同时减轻各自的局限性。通过将大语言模型广泛的世界知识和语言处理能力与人类记忆系统的感知和经验积累能力相结合，M2PA展现出情境感知、经验泛化能力以及终身学习的潜力。在实验中，M2PA 在零样本学习的 50 个 Minecraft 任务中显着优于当前最先进的代理。在探索性终身学习实验中，M2PA展示了其持续学习能力，在“获得钻石”任务中取得了38.33%的成功率。我们的研究结果为在开放世界环境中构建更有效的代理提供了一种新颖的范例。
 
 ---
 
-## 835. ExploringLLMs for Predicting Tutor Strategy and Student Outcomes in Dialogues
+## 835. Exploring LLMs for Predicting Tutor Strategy and Student Outcomes in Dialogues
 
 **类别**: `Workshop-BEA`
 
@@ -13372,7 +13372,7 @@
 
 ---
 
-## 836. AID-Agent: AnLLM-Agent for Advanced Extraction and Integration of Documents
+## 836. AID-Agent: An LLM-Agent for Advanced Extraction and Integration of Documents
 
 **类别**: `Workshop-ReALM`
 
@@ -13438,7 +13438,7 @@
 
 ---
 
-## 840. BIPro: Zero-shotChinese Poem Generation via Block Inverse Prompting Constrained Generation Framework
+## 840. BIPro: Zero-shot Chinese Poem Generation via Block Inverse Prompting Constrained Generation Framework
 
 **类别**: `主会-长文`
 
@@ -13463,7 +13463,7 @@
 **ID**: 2025.acl-long.78
 
 **摘要(英文)**:
-> Large Language Models for code often entail significant computational complexity, which grows significantly with the length of the input code sequence. We proposeLeanCodefor code simplification to reduce training and prediction time, leveraging code contexts in utilizing attention scores to represent the tokens’ importance. We advocate for the selective removal of tokens based on the average context-aware attention scores rather than average scores across all inputs.LeanCodeuses the attention scores of ‘CLS’ tokens within the encoder for classification tasks, such as code search. It also employs the encoder-decoder attention scores to determine token significance for sequence-to-sequence tasks like code summarization. Our evaluation showsLeanCode‘s superiority over the SOTAsDietCodeandSlimCode, with improvements of 60% and 16% for code search, and 29% and 27% for code summarization, respectively.
+> Large Language Models for code often entail significant computational complexity, which grows significantly with the length of the input code sequence. We propose LeanCode for code simplification to reduce training and prediction time, leveraging code contexts in utilizing attention scores to represent the tokens’ importance. We advocate for the selective removal of tokens based on the average context-aware attention scores rather than average scores across all inputs. LeanCode uses the attention scores of ‘CLS’ tokens within the encoder for classification tasks, such as code search. It also employs the encoder-decoder attention scores to determine token significance for sequence-to-sequence tasks like code summarization. Our evaluation shows LeanCode‘s superiority over the SOTAs DietCode and SlimCode, with improvements of 60% and 16% for code search, and 29% and 27% for code summarization, respectively.
 
 **摘要(中文)**:
 > 代码的大型语言模型通常需要显着的计算复杂性，并且随着输入代码序列的长度而显着增加。我们提出 LeanCode 来简化代码，以减少训练和预测时间，利用代码上下文来利用注意力分数来表示令牌的重要性。我们主张根据平均上下文感知注意力分数而不是所有输入的平均分数来选择性删除标记。LeanCode 使用编码器内“CLS”标记的注意力分数来执行分类任务，例如代码搜索。它还使用编码器-解码器注意力分数来确定序列到序列任务（例如代码摘要）的标记重要性。我们的评估显示 LeanCode 相对于 SOTAsDietCode 和 SlimCode 的优越性，代码搜索方面分别提高了 60% 和 16%，代码摘要方面分别提高了 29% 和 27%。
@@ -13479,7 +13479,7 @@
 **ID**: 2025.acl-long.89
 
 **摘要(英文)**:
-> Semi-structured tables, with their varied layouts and formatting artifacts, remain a major obstacle for automated data processing and analytics. To address these challenges, we propose RelationalCoder, which uniformly converts semi-structured tables into relational data, enabling smooth integration with the rich ecosystem of data processing and analytics tools. By leveraging SQL code, RelationalCoder prevents schema errors and markedly improves normalization quality across multiple relational tables.To address the challenge of large tables, we propose a new technique called Loop Reference Decoding (LRD): it identifiesexpandable groups—repeating regions of similar structure and semantics—and replicates each group using a concise loop over its repetitive region by referencing cell addresses, rather than regenerating each individual cell. This design substantially reduces output length from𝒪(N × M)—proportional to the table’s height (N) and width (M)—to approximately𝒪(K), whereKis the total number of unique cell types within detected expandable groups. As a result, LRD is highly scalable: the larger the input table, the greater the compression ratio. It scales seamlessly to extremely large tables, achieving output reductions of up to100,000×.We further create the first human-labeled corpus for table transformation, created with a cost-efficient, actively supervised pipeline. Extensive experiments on HiTab and MultiHiertt show that RelationalCoder not only enables programmatic symbolic reasoning but also boosts QA accuracy—raising Llama-2 and Mistral models by more than 20%, and GPT-4o by over 4%. Project page: https://github.com/haoyudong/RelationalCoder.
+> Semi-structured tables, with their varied layouts and formatting artifacts, remain a major obstacle for automated data processing and analytics. To address these challenges, we propose RelationalCoder, which uniformly converts semi-structured tables into relational data, enabling smooth integration with the rich ecosystem of data processing and analytics tools. By leveraging SQL code, RelationalCoder prevents schema errors and markedly improves normalization quality across multiple relational tables.To address the challenge of large tables, we propose a new technique called Loop Reference Decoding (LRD): it identifies expandable groups—repeating regions of similar structure and semantics—and replicates each group using a concise loop over its repetitive region by referencing cell addresses, rather than regenerating each individual cell. This design substantially reduces output length from 𝒪(N × M)—proportional to the table’s height (N) and width (M)—to approximately 𝒪(K), where K is the total number of unique cell types within detected expandable groups. As a result, LRD is highly scalable: the larger the input table, the greater the compression ratio. It scales seamlessly to extremely large tables, achieving output reductions of up to 100,000×.We further create the first human-labeled corpus for table transformation, created with a cost-efficient, actively supervised pipeline. Extensive experiments on HiTab and MultiHiertt show that RelationalCoder not only enables programmatic symbolic reasoning but also boosts QA accuracy—raising Llama-2 and Mistral models by more than 20%, and GPT-4o by over 4%. Project page: https://github.com/haoyudong/RelationalCoder.
 
 **摘要(中文)**:
 > 半结构化表具有不同的布局和格式化工件，仍然是自动化数据处理和分析的主要障碍。为了应对这些挑战，我们提出了 RelationalCoder，它将半结构化表统一转换为关系数据，从而能够与丰富的数据处理和分析工具生态系统顺利集成。通过利用 SQL 代码，RelationalCoder 可以防止架构错误并显着提高跨多个关系表的规范化质量。为了解决大型表的挑战，我们提出了一种称为循环引用解码 (LRD) 的新技术：它识别可扩展组（具有相似结构和语义的重复区域），并通过引用单元格地址在其重复区域上使用简洁循环来复制每个组，而不是重新生成每个单独的单元格。这种设计大大减少了输出长度，从𝒪（N × M）（与桌子的高度（N）和宽度（M）成比例）到大约𝒪（K），其中K是检测到的可扩展组内独特细胞类型的总数。因此，LRD 具有高度可扩展性：输入表越大，压缩比就越大。它可以无缝扩展到非常大的表，实现高达 100,000 倍的产出减少。我们进一步创建了第一个用于表转换的人工标记语料库，该语料库是通过经济高效、主动监督的管道创建的。 HiTab 和 MultiHiertt 上的大量实验表明，RelationalCoder 不仅可以实现程序化符号推理，还可以提高 QA 准确性，将 Llama-2 和 Mistral 模型提高 20% 以上，将 GPT-4o 提高 4% 以上。项目页面：https://github.com/haoyudong/RelationalCoder。
@@ -13502,7 +13502,7 @@
 
 ---
 
-## 844. When Backdoors Speak: UnderstandingLLMBackdoor Attacks Through Model-Generated Explanations
+## 844. When Backdoors Speak: Understanding LLM Backdoor Attacks Through Model-Generated Explanations
 
 **类别**: `主会-长文`
 
@@ -13527,7 +13527,7 @@
 **ID**: 2025.acl-long.124
 
 **摘要(英文)**:
-> Contextual large language model embeddings are increasingly utilized for topic modeling and clustering. However, current methods often scale poorly, rely on opaque similarity metrics, and struggle in multilingual settings. In this work, we present a novel, scalable, interpretable, hierarchical, and multilingual approach to clustering news articles and social media data. To do this, we first train multilingual Matryoshka embeddings that can determine story similarity at varying levels of granularity based on which subset of the dimensions of the embeddings is examined. This embedding model achieves state-of-the-art performance on the SemEval 2022 Task 8 test dataset (Pearson𝜌= 0.816). Once trained, we develop an efficient hierarchical clustering algorithm that leverages the hierarchical nature of Matryoshka embeddings to identify unique news stories, narratives, and themes. We conclude by illustrating how our approach can identify and cluster stories, narratives, and overarching themes within real-world news datasets.
+> Contextual large language model embeddings are increasingly utilized for topic modeling and clustering. However, current methods often scale poorly, rely on opaque similarity metrics, and struggle in multilingual settings. In this work, we present a novel, scalable, interpretable, hierarchical, and multilingual approach to clustering news articles and social media data. To do this, we first train multilingual Matryoshka embeddings that can determine story similarity at varying levels of granularity based on which subset of the dimensions of the embeddings is examined. This embedding model achieves state-of-the-art performance on the SemEval 2022 Task 8 test dataset (Pearson 𝜌 = 0.816). Once trained, we develop an efficient hierarchical clustering algorithm that leverages the hierarchical nature of Matryoshka embeddings to identify unique news stories, narratives, and themes. We conclude by illustrating how our approach can identify and cluster stories, narratives, and overarching themes within real-world news datasets.
 
 **摘要(中文)**:
 > 上下文大语言模型嵌入越来越多地用于主题建模和聚类。然而，当前的方法通常扩展性较差，依赖于不透明的相似性度量，并且在多语言环境中举步维艰。在这项工作中，我们提出了一种新颖的、可扩展的、可解释的、分层的和多语言的方法来聚类新闻文章和社交媒体数据。为此，我们首先训练多语言俄罗斯套娃嵌入，它可以根据检查嵌入维度的子集来确定不同粒度级别的故事相似性。该嵌入模型在 SemEval 2022 Task 8 测试数据集（Pearson𝜌= 0.816）上实现了最先进的性能。经过训练后，我们开发了一种高效的层次聚类算法，该算法利用俄罗斯套娃嵌入的层次性质来识别独特的新闻故事、叙述和主题。最后，我们说明了我们的方法如何识别和聚类现实世界新闻数据集中的故事、叙述和总体主题。
@@ -13582,7 +13582,7 @@
 
 ---
 
-## 849. P2Law: Scaling Law for Post-Training After Model Pruning
+## 849. P2 Law: Scaling Law for Post-Training After Model Pruning
 
 **类别**: `主会-长文`
 
@@ -13591,14 +13591,14 @@
 **ID**: 2025.acl-long.283
 
 **摘要(英文)**:
-> Pruning has become a widely adopted technique for reducing the hardware requirements of large language models (LLMs). To recover model performance after pruning, post-training is commonly employed to mitigate the resulting performance degradation. While post-training benefits from larger datasets, once the dataset size is already substantial, increasing the training data provides only limited performance gains. To balance post-training cost and model performance, it is necessary to explore the optimal amount of post-training data. Through extensive experiments on the Llama-3 and Qwen-2.5 series models, pruned using various common pruning methods, we uncover the scalingLawforPost-training after modelPruning, referred to as the P2Law. This law identifies four key factors for predicting the pruned model’s post-training loss: the model size before pruning, the number of post-training tokens, the pruning rate, and the model’s loss before pruning. Moreover, P2Law can generalize to larger dataset sizes, larger model sizes, and higher pruning rates, offering valuable insights for the post-training of pruned LLMs.
+> Pruning has become a widely adopted technique for reducing the hardware requirements of large language models (LLMs). To recover model performance after pruning, post-training is commonly employed to mitigate the resulting performance degradation. While post-training benefits from larger datasets, once the dataset size is already substantial, increasing the training data provides only limited performance gains. To balance post-training cost and model performance, it is necessary to explore the optimal amount of post-training data. Through extensive experiments on the Llama-3 and Qwen-2.5 series models, pruned using various common pruning methods, we uncover the scaling Law for Post-training after model Pruning, referred to as the P2 Law. This law identifies four key factors for predicting the pruned model’s post-training loss: the model size before pruning, the number of post-training tokens, the pruning rate, and the model’s loss before pruning. Moreover, P2 Law can generalize to larger dataset sizes, larger model sizes, and higher pruning rates, offering valuable insights for the post-training of pruned LLMs.
 
 **摘要(中文)**:
 > 剪枝已成为一种广泛采用的技术，用于降低大型语言模型 (LLM) 的硬件要求。为了在修剪后恢复模型性能，通常采用后训练来减轻由此产生的性能下降。虽然后期训练受益于较大的数据集，但一旦数据集大小已经很大，增加训练数据只能提供有限的性能提升。为了平衡训练后成本和模型性能，有必要探索训练后数据的最佳数量。通过对Llama-3和Qwen-2.5系列模型的大量实验，使用各种常见的剪枝方法进行剪枝，我们发现了模型剪枝后的后训练的缩放法则，简称P2Law。该定律确定了预测剪枝模型训练后损失的四个关键因素：剪枝前的模型大小、训练后标记的数量、剪枝率和剪枝前的模型损失。此外，P2Law 可以推广到更大的数据集大小、更大的模型大小和更高的剪枝率，为剪枝后的 LLM 的后期培训提供有价值的见解。
 
 ---
 
-## 850. BiasedLLMs can Influence Political Decision-Making
+## 850. Biased LLMs can Influence Political Decision-Making
 
 **类别**: `主会-长文`
 
@@ -13646,7 +13646,7 @@
 
 ---
 
-## 853. Conspiracy Theories and Where to Find Them onTikTok
+## 853. Conspiracy Theories and Where to Find Them on TikTok
 
 **类别**: `主会-长文`
 
@@ -13678,7 +13678,7 @@
 
 ---
 
-## 855. ComparingLLM-generated and human-authored news text using formal syntactic theory
+## 855. Comparing LLM-generated and human-authored news text using formal syntactic theory
 
 **类别**: `主会-长文`
 
@@ -13822,7 +13822,7 @@
 
 ---
 
-## 864. LLaSE-G1: Incentivizing Generalization Capability forLLaMA-based Speech Enhancement
+## 864. LLaSE-G1: Incentivizing Generalization Capability for LLaMA-based Speech Enhancement
 
 **类别**: `主会-长文`
 
@@ -13847,7 +13847,7 @@
 **ID**: 2025.acl-long.691
 
 **摘要(英文)**:
-> Argumentation Mining (AM) aims to extract argumentative structures from texts by identifying argumentation components (ACs) and their argumentative relations (ARs). While previous works focus on representation learning to encode ACs and AC pairs, they fail to explicitly model the underlying reasoning patterns of AM, resulting in limited interpretability. This paper proposes a novel̲First-̲Order̲Logic reasoning framework for̲AM(FOL-AM), designed to explicitly capture logical reasoning paths within argumentative texts. By interpreting multiple AM subtasks as a unified relation query task modeled using FOL rules, FOL-AM facilitates multi-hop relational reasoning and enhances interpretability. The framework supports two flexible implementations: a fine-tuned approach to leverage task-specific learning, and a prompt-based method utilizing large language models to harness their generalization capabilities. Extensive experiments on two AM benchmarks demonstrate that FOL-AM outperforms strong baselines while significantly improving explainability.
+> Argumentation Mining (AM) aims to extract argumentative structures from texts by identifying argumentation components (ACs) and their argumentative relations (ARs). While previous works focus on representation learning to encode ACs and AC pairs, they fail to explicitly model the underlying reasoning patterns of AM, resulting in limited interpretability. This paper proposes a novel ̲First- ̲Order ̲Logic reasoning framework for ̲AM (FOL-AM), designed to explicitly capture logical reasoning paths within argumentative texts. By interpreting multiple AM subtasks as a unified relation query task modeled using FOL rules, FOL-AM facilitates multi-hop relational reasoning and enhances interpretability. The framework supports two flexible implementations: a fine-tuned approach to leverage task-specific learning, and a prompt-based method utilizing large language models to harness their generalization capabilities. Extensive experiments on two AM benchmarks demonstrate that FOL-AM outperforms strong baselines while significantly improving explainability.
 
 **摘要(中文)**:
 > 论证挖掘（AM）旨在通过识别论证成分（AC）及其论证关系（AR）从文本中提取论证结构。虽然之前的工作重点关注表示学习来编码 AC 和 AC 对，但它们未能显式地建模 AM 的底层推理模式，导致可解释性有限。本文提出了一种新颖的̲First-Order̲逻辑推理框架̲AM(FOL-AM)，旨在显式捕获论证文本中的逻辑推理路径。通过将多个 AM 子任务解释为使用 FOL 规则建模的统一关系查询任务，FOL-AM 促进了多跳关系推理并增强了可解释性。该框架支持两种灵活的实现：一种利用特定任务学习的微调方法，以及一种利用大型语言模型来利用其泛化能力的基于提示的方法。对两个 AM 基准的大量实验表明，FOL-AM 的性能优于强基线，同时显着提高了可解释性。
@@ -13879,7 +13879,7 @@
 **ID**: 2025.acl-long.766
 
 **摘要(英文)**:
-> We introduce **FinanceReasoning**, a novel benchmark designed to evaluate the reasoning capabilities of large reasoning models (LRMs) in financial numerical reasoning problems. Compared to existing benchmarks, our work provides three key advancements. (1) **Credibility**: We update 15.6% of the questions from four public datasets, annotating 908 new questions with detailed Python solutions and rigorously refining evaluation standards. This enables an accurate assessment of the reasoning improvements of LRMs. (2) **Comprehensiveness**: FinanceReasoning covers 67.8% of financial concepts and formulas, significantly surpassing existing datasets. Additionally, we construct 3,133 Python-formatted functions, which enhances LRMs’ financial reasoning capabilities through refined knowledge (*e.g.*, 83.2%→91.6% for GPT-4o). (3) **Challenge**: Models are required to apply multiple financial formulas for precise numerical reasoning on 238 *Hard* problems. The best-performing model (*i.e.*, OpenAI o1 with PoT) achieves 89.1% accuracy, yet LRMs still face challenges in numerical precision. We demonstrate that combining Reasoner and Programmer models can effectively enhance LRMs’ performance (*e.g.*, 83.2%→87.8% for DeepSeek-R1). Our work paves the way for future research on evaluating and improving LRMs in domain-specific complex reasoning tasks.
+> We introduce **FinanceReasoning**, a novel benchmark designed to evaluate the reasoning capabilities of large reasoning models (LRMs) in financial numerical reasoning problems. Compared to existing benchmarks, our work provides three key advancements. (1) **Credibility**: We update 15.6% of the questions from four public datasets, annotating 908 new questions with detailed Python solutions and rigorously refining evaluation standards. This enables an accurate assessment of the reasoning improvements of LRMs. (2) **Comprehensiveness**: FinanceReasoning covers 67.8% of financial concepts and formulas, significantly surpassing existing datasets. Additionally, we construct 3,133 Python-formatted functions, which enhances LRMs’ financial reasoning capabilities through refined knowledge (*e.g.*, 83.2% → 91.6% for GPT-4o). (3) **Challenge**: Models are required to apply multiple financial formulas for precise numerical reasoning on 238 *Hard* problems. The best-performing model (*i.e.*, OpenAI o1 with PoT) achieves 89.1% accuracy, yet LRMs still face challenges in numerical precision. We demonstrate that combining Reasoner and Programmer models can effectively enhance LRMs’ performance (*e.g.*, 83.2% → 87.8% for DeepSeek-R1). Our work paves the way for future research on evaluating and improving LRMs in domain-specific complex reasoning tasks.
 
 **摘要(中文)**:
 > 我们引入 **FinanceReasoning**，这是一种新颖的基准，旨在评估大型推理模型 (LRM) 在金融数值推理问题中的推理能力。与现有基准相比，我们的工作提供了三个关键进步。 (1) **可信度**：我们更新了四个公共数据集中 15.6% 的问题，用详细的 Python 解决方案注释了 908 个新问题，并严格细化了评估标准。这使得能够准确评估 LRM 的推理改进。 （2）**全面性**：FinanceReasoning涵盖了67.8%的金融概念和公式，大幅超越现有数据集。此外，我们构建了 3,133 个 Python 格式的函数，通过精炼知识增强了 LRM 的财务推理能力（*例如*，GPT-4o 为 83.2%→91.6%）。 (3) **挑战**：模型需要应用多个金融公式对 238 个*困难*问题进行精确的数值推理。性能最好的模型（*即*带有 PoT 的 OpenAI o1）达到了 89.1% 的准确率，但 LRM 仍然面临数值精度的挑战。我们证明，结合 Reasoner 和 Programmer 模型可以有效提高 LRM 的性能（*例如*，DeepSeek-R1 为 83.2%→87.8%）。我们的工作为未来在特定领域的复杂推理任务中评估和改进 LRM 的研究铺平了道路。
@@ -13959,14 +13959,14 @@
 **ID**: 2025.acl-long.823
 
 **摘要(英文)**:
-> Large language models enhance collaborative task execution in multi-agent systems. Current studies break complex task into manageable tasks, but agents lack understanding of the overall task and how others approach their tasks, hindering synergy and integration.We propose a method called knowledgeableAgents to design and performComplexTasks (ACT), where: (1) Agents independently manage their knowledge and tasks while collaboratively design the complex task into a more comprehensible form. In parallel, each agent also acquires knowledge of others, defined as a structured description of how other agents approach their tasks based on the agent’s own task resolution. (2) Each agent updates its knowledge and refines its task through interactions with others. By referencing structured knowledge, they effectively integrate their tasks to collaboratively solve the complex task.Three evaluations including creative writing and tool utilization, show that ACT accurately outperforms existing methods in solving complex tasks.
+> Large language models enhance collaborative task execution in multi-agent systems. Current studies break complex task into manageable tasks, but agents lack understanding of the overall task and how others approach their tasks, hindering synergy and integration.We propose a method called knowledgeable Agents to design and perform Complex Tasks (ACT), where: (1) Agents independently manage their knowledge and tasks while collaboratively design the complex task into a more comprehensible form. In parallel, each agent also acquires knowledge of others, defined as a structured description of how other agents approach their tasks based on the agent’s own task resolution. (2) Each agent updates its knowledge and refines its task through interactions with others. By referencing structured knowledge, they effectively integrate their tasks to collaboratively solve the complex task.Three evaluations including creative writing and tool utilization, show that ACT accurately outperforms existing methods in solving complex tasks.
 
 **摘要(中文)**:
 > 大型语言模型增强了多智能体系统中的协作任务执行。目前的研究将复杂任务分解为可管理的任务，但智能体缺乏对整体任务以及其他人如何处理其任务的理解，阻碍了协同和集成。我们提出了一种称为知识智能体的方法来设计和执行复杂任务（ACT），其中：（1）智能体独立管理他们的知识和任务，同时协作将复杂任务设计成更易于理解的形式。与此同时，每个智能体还获取其他智能体的知识，这些知识被定义为对其他智能体如何根据智能体自己的任务解决方案完成其任务的结构化描述。 (2) 每个智能体通过与其他智能体的交互来更新其知识并完善其任务。通过引用结构化知识，他们有效地整合任务，协作解决复杂任务。包括创意写作和工具利用在内的三项评估表明，ACT 在解决复杂任务方面准确优于现有方法。
 
 ---
 
-## 873. Meta-Learning Neural Mechanisms rather thanBayesian Priors
+## 873. Meta-Learning Neural Mechanisms rather than Bayesian Priors
 
 **类别**: `主会-长文`
 
@@ -13982,7 +13982,7 @@
 
 ---
 
-## 874. Sparse Logit Sampling: Accelerating Knowledge Distillation inLLMs
+## 874. Sparse Logit Sampling: Accelerating Knowledge Distillation in LLMs
 
 **类别**: `主会-长文`
 
@@ -13998,7 +13998,7 @@
 
 ---
 
-## 875. Segment-Based Attention Masking forGPTs
+## 875. Segment-Based Attention Masking for GPTs
 
 **类别**: `主会-长文`
 
@@ -14014,7 +14014,7 @@
 
 ---
 
-## 876. Computation Mechanism BehindLLMPosition Generalization
+## 876. Computation Mechanism Behind LLM Position Generalization
 
 **类别**: `主会-长文`
 
@@ -14030,7 +14030,7 @@
 
 ---
 
-## 877. If Eleanor Rigby Had MetChatGPT: A Study on Loneliness in a Post-LLMWorld
+## 877. If Eleanor Rigby Had Met ChatGPT: A Study on Loneliness in a Post-LLM World
 
 **类别**: `主会-长文`
 
@@ -14039,14 +14039,14 @@
 **ID**: 2025.acl-long.976
 
 **摘要(英文)**:
-> **Warning: this paper discusses content related, but not limited to, violence, sex, and suicide.**Loneliness, or the lack of fulfilling relationships, significantly impacts a person’s mental and physical well-being and is prevalent worldwide. Previous research suggests that large language models (LLMs) may help mitigate loneliness. However, we argue that the use of widespread LLMs in services like ChatGPT is more prevalent–and riskier, as they are not designed for this purpose. To explore this, we analysed user interactions with ChatGPT outside of its marketed use as a task-oriented assistant. In dialogues classified as lonely, users frequently (37%) sought advice or validation, and received good engagement. However, ChatGPT failed in sensitive scenarios, like responding appropriately to suicidal ideation or trauma. We also observed a 35% higher incidence of toxic content, with women being 22×more likely to be targeted than men. Our findings underscore ethical and legal questions about this technology, and note risks like radicalisation or further isolation. We conclude with recommendations to research and industry to address loneliness.
+> **Warning: this paper discusses content related, but not limited to, violence, sex, and suicide.**Loneliness, or the lack of fulfilling relationships, significantly impacts a person’s mental and physical well-being and is prevalent worldwide. Previous research suggests that large language models (LLMs) may help mitigate loneliness. However, we argue that the use of widespread LLMs in services like ChatGPT is more prevalent–and riskier, as they are not designed for this purpose. To explore this, we analysed user interactions with ChatGPT outside of its marketed use as a task-oriented assistant. In dialogues classified as lonely, users frequently (37%) sought advice or validation, and received good engagement. However, ChatGPT failed in sensitive scenarios, like responding appropriately to suicidal ideation or trauma. We also observed a 35% higher incidence of toxic content, with women being 22× more likely to be targeted than men. Our findings underscore ethical and legal questions about this technology, and note risks like radicalisation or further isolation. We conclude with recommendations to research and industry to address loneliness.
 
 **摘要(中文)**:
 > **警告：本文讨论的内容涉及但不限于暴力、性和自杀。**孤独或缺乏令人满意的关系会严重影响一个人的身心健康，并且在世界范围内普遍存在。先前的研究表明，大型语言模型（LLM）可能有助于缓解孤独感。然而，我们认为，在 ChatGPT 等服务中广泛使用 LLM 更为普遍，而且风险更大，因为它们不是为此目的而设计的。为了探索这一点，我们分析了 ChatGPT 在作为面向任务的助手的市场用途之外的用户交互。在被归类为孤独的对话中，用户经常（37%）寻求建议或验证，并获得了良好的参与度。然而，ChatGPT 在敏感场景中失败了，比如对自杀意念或创伤做出适当反应。我们还观察到有毒物质的发生率高出 35%，女性成为目标的可能性是男性的 22 倍。我们的研究结果强调了有关这项技术的道德和法律问题，并指出了激进化或进一步孤立等风险。最后，我们向研究和行业提出了解决孤独问题的建议。
 
 ---
 
-## 878. Understanding Silent Data Corruption inLLMTraining
+## 878. Understanding Silent Data Corruption in LLM Training
 
 **类别**: `主会-长文`
 
@@ -14094,7 +14094,7 @@
 
 ---
 
-## 881. LESA: LearnableLLMLayer Scaling-Up
+## 881. LESA: Learnable LLM Layer Scaling-Up
 
 **类别**: `主会-长文`
 
@@ -14103,7 +14103,7 @@
 **ID**: 2025.acl-long.1095
 
 **摘要(英文)**:
-> Training Large Language Models (LLMs) from scratch requires immense computational resources, making it prohibitively expensive. Model scaling-up offers a promising solution by leveraging the parameters of smaller models to create larger ones. However, existing depth scaling-up methods rely on empirical heuristic rules for layer duplication, which result in poorer initialization and slower convergence during continual pre-training. We proposeLESA, a novel learnable method for depth scaling-up. By concatenating parameters from each layer and applying Singular Value Decomposition, we uncover latent patterns between layers, suggesting that inter-layer parameters can be learned. LESA uses a neural network to predict the parameters inserted between adjacent layers, enabling better initialization and faster training. Experiments show that LESA outperforms existing baselines, achieving superior performance with less than half the computational cost during continual pre-training. Extensive analyses demonstrate its effectiveness across different model sizes and tasks.
+> Training Large Language Models (LLMs) from scratch requires immense computational resources, making it prohibitively expensive. Model scaling-up offers a promising solution by leveraging the parameters of smaller models to create larger ones. However, existing depth scaling-up methods rely on empirical heuristic rules for layer duplication, which result in poorer initialization and slower convergence during continual pre-training. We propose LESA, a novel learnable method for depth scaling-up. By concatenating parameters from each layer and applying Singular Value Decomposition, we uncover latent patterns between layers, suggesting that inter-layer parameters can be learned. LESA uses a neural network to predict the parameters inserted between adjacent layers, enabling better initialization and faster training. Experiments show that LESA outperforms existing baselines, achieving superior performance with less than half the computational cost during continual pre-training. Extensive analyses demonstrate its effectiveness across different model sizes and tasks.
 
 **摘要(中文)**:
 > 从头开始训练大型语言模型 (LLM) 需要大量的计算资源，因此成本高昂。模型扩展通过利用较小模型的参数来创建更大的模型，提供了一种有前景的解决方案。然而，现有的深度放大方法依赖于层复制的经验启发式规则，这导致在连续预训练期间初始化较差且收敛速度较慢。我们提出了 LESA，一种新颖的可学习的深度扩展方法。通过连接每层的参数并应用奇异值分解，我们发现了层之间的潜在模式，这表明可以学习层间参数。 LESA 使用神经网络来预测相邻层之间插入的参数，从而实现更好的初始化和更快的训练。实验表明，LESA 的性能优于现有基线，在持续预训练期间以不到一半的计算成本实现了卓越的性能。广泛的分析证明了其在不同模型大小和任务中的有效性。
@@ -14119,7 +14119,7 @@
 **ID**: 2025.acl-long.1097
 
 **摘要(英文)**:
-> Language model (LM) distillation aims at distilling the knowledge in a large teacher LM to a small student one. As a critical issue facing LM distillation, a superior student often arises from a teacher of a relatively small scale instead of a larger one, especially in the presence of substantial capacity gap between the teacher and student. This issue, often referred to as thecurse of capacity gap, suggests that there is likely an optimal teacher yielding the best-performing student along the scaling course of the teacher. Consequently, distillation trials on teachers of a wide range of scales are called for to determine the optimal teacher, which becomes computationally intensive in the context of large LMs (LLMs). This paper addresses this critical bottleneck by providing thelaw of capacity gapinducted from a preliminary study on distilling a broad range of small-scale (<3B) LMs, where the optimal teacher consistently scales linearly with the student scale across different model and data scales. By extending the law to LLM distillation on a larger scale (7B), we succeed in obtaining versatile LLMs that outperform a wide array of competitors.
+> Language model (LM) distillation aims at distilling the knowledge in a large teacher LM to a small student one. As a critical issue facing LM distillation, a superior student often arises from a teacher of a relatively small scale instead of a larger one, especially in the presence of substantial capacity gap between the teacher and student. This issue, often referred to as the curse of capacity gap, suggests that there is likely an optimal teacher yielding the best-performing student along the scaling course of the teacher. Consequently, distillation trials on teachers of a wide range of scales are called for to determine the optimal teacher, which becomes computationally intensive in the context of large LMs (LLMs). This paper addresses this critical bottleneck by providing the law of capacity gap inducted from a preliminary study on distilling a broad range of small-scale (<3B) LMs, where the optimal teacher consistently scales linearly with the student scale across different model and data scales. By extending the law to LLM distillation on a larger scale (7B), we succeed in obtaining versatile LLMs that outperform a wide array of competitors.
 
 **摘要(中文)**:
 > 语言模型（LM）蒸馏的目的是将大型教师 LM 中的知识蒸馏为小型学生模型。作为LM蒸馏面临的一个关键问题，优秀的学生往往是由规模相对较小的教师产生的，而不是规模较大的教师，尤其是在教师和学生之间存在巨大能力差距的情况下。这个问题通常被称为能力差距的诅咒，表明在教师的扩展过程中，可能存在一个最佳教师，会产生表现最好的学生。因此，需要对各种规模的教师进行蒸馏试验来确定最佳教师，这在大型大语言模型（LLM）的背景下变得计算密集型。本文通过提供从提炼广泛的小规模（<3B）语言模型的初步研究中得出的能力差距定律来解决这一关键瓶颈，其中最佳教师在不同模型和数据规模上与学生规模一致地线性扩展。通过将该法则扩展到更大规模的大语言模型蒸馏 (7B)，我们成功获得了多才多艺的大语言模型，其表现优于众多竞争对手。
@@ -14142,7 +14142,7 @@
 
 ---
 
-## 884. Learning to Look at the Other Side: A Semantic Probing Study of Word Embeddings inLLMs with Enabled Bidirectional Attention
+## 884. Learning to Look at the Other Side: A Semantic Probing Study of Word Embeddings in LLMs with Enabled Bidirectional Attention
 
 **类别**: `主会-长文`
 
@@ -14174,7 +14174,7 @@
 
 ---
 
-## 886. Prediction Hubs are Context-Informed Frequent Tokens inLLMs
+## 886. Prediction Hubs are Context-Informed Frequent Tokens in LLMs
 
 **类别**: `主会-长文`
 
@@ -14206,7 +14206,7 @@
 
 ---
 
-## 888. DEEPERInsight into Your User: Directed Persona Refinement for Dynamic Persona Modeling
+## 888. DEEPER Insight into Your User: Directed Persona Refinement for Dynamic Persona Modeling
 
 **类别**: `主会-长文`
 
@@ -14222,7 +14222,7 @@
 
 ---
 
-## 889. Anything Goes? A Crosslinguistic Study of (Im)possible Language Learning inLMs
+## 889. Anything Goes? A Crosslinguistic Study of (Im)possible Language Learning in LMs
 
 **类别**: `主会-长文`
 
@@ -14238,7 +14238,7 @@
 
 ---
 
-## 890. DoLLMs Understand Dialogues? A Case Study on Dialogue Acts
+## 890. Do LLMs Understand Dialogues? A Case Study on Dialogue Acts
 
 **类别**: `主会-长文`
 
@@ -14302,7 +14302,7 @@
 
 ---
 
-## 894. Better Embeddings with CoupledAdam
+## 894. Better Embeddings with Coupled Adam
 
 **类别**: `主会-长文`
 
@@ -14318,7 +14318,7 @@
 
 ---
 
-## 895. Language Model Probabilities areNotCalibrated in Numeric Contexts
+## 895. Language Model Probabilities are Not Calibrated in Numeric Contexts
 
 **类别**: `主会-长文`
 
@@ -14350,7 +14350,7 @@
 
 ---
 
-## 897. Assessing Reliability and Political Bias InLLMs’ Judgements of Formal and Material Inferences With Partisan Conclusions
+## 897. Assessing Reliability and Political Bias In LLMs’ Judgements of Formal and Material Inferences With Partisan Conclusions
 
 **类别**: `主会-长文`
 
@@ -14366,7 +14366,7 @@
 
 ---
 
-## 898. Completing A Systematic Review in Hours instead of Months with InteractiveAIAgents
+## 898. Completing A Systematic Review in Hours instead of Months with Interactive AI Agents
 
 **类别**: `主会-长文`
 
@@ -14391,7 +14391,7 @@
 **ID**: 2025.acl-short.44
 
 **摘要(英文)**:
-> Autoregressive models have become the de facto choice for sequence generation tasks, but standard approaches treat digits as independent tokens and apply cross-entropy loss, overlooking the coherent structure of numerical sequences. This paper introducesNumericalTokenIntegrityLoss(NTIL)to address this gap. NTIL operates at two levels: (1) token-level, where it extends the Earth Mover’s Distance (EMD) to preserve ordinal relationships between numerical values, and (2) sequence-level, where it penalizes the overall discrepancy between the predicted and actual sequences. This dual approach improves numerical prediction and integrates effectively with LLMs/MLLMs. Extensive experiments show significant performance improvements with NTIL.
+> Autoregressive models have become the de facto choice for sequence generation tasks, but standard approaches treat digits as independent tokens and apply cross-entropy loss, overlooking the coherent structure of numerical sequences. This paper introduces Numerical Token Integrity Loss(NTIL) to address this gap. NTIL operates at two levels: (1) token-level, where it extends the Earth Mover’s Distance (EMD) to preserve ordinal relationships between numerical values, and (2) sequence-level, where it penalizes the overall discrepancy between the predicted and actual sequences. This dual approach improves numerical prediction and integrates effectively with LLMs/MLLMs. Extensive experiments show significant performance improvements with NTIL.
 
 **摘要(中文)**:
 > 自回归模型已成为序列生成任务的事实上的选择，但标准方法将数字视为独立的标记并应用交叉熵损失，忽略了数字序列的连贯结构。本文引入NumericalTokenIntegrityLoss（NTIL）来解决这个问题。 NTIL 在两个级别上运行：(1) 令牌级别，它扩展地球移动器距离 (EMD) 以保留数值之间的顺序关系；(2) 序列级别，它惩罚预测序列和实际序列之间的总体差异。这种双重方法改进了数值预测并与 LLM/MLLM 有效集成。大量实验表明 NTIL 显着提高了性能。
@@ -14414,7 +14414,7 @@
 
 ---
 
-## 901. TheShareLMCollection and Plugin: Contributing Human-Model Chats for the Benefit of the Community
+## 901. The ShareLM Collection and Plugin: Contributing Human-Model Chats for the Benefit of the Community
 
 **类别**: `系统演示`
 
@@ -14462,7 +14462,7 @@
 
 ---
 
-## 904. PRAISE: Enhancing Product Descriptions withLLM-Driven Structured Insights
+## 904. PRAISE: Enhancing Product Descriptions with LLM-Driven Structured Insights
 
 **类别**: `系统演示`
 
@@ -14478,7 +14478,7 @@
 
 ---
 
-## 905. Low-PerplexityLLM-Generated Sequences and Where To Find Them
+## 905. Low-Perplexity LLM-Generated Sequences and Where To Find Them
 
 **类别**: `学生研讨会`
 
@@ -14494,7 +14494,7 @@
 
 ---
 
-## 906. TestingEnglish News Articles for Lexical Homogenization Due to Widespread Use of Large Language Models
+## 906. Testing English News Articles for Lexical Homogenization Due to Widespread Use of Large Language Models
 
 **类别**: `学生研讨会`
 
@@ -14510,7 +14510,7 @@
 
 ---
 
-## 907. Eye Tracking andNLP
+## 907. Eye Tracking and NLP
 
 **类别**: `教程`
 
@@ -14574,7 +14574,7 @@
 
 ---
 
-## 911. Enriching children’s stories withLLMs: Delivering multilingual data enrichment for children’s books at scale and across markets
+## 911. Enriching children’s stories with LLMs: Delivering multilingual data enrichment for children’s books at scale and across markets
 
 **类别**: `工业Track`
 
@@ -14686,7 +14686,7 @@
 
 ---
 
-## 918. Revisiting Weak-to-Strong Generalization in Theory and Practice: ReverseKLvs. ForwardKL
+## 918. Revisiting Weak-to-Strong Generalization in Theory and Practice: Reverse KL vs. Forward KL
 
 **类别**: `Findings`
 
@@ -14782,7 +14782,7 @@
 
 ---
 
-## 924. REALM: A Dataset of Real-WorldLLMUse Cases
+## 924. REALM: A Dataset of Real-World LLM Use Cases
 
 **类别**: `Findings`
 
@@ -14942,7 +14942,7 @@
 
 ---
 
-## 934. The Impact of Name Age Perception on Job Recommendations inLLMs
+## 934. The Impact of Name Age Perception on Job Recommendations in LLMs
 
 **类别**: `Findings`
 
@@ -14958,7 +14958,7 @@
 
 ---
 
-## 935. Position Paper:MeMo: Towards Language Models with Associative Memory Mechanisms
+## 935. Position Paper: MeMo: Towards Language Models with Associative Memory Mechanisms
 
 **类别**: `Findings`
 
@@ -15086,7 +15086,7 @@
 
 ---
 
-## 943. The Lies Characters Tell: Utilizing Large Language Models to Normalize AdversarialUnicode Perturbations
+## 943. The Lies Characters Tell: Utilizing Large Language Models to Normalize Adversarial Unicode Perturbations
 
 **类别**: `Findings`
 
@@ -15134,7 +15134,7 @@
 
 ---
 
-## 946. How DoLLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training
+## 946. How Do LLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training
 
 **类别**: `Findings`
 
@@ -15150,7 +15150,7 @@
 
 ---
 
-## 947. FRAME: BoostingLLMs with A Four-Quadrant Multi-Stage Pretraining Strategy
+## 947. FRAME: Boosting LLMs with A Four-Quadrant Multi-Stage Pretraining Strategy
 
 **类别**: `Findings`
 
@@ -15191,14 +15191,14 @@
 **ID**: 2025.findings-acl.1044
 
 **摘要(英文)**:
-> Large Language Models (LLMs) are increasingly integrated into our daily lives, raising significant ethical concerns, especially about perpetuating stereotypes.While group-specific debiasing methods have made progress, they often fail to address multiple biases simultaneously. In contrast, group-agnostic debiasing has the potential to mitigate a variety of biases at once, but remains underexplored.In this work, we investigate the role of neutral words—the group-agnostic component—in enhancing the group-agnostic debiasing process. We first reveal that neutral words are essential for preserving semantic modeling, and we propose𝜖-DPCE, a method that incorporates a neutral word semantics-based loss function to effectively alleviate the deterioration of the Language Modeling Score (LMS) during the debiasing process. Furthermore, by introducing the SCM-Projection method, we demonstrate that SCM-based debiasing eliminates stereotypes by indirectly disrupting the association between attribute and neutral words in the Stereotype Content Model (SCM) space. Our experiments show that neutral words, which often embed multi-group stereotypical objects, play a key role in contributing to the group-agnostic nature of SCM-based debiasing.
+> Large Language Models (LLMs) are increasingly integrated into our daily lives, raising significant ethical concerns, especially about perpetuating stereotypes.While group-specific debiasing methods have made progress, they often fail to address multiple biases simultaneously. In contrast, group-agnostic debiasing has the potential to mitigate a variety of biases at once, but remains underexplored.In this work, we investigate the role of neutral words—the group-agnostic component—in enhancing the group-agnostic debiasing process. We first reveal that neutral words are essential for preserving semantic modeling, and we propose 𝜖-DPCE, a method that incorporates a neutral word semantics-based loss function to effectively alleviate the deterioration of the Language Modeling Score (LMS) during the debiasing process. Furthermore, by introducing the SCM-Projection method, we demonstrate that SCM-based debiasing eliminates stereotypes by indirectly disrupting the association between attribute and neutral words in the Stereotype Content Model (SCM) space. Our experiments show that neutral words, which often embed multi-group stereotypical objects, play a key role in contributing to the group-agnostic nature of SCM-based debiasing.
 
 **摘要(中文)**:
 > 大语言模型（LLM）越来越多地融入我们的日常生活，引发了重大的道德问题，特别是关于长期存在刻板印象的问题。虽然特定群体的消除偏见方法取得了进展，但它们往往无法同时解决多种偏见。相比之下，与群体无关的去偏见有可能同时减轻各种偏见，但仍然没有得到充分探索。在这项工作中，我们研究了中性词（与群体无关的成分）在增强与群体无关的去偏见过程中的作用。我们首先揭示了中性词对于保留语义建模至关重要，并且我们提出了𝜖-DPCE，一种结合了基于中性词语义的损失函数的方法，可以有效缓解去偏过程中语言建模分数（LMS）的恶化。此外，通过引入 SCM 投影方法，我们证明基于 SCM 的去偏通过间接破坏刻板印象内容模型（SCM）空间中属性和中性词之间的关联来消除刻板印象。我们的实验表明，中性词通常嵌入多组刻板对象，在促进基于 SCM 的去偏见的组不可知性质中发挥着关键作用。
 
 ---
 
-## 950. Preference Curriculum:LLMs Should Always Be Pretrained on Their Preferred Data
+## 950. Preference Curriculum: LLMs Should Always Be Pretrained on Their Preferred Data
 
 **类别**: `Findings`
 
@@ -15214,7 +15214,7 @@
 
 ---
 
-## 951. Is ItJUSTSemantics? A Case Study of Discourse Particle Understanding inLLMs
+## 951. Is It JUST Semantics? A Case Study of Discourse Particle Understanding in LLMs
 
 **类别**: `Findings`
 
@@ -15230,7 +15230,7 @@
 
 ---
 
-## 952. Explain then Rank: Scale Calibration of Neural Rankers Using Natural Language Explanations fromLLMs
+## 952. Explain then Rank: Scale Calibration of Neural Rankers Using Natural Language Explanations from LLMs
 
 **类别**: `Findings`
 
@@ -15255,7 +15255,7 @@
 **ID**: 2025.findings-acl.1201
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have transformed natural language processing, yet their substantial model sizes often demand significant computational resources. To preserve computing resources and accelerate inference speed, it is crucial to prune redundant parameters, especially for experienced users who often need expert models tailored to specific downstream scenarios. However, current pruning methods primarily focus on maintaining models’ general capabilities, either requiring extensive post-training or performing poorly due to coarse-grained pruning. In this work, we design a̲Custom̲Pruning method (Cus-Prun) to prune a large general model into a smaller lightweight expert model, which is positioned along the “language”, “domain” and “task” dimensions. By identifying and pruning irrelevant neurons of each dimension,Cus-Pruncreates expert models without any post-training. Our experiments demonstrate thatCus-Prunconsistently outperforms other methods, achieving minimal loss in both expert and general capabilities across various models from different model families and sizes.
+> Large Language Models (LLMs) have transformed natural language processing, yet their substantial model sizes often demand significant computational resources. To preserve computing resources and accelerate inference speed, it is crucial to prune redundant parameters, especially for experienced users who often need expert models tailored to specific downstream scenarios. However, current pruning methods primarily focus on maintaining models’ general capabilities, either requiring extensive post-training or performing poorly due to coarse-grained pruning. In this work, we design a ̲Custom ̲Pruning method (Cus-Prun) to prune a large general model into a smaller lightweight expert model, which is positioned along the “language”, “domain” and “task” dimensions. By identifying and pruning irrelevant neurons of each dimension, Cus-Prun creates expert models without any post-training. Our experiments demonstrate that Cus-Prun consistently outperforms other methods, achieving minimal loss in both expert and general capabilities across various models from different model families and sizes.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 已经改变了自然语言处理，但其庞大的模型规模通常需要大量的计算资源。为了节省计算资源并加快推理速度，修剪冗余参数至关重要，特别是对于经常需要针对特定​​下游场景定制专家模型的经验丰富的用户。然而，当前的剪枝方法主要侧重于维持模型的一般能力，要么需要大量的后期训练，要么由于粗粒度剪枝而表现不佳。在这项工作中，我们设计了一种自定义剪枝方法（Cus-Prun），将大型通用模型剪枝为较小的轻量级专家模型，该模型沿着“语言”、“领域”和“任务”维度定位。通过识别和修剪每个维度的不相关神经元，Cus-Prun 创建专家模型，无需任何后期训练。我们的实验表明，Cus-Prun 始终优于其他方法，在不同模型系列和规模的各种模型中实现了专家和一般能力的最小损失。
@@ -15294,7 +15294,7 @@
 
 ---
 
-## 956. ShouldITrust You? Detecting Deception in Negotiations using CounterfactualRL
+## 956. Should I Trust You? Detecting Deception in Negotiations using Counterfactual RL
 
 **类别**: `Findings`
 
@@ -15374,7 +15374,7 @@
 
 ---
 
-## 961. Old but Gold:LLM-Based Features and Shallow Learning Methods for Fine-Grained Controversy Analysis inYouTube Comments
+## 961. Old but Gold: LLM-Based Features and Shallow Learning Methods for Fine-Grained Controversy Analysis in YouTube Comments
 
 **类别**: `Workshop-ArgMining`
 
@@ -15406,7 +15406,7 @@
 
 ---
 
-## 963. CanLLMs Effectively Simulate Human Learners? Teachers’ Insights from TutoringLLMStudents
+## 963. Can LLMs Effectively Simulate Human Learners? Teachers’ Insights from Tutoring LLM Students
 
 **类别**: `Workshop-BEA`
 
@@ -15431,7 +15431,7 @@
 **ID**: 2025.bea-1.47
 
 **摘要(英文)**:
-> We present the framework Omethi, which is aimed at scoring short text responses in a semi-automatic fashion, particularly fit to international large-scale assessments. We evaluate its effectiveness for the massively multilingual PISA tests. Responses are passed through a conditional flow of hierarchically combined scoring components to assign a score. Once a score is assigned, hierarchically lower components are discarded. Models implemented in this study ranged from lexical matching of normalized texts—with excellent accuracy but weak generalizability—to fine-tuned large language models—with lower accuracy but high generalizability. If not scored by any automatic component, responses are passed on to manual scoring. The paper is the first to provide an evaluation of automatic scoring on multilingual PISA data in eleven languages (including Arabic, Finnish, Hebrew, and Kazakh) from three domains (n = 3.8million responses). On average, results show a manual effort reduction of 71 percent alongside an agreement of𝜅 = .957, when including manual scoring, and𝜅 = .804for only the automatically scored responses. The evaluation underscores the framework’s effective adaptivity and operational feasibility with its shares of used components varying substantially across domains and languages while maintaining homogeneously high accuracy.
+> We present the framework Omethi, which is aimed at scoring short text responses in a semi-automatic fashion, particularly fit to international large-scale assessments. We evaluate its effectiveness for the massively multilingual PISA tests. Responses are passed through a conditional flow of hierarchically combined scoring components to assign a score. Once a score is assigned, hierarchically lower components are discarded. Models implemented in this study ranged from lexical matching of normalized texts—with excellent accuracy but weak generalizability—to fine-tuned large language models—with lower accuracy but high generalizability. If not scored by any automatic component, responses are passed on to manual scoring. The paper is the first to provide an evaluation of automatic scoring on multilingual PISA data in eleven languages (including Arabic, Finnish, Hebrew, and Kazakh) from three domains (n = 3.8 million responses). On average, results show a manual effort reduction of 71 percent alongside an agreement of 𝜅 = .957, when including manual scoring, and 𝜅 = .804 for only the automatically scored responses. The evaluation underscores the framework’s effective adaptivity and operational feasibility with its shares of used components varying substantially across domains and languages while maintaining homogeneously high accuracy.
 
 **摘要(中文)**:
 > 我们提出了 Omethi 框架，旨在以半自动方式对短文本响应进行评分，特别适合国际大规模评估。我们评估其在大规模多语言 PISA 测试中的有效性。响应通过分层组合评分组件的条件流传递以分配分数。一旦分配了分数，层次较低的组件就会被丢弃。本研究中实现的模型范围从规范化文本的词汇匹配（具有出色的准确性但泛化性较弱）到微调的大型语言模型（准确性较低但泛化性较高）。如果没有由任何自动组件评分，则答案将传递给手动评分。该论文首次对来自三个领域（n = 380 万份回复）的 11 种语言（包括阿拉伯语、芬兰语、希伯来语和哈萨克语）的多语言 PISA 数据进行自动评分评估。平均而言，结果显示手动工作量减少了 71%，并且当包括手动评分时，一致性为 𝜅 = 0.957，仅对于自动评分的响应，𝜅 = 0.804。该评估强调了该框架的有效适应性和操作可行性，其使用的组件份额在不同领域和语言之间存在很大差异，同时保持一致的高精度。
@@ -15454,7 +15454,7 @@
 
 ---
 
-## 966. Comparing Behavioral Patterns ofLLMand Human Tutors: A Population-level Analysis with theCIMADataset
+## 966. Comparing Behavioral Patterns of LLM and Human Tutors: A Population-level Analysis with the CIMA Dataset
 
 **类别**: `Workshop-BEA`
 
@@ -15486,7 +15486,7 @@
 
 ---
 
-## 968. Robust Detection of Persuasion Techniques inSlavic Languages via Multitask Debiasing and Walking Embeddings
+## 968. Robust Detection of Persuasion Techniques in Slavic Languages via Multitask Debiasing and Walking Embeddings
 
 **类别**: `Workshop-BSNLP`
 
@@ -15518,7 +15518,7 @@
 
 ---
 
-## 970. Detecting Hyperpartisanship and Rhetorical Bias in Climate Journalism: A Sentence-LevelItalian Dataset
+## 970. Detecting Hyperpartisanship and Rhetorical Bias in Climate Journalism: A Sentence-Level Italian Dataset
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -15527,14 +15527,14 @@
 **ID**: 2025.climatenlp-1.11
 
 **摘要(英文)**:
-> We present the first Italian dataset for joint hyperpartisan and rhetorical bias detection in climate change discourse. The dataset comprises 48 articles (1,010 sentences) from far-right media outlets, annotated at sentence level for both binary hyperpartisan classification and a fine-grained taxonomy of 17 rhetorical biases. Our annotation scheme achieves a Cohen’s kappa agreement of 0.63 on the gold test set (173 sentences), demonstrating the complexity and reliability of the task. We conduct extensive analysis revealing significant correlations between hyperpartisan content and specific rhetorical techniques, particularly in climate change, Euroscepticism, and green policy coverage. To the best of our knowledge, we are the first to tackle hyperpartisan detection related to logical fallacies. Indeed, we studied their correlation. Moreover, up to our knowledge no previous work focused on hyperpartisan at sentence level. Our experiments with state-of-the-art language models (GPT-4o-mini) and Italian BERTbase models establish strong baselines for both tasks, while highlighting the challenges in detecting subtle manipulation strategies applied with rhetorical biases. To ensure reproducibility while addressing copyright concerns, we release article URLs, article id and paragraph’s number alongside comprehensive annotation guidelines. This resource advances research in cross-lingual propaganda detection and provides insights into the rhetorical strategies employed in Italian climate change discourse. We provide the code and the dataset to reproduce our results:https://anonymous.4open.science/r/Climate_HP-RB-D5EF/README.md
+> We present the first Italian dataset for joint hyperpartisan and rhetorical bias detection in climate change discourse. The dataset comprises 48 articles (1,010 sentences) from far-right media outlets, annotated at sentence level for both binary hyperpartisan classification and a fine-grained taxonomy of 17 rhetorical biases. Our annotation scheme achieves a Cohen’s kappa agreement of 0.63 on the gold test set (173 sentences), demonstrating the complexity and reliability of the task. We conduct extensive analysis revealing significant correlations between hyperpartisan content and specific rhetorical techniques, particularly in climate change, Euroscepticism, and green policy coverage. To the best of our knowledge, we are the first to tackle hyperpartisan detection related to logical fallacies. Indeed, we studied their correlation. Moreover, up to our knowledge no previous work focused on hyperpartisan at sentence level. Our experiments with state-of-the-art language models (GPT-4o-mini) and Italian BERTbase models establish strong baselines for both tasks, while highlighting the challenges in detecting subtle manipulation strategies applied with rhetorical biases. To ensure reproducibility while addressing copyright concerns, we release article URLs, article id and paragraph’s number alongside comprehensive annotation guidelines. This resource advances research in cross-lingual propaganda detection and provides insights into the rhetorical strategies employed in Italian climate change discourse. We provide the code and the dataset to reproduce our results: https://anonymous.4open.science/r/Climate_HP-RB-D5EF/README.md
 
 **摘要(中文)**:
 > 我们提出了第一个意大利数据集，用于气候变化话语中的联合超党派和修辞偏见检测。该数据集包含来自极右媒体机构的 48 篇文章（1,010 个句子），在句子级别进行了注释，以进行二元超党派分类和 17 种修辞偏见的细粒度分类。我们的注释方案在黄金测试集（173 个句子）上达到了 0.63 的 Cohen’s kappa 一致性，证明了任务的复杂性和可靠性。我们进行了广泛的分析，揭示了极端党派内容与特定修辞技巧之间的显着相关性，特别是在气候变化、欧洲怀疑主义和绿色政策覆盖方面。据我们所知，我们是第一个解决与逻辑谬误相关的超党派检测问题的人。事实上，我们研究了它们的相关性。此外，据我们所知，之前的工作还没有关注句子层面的超级党派倾向。我们使用最先进的语言模型 (GPT-4o-mini) 和意大利 BERTbase 模型进行的实验为这两项任务建立了强有力的基线，同时强调了检测带有修辞偏见的微妙操纵策略的挑战。为了确保可重复性，同时解决版权问题，我们发布了文章 URL、文章 ID 和段落编号以及全面的注释指南。该资源推进了跨语言宣传检测的研究，并提供了对意大利气候变化话语中采用的修辞策略的见解。我们提供代码和数据集来重现我们的结果：https://anonymous.4open.science/r/Climate_HP-RB-D5EF/README.md
 
 ---
 
-## 971. Scaling Species Diversity Analysis in Carbon Credit Projects with Large-ContextLLMs
+## 971. Scaling Species Diversity Analysis in Carbon Credit Projects with Large-Context LLMs
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -15543,7 +15543,7 @@
 **ID**: 2025.climatenlp-1.12
 
 **摘要(英文)**:
-> Reforestation and revegetation projects can help mitigate climate change because plant growth removes CO2from the air. However, the use of non-native species and monocultures in these projects may negatively affect biodiversity. Here, we describe a data pipeline to extract information about species that are planted or managed in over 1,000 afforestation/reforestation/revegetation and improved forest management projects, based on detailed project documentation. The pipeline leverages a large-context LLM and results in a macro-averaged recall of 79% and a macro-averaged precision of 89% across all projects and species.
+> Reforestation and revegetation projects can help mitigate climate change because plant growth removes CO2 from the air. However, the use of non-native species and monocultures in these projects may negatively affect biodiversity. Here, we describe a data pipeline to extract information about species that are planted or managed in over 1,000 afforestation/reforestation/revegetation and improved forest management projects, based on detailed project documentation. The pipeline leverages a large-context LLM and results in a macro-averaged recall of 79% and a macro-averaged precision of 89% across all projects and species.
 
 **摘要(中文)**:
 > 重新造林和重新植被项目有助于缓解气候变化，因为植物生长会消除空气中的二氧化碳。然而，在这些项目中使用非本地物种和单一栽培可能会对生物多样性产生负面影响。在这里，我们描述了一个数据管道，用于根据详细的项目文档提取有关在 1,000 多个造林/再造林/重新植被和改进的森林管理项目中种植或管理的物种的信息。该管道利用大背景大语言模型，在所有项目和物种中实现了 79% 的宏观平均召回率和 89% 的宏观平均精确度。
@@ -15566,7 +15566,7 @@
 
 ---
 
-## 973. From Stories to Statistics: Methodological Biases inLLM-Based Narrative Flow Quantification
+## 973. From Stories to Statistics: Methodological Biases in LLM-Based Narrative Flow Quantification
 
 **类别**: `Workshop-CoNLL`
 
@@ -15575,14 +15575,14 @@
 **ID**: 2025.conll-1.14
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have made significant contributions to cognitive science research. One area of application is narrative understanding. Sap et al. (2022) introducedsequentiality, an LLM-derived measure that assesses the coherence of a story based on word probability distributions. They reported that recalled stories flowed less sequentially than imagined stories. However, the robustness and generalizability of this narrative flow measure remain unverified. To assess generalizability, we applysequentialityderived from three different LLMs to a new dataset of matched autobiographical and biographical paragraphs. Contrary to previous results, we fail to find a significant difference in narrative flow between autobiographies and biographies. Further investigation reveals biases in the original data collection process, where topic selection systematically influences sequentiality scores. Adjusting for these biases substantially reduces the originally reported effect size. A validation exercise using LLM-generated stories with “good” and “poor” flow further highlights the flaws in the original formulation of sequentiality. Our findings suggest that LLM-based narrative flow quantification is susceptible to methodological artifacts. Finally, we provide some suggestions for modifying thesequentialityformula to accurately capture narrative flow.
+> Large Language Models (LLMs) have made significant contributions to cognitive science research. One area of application is narrative understanding. Sap et al. (2022) introduced sequentiality, an LLM-derived measure that assesses the coherence of a story based on word probability distributions. They reported that recalled stories flowed less sequentially than imagined stories. However, the robustness and generalizability of this narrative flow measure remain unverified. To assess generalizability, we apply sequentiality derived from three different LLMs to a new dataset of matched autobiographical and biographical paragraphs. Contrary to previous results, we fail to find a significant difference in narrative flow between autobiographies and biographies. Further investigation reveals biases in the original data collection process, where topic selection systematically influences sequentiality scores. Adjusting for these biases substantially reduces the originally reported effect size. A validation exercise using LLM-generated stories with “good” and “poor” flow further highlights the flaws in the original formulation of sequentiality. Our findings suggest that LLM-based narrative flow quantification is susceptible to methodological artifacts. Finally, we provide some suggestions for modifying the sequentiality formula to accurately capture narrative flow.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）为认知科学研究做出了重大贡献。应用领域之一是叙事理解。萨普等人。 (2022) 引入了顺序性，这是一种源自大语言模型的衡量标准，可根据单词概率分布评估故事的连贯性。他们报告说，回忆的故事比想象的故事顺序要少。然而，这种叙事流测量的稳健性和普遍性尚未得到验证。为了评估普遍性，我们将来自三个不同大语言模型的顺序性应用于匹配的自传和传记段落的新数据集。与之前的结果相反，我们未能发现自传和传记之间的叙事流程存在显着差异。进一步的调查揭示了原始数据收集过程中的偏差，其中主题选择系统地影响顺序分数。对这些偏差进行调整大大减少了最初报告的效应大小。使用大语言模型生成的具有“好”和“差”流程的故事进行的验证练习进一步凸显了原始顺序表述中的缺陷。我们的研究结果表明，基于大语言模型的叙述流量化很容易受到方法论问题的影响。最后，我们提供了一些修改这些顺序公式以准确捕捉叙事流的建议。
 
 ---
 
-## 974. Bridging the Socioeconomic Gap in Education: A HybridAIand Human Annotation Approach
+## 974. Bridging the Socioeconomic Gap in Education: A Hybrid AI and Human Annotation Approach
 
 **类别**: `Workshop-CoNLL`
 
@@ -15630,7 +15630,7 @@
 
 ---
 
-## 977. Spatial Representation of Large Language Models in 2DScene
+## 977. Spatial Representation of Large Language Models in 2D Scene
 
 **类别**: `Workshop-GEM`
 
@@ -15678,7 +15678,7 @@
 
 ---
 
-## 980. Understanding Verbatim Memorization inLLMs Through Circuit Discovery
+## 980. Understanding Verbatim Memorization in LLMs Through Circuit Discovery
 
 **类别**: `Workshop-L2M2`
 
@@ -15694,7 +15694,7 @@
 
 ---
 
-## 981. Quantifying Memorization in Continual Pre-training withJapanese General or Industry-Specific Corpora
+## 981. Quantifying Memorization in Continual Pre-training with Japanese General or Industry-Specific Corpora
 
 **类别**: `Workshop-L2M2`
 
@@ -15719,14 +15719,14 @@
 **ID**: 2025.l2m2-1.11
 
 **摘要(英文)**:
-> Large language models are known to memorize training data under certain training conditions. It can be desirable to selectively prevent personal information from being memorized; and one such method of selectively preventing memorization that has been proposed isloss masking. To the best of the authors knowledge, at the time of writing, although this method has been alluded to, there has not been a thorough empirical evaluation of the utility of this method. We describe the method of loss masking and demonstrate its performance through a set of experiments on a small autoregressive language model. We base one experiment on previous work finding memorized personal information in language models and another experiment on searching for backdoor watermarking trigger words and phrases. Overall, we find that loss masking is highly effective at selectively preventing memorization of sensitive information.
+> Large language models are known to memorize training data under certain training conditions. It can be desirable to selectively prevent personal information from being memorized; and one such method of selectively preventing memorization that has been proposed is loss masking. To the best of the authors knowledge, at the time of writing, although this method has been alluded to, there has not been a thorough empirical evaluation of the utility of this method. We describe the method of loss masking and demonstrate its performance through a set of experiments on a small autoregressive language model. We base one experiment on previous work finding memorized personal information in language models and another experiment on searching for backdoor watermarking trigger words and phrases. Overall, we find that loss masking is highly effective at selectively preventing memorization of sensitive information.
 
 **摘要(中文)**:
 > 众所周知，大型语言模型会在某些训练条件下记忆训练数据。可能需要有选择地防止个人信息被记忆；已经提出的一种选择性阻止记忆的方法是损失掩蔽。据作者所知，在撰写本文时，尽管已经提到了这种方法，但尚未对该方法的实用性进行彻底的实证评估。我们描述了损失掩蔽方法，并通过在小型自回归语言模型上进行的一组实验展示了其性能。我们的一项实验基于之前的工作，在语言模型中寻找记忆的个人信息，另一项实验则基于搜索后门水印触发词和短语。总的来说，我们发现丢失掩蔽在选择性地防止敏感信息的记忆方面非常有效。
 
 ---
 
-## 983. Bring Your Own Knowledge: A Survey of Methods forLLMKnowledge Expansion
+## 983. Bring Your Own Knowledge: A Survey of Methods for LLM Knowledge Expansion
 
 **类别**: `Workshop-L2M2`
 
@@ -15742,7 +15742,7 @@
 
 ---
 
-## 984. Illuminating Logical Fallacies with theCAMPFIRECorpus
+## 984. Illuminating Logical Fallacies with the CAMPFIRE Corpus
 
 **类别**: `Workshop-LAW`
 
@@ -15790,7 +15790,7 @@
 
 ---
 
-## 987. DUT_IRatSemEval-2025 Task 11: Enhancing Multi-Label Emotion Classification with an Ensemble of Pre-trained Language Models and Large Language Models
+## 987. DUT_IR at SemEval-2025 Task 11: Enhancing Multi-Label Emotion Classification with an Ensemble of Pre-trained Language Models and Large Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -15806,7 +15806,7 @@
 
 ---
 
-## 988. UNEDTeam atSemEval-2025 Task 10: Zero-Shot Narrative Classification
+## 988. UNEDTeam at SemEval-2025 Task 10: Zero-Shot Narrative Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -15822,7 +15822,7 @@
 
 ---
 
-## 989. DEMONatSemEval-2025 Task 10: Fine-tuningLLaMA-3 for Multilingual Entity Framing
+## 989. DEMON at SemEval-2025 Task 10: Fine-tuning LLaMA-3 for Multilingual Entity Framing
 
 **类别**: `Workshop-SemEval`
 
@@ -15838,7 +15838,7 @@
 
 ---
 
-## 990. nlptuducd atSemEval-2025 Task 10: Narrative Classification as a Retrieval Task through Story Embeddings
+## 990. nlptuducd at SemEval-2025 Task 10: Narrative Classification as a Retrieval Task through Story Embeddings
 
 **类别**: `Workshop-SemEval`
 
@@ -15854,7 +15854,7 @@
 
 ---
 
-## 991. Hostility Detection inUKPolitics: A Dataset on Online Abuse TargetingMPs
+## 991. Hostility Detection in UK Politics: A Dataset on Online Abuse Targeting MPs
 
 **类别**: `Workshop-WOAH`
 
@@ -15886,7 +15886,7 @@
 
 ---
 
-## 993. Regular-pattern-sensitiveCRFs for Distant Label Interactions
+## 993. Regular-pattern-sensitive CRFs for Distant Label Interactions
 
 **类别**: `Workshop-XLLM`
 
@@ -15952,7 +15952,7 @@
 
 ---
 
-## 997. Ask-Before-Detection: Identifying and Mitigating Conformity Bias inLLM-Powered Error Detector for Math Word Problem Solutions
+## 997. Ask-Before-Detection: Identifying and Mitigating Conformity Bias in LLM-Powered Error Detector for Math Word Problem Solutions
 
 **类别**: `主会-长文`
 
@@ -15984,7 +15984,7 @@
 
 ---
 
-## 999. Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study withUbuntu Chat Logs
+## 999. Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study with Ubuntu Chat Logs
 
 **类别**: `主会-长文`
 
@@ -16000,7 +16000,7 @@
 
 ---
 
-## 1000. Comparing Moral Values inWesternEnglish-speaking societies andLLMs with Word Associations
+## 1000. Comparing Moral Values in Western English-speaking societies and LLMs with Word Associations
 
 **类别**: `主会-长文`
 
@@ -16009,7 +16009,7 @@
 **ID**: 2025.acl-long.177
 
 **摘要(英文)**:
-> As the impact of large language models increases, understanding the moral values they encode becomes ever more important. Assessing moral values encoded in these models via direct prompting is challenging due to potential leakage of human norms into model training data, and their sensitivity to prompt formulation. Instead, we propose to use word associations, which have been shown to reflect moral reasoning in humans, as low-level underlying representations to obtain a more robust picture of LLMs’ moral reasoning. We study moral differences in associations from western English-speaking communities and LLMs trained predominantly on English data. First, we create a large dataset ofLLM-generatedword associations, resembling an existing data set ofhumanword associations. Next, we propose a novel method to propagate moral values based on seed words derived from Moral Foundation Theory through the human and LLM-generated association graphs. Finally, we compare the resulting moral representations, highlighting detailed but systematic differences between moral values emerging from English speakers and LLM associations.
+> As the impact of large language models increases, understanding the moral values they encode becomes ever more important. Assessing moral values encoded in these models via direct prompting is challenging due to potential leakage of human norms into model training data, and their sensitivity to prompt formulation. Instead, we propose to use word associations, which have been shown to reflect moral reasoning in humans, as low-level underlying representations to obtain a more robust picture of LLMs’ moral reasoning. We study moral differences in associations from western English-speaking communities and LLMs trained predominantly on English data. First, we create a large dataset of LLM-generated word associations, resembling an existing data set of human word associations. Next, we propose a novel method to propagate moral values based on seed words derived from Moral Foundation Theory through the human and LLM-generated association graphs. Finally, we compare the resulting moral representations, highlighting detailed but systematic differences between moral values emerging from English speakers and LLM associations.
 
 **摘要(中文)**:
 > 随着大型语言模型影响力的增加，理解它们编码的道德价值观变得越来越重要。通过直接提示评估这些模型中编码的道德价值观具有挑战性，因为人类规范可能会泄漏到模型训练数据中，并且它们对提示制定很敏感。相反，我们建议使用单词关联（已被证明可以反映人类的道德推理）作为低级底层表示，以获得大语言模型道德推理的更稳健的图像。我们研究西方英语社区和主要接受英语数据培训的大语言模型之间的道德差异。首先，我们创建一个由大语言模型生成的单词关联的大型数据集，类似于现有的人类单词关联数据集。接下来，我们提出了一种新方法，通过人类和大语言模型生成的关联图，基于道德基础理论衍生的种子词来传播道德价值观。最后，我们比较了由此产生的道德表征，强调了英语使用者和大语言模型协会之间出现的道德价值观之间详细但系统的差异。
@@ -16025,14 +16025,14 @@
 **ID**: 2025.acl-long.184
 
 **摘要(英文)**:
-> Non-collaborative dialogue involves two participants with conflicting interests engaging in a multi-round dialogue to achieve their own goals. Strategy planning is the key to guiding both participants towards a consensus. Most LLMs-based methods use stimulus prompts or external strategy planners for strategy planning. However, stimulus prompts fail to teach LLMs to plan dialogue strategies explicitly. Moreover, training external strategy planners doesn’t fully account for adversarial interactions, thereby limiting their effectiveness against tough resisters. In this paper, to mitigate the above issues, we proposeGAIA, aGame-basedAdversarial self-playInterActive training paradigm, which constructs an adversarial two-player (a persuader and a resister) zero-sum game and guides the game to approximate Nash Equilibrium (NE) via reinforcement learning (RL) for the non-collaborative dialogues. First, we design a Chain-of-Mind prompt to reason the resister’s dialogue act step-by-step to plan the persuasive strategies. Secondly, to adversarially improve the persuader, we construct diverse resistant planners and theoretically improve the persuader’s optimal lower bound. Finally, we iteratively optimise their policies via adversarial self-play interactive RL and design an𝜖-NE verification algorithm to approximate the game’s NE. Experiments on three datasets show that our model obtains state-of-the-art performance.
+> Non-collaborative dialogue involves two participants with conflicting interests engaging in a multi-round dialogue to achieve their own goals. Strategy planning is the key to guiding both participants towards a consensus. Most LLMs-based methods use stimulus prompts or external strategy planners for strategy planning. However, stimulus prompts fail to teach LLMs to plan dialogue strategies explicitly. Moreover, training external strategy planners doesn’t fully account for adversarial interactions, thereby limiting their effectiveness against tough resisters. In this paper, to mitigate the above issues, we propose GAIA, a Game-based Adversarial self-play InterActive training paradigm, which constructs an adversarial two-player (a persuader and a resister) zero-sum game and guides the game to approximate Nash Equilibrium (NE) via reinforcement learning (RL) for the non-collaborative dialogues. First, we design a Chain-of-Mind prompt to reason the resister’s dialogue act step-by-step to plan the persuasive strategies. Secondly, to adversarially improve the persuader, we construct diverse resistant planners and theoretically improve the persuader’s optimal lower bound. Finally, we iteratively optimise their policies via adversarial self-play interactive RL and design an 𝜖-NE verification algorithm to approximate the game’s NE. Experiments on three datasets show that our model obtains state-of-the-art performance.
 
 **摘要(中文)**:
 > 非协作对话是两个利益冲突的参与者为了实现各自的目标而进行多轮对话。战略规划是引导双方达成共识的关键。大多数基于大语言模型的方法使用刺激提示或外部策略规划者进行策略规划。然而，刺激提示未能教会大语言模型明确规划对话策略。此外，培训外部战略规划者并没有充分考虑对抗性互动，从而限制了他们对抗顽固抵抗者的有效性。在本文中，为了缓解上述问题，我们提出了GAIA，一种基于游戏的对抗性自我博弈交互式训练范式，它构建了一个对抗性的两人（说服者和抵抗者）零和博弈，并通过针对非协作对话的强化学习（RL）引导游戏逼近纳什均衡（NE）。首先，我们设计一个思维链提示来逐步推理抵抗者的对话行为，以规划说服策略。其次，为了对抗性地改进说服者，我们构建了多样化的抵抗规划器，并从理论上改进了说服者的最优下界。最后，我们通过对抗性自我对战交互式强化学习迭代优化他们的策略，并设计一个𝜖-NE验证算法来近似游戏的NE。对三个数据集的实验表明我们的模型获得了最先进的性能。
 
 ---
 
-## 1002. Leveraging Dual Process Theory in Language Agent Framework for Real-time Simultaneous Human-AICollaboration
+## 1002. Leveraging Dual Process Theory in Language Agent Framework for Real-time Simultaneous Human-AI Collaboration
 
 **类别**: `主会-长文`
 
@@ -16080,7 +16080,7 @@
 
 ---
 
-## 1005. Stepwise Reasoning Disruption Attack ofLLMs
+## 1005. Stepwise Reasoning Disruption Attack of LLMs
 
 **类别**: `主会-长文`
 
@@ -16185,7 +16185,7 @@
 **ID**: 2025.acl-long.360
 
 **摘要(英文)**:
-> Large language models (LLMs) are increasingly engaging in moral and ethical reasoning, where criteria for judgment are often unclear, even for humans. While LLM alignment studies cover many areas, one important yet underexplored area is how LLMs make judgments about obligations. This work reveals a strong tendency in LLMs to judge non-obligatory contexts as obligations when prompts are augmented with modal expressions such asmustorought to. We introduce this phenomenon as Deontological Keyword Bias (DKB). We find that LLMs judge over 90% of commonsense scenarios as obligations when modal expressions are present. This tendency is consist across various LLM families, question types, and answer formats. To mitigate DKB, we propose a judgment strategy that integrates few-shot examples with reasoning prompts. This study sheds light on how modal expressions, as a form of linguistic framing, influence the normative decisions of LLMs and underscores the importance of addressing such biases to ensure judgment alignment.
+> Large language models (LLMs) are increasingly engaging in moral and ethical reasoning, where criteria for judgment are often unclear, even for humans. While LLM alignment studies cover many areas, one important yet underexplored area is how LLMs make judgments about obligations. This work reveals a strong tendency in LLMs to judge non-obligatory contexts as obligations when prompts are augmented with modal expressions such as must or ought to. We introduce this phenomenon as Deontological Keyword Bias (DKB). We find that LLMs judge over 90% of commonsense scenarios as obligations when modal expressions are present. This tendency is consist across various LLM families, question types, and answer formats. To mitigate DKB, we propose a judgment strategy that integrates few-shot examples with reasoning prompts. This study sheds light on how modal expressions, as a form of linguistic framing, influence the normative decisions of LLMs and underscores the importance of addressing such biases to ensure judgment alignment.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）越来越多地参与道德和伦理推理，其中判断标准往往不明确，即使对于人类也是如此。虽然大语言模型一致性研究涵盖许多领域，但一个重要但尚未充分探索的领域是大语言模型如何对义务做出判断。这项工作揭示了大语言模型在用“mustought to”等模态表达增强提示时将非义务性上下文判断为义务的强烈倾向。我们将这种现象称为义务论关键词偏差（DKB）。我们发现，当存在情态表达时，大语言模型将 90% 以上的常识场景判断为义务。这种趋势存在于各种大语言模型系列、问题类型和答案格式中。为了缓解 DKB，我们提出了一种将少数样本与推理提示相结合的判断策略。这项研究揭示了情态表达作为语言框架的一种形式如何影响大语言模型的规范性决策，并强调解决此类偏见以确保判断一致的重要性。
@@ -16224,7 +16224,7 @@
 
 ---
 
-## 1014. Enough Coin Flips Can MakeLLMs ActBayesian
+## 1014. Enough Coin Flips Can Make LLMs Act Bayesian
 
 **类别**: `主会-长文`
 
@@ -16256,7 +16256,7 @@
 
 ---
 
-## 1016. When theLMmisunderstood the human chuckled: Analyzing garden path effects in humans and language models
+## 1016. When the LM misunderstood the human chuckled: Analyzing garden path effects in humans and language models
 
 **类别**: `主会-长文`
 
@@ -16336,7 +16336,7 @@
 
 ---
 
-## 1021. Top-n𝜎: Eliminating Noise in Logit Space for Robust Token Sampling ofLLM
+## 1021. Top-n𝜎: Eliminating Noise in Logit Space for Robust Token Sampling of LLM
 
 **类别**: `主会-长文`
 
@@ -16345,7 +16345,7 @@
 **ID**: 2025.acl-long.528
 
 **摘要(英文)**:
-> Large language models (LLMs) rely heavily on sampling methods to generate diverse and high-quality text.While existing sampling methods like top-pand min-phave identified the detrimental effects of low-probability tails in LLMs’ outputs, they still fail to effectively distinguish between diversity and noise. This limitation stems from their reliance on probability-based metrics that are inherently sensitive to temperature scaling. Through empirical and theoretical analysis, we make two key discoveries: (1) the pre-softmax logits exhibit a clear statistical separation between informative tokens and noise, and (2) we prove the mathematical equivalence of min-pand top-(1-p) under uniform distribution over logits. These findings motivate the design of top-n𝜎, a novel sampling method that identifies informative tokens by eliminating noise directly in logit space.Unlike existing methods that become unstable at high temperatures, top-n𝜎achieves temperature-invariant token selection while preserving output diversity. Extensive experiments across reasoning and creative writing tasks demonstrate that our method consistently outperforms existing approaches, with particularly significant improvements in high-temperature settings.
+> Large language models (LLMs) rely heavily on sampling methods to generate diverse and high-quality text.While existing sampling methods like top-p and min-p have identified the detrimental effects of low-probability tails in LLMs’ outputs, they still fail to effectively distinguish between diversity and noise. This limitation stems from their reliance on probability-based metrics that are inherently sensitive to temperature scaling. Through empirical and theoretical analysis, we make two key discoveries: (1) the pre-softmax logits exhibit a clear statistical separation between informative tokens and noise, and (2) we prove the mathematical equivalence of min-p and top-(1-p) under uniform distribution over logits. These findings motivate the design of top-n𝜎, a novel sampling method that identifies informative tokens by eliminating noise directly in logit space.Unlike existing methods that become unstable at high temperatures, top-n𝜎 achieves temperature-invariant token selection while preserving output diversity. Extensive experiments across reasoning and creative writing tasks demonstrate that our method consistently outperforms existing approaches, with particularly significant improvements in high-temperature settings.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 严重依赖采样方法来生成多样化和高质量的文本。虽然现有的采样方法（如 top-pand min-phave）识别了 LLM 输出中低概率尾部的有害影响，但它们仍然无法有效地区分多样性和噪声。这种限制源于它们对基于概率的指标的依赖，这些指标本质上对温度缩放敏感。通过实证和理论分析，我们做出了两个关键发现：（1）softmax 之前的 logits 在信息标记和噪声之间表现出明显的统计分离，（2）我们证明了 min-pand top-(1-p) 在 logits 上均匀分布下的数学等价性。这些发现激发了 top-n𝜎 的设计，这是一种新颖的采样方法，通过直接消除 logit 空间中的噪声来识别信息标记。与在高温下变得不稳定的现有方法不同，top-n𝜎 实现了温度不变的标记选择，同时保留了输出多样性。推理和创意写作任务中的大量实验表明，我们的方法始终优于现有方法，尤其是在高温环境下有显着的改进。
@@ -16368,7 +16368,7 @@
 
 ---
 
-## 1023. Dynamic Parallel Tree Search for EfficientLLMReasoning
+## 1023. Dynamic Parallel Tree Search for Efficient LLM Reasoning
 
 **类别**: `主会-长文`
 
@@ -16377,14 +16377,14 @@
 **ID**: 2025.acl-long.550
 
 **摘要(英文)**:
-> Tree of Thoughts (ToT) enhances Large Language Model (LLM) reasoning by structuring problem-solving as a spanning tree. However, recent methods focus on search accuracy while overlooking computational efficiency. The challenges of accelerating the ToT lie in the frequent switching of reasoning focus, and the redundant exploration of suboptimal solutions. To alleviate this dilemma, we propose Dynamic Parallel Tree Search (DPTS), a novel parallelism framework that aims to dynamically optimize the reasoning path in inference. It includes the Parallelism Streamline in the generation phase to build up a flexible and adaptive parallelism with arbitrary paths by cache management and alignment. Meanwhile, the Search and Transition Mechanism filters potential candidates to dynamically maintain the reasoning focus on more possible solutions with less redundancy. Experiments on Qwen-2.5 and Llama-3 on math and code datasets show that DPTS significantly improves efficiency by 2-4×on average while maintaining or even surpassing existing reasoning algorithms in accuracy, making ToT-based reasoning more scalable and computationally efficient. Codes are released at: https://github.com/yifu-ding/DPTS.
+> Tree of Thoughts (ToT) enhances Large Language Model (LLM) reasoning by structuring problem-solving as a spanning tree. However, recent methods focus on search accuracy while overlooking computational efficiency. The challenges of accelerating the ToT lie in the frequent switching of reasoning focus, and the redundant exploration of suboptimal solutions. To alleviate this dilemma, we propose Dynamic Parallel Tree Search (DPTS), a novel parallelism framework that aims to dynamically optimize the reasoning path in inference. It includes the Parallelism Streamline in the generation phase to build up a flexible and adaptive parallelism with arbitrary paths by cache management and alignment. Meanwhile, the Search and Transition Mechanism filters potential candidates to dynamically maintain the reasoning focus on more possible solutions with less redundancy. Experiments on Qwen-2.5 and Llama-3 on math and code datasets show that DPTS significantly improves efficiency by 2-4× on average while maintaining or even surpassing existing reasoning algorithms in accuracy, making ToT-based reasoning more scalable and computationally efficient. Codes are released at: https://github.com/yifu-ding/DPTS.
 
 **摘要(中文)**:
 > 思想树 (ToT) 通过将问题解决构建为生成树来增强大型语言模型 (LLM) 推理。然而，最近的方法侧重于搜索精度，而忽视了计算效率。加速ToT的挑战在于推理焦点的频繁切换以及对次优解决方案的冗余探索。为了缓解这种困境，我们提出了动态并行树搜索（DPTS），这是一种新颖的并行框架，旨在动态优化推理中的推理路径。它在生成阶段包含并行性流线，通过缓存管理和对齐来构建具有任意路径的灵活且自适应的并行性。同时，搜索和转换机制会过滤潜在的候选者，以动态地将推理重点保持在冗余较少的更多可能解决方案上。在 Qwen-2.5 和 Llama-3 上数学和代码数据集上的实验表明，DPTS 平均显着提高了 2-4 倍的效率，同时保持甚至超越了现有推理算法的准确性，使得基于 ToT 的推理更具可扩展性和计算效率。代码发布于：https://github.com/yifu-ding/DPTS。
 
 ---
 
-## 1024. SHARE: AnSLM-based Hierarchical ActionCorREction Assistant for Text-to-SQL
+## 1024. SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL
 
 **类别**: `主会-长文`
 
@@ -16432,7 +16432,7 @@
 
 ---
 
-## 1027. CoT-ICLLab: A Synthetic Framework for Studying Chain-of-Thought Learning from In-Context Demonstrations
+## 1027. CoT-ICL Lab: A Synthetic Framework for Studying Chain-of-Thought Learning from In-Context Demonstrations
 
 **类别**: `主会-长文`
 
@@ -16489,14 +16489,14 @@
 **ID**: 2025.acl-long.856
 
 **摘要(英文)**:
-> Large language models (LLMs) have shown promise in formal theorem proving, but their token-level processing often fails to capture the inherent hierarchical nature of mathematical proofs. We introduceHierarchical Attention, a regularization method that aligns LLMs’ attention mechanisms with mathematical reasoning structures. Our approach establishes a five-level hierarchy from foundational elements to high-level concepts, ensuring structured information flow in proof generation. Experiments demonstrate that our method improves proof success rates by 2.05% on miniF2F and 1.69% on ProofNet while reducing proof complexity by 23.81% and 16.50% respectively. The code and models will be available.
+> Large language models (LLMs) have shown promise in formal theorem proving, but their token-level processing often fails to capture the inherent hierarchical nature of mathematical proofs. We introduce Hierarchical Attention, a regularization method that aligns LLMs’ attention mechanisms with mathematical reasoning structures. Our approach establishes a five-level hierarchy from foundational elements to high-level concepts, ensuring structured information flow in proof generation. Experiments demonstrate that our method improves proof success rates by 2.05% on miniF2F and 1.69% on ProofNet while reducing proof complexity by 23.81% and 16.50% respectively. The code and models will be available.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在形式定理证明方面显示出前景，但其标记级处理通常无法捕获数学证明的固有层次性质。我们引入了分层注意力（Hierarchical Attention），这是一种将大语言模型的注意力机制与数学推理结构结合起来的正则化方法。我们的方法建立了从基本元素到高级概念的五级层次结构，确保证明生成中的结构化信息流。实验表明，我们的方法在 miniF2F 上将证明成功率提高了 2.05%，在 ProofNet 上提高了 1.69%，同时证明复杂度分别降低了 23.81% 和 16.50%。代码和模型将可用。
 
 ---
 
-## 1031. Fixing Distribution Shifts ofLLMSelf-Critique via On-Policy Self-Play Training
+## 1031. Fixing Distribution Shifts of LLM Self-Critique via On-Policy Self-Play Training
 
 **类别**: `主会-长文`
 
@@ -16528,7 +16528,7 @@
 
 ---
 
-## 1033. BIG5-CHAT: ShapingLLMPersonalities Through Training on Human-Grounded Data
+## 1033. BIG5-CHAT: Shaping LLM Personalities Through Training on Human-Grounded Data
 
 **类别**: `主会-长文`
 
@@ -16544,7 +16544,7 @@
 
 ---
 
-## 1034. Structural Reasoning Improves Molecular Understanding ofLLM
+## 1034. Structural Reasoning Improves Molecular Understanding of LLM
 
 **类别**: `主会-长文`
 
@@ -16560,7 +16560,7 @@
 
 ---
 
-## 1035. On Generalization across Measurement Systems:LLMs Entail More Test-Time Compute for Underrepresented Cultures
+## 1035. On Generalization across Measurement Systems: LLMs Entail More Test-Time Compute for Underrepresented Cultures
 
 **类别**: `主会-长文`
 
@@ -16576,7 +16576,7 @@
 
 ---
 
-## 1036. Enhancing Mathematical Reasoning inLLMs by Stepwise Correction
+## 1036. Enhancing Mathematical Reasoning in LLMs by Stepwise Correction
 
 **类别**: `主会-长文`
 
@@ -16601,7 +16601,7 @@
 **ID**: 2025.acl-long.1099
 
 **摘要(英文)**:
-> Large language models (LLMs) struggle with maintaining accurate knowledge due to conflicting/outdated parametric memories. While locate-and-edit methods address this, their reliance on models’ internal representations leads to robustness failures in long-context reasoning and paraphrased queries. We identify a fundamental limitation of locate-and-edit methods: existing semantic keys (for memory localization) cannot simultaneously satisfy robustness (context-invariant activation) and specificity (precise knowledge discrimination). Through theoretical error-bound analysis, we establish formal criteria for effective editing.Our solution introducesRobust Edit Pathway (REP), a plug-and-play module that: (1) disentangles editing keys from native model representations; (2) dynamically adjusts keys via contrastive learning to achieve robustness-specificity balance. Extensive experiments across various editing methods (ROME/MEMIT/R-ROME/EMMET), existing LLMs (LLaMA2, QWen, Mistral), and datasets (CounterFact, ZsRE) show that REP improves success rate over robustness tests by up-to 66.4% while maintaining the success rate unaffected.
+> Large language models (LLMs) struggle with maintaining accurate knowledge due to conflicting/outdated parametric memories. While locate-and-edit methods address this, their reliance on models’ internal representations leads to robustness failures in long-context reasoning and paraphrased queries. We identify a fundamental limitation of locate-and-edit methods: existing semantic keys (for memory localization) cannot simultaneously satisfy robustness (context-invariant activation) and specificity (precise knowledge discrimination). Through theoretical error-bound analysis, we establish formal criteria for effective editing.Our solution introduces Robust Edit Pathway (REP), a plug-and-play module that: (1) disentangles editing keys from native model representations; (2) dynamically adjusts keys via contrastive learning to achieve robustness-specificity balance. Extensive experiments across various editing methods (ROME/MEMIT/R-ROME/EMMET), existing LLMs (LLaMA2, QWen, Mistral), and datasets (CounterFact, ZsRE) show that REP improves success rate over robustness tests by up-to 66.4% while maintaining the success rate unaffected.
 
 **摘要(中文)**:
 > 由于参数记忆冲突/过时，大型语言模型 (LLM) 难以维持准确的知识。虽然定位和编辑方法解决了这个问题，但它们对模型内部表示的依赖导致长上下文推理和释义查询中的鲁棒性失败。我们发现定位和编辑方法的一个基本限制：现有的语义键（用于内存定位）不能同时满足鲁棒性（上下文不变激活）和特异性（精确的知识辨别）。通过理论上的误差分析，我们建立了有效编辑的正式标准。我们的解决方案引入了鲁棒编辑路径（REP），这是一个即插即用的模块，它：（1）将编辑键与本机模型表示分离； (2)通过对比学习动态调整密钥以实现鲁棒性-特异性平衡。跨各种编辑方法 (ROME/MEMIT/R-ROME/EMMET)、现有大语言模型 (LLaMA2、QWen、Mistral) 和数据集 (CounterFact、ZsRE) 的广泛实验表明，REP 将稳健性测试的成功率提高了高达 66.4%，同时保持成功率不受影响。
@@ -16640,7 +16640,7 @@
 
 ---
 
-## 1040. Beyond Prompt Engineering: Robust Behavior Control inLLMs via Steering Target Atoms
+## 1040. Beyond Prompt Engineering: Robust Behavior Control in LLMs via Steering Target Atoms
 
 **类别**: `主会-长文`
 
@@ -16688,7 +16688,7 @@
 
 ---
 
-## 1043. Don’t Get Lost in the Trees: StreamliningLLMReasoning by Overcoming Tree Search Exploration Pitfalls
+## 1043. Don’t Get Lost in the Trees: Streamlining LLM Reasoning by Overcoming Tree Search Exploration Pitfalls
 
 **类别**: `主会-长文`
 
@@ -16697,14 +16697,14 @@
 **ID**: 2025.acl-long.1167
 
 **摘要(英文)**:
-> Recent advancements in tree search algorithms guided by verifiers have significantly enhanced the reasoning capabilities of large language models (LLMs), but at the cost of increased computational resources. In this work, we identify two key challenges contributing to this inefficiency:over-explorationdue to redundant states with semantically equivalent content, andunder-explorationcaused by high variance in verifier scoring leading to frequent trajectory switching. To address these issues, we propose FETCH – an efficienttree searchframework, which is a flexible, plug-and-play system compatible with various tree search algorithms.Our framework mitigates over-exploration by merging semantically similar states using agglomerative clustering of text embeddings obtained from a fine-tuned SimCSE model. To tackle under-exploration, we enhance verifiers by incorporating temporal difference learning with adjusted𝜆-returns during training to reduce variance, and employing a verifier ensemble to aggregate scores during inference. Experiments on GSM8K, GSM-Plus, and MATH datasets demonstrate that our methods significantly improve reasoning accuracy and computational efficiency across four different tree search algorithms, paving the way for more practical applications of LLM-based reasoning. The code is available at https://github.com/DeepLearnXMU/Fetch.
+> Recent advancements in tree search algorithms guided by verifiers have significantly enhanced the reasoning capabilities of large language models (LLMs), but at the cost of increased computational resources. In this work, we identify two key challenges contributing to this inefficiency: over-exploration due to redundant states with semantically equivalent content, and under-exploration caused by high variance in verifier scoring leading to frequent trajectory switching. To address these issues, we propose FETCH – an efficient tree search framework, which is a flexible, plug-and-play system compatible with various tree search algorithms.Our framework mitigates over-exploration by merging semantically similar states using agglomerative clustering of text embeddings obtained from a fine-tuned SimCSE model. To tackle under-exploration, we enhance verifiers by incorporating temporal difference learning with adjusted 𝜆-returns during training to reduce variance, and employing a verifier ensemble to aggregate scores during inference. Experiments on GSM8K, GSM-Plus, and MATH datasets demonstrate that our methods significantly improve reasoning accuracy and computational efficiency across four different tree search algorithms, paving the way for more practical applications of LLM-based reasoning. The code is available at https://github.com/DeepLearnXMU/Fetch.
 
 **摘要(中文)**:
 > 由验证者引导的树搜索算法的最新进展显着增强了大型语言模型（LLM）的推理能力，但代价是增加了计算资源。在这项工作中，我们确定了导致这种低效率的两个关键挑战：由于具有语义等效内容的冗余状态而导致的过度探索，以及由于验证者评分的高方差导致频繁的轨迹切换而导致的探索不足。为了解决这些问题，我们提出了 FETCH——一种高效的树搜索框架，它是一个灵活的、即插即用的系统，与各种树搜索算法兼容。我们的框架通过使用从微调的 SimCSE 模型获得的文本嵌入的凝聚聚类来合并语义相似的状态，从而减少过度探索。为了解决探索不足的问题，我们通过在训练期间将时间差异学习与调整后的𝜆返回相结合来增强验证器，以减少方差，并在推理过程中使用验证器集合来汇总分数。在 GSM8K、GSM-Plus 和 MATH 数据集上的实验表明，我们的方法显着提高了四种不同树搜索算法的推理精度和计算效率，为基于 LLM 的推理的更实际应用铺平了道路。代码可在 https://github.com/DeepLearnXMU/Fetch 获取。
 
 ---
 
-## 1044. Uncertainty-Aware Iterative Preference Optimization for EnhancedLLMReasoning
+## 1044. Uncertainty-Aware Iterative Preference Optimization for Enhanced LLM Reasoning
 
 **类别**: `主会-长文`
 
@@ -16713,7 +16713,7 @@
 **ID**: 2025.acl-long.1169
 
 **摘要(英文)**:
-> Direct Preference Optimization (DPO) has recently emerged as an efficient and effective method for aligning large language models with human preferences. However, constructing high-quality preference datasets remains challenging, often necessitating expensive manual or powerful LM annotations. Additionally, standard DPO exhibits suboptimal performance in complex reasoning tasks, such as mathematical and code reasoning. In this paper, we introduce an approach to collect preference pairs through iterative sampling and execution feedback, tailored to the current learning state (e.g.well-learned, mis-learned, and unlearned) of the policy model. To alleviate the failures of DPO and improve its applicability in reasoning tasks, we propose , an iterative uncertainty-aware preference optimization method that achieves fine-grained preference control by assessing model confidence. We validate our approach across three reasoning tasks, incorporating five established reasoning datasets and one self-curated dataset. Our experimental results demonstrate an overall improvement of 3.6% over the standard DPO method and show the model exhibits promising generalizability.
+> Direct Preference Optimization (DPO) has recently emerged as an efficient and effective method for aligning large language models with human preferences. However, constructing high-quality preference datasets remains challenging, often necessitating expensive manual or powerful LM annotations. Additionally, standard DPO exhibits suboptimal performance in complex reasoning tasks, such as mathematical and code reasoning. In this paper, we introduce an approach to collect preference pairs through iterative sampling and execution feedback, tailored to the current learning state (e.g. well-learned, mis-learned, and unlearned) of the policy model. To alleviate the failures of DPO and improve its applicability in reasoning tasks, we propose , an iterative uncertainty-aware preference optimization method that achieves fine-grained preference control by assessing model confidence. We validate our approach across three reasoning tasks, incorporating five established reasoning datasets and one self-curated dataset. Our experimental results demonstrate an overall improvement of 3.6% over the standard DPO method and show the model exhibits promising generalizability.
 
 **摘要(中文)**:
 > 直接偏好优化（DPO）最近已成为一种将大型语言模型与人类偏好结合起来的高效且有效的方法。然而，构建高质量的偏好数据集仍然具有挑战性，通常需要昂贵的手动或强大的 LM 注释。此外，标准 DPO 在复杂推理任务（例如数学和代码推理）中表现出次优性能。在本文中，我们介绍了一种通过迭代采样和执行反馈来收集偏好对的方法，该方法适合策略模型当前的学习状态（例如，学习良好、错误学习和未学习）。为了减轻 DPO 的失败并提高其在推理任务中的适用性，我们提出了一种迭代的不确定性感知偏好优化方法，该方法通过评估模型置信度来实现细粒度的偏好控制。我们在三个推理任务中验证了我们的方法，其中包含五个已建立的推理数据集和一个自行管理的数据集。我们的实验结果表明，与标准 DPO 方法相比，整体提高了 3.6%，并表明该模型具有良好的通用性。
@@ -16745,7 +16745,7 @@
 **ID**: 2025.acl-long.1248
 
 **摘要(英文)**:
-> Post-training of Large Language Models often involves a pipeline of Supervised Finetuning (SFT) followed by Preference Finetuning (PFT) using methods like Direct Preference Optimization. Both stages require annotated data that are very different in structure and costs. We study how to optimally allocate a fixed training data budget between the two stages, through extensive experiments spanning four diverse tasks, multiple model sizes and various data annotation costs. Our findings reveal that just SFT on the base model dominates performance in low-data regimes (<1,000annotated examples). With larger data-budgets, we observe that a combination of SFT and PFT, often with increasing portions allocated towards preference data yields optimal performance. However, completely eliminating SFT and running PFT directly on the base model yields suboptimal performance, described as the cold start problem on tasks like mathematics. We observe that this is due to the distribution shift arising from using DPO directly on the base model to elicit step-by-step reasoning. This limitation can be effectively addressed by allocating even a small portion (<10%) of the budget to SFT first, resulting in performance improvements of15-20% on analytical benchmarks like GSM8k. These results provide actionable insights for researchers and practitioners optimizing model development under budget constraints, where high-quality data curation often represents a significant portion of the total costs of model development.
+> Post-training of Large Language Models often involves a pipeline of Supervised Finetuning (SFT) followed by Preference Finetuning (PFT) using methods like Direct Preference Optimization. Both stages require annotated data that are very different in structure and costs. We study how to optimally allocate a fixed training data budget between the two stages, through extensive experiments spanning four diverse tasks, multiple model sizes and various data annotation costs. Our findings reveal that just SFT on the base model dominates performance in low-data regimes (<1,000 annotated examples). With larger data-budgets, we observe that a combination of SFT and PFT, often with increasing portions allocated towards preference data yields optimal performance. However, completely eliminating SFT and running PFT directly on the base model yields suboptimal performance, described as the cold start problem on tasks like mathematics. We observe that this is due to the distribution shift arising from using DPO directly on the base model to elicit step-by-step reasoning. This limitation can be effectively addressed by allocating even a small portion (<10%) of the budget to SFT first, resulting in performance improvements of 15-20% on analytical benchmarks like GSM8k. These results provide actionable insights for researchers and practitioners optimizing model development under budget constraints, where high-quality data curation often represents a significant portion of the total costs of model development.
 
 **摘要(中文)**:
 > 大型语言模型的后期训练通常涉及监督微调 (SFT) 流程，然后使用直接偏好优化等方法进行偏好微调 (PFT)。这两个阶段都需要结构和成本截然不同的带注释数据。我们通过涵盖四种不同任务、多种模型大小和各种数据注释成本的广泛实验，研究如何在两个阶段之间优化分配固定训练数据预算。我们的研究结果表明，在低数据情况下（<1,000 个带注释的示例），仅基础模型上的 SFT 就主导了性能。对于较大的数据预算，我们观察到 SFT 和 PFT 的组合（通常增加分配给偏好数据的部分）会产生最佳性能。然而，完全消除 SFT 并直接在基础模型上运行 PFT 会产生次优性能，这被描述为数学等任务的冷启动问题。我们观察到，这是由于直接在基础模型上使用 DPO 来引发逐步推理而引起的分布变化。通过首先将预算的一小部分（<10%）分配给 SFT，可以有效解决这一限制，从而在 GSM8k 等分析基准上实现 15-20% 的性能提升。这些结果为研究人员和从业者在预算限制下优化模型开发提供了可行的见解，其中高质量的数据管理通常占模型开发总成本的很大一部分。
@@ -16800,7 +16800,7 @@
 
 ---
 
-## 1050. From Perceptions to Decisions: Wildfire Evacuation Decision Prediction with Behavioral Theory-informedLLMs
+## 1050. From Perceptions to Decisions: Wildfire Evacuation Decision Prediction with Behavioral Theory-informed LLMs
 
 **类别**: `主会-长文`
 
@@ -16832,7 +16832,7 @@
 
 ---
 
-## 1052. ScaleBiO: Scalable Bilevel Optimization forLLMData Reweighting
+## 1052. ScaleBiO: Scalable Bilevel Optimization for LLM Data Reweighting
 
 **类别**: `主会-长文`
 
@@ -16841,14 +16841,14 @@
 **ID**: 2025.acl-long.1543
 
 **摘要(英文)**:
-> Bilevel optimization has shown its utility across various machine learning settings, yet most algorithms in practice require second-order information, making it challenging to scale them up. Only recently, a paradigm of first-order algorithms has emerged in the theoretical literature, capable of effectively addressing bilevel optimization problems. Nevertheless, the practical efficiency of this paradigm remains unverified, particularly in the context of large language models (LLMs). This paper introduces the first scalable instantiation of this paradigm called _ScaleBiO_, focusing on bilevel optimization for large-scale LLM data reweighting. By combining with a recently proposed memory-efficient training technique called LISA, our novel algorithm allows the paradigm to scale to ~30B-sized LLMs on8×H100 GPUs, marking the first successful application of bilevel optimization under practical scenarios for large-sized LLMs. Empirically, extensive experiments on data reweighting verify the effectiveness of ScaleBiO for different-scaled models, including Llama-3-8B, Gemma-2-9B, Qwen-2-7B, and Qwen-2.5-32B, where bilevel optimization succeeds in instruction-following and math reasoning tasks, outperforming several popular baselines, including uniform sampling, influence-aware data filtering, and reference-model-based sampling methods. Theoretically, ScaleBiO ensures the optimality of the learned data weights, along with a convergence guarantee matching the conventional first-order bilevel optimization paradigm on smooth and strongly convex objectives.
+> Bilevel optimization has shown its utility across various machine learning settings, yet most algorithms in practice require second-order information, making it challenging to scale them up. Only recently, a paradigm of first-order algorithms has emerged in the theoretical literature, capable of effectively addressing bilevel optimization problems. Nevertheless, the practical efficiency of this paradigm remains unverified, particularly in the context of large language models (LLMs). This paper introduces the first scalable instantiation of this paradigm called _ScaleBiO_, focusing on bilevel optimization for large-scale LLM data reweighting. By combining with a recently proposed memory-efficient training technique called LISA, our novel algorithm allows the paradigm to scale to ~30B-sized LLMs on 8×H100 GPUs, marking the first successful application of bilevel optimization under practical scenarios for large-sized LLMs. Empirically, extensive experiments on data reweighting verify the effectiveness of ScaleBiO for different-scaled models, including Llama-3-8B, Gemma-2-9B, Qwen-2-7B, and Qwen-2.5-32B, where bilevel optimization succeeds in instruction-following and math reasoning tasks, outperforming several popular baselines, including uniform sampling, influence-aware data filtering, and reference-model-based sampling methods. Theoretically, ScaleBiO ensures the optimality of the learned data weights, along with a convergence guarantee matching the conventional first-order bilevel optimization paradigm on smooth and strongly convex objectives.
 
 **摘要(中文)**:
 > 双层优化已在各种机器学习设置中显示出其实用性，但实践中的大多数算法都需要二阶信息，这使得扩展它们具有挑战性。直到最近，理论文献中才出现了一种一阶算法的范例，能够有效地解决双层优化问题。然而，这种范式的实际效率仍未得到验证，特别是在大型语言模型（LLM）的背景下。本文介绍了该范式的第一个可扩展实例，称为 _ScaleBiO_，重点关注大规模 LLM 数据重新加权的双层优化。通过与最近提出的名为 LISA 的内存高效训练技术相结合，我们的新颖算法允许该范例在 8×H100 GPU 上扩展到约 30B 大小的 LLM，这标志着双层优化在大型 LLM 实际场景下的首次成功应用。根据经验，数据重新加权的大量实验验证了 ScaleBiO 对于不同尺度模型的有效性，包括 Llama-3-8B、Gemma-2-9B、Qwen-2-7B 和 Qwen-2.5-32B，其中双层优化在指令跟踪和数学推理任务中取得了成功，优于几种流行的基线，包括均匀采样、影响感知数据过滤和基于参考模型的采样方法。理论上，ScaleBiO 确保学习数据权重的最优性，并保证在平滑和强凸目标上与传统的一阶双层优化范例相匹配的收敛性。
 
 ---
 
-## 1053. What Happened inLLMs Layers when Trained for Fast vs. Slow Thinking: A Gradient Perspective
+## 1053. What Happened in LLMs Layers when Trained for Fast vs. Slow Thinking: A Gradient Perspective
 
 **类别**: `主会-长文`
 
@@ -16864,7 +16864,7 @@
 
 ---
 
-## 1054. Why Prompt Design Matters and Works: A Complexity Analysis of Prompt Search Space inLLMs
+## 1054. Why Prompt Design Matters and Works: A Complexity Analysis of Prompt Search Space in LLMs
 
 **类别**: `主会-长文`
 
@@ -16880,7 +16880,7 @@
 
 ---
 
-## 1055. Logic-Regularized Verifier Elicits Reasoning fromLLMs
+## 1055. Logic-Regularized Verifier Elicits Reasoning from LLMs
 
 **类别**: `主会-长文`
 
@@ -16912,7 +16912,7 @@
 
 ---
 
-## 1057. Can Multi-turn Self-refined Single AgentLMs with Retrieval Solve Hard Coding Problems?
+## 1057. Can Multi-turn Self-refined Single Agent LMs with Retrieval Solve Hard Coding Problems?
 
 **类别**: `学生研讨会`
 
@@ -16944,7 +16944,7 @@
 
 ---
 
-## 1059. Learning and Enforcing Context-Sensitive Control forLLMs
+## 1059. Learning and Enforcing Context-Sensitive Control for LLMs
 
 **类别**: `学生研讨会`
 
@@ -16960,7 +16960,7 @@
 
 ---
 
-## 1060. Unstructured Minds, Predictable Machines: A Comparative Study of Narrative Cohesion in Human andLLMStream-of-Consciousness Writing
+## 1060. Unstructured Minds, Predictable Machines: A Comparative Study of Narrative Cohesion in Human and LLM Stream-of-Consciousness Writing
 
 **类别**: `学生研讨会`
 
@@ -16992,7 +16992,7 @@
 
 ---
 
-## 1062. Light-R1: CurriculumSFT,DPOandRLfor LongCOTfrom Scratch and Beyond
+## 1062. Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond
 
 **类别**: `工业Track`
 
@@ -17024,7 +17024,7 @@
 
 ---
 
-## 1064. User Feedback Alignment forLLM-powered Exploration in Large-scale Recommendation Systems
+## 1064. User Feedback Alignment for LLM-powered Exploration in Large-scale Recommendation Systems
 
 **类别**: `工业Track`
 
@@ -17040,7 +17040,7 @@
 
 ---
 
-## 1065. One Missing Piece for Open-Source Reasoning Models: A Dataset to Mitigate Cold-Starting ShortCoTLLMs inRL
+## 1065. One Missing Piece for Open-Source Reasoning Models: A Dataset to Mitigate Cold-Starting Short CoT LLMs in RL
 
 **类别**: `工业Track`
 
@@ -17072,7 +17072,7 @@
 
 ---
 
-## 1067. How Numerical Precision Affects Arithmetical Reasoning Capabilities ofLLMs
+## 1067. How Numerical Precision Affects Arithmetical Reasoning Capabilities of LLMs
 
 **类别**: `Findings`
 
@@ -17088,7 +17088,7 @@
 
 ---
 
-## 1068. CoinMath: Harnessing the Power of Coding Instruction for MathLLM
+## 1068. CoinMath: Harnessing the Power of Coding Instruction for Math LLM
 
 **类别**: `Findings`
 
@@ -17120,7 +17120,7 @@
 
 ---
 
-## 1070. Towards EfficientLLMGrounding for Embodied Multi-Agent Collaboration
+## 1070. Towards Efficient LLM Grounding for Embodied Multi-Agent Collaboration
 
 **类别**: `Findings`
 
@@ -17136,7 +17136,7 @@
 
 ---
 
-## 1071. RaaS: Reasoning-Aware Attention Sparsity for EfficientLLMReasoning
+## 1071. RaaS: Reasoning-Aware Attention Sparsity for Efficient LLM Reasoning
 
 **类别**: `Findings`
 
@@ -17145,7 +17145,7 @@
 **ID**: 2025.findings-acl.131
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have demonstrated strong capabilities across various domains, with recent advancements in challenging reasoning tasks such as mathematics and programming. However, solving reasoning tasks often requires an LLM to generate long sequences, incurringO(N)time and memory complexities per token, whereNis the current sequence length. To reduce complexities, existing sparsity-based algorithms propose to retain Key-Value (KV) vectors, the intermediate representations of only the most critical tokens. However, these algorithms struggle with the “impossible trinity” of accuracy, time, and memory. For example, the state-of-the-art algorithm, Quest, achieves high accuracy withO(L)time butO(N)memory (Lis the cache budget,L ≪ N). To address the “impossible trinity”, in this paper, we identify a new attention pattern during the decode stage of reasoning tasks, where milestone tokens (analogous to lemmas in mathematical proofs) emerge, are utilized, and then become unimportant afterward. Based on this pattern, we propose a new algorithm RaaS that identifies milestone tokens and retains their KV vectors until they are no longer needed, achieving high accuracy withO(L)time andO(L)memory complexities.
+> Large Language Models (LLMs) have demonstrated strong capabilities across various domains, with recent advancements in challenging reasoning tasks such as mathematics and programming. However, solving reasoning tasks often requires an LLM to generate long sequences, incurring O(N) time and memory complexities per token, where N is the current sequence length. To reduce complexities, existing sparsity-based algorithms propose to retain Key-Value (KV) vectors, the intermediate representations of only the most critical tokens. However, these algorithms struggle with the “impossible trinity” of accuracy, time, and memory. For example, the state-of-the-art algorithm, Quest, achieves high accuracy with O(L) time but O(N) memory (L is the cache budget, L ≪ N). To address the “impossible trinity”, in this paper, we identify a new attention pattern during the decode stage of reasoning tasks, where milestone tokens (analogous to lemmas in mathematical proofs) emerge, are utilized, and then become unimportant afterward. Based on this pattern, we propose a new algorithm RaaS that identifies milestone tokens and retains their KV vectors until they are no longer needed, achieving high accuracy with O(L) time and O(L) memory complexities.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在各个领域都表现出了强大的能力，最近在数学和编程等具有挑战性的推理任务方面取得了进展。然而，解决推理任务通常需要 LLM 生成长序列，每个 token 会产生 O(N) 时间和内存复杂度，其中 N 是当前序列长度。为了降低复杂性，现有的基于稀疏性的算法建议保留键值（KV）向量，即仅最关键令牌的中间表示。然而，这些算法面临着准确性、时间和内存这“不可能的三位一体”的难题。例如，最先进的算法 Quest 用 O(L) 时间和 O(N) 内存（L 是缓存预算，L < N）实现了高精度。为了解决“不可能的三位一体”，在本文中，我们在推理任务的解码阶段确定了一种新的注意力模式，其中里程碑标记（类似于数学证明中的引理）出现、被利用，然后变得不重要。基于这种模式，我们提出了一种新的 RaaS 算法，可以识别里程碑令牌并保留其 KV 向量，直到不再需要它们为止，从而以 O(L) 时间和 O(L) 内存复杂度实现高精度。
@@ -17184,7 +17184,7 @@
 
 ---
 
-## 1074. There’s No Such Thing as Simple Reasoning forLLMs
+## 1074. There’s No Such Thing as Simple Reasoning for LLMs
 
 **类别**: `Findings`
 
@@ -17225,14 +17225,14 @@
 **ID**: 2025.findings-acl.250
 
 **摘要(英文)**:
-> To adapt large language models (LLMs) to ranking tasks, existing list-wise methods, represented by list-wise Direct Preference Optimization (DPO), focus on optimizing partial-order or full-order list ranking consistency for LLMs to enhance their ranking abilities.However, we argue that optimizing top-K ranking consistency could be more appropriate for real-world applications. There are two main reasons: (1) users are typically concerned with only the top-K results, making top-K ranking more important, and (2) tail items often lack precise feedback, making top-K ranking more reliable. Based on this, we proposeK-order RankingPreferenceOptimization (KPO) by extending the DPO’s Plackett-Luce model to accommodate top-K rankings. Additionally, recognizing that the number of important items can vary across queries, we extend KPO to dynamically determine appropriateKfor different samples and introduce a curriculum learning strategy to boost training efficiency. Extensive experiments demonstrate the effectiveness of KPO, highlighting its high sample efficiency and robustness to noise. The code is available at https://github.com/Lanyu0303/KPO.
+> To adapt large language models (LLMs) to ranking tasks, existing list-wise methods, represented by list-wise Direct Preference Optimization (DPO), focus on optimizing partial-order or full-order list ranking consistency for LLMs to enhance their ranking abilities.However, we argue that optimizing top-K ranking consistency could be more appropriate for real-world applications. There are two main reasons: (1) users are typically concerned with only the top-K results, making top-K ranking more important, and (2) tail items often lack precise feedback, making top-K ranking more reliable. Based on this, we propose K-order Ranking Preference Optimization (KPO) by extending the DPO’s Plackett-Luce model to accommodate top-K rankings. Additionally, recognizing that the number of important items can vary across queries, we extend KPO to dynamically determine appropriate K for different samples and introduce a curriculum learning strategy to boost training efficiency. Extensive experiments demonstrate the effectiveness of KPO, highlighting its high sample efficiency and robustness to noise. The code is available at https://github.com/Lanyu0303/KPO.
 
 **摘要(中文)**:
 > 为了使大型语言模型（LLM）适应排名任务，现有的以列表直接偏好优化（DPO）为代表的列表方法，重点优化LLM的偏序或全序列表排名一致性，以增强其排名能力。然而，我们认为优化top-K排名一致性可能更适合实际应用。主要原因有两个：（1）用户通常只关心top-K结果，使得top-K排名变得更加重要；（2）尾部项目通常缺乏精确的反馈，使得top-K排名更加可靠。基于此，我们通过扩展DPO的Plackett-Luce模型来适应top-K排名，提出K阶RankingPreferenceOptimization（KPO）。此外，认识到重要项目的数量可能因查询而异，我们扩展了 KPO 以动态确定不同样本的适当 K，并引入课程学习策略来提高训练效率。大量实验证明了 KPO 的有效性，突出了其高样本效率和对噪声的鲁棒性。代码可在 https://github.com/Lanyu0303/KPO 获取。
 
 ---
 
-## 1077. Re-TASK: RevisitingLLMTasks from Capability, Skill, and Knowledge Perspectives
+## 1077. Re-TASK: Revisiting LLM Tasks from Capability, Skill, and Knowledge Perspectives
 
 **类别**: `Findings`
 
@@ -17289,14 +17289,14 @@
 **ID**: 2025.findings-acl.291
 
 **摘要(英文)**:
-> Inference-time scaling has attracted much attention which significantly enhance the performance of Large Language Models (LLMs) in complex reasoning tasks by increasing the length of Chain-of-Thought. These longer intermediate reasoning rationales embody various meta-reasoning skills in human cognition such as reflection and decomposition, being difficult to create and acquire. In this work, we introduceSelf-Reasoning Language Model(SRLM), where the model itself can synthesize longer CoT data and iteratively improve performance through self-training. By incorporating a few demonstration examples (i.e., 1,000 samples) on how to unfold hidden reasoning chains from existing responses, which act as a reasoning catalyst, we demonstrate that SRLM not only enhances the model’s initial performance but also ensures more stable and consistent improvements in subsequent iterations. Our proposed SRLM achieves an average absolute improvement of more than +2.5 points across five reasoning tasks: MMLU, GSM8K, ARC-C, HellaSwag, and BBH on two backbone models. Moreover, it brings more improvements with more times of sampling during inference, such as absolute +7.89 average improvement with 64 sampling times, revealing the in-depth, diverse and creative reasoning paths in SRLM against the strong baseline .
+> Inference-time scaling has attracted much attention which significantly enhance the performance of Large Language Models (LLMs) in complex reasoning tasks by increasing the length of Chain-of-Thought. These longer intermediate reasoning rationales embody various meta-reasoning skills in human cognition such as reflection and decomposition, being difficult to create and acquire. In this work, we introduce Self-Reasoning Language Model (SRLM), where the model itself can synthesize longer CoT data and iteratively improve performance through self-training. By incorporating a few demonstration examples (i.e., 1,000 samples) on how to unfold hidden reasoning chains from existing responses, which act as a reasoning catalyst, we demonstrate that SRLM not only enhances the model’s initial performance but also ensures more stable and consistent improvements in subsequent iterations. Our proposed SRLM achieves an average absolute improvement of more than +2.5 points across five reasoning tasks: MMLU, GSM8K, ARC-C, HellaSwag, and BBH on two backbone models. Moreover, it brings more improvements with more times of sampling during inference, such as absolute +7.89 average improvement with 64 sampling times, revealing the in-depth, diverse and creative reasoning paths in SRLM against the strong baseline .
 
 **摘要(中文)**:
 > 推理时间扩展引起了广泛关注，它通过增加思维链的长度，显着提高了大型语言模型（LLM）在复杂推理任务中的性能。这些较长的中级推理原理体现了人类认知中的反思、分解等各种元推理技能，难以创造和习得。在这项工作中，我们引入了自推理语言模型（SRLM），该模型本身可以合成更长的 CoT 数据，并通过自我训练迭代地提高性能。通过结合一些关于如何从现有响应中展开隐藏推理链（充当推理催化剂）的演示示例（即 1,000 个样本），我们证明 SRLM 不仅增强了模型的初始性能，而且确保了后续迭代中更加稳定和一致的改进。我们提出的 SRLM 在五个推理任务中实现了超过 +2.5 点的平均绝对改进：两个骨干模型上的 MMLU、GSM8K、ARC-C、HellaSwag 和 BBH。此外，在推理过程中，随着采样次数的增加，它带来了更多的改进，例如64次采样时绝对平均改进为+7.89，揭示了SRLM在强基线下的深入、多样化和创造性的推理路径。
 
 ---
 
-## 1081. Self-Tuning: InstructingLLMs to Effectively Acquire New Knowledge through Self-Teaching
+## 1081. Self-Tuning: Instructing LLMs to Effectively Acquire New Knowledge through Self-Teaching
 
 **类别**: `Findings`
 
@@ -17312,7 +17312,7 @@
 
 ---
 
-## 1082. Memory or Reasoning? Explore HowLLMs Compute Mixed Arithmetic Expressions
+## 1082. Memory or Reasoning? Explore How LLMs Compute Mixed Arithmetic Expressions
 
 **类别**: `Findings`
 
@@ -17321,7 +17321,7 @@
 **ID**: 2025.findings-acl.299
 
 **摘要(英文)**:
-> Large language models (LLMs) can solve complex multi-step math reasoning problems, but little is known about how these computations are implemented internally. Many recent studies have investigated the mechanisms of LLMs on simple arithmetic tasks (e.g.,a+b,a× b), but how LLMs solve mixed arithmetic tasks still remains unexplored. This gap highlights the limitation of these findings in reflecting real-world scenarios. In this work, we take a step further to explore how LLMs compute mixed arithmetic expressions. We find that LLMs follow a similar workflow to mixed arithmetic calculations: first parsing the complete expression, then using attention heads to aggregate information to the last token position for result generation, without step-by-step reasoning at the token dimension. However, **for some specific expressions, the model generates the final result depends on the generation of intermediate results at the last token position, which is similar to human thinking.** Furthermore, we propose a **C**ausal **E**ffect **D**riven **F**ine-tuning method (CEDF) to adaptively enhance the identified key components used to execute mixed arithmetic calculations to improve LLMs reasoning ability.
+> Large language models (LLMs) can solve complex multi-step math reasoning problems, but little is known about how these computations are implemented internally. Many recent studies have investigated the mechanisms of LLMs on simple arithmetic tasks (e.g., a+b, a× b), but how LLMs solve mixed arithmetic tasks still remains unexplored. This gap highlights the limitation of these findings in reflecting real-world scenarios. In this work, we take a step further to explore how LLMs compute mixed arithmetic expressions. We find that LLMs follow a similar workflow to mixed arithmetic calculations: first parsing the complete expression, then using attention heads to aggregate information to the last token position for result generation, without step-by-step reasoning at the token dimension. However, **for some specific expressions, the model generates the final result depends on the generation of intermediate results at the last token position, which is similar to human thinking.** Furthermore, we propose a **C**ausal **E**ffect **D**riven **F**ine-tuning method (CEDF) to adaptively enhance the identified key components used to execute mixed arithmetic calculations to improve LLMs reasoning ability.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）可以解决复杂的多步骤数学推理问题，但人们对这些计算的内部实现方式知之甚少。最近的许多研究研究了大语言模型在简单算术任务（例如，a+b，a×b）上的机制，但大语言模型如何解决混合算术任务仍有待探索。这一差距凸显了这些发现在反映现实世界场景方面的局限性。在这项工作中，我们进一步探索大语言模型如何计算混合算术表达式。我们发现LLM遵循与混合算术计算类似的工作流程：首先解析完整的表达式，然后使用注意力头将信息聚合到最后一个令牌位置以生成结果，而无需在令牌维度上进行逐步推理。然而，**对于某些特定表达式，模型生成最终结果取决于最后一个 token 位置的中间结果的生成，这与人类思维类似。** 此外，我们提出了一种 **C**ausal **E**ffect **D**riven **F**ine-tuning 方法（CEDF）来自适应增强用于执行混合算术计算的已识别关键组件，以提高 LLM 的推理能力。
@@ -17344,7 +17344,7 @@
 
 ---
 
-## 1084. BAR: A Backward Reasoning based Agent for ComplexMinecraft Tasks
+## 1084. BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks
 
 **类别**: `Findings`
 
@@ -17360,7 +17360,7 @@
 
 ---
 
-## 1085. LogicalDA: Enhancing Data Augmentation for Logical Reasoning via a Multi-Agent System
+## 1085. Logical DA: Enhancing Data Augmentation for Logical Reasoning via a Multi-Agent System
 
 **类别**: `Findings`
 
@@ -17376,7 +17376,7 @@
 
 ---
 
-## 1086. AGRec: Adapting Autoregressive Decoders with Graph Reasoning forLLM-based Sequential Recommendation
+## 1086. AGRec: Adapting Autoregressive Decoders with Graph Reasoning for LLM-based Sequential Recommendation
 
 **类别**: `Findings`
 
@@ -17408,7 +17408,7 @@
 
 ---
 
-## 1088. Breaking the Reasoning Barrier A Survey onLLMComplex Reasoning through the Lens of Self-Evolution
+## 1088. Breaking the Reasoning Barrier A Survey on LLM Complex Reasoning through the Lens of Self-Evolution
 
 **类别**: `Findings`
 
@@ -17424,7 +17424,7 @@
 
 ---
 
-## 1089. Towards A Better Initial Policy Model For Scalable Long-CoTReinforcement Learning
+## 1089. Towards A Better Initial Policy Model For Scalable Long-CoT Reinforcement Learning
 
 **类别**: `Findings`
 
@@ -17456,7 +17456,7 @@
 
 ---
 
-## 1091. Think Both Ways: Teacher-Student Bidirectional Reasoning EnhancesMCQGeneration and Distractor Quality
+## 1091. Think Both Ways: Teacher-Student Bidirectional Reasoning Enhances MCQ Generation and Distractor Quality
 
 **类别**: `Findings`
 
@@ -17561,7 +17561,7 @@
 **ID**: 2025.findings-acl.513
 
 **摘要(英文)**:
-> Large Language Models (LLMs) can transfer their reasoning skills to smaller models by teaching them to generate the intermediate reasoning process required to solve multistep reasoning tasks. While LLMs can accurately solve reasoning tasks through a variety of strategies, even without fine-tuning, smaller models are not expressive enough to fit the LLMs distribution on all strategies when distilled and tend to prioritize one strategy over the others. This reliance on one strategy poses a challenge for smaller models when attempting to solve reasoning tasks that may be difficult with their preferred strategy. To address this, we propose a distillation methodSIKeD: **S**elf-guided **I**terative **K**nowledg**e** **D**istillation, where the LLM teaches the smaller model to approach a task using different strategies and the smaller model uses its self-generated on-policy outputs to choose the most suitable strategy for the given task. The training continues in a self-guided iterative manner, where for each training iteration, a decision is made on how to combine the LLM data with the self-generated outputs. Unlike traditional distillation methods, SIKeD allows the smaller model to learn which strategy is suitable for a given task while continuously learning to solve a task using different strategies. Our experiments on various mathematical reasoning datasets show that SIKeD significantly outperforms traditional distillation techniques across smaller models of different sizes.
+> Large Language Models (LLMs) can transfer their reasoning skills to smaller models by teaching them to generate the intermediate reasoning process required to solve multistep reasoning tasks. While LLMs can accurately solve reasoning tasks through a variety of strategies, even without fine-tuning, smaller models are not expressive enough to fit the LLMs distribution on all strategies when distilled and tend to prioritize one strategy over the others. This reliance on one strategy poses a challenge for smaller models when attempting to solve reasoning tasks that may be difficult with their preferred strategy. To address this, we propose a distillation method SIKeD: **S**elf-guided **I**terative **K**nowledg**e** **D**istillation, where the LLM teaches the smaller model to approach a task using different strategies and the smaller model uses its self-generated on-policy outputs to choose the most suitable strategy for the given task. The training continues in a self-guided iterative manner, where for each training iteration, a decision is made on how to combine the LLM data with the self-generated outputs. Unlike traditional distillation methods, SIKeD allows the smaller model to learn which strategy is suitable for a given task while continuously learning to solve a task using different strategies. Our experiments on various mathematical reasoning datasets show that SIKeD significantly outperforms traditional distillation techniques across smaller models of different sizes.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 可以通过教它们生成解决多步推理任务所需的中间推理过程，将其推理技能转移到较小的模型上。虽然大语言模型可以通过各种策略准确地解决推理任务，但即使没有微调，较小的模型也不足以表达足够的表达能力来适应所有策略的大语言模型分布，并且倾向于优先考虑一种策略而不是其他策略。当较小的模型尝试解决使用其首选策略可能难以完成的推理任务时，对一种策略的依赖给较小的模型带来了挑战。为了解决这个问题，我们提出了一种蒸馏方法 SIKeD：**S**elf-guided **I**terative **K**nowledg**e** **D**istillation，其中大语言模型教导较小的模型使用不同的策略来处理任务，而较小的模型使用其自行生成的策略输出来为给定任务选择最合适的策略。训练以自我引导迭代的方式继续进行，对于每次训练迭代，都会决定如何将 LLM 数据与自我生成的输出相结合。与传统的蒸馏方法不同，SIKeD 允许较小的模型学习哪种策略适合给定任务，同时不断学习使用不同策略解决任务。我们对各种数学推理数据集的实验表明，SIKeD 在不同大小的较小模型上显着优于传统蒸馏技术。
@@ -17584,7 +17584,7 @@
 
 ---
 
-## 1099. Unlocking Recursive Thinking ofLLMs: Alignment via Refinement
+## 1099. Unlocking Recursive Thinking of LLMs: Alignment via Refinement
 
 **类别**: `Findings`
 
@@ -17593,14 +17593,14 @@
 **ID**: 2025.findings-acl.582
 
 **摘要(英文)**:
-> The OpenAI o1-series models have demonstrated that leveraging long-form Chain of Thought (CoT) can substantially enhance performance. However, the recursive thinking capabilities of Large Language Models (LLMs) remain limited, particularly in the absence of expert-curated data for distillation. In this paper, we proposeAvR:Alignment via Refinement, a novel method aimed at unlocking the potential of LLMs for recursive reasoning through long-form CoT. AvR introduces a refinement process that integrates criticism and improvement actions, guided by differentiable learning techniques to optimizerefinement-aware rewards. As a result, the synthesized multi-round data can be organized as a long refinement thought, further enabling test-time scaling. Experimental results show that AvR significantly outperforms conventional preference optimization methods. Notably, with only 3k synthetic samples, our method boosts the performance of the LLaMA-3-8B-Instruct model by over 20% in win rate on AlpacaEval 2.0. Our code is available at Github .
+> The OpenAI o1-series models have demonstrated that leveraging long-form Chain of Thought (CoT) can substantially enhance performance. However, the recursive thinking capabilities of Large Language Models (LLMs) remain limited, particularly in the absence of expert-curated data for distillation. In this paper, we propose AvR: Alignment via Refinement, a novel method aimed at unlocking the potential of LLMs for recursive reasoning through long-form CoT. AvR introduces a refinement process that integrates criticism and improvement actions, guided by differentiable learning techniques to optimize refinement-aware rewards. As a result, the synthesized multi-round data can be organized as a long refinement thought, further enabling test-time scaling. Experimental results show that AvR significantly outperforms conventional preference optimization methods. Notably, with only 3k synthetic samples, our method boosts the performance of the LLaMA-3-8B-Instruct model by over 20% in win rate on AlpacaEval 2.0. Our code is available at Github .
 
 **摘要(中文)**:
 > OpenAI o1 系列模型已经证明，利用长篇思维链 (CoT) 可以显着提高性能。然而，大型语言模型（LLM）的递归思维能力仍然有限，特别是在缺乏专家整理的数据进行蒸馏的情况下。在本文中，我们提出了 AvR：Alignment via Refinement，这是一种旨在通过长形式 CoT 释放 LLM 递归推理潜力的新方法。 AvR 引入了一个整合批评和改进行动的细化过程，以可微分学习技术为指导，以优化细化感知奖励。因此，合成的多轮数据可以被组织为一个长期的细化思想，进一步实现测试时间的扩展。实验结果表明，AvR 显着优于传统的偏好优化方法。值得注意的是，我们的方法仅使用 3k 合成样本，就将 LLaMA-3-8B-Instruct 模型在 AlpacaEval 2.0 上的胜率提高了 20% 以上。我们的代码可以在 Github 上找到。
 
 ---
 
-## 1100. LEMMA: Learning from Errors forMatheMatical Advancement inLLMs
+## 1100. LEMMA: Learning from Errors for MatheMatical Advancement in LLMs
 
 **类别**: `Findings`
 
@@ -17609,7 +17609,7 @@
 **ID**: 2025.findings-acl.605
 
 **摘要(英文)**:
-> Large language models (LLMs) have demonstrated remarkable reasoning capability in solving mathematical problems. However, existing approaches primarily focus on improving the quality of correct training data, e.g., distilling high-quality correct solutions from advanced models, neglecting the value contained in error data, potentially hindering the model’s reflective ability. Though some studies attempted to leverage error data, they often involve complex mechanisms, such as Monte Carlo Tree Search (MCTS) to explore error nodes.In this work, we propose to enhance LLM’s reasoning ability by Learning from Errors for MatheMatical Advancement (LEMMA). LEMMA constructs data consists of an incorrect solution with an erroneous step and a reflection connection to a correct solution for fine-tuning. Specifically, we systematically analyze the model-generated error types and introduce an _error-type grounded mistake augmentation_ method to collect diverse and representative errors. Correct solutions are either from fixing the errors or generating a fresh start. By fine-tuning on the constructed dataset, the model is able to _self-correct errors autonomously_ within the generation process _without relying on external critique models_. Experimental results demonstrate that LEMMA achieves significant performance improvements over other strong models with less than90kdata.
+> Large language models (LLMs) have demonstrated remarkable reasoning capability in solving mathematical problems. However, existing approaches primarily focus on improving the quality of correct training data, e.g., distilling high-quality correct solutions from advanced models, neglecting the value contained in error data, potentially hindering the model’s reflective ability. Though some studies attempted to leverage error data, they often involve complex mechanisms, such as Monte Carlo Tree Search (MCTS) to explore error nodes.In this work, we propose to enhance LLM’s reasoning ability by Learning from Errors for MatheMatical Advancement (LEMMA). LEMMA constructs data consists of an incorrect solution with an erroneous step and a reflection connection to a correct solution for fine-tuning. Specifically, we systematically analyze the model-generated error types and introduce an _error-type grounded mistake augmentation_ method to collect diverse and representative errors. Correct solutions are either from fixing the errors or generating a fresh start. By fine-tuning on the constructed dataset, the model is able to _self-correct errors autonomously_ within the generation process _without relying on external critique models_. Experimental results demonstrate that LEMMA achieves significant performance improvements over other strong models with less than 90k data.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）在解决数学问题方面表现出了卓越的推理能力。然而，现有的方法主要侧重于提高正确训练数据的质量，例如从高级模型中提取高质量的正确解决方案，忽略了错误数据中包含的价值，可能会阻碍模型的反思能力。虽然一些研究试图利用错误数据，但它们通常涉及复杂的机制，例如蒙特卡罗树搜索（MCTS）来探索错误节点。在这项工作中，我们建议通过从错误中学习数学进步（LEMMA）来增强LLM的推理能力。 LEMMA 构建的数据由具有错误步骤的错误解决方案以及与正确解决方案的反射连接组成，以进行微调。具体来说，我们系统地分析了模型生成的错误类型，并引入了一种“错误类型接地错误增强”方法来收集多样化且具有代表性的错误。正确的解决方案要么是修复错误，要么是重新开始。通过对构建的数据集进行微调，该模型能够在生成过程中“自主地自我纠正错误”，而无需依赖外部批评模型。实验结果表明，与其他少于 90k 数据的强模型相比，LEMMA 取得了显着的性能提升。
@@ -17632,7 +17632,7 @@
 
 ---
 
-## 1102. On the Role of Semantic Proto-roles in Semantic Analysis: What doLLMs know about agency?
+## 1102. On the Role of Semantic Proto-roles in Semantic Analysis: What do LLMs know about agency?
 
 **类别**: `Findings`
 
@@ -17664,7 +17664,7 @@
 
 ---
 
-## 1104. Knowing Before Saying:LLMRepresentations Encode Information About Chain-of-Thought Success Before Completion
+## 1104. Knowing Before Saying: LLM Representations Encode Information About Chain-of-Thought Success Before Completion
 
 **类别**: `Findings`
 
@@ -17696,7 +17696,7 @@
 
 ---
 
-## 1106. Towards Medical Complex Reasoning withLLMs through Medical Verifiable Problems
+## 1106. Towards Medical Complex Reasoning with LLMs through Medical Verifiable Problems
 
 **类别**: `Findings`
 
@@ -17705,14 +17705,14 @@
 **ID**: 2025.findings-acl.751
 
 **摘要(英文)**:
-> The breakthrough of OpenAI o1 highlights the potential of enhancing reasoning to improve LLM. Yet, most research in reasoning has focused on mathematical tasks, leaving domains like medicine underexplored. The medical domain, though distinct from mathematics, also demands robust reasoning to provide reliable answers, given the high standards of healthcare. However, verifying medical reasoning is challenging, unlike those in mathematics. To address this, we proposeMedical Verifiable Problemswith a medical verifier to check the correctness of model outputs. This verifiable nature enables advancements in medical reasoning througha two-stage approach: (1) using the verifier to guide the search for a complex reasoning trajectory for fine-tuning LLMs, (2) applying reinforcement learning (RL) with verifier-based rewards to enhance complex reasoning further. Finally, we introduceHuatuoGPT-o1, a medical LLM capable of complex reasoning, which outperforms general and medical-specific baselines using only 40K verifiable problems. Experiments show complex reasoning improves medical problem-solving and benefits more from RL. We hope our approach inspires advancements in reasoning across medical and other specialized domains. Code, datasets, and models are publicly available athttps://github.com/FreedomIntelligence/HuatuoGPT-o1.
+> The breakthrough of OpenAI o1 highlights the potential of enhancing reasoning to improve LLM. Yet, most research in reasoning has focused on mathematical tasks, leaving domains like medicine underexplored. The medical domain, though distinct from mathematics, also demands robust reasoning to provide reliable answers, given the high standards of healthcare. However, verifying medical reasoning is challenging, unlike those in mathematics. To address this, we propose Medical Verifiable Problems with a medical verifier to check the correctness of model outputs. This verifiable nature enables advancements in medical reasoning through a two-stage approach: (1) using the verifier to guide the search for a complex reasoning trajectory for fine-tuning LLMs, (2) applying reinforcement learning (RL) with verifier-based rewards to enhance complex reasoning further. Finally, we introduce HuatuoGPT-o1, a medical LLM capable of complex reasoning, which outperforms general and medical-specific baselines using only 40K verifiable problems. Experiments show complex reasoning improves medical problem-solving and benefits more from RL. We hope our approach inspires advancements in reasoning across medical and other specialized domains. Code, datasets, and models are publicly available at https://github.com/FreedomIntelligence/HuatuoGPT-o1.
 
 **摘要(中文)**:
 > OpenAI o1 的突破凸显了增强推理能力以提高 LLM 的潜力。然而，大多数推理研究都集中在数学任务上，而对医学等领域的探索却不够充分。医学领域虽然与数学不同，但考虑到医疗保健的高标准，也需要强大的推理来提供可靠的答案。然而，与数学不同，验证医学推理具有挑战性。为了解决这个问题，我们提出了医学可验证问题，由医学验证者来检查模型输出的正确性。这种可验证的性质通过两阶段方法实现了医学推理的进步：（1）使用验证器来指导搜索复杂推理轨迹以微调大语言模型，（2）应用强化学习（RL）和基于验证器的奖励来进一步增强复杂推理。最后，我们介绍了HuatuoGPT-o1，这是一种能够进行复杂推理的医学大语言模型，仅使用 40K 个可验证问题，其性能就优于一般和特定医学基线。实验表明，复杂推理可以提高医学问题的解决能力，并从强化学习中获益更多。我们希望我们的方法能够激发医学和其他专业领域推理的进步。代码、数据集和模型可在 https://github.com/FreedomIntelligence/HuatuoGPT-o1 上公开获取。
 
 ---
 
-## 1107. LLMCritics Help Catch Bugs in Mathematics: Towards a Better Mathematical Verifier with Natural Language Feedback
+## 1107. LLM Critics Help Catch Bugs in Mathematics: Towards a Better Mathematical Verifier with Natural Language Feedback
 
 **类别**: `Findings`
 
@@ -17753,14 +17753,14 @@
 **ID**: 2025.findings-acl.795
 
 **摘要(英文)**:
-> While Chain of Thought (CoT) prompting approaches have significantly consolidated the reasoning capabilities of large language models (LLMs), they still face limitations that require extensive human effort or have performance needs to be improved. Existing endeavors have focused on bridging these gaps; however, these approaches either hinge on external data and cannot completely eliminate manual effort, or they fall short in effectively directing LLMs to generate high-quality exemplary prompts. To address the said pitfalls, we propose a novel prompt approach for automatic reasoning namedLBS3, inspired by curriculum learning which better reflects human learning habits. Specifically, LBS3 initially steers LLMs to recall easy-to-hard proxy queries that are pertinent to the target query. Following this, it invokes a progressive strategy that utilizes exemplary prompts stemmed from easy-proxy queries to direct LLMs in solving hard-proxy queries, enabling the high-quality of the proxy solutions. Finally, our extensive experiments in various reasoning-intensive tasks with varying open- and closed-source LLMs show that LBS3 achieves strongly competitive performance compared to the SOTA baselines.
+> While Chain of Thought (CoT) prompting approaches have significantly consolidated the reasoning capabilities of large language models (LLMs), they still face limitations that require extensive human effort or have performance needs to be improved. Existing endeavors have focused on bridging these gaps; however, these approaches either hinge on external data and cannot completely eliminate manual effort, or they fall short in effectively directing LLMs to generate high-quality exemplary prompts. To address the said pitfalls, we propose a novel prompt approach for automatic reasoning named LBS3, inspired by curriculum learning which better reflects human learning habits. Specifically, LBS3 initially steers LLMs to recall easy-to-hard proxy queries that are pertinent to the target query. Following this, it invokes a progressive strategy that utilizes exemplary prompts stemmed from easy-proxy queries to direct LLMs in solving hard-proxy queries, enabling the high-quality of the proxy solutions. Finally, our extensive experiments in various reasoning-intensive tasks with varying open- and closed-source LLMs show that LBS3 achieves strongly competitive performance compared to the SOTA baselines.
 
 **摘要(中文)**:
 > 虽然思维链 (CoT) 提示方法显着巩固了大型语言模型 (LLM) 的推理能力，但它们仍然面临需要大量人力或性能需要改进的限制。现有的努力主要集中在弥合这些差距；然而，这些方法要么依赖于外部数据，不能完全消除手动工作，要么无法有效指导大语言模型生成高质量的示范性提示。为了解决上述缺陷，我们受到课程学习的启发，提出了一种新颖的自动推理提示方法，名为 LBS3，它更好地反映了人类的学习习惯。具体来说，LBS3 最初引导 LLM 回忆与目标查询相关的由易到难的代理查询。接下来，它调用渐进策略，利用来自简单代理查询的示例性提示来指导大语言模型解决硬代理查询，从而实现高质量的代理解决方案。最后，我们使用不同的开源和闭源 LLM 在各种推理密集型任务中进行的广泛实验表明，与 SOTA 基线相比，LBS3 实现了极具竞争力的性能。
 
 ---
 
-## 1110. Enhanced Data Synthesis forLLMthrough Reasoning Structures Generated by HierarchicalGFlowNet
+## 1110. Enhanced Data Synthesis for LLM through Reasoning Structures Generated by Hierarchical GFlowNet
 
 **类别**: `Findings`
 
@@ -17824,7 +17824,7 @@
 
 ---
 
-## 1114. ReflectEvo: Improving Meta Introspection of SmallLLMs by Learning Self-Reflection
+## 1114. ReflectEvo: Improving Meta Introspection of Small LLMs by Learning Self-Reflection
 
 **类别**: `Findings`
 
@@ -17856,7 +17856,7 @@
 
 ---
 
-## 1116. Optimizing Reasoning for Text-to-SQLwith Execution Feedback
+## 1116. Optimizing Reasoning for Text-to-SQL with Execution Feedback
 
 **类别**: `Findings`
 
@@ -17888,7 +17888,7 @@
 
 ---
 
-## 1118. Data Interpreter: AnLLMAgent for Data Science
+## 1118. Data Interpreter: An LLM Agent for Data Science
 
 **类别**: `Findings`
 
@@ -17984,7 +17984,7 @@
 
 ---
 
-## 1124. DPOKernels: A Semantically-Aware, Kernel-Enhanced, and Divergence-Rich Paradigm for Direct Preference Optimization
+## 1124. DPO Kernels: A Semantically-Aware, Kernel-Enhanced, and Divergence-Rich Paradigm for Direct Preference Optimization
 
 **类别**: `Findings`
 
@@ -17993,14 +17993,14 @@
 **ID**: 2025.findings-acl.1143
 
 **摘要(英文)**:
-> The rapid advancement of large language models (LLMs) has revolutionized numerous applications, but presents significant challenges in aligning these models with diverse human values, ethical standards, and specific user preferences. Direct Preference Optimization (DPO) has become a cornerstone for preference alignment but is constrained by reliance on fixed divergence measures and limited feature transformations. We introduceDPO-Kernels, an innovative enhancement of DPO that integrates kernel methods to overcome these challenges through four key contributions: (i)Kernelized Representations: These representations enhance divergence measures by using polynomial, RBF, Mahalanobis, and spectral kernels for richer feature transformations. Additionally, we introduce ahybrid lossthat combines embedding-based loss with probability-based loss; (ii)Divergence Alternatives: Beyond Kullback–Leibler (KL), we incorporate Jensen-Shannon, Hellinger, Rényi, Bhattacharyya, Wasserstein, and other f-divergences to boost stability and robustness; (iii)Data-Driven Selection: Choosing the optimal kernel-divergence pair among 28 combinations (4 kernels×7 divergences) is challenging. We introduce automatic metrics that analyze the data to select the best kernel-divergence pair, eliminating the need for manual tuning; (iv)Hierarchical Mixture of Kernels (HMK): Combining local and global kernels for precise and large-scale semantic modeling. This approach automatically selects the optimal kernel mixture during training, enhancing modeling flexibility. DPO-Kernels achieve state-of-the-art generalization in factuality, safety, reasoning, and instruction following across 12 datasets. While alignment risks overfitting, Heavy-Tailed Self-Regularization (HT-SR) theory confirms that DPO-Kernels ensure robust generalization in LLMs. Comprehensive resources are available to facilitate further research and application of DPO-Kernels.
+> The rapid advancement of large language models (LLMs) has revolutionized numerous applications, but presents significant challenges in aligning these models with diverse human values, ethical standards, and specific user preferences. Direct Preference Optimization (DPO) has become a cornerstone for preference alignment but is constrained by reliance on fixed divergence measures and limited feature transformations. We introduce DPO-Kernels, an innovative enhancement of DPO that integrates kernel methods to overcome these challenges through four key contributions: (i) Kernelized Representations: These representations enhance divergence measures by using polynomial, RBF, Mahalanobis, and spectral kernels for richer feature transformations. Additionally, we introduce a hybrid loss that combines embedding-based loss with probability-based loss; (ii) Divergence Alternatives: Beyond Kullback–Leibler (KL), we incorporate Jensen-Shannon, Hellinger, Rényi, Bhattacharyya, Wasserstein, and other f-divergences to boost stability and robustness; (iii) Data-Driven Selection: Choosing the optimal kernel-divergence pair among 28 combinations (4 kernels × 7 divergences) is challenging. We introduce automatic metrics that analyze the data to select the best kernel-divergence pair, eliminating the need for manual tuning; (iv) Hierarchical Mixture of Kernels (HMK): Combining local and global kernels for precise and large-scale semantic modeling. This approach automatically selects the optimal kernel mixture during training, enhancing modeling flexibility. DPO-Kernels achieve state-of-the-art generalization in factuality, safety, reasoning, and instruction following across 12 datasets. While alignment risks overfitting, Heavy-Tailed Self-Regularization (HT-SR) theory confirms that DPO-Kernels ensure robust generalization in LLMs. Comprehensive resources are available to facilitate further research and application of DPO-Kernels.
 
 **摘要(中文)**:
 > 大语言模型 (LLM) 的快速发展已经彻底改变了许多应用程序，但在使这些模型与不同的人类价值观、道德标准和特定用户偏好保持一致方面提出了重大挑战。直接偏好优化（DPO）已成为偏好对齐的基石，但受到对固定分歧度量和有限特征转换的依赖的限制。我们推出了 DPO-Kernels，这是 DPO 的创新增强，它集成了核方法，通过四个关键贡献克服了这些挑战：（i）核化表示：这些表示通过使用多项式、RBF、马哈拉诺比斯和谱核来增强散度度量，以实现更丰富的特征转换。此外，我们引入了一种混合损失，它将基于嵌入的损失与基于概率的损失相结合； (ii) 散度替代方案：除了 Kullback–Leibler (KL) 之外，我们还结合了 Jensen-Shannon、Hellinger、Rényi、Bhattacharyya、Wasserstein 和其他 f 散度来提高稳定性和鲁棒性； (iii)数据驱动选择：在 28 个组合（4 个核×7 个散度）中选择最佳核散度对是具有挑战性的。我们引入自动指标来分析数据以选择最佳的核散度对，从而无需手动调整； (iv)分层混合内核（HMK）：结合局部和全局内核进行精确和大规模的语义建模。该方法在训练期间自动选择最佳内核混合物，从而增强建模灵活性。 DPO-Kernels 在 12 个数据集的事实性、安全性、推理和指令遵循方面实现了最先进的泛化。虽然对齐存在过度拟合的风险，但重尾自调节 (HT-SR) 理论证实 DPO 内核可确保大语言模型的稳健泛化。全面的资源可促进 DPO-Kernels 的进一步研究和应用。
 
 ---
 
-## 1125. A Joint Optimization Framework for Enhancing Efficiency of Tool Utilization inLLMAgents
+## 1125. A Joint Optimization Framework for Enhancing Efficiency of Tool Utilization in LLM Agents
 
 **类别**: `Findings`
 
@@ -18032,7 +18032,7 @@
 
 ---
 
-## 1127. USDC: A Dataset of̲User̲Stance and̲Dogmatism in Long̲Conversations
+## 1127. USDC: A Dataset of ̲User ̲Stance and ̲Dogmatism in Long ̲Conversations
 
 **类别**: `Findings`
 
@@ -18057,14 +18057,14 @@
 **ID**: 2025.findings-acl.1217
 
 **摘要(英文)**:
-> To enhance reasoning capabilities, previous works have explored incorporating special-purpose tokens into the training process. These strategies strengthen the learning mechanism of transformer-based large language models (LLMs). Building on prior research, in which inserting dummy tokens consecutively just before reasoning steps can enhance effectiveness, we introduce a novel approach termedDynamicInserting TokensTraining(DIT). Our method identifies positions within sequences where model confidence is lowest according to token log-likelihood. Strategically inserting [PAUSE] tokens on these positions bolsters the model’s predictive capabilities for subsequent tokens. Experimental results across diverse datasets and models, from the 2.7B model to the 8B model, demonstrate that DIT consistently outperforms traditional fine-tuning and previous token insertion methods. With this simple yet effective method, we achieve accuracy gains of up to 4.7%p on GSM8K, 3.23%p on AQUA-RAT, and pass@1 improvements of up to 3.4%p on MBPP datasets. Our work shows a model-based, dynamic approach rather than a heuristic one, thereby broadening the scope of research in reasoning.
+> To enhance reasoning capabilities, previous works have explored incorporating special-purpose tokens into the training process. These strategies strengthen the learning mechanism of transformer-based large language models (LLMs). Building on prior research, in which inserting dummy tokens consecutively just before reasoning steps can enhance effectiveness, we introduce a novel approach termed Dynamic Inserting Tokens Training (DIT). Our method identifies positions within sequences where model confidence is lowest according to token log-likelihood. Strategically inserting [PAUSE] tokens on these positions bolsters the model’s predictive capabilities for subsequent tokens. Experimental results across diverse datasets and models, from the 2.7B model to the 8B model, demonstrate that DIT consistently outperforms traditional fine-tuning and previous token insertion methods. With this simple yet effective method, we achieve accuracy gains of up to 4.7%p on GSM8K, 3.23%p on AQUA-RAT, and pass@1 improvements of up to 3.4%p on MBPP datasets. Our work shows a model-based, dynamic approach rather than a heuristic one, thereby broadening the scope of research in reasoning.
 
 **摘要(中文)**:
 > 为了增强推理能力，之前的工作已经探索将特殊用途的标记纳入训练过程。这些策略强化了基于 Transformer 的大语言模型 (LLM) 的学习机制。基于先前的研究，在推理步骤之前连续插入虚拟标记可以提高有效性，我们引入了一种称为动态插入标记训练（DIT）的新颖方法。我们的方法根据标记对数似然识别序列中模型置信度最低的位置。有策略地在这些位置上插入 [PAUSE] 标记可以增强模型对后续标记的预测能力。从 2.7B 模型到 8B 模型，跨不同数据集和模型的实验结果表明，DIT 始终优于传统的微调和之前的令牌插入方法。通过这种简单而有效的方法，我们在 GSM8K 上实现了高达 4.7%p 的精度增益，在 AQUA-RAT 上实现了高达 3.23%p 的精度增益，在 MBPP 数据集上实现了高达 3.4%p 的 pass@1 改进。我们的工作展示了一种基于模型的动态方法，而不是启发式方法，从而拓宽了推理研究的范围。
 
 ---
 
-## 1129. Relevant or Random: CanLLMs Truly Perform Analogical Reasoning?
+## 1129. Relevant or Random: Can LLMs Truly Perform Analogical Reasoning?
 
 **类别**: `Findings`
 
@@ -18096,7 +18096,7 @@
 
 ---
 
-## 1131. Token-Budget-AwareLLMReasoning
+## 1131. Token-Budget-Aware LLM Reasoning
 
 **类别**: `Findings`
 
@@ -18128,7 +18128,7 @@
 
 ---
 
-## 1133. Rectifying Belief Space via Unlearning to HarnessLLMs’ Reasoning
+## 1133. Rectifying Belief Space via Unlearning to Harness LLMs’ Reasoning
 
 **类别**: `Findings`
 
@@ -18224,7 +18224,7 @@
 
 ---
 
-## 1139. CoT-UQ: Improving Response-wise Uncertainty Quantification inLLMs with Chain-of-Thought
+## 1139. CoT-UQ: Improving Response-wise Uncertainty Quantification in LLMs with Chain-of-Thought
 
 **类别**: `Findings`
 
@@ -18240,7 +18240,7 @@
 
 ---
 
-## 1140. 7 Points to Tsinghua but 10 Points to清华?Assessing Large Language Models in Agentic Multilingual National Bias
+## 1140. 7 Points to Tsinghua but 10 Points to 清华? Assessing Large Language Models in Agentic Multilingual National Bias
 
 **类别**: `Findings`
 
@@ -18288,7 +18288,7 @@
 
 ---
 
-## 1143. Tdnguyen atCQs-Gen 2025: Adapt Large Language Models with Multi-Step Reasoning for Critical Questions Generation
+## 1143. Tdnguyen at CQs-Gen 2025: Adapt Large Language Models with Multi-Step Reasoning for Critical Questions Generation
 
 **类别**: `Workshop-ArgMining`
 
@@ -18304,7 +18304,7 @@
 
 ---
 
-## 1144. DayDreamer atCQs-Gen 2025: Generating Critical Questions through Argument Scheme Completion
+## 1144. DayDreamer at CQs-Gen 2025: Generating Critical Questions through Argument Scheme Completion
 
 **类别**: `Workshop-ArgMining`
 
@@ -18352,7 +18352,7 @@
 
 ---
 
-## 1147. Fine-tuningLLMs to Extract Epilepsy Seizure Frequency Data from Health Records
+## 1147. Fine-tuning LLMs to Extract Epilepsy Seizure Frequency Data from Health Records
 
 **类别**: `Workshop-BioNLP`
 
@@ -18368,7 +18368,7 @@
 
 ---
 
-## 1148. DMISLab atArchEHR-QA2025: Evidence-Grounded Answer Generation forEHR-basedQAvia a Multi-Agent Framework
+## 1148. DMIS Lab at ArchEHR-QA 2025: Evidence-Grounded Answer Generation for EHR-based QA via a Multi-Agent Framework
 
 **类别**: `Workshop-BioNLP`
 
@@ -18384,7 +18384,7 @@
 
 ---
 
-## 1149. Empowering Persuasion Detection inSlavic Texts through Two-Stage Generative Reasoning
+## 1149. Empowering Persuasion Detection in Slavic Texts through Two-Stage Generative Reasoning
 
 **类别**: `Workshop-BSNLP`
 
@@ -18400,7 +18400,7 @@
 
 ---
 
-## 1150. LLMs for Detection and Classification of Persuasion Techniques inSlavic Parliamentary Debates and Social Media Texts
+## 1150. LLMs for Detection and Classification of Persuasion Techniques in Slavic Parliamentary Debates and Social Media Texts
 
 **类别**: `Workshop-BSNLP`
 
@@ -18416,7 +18416,7 @@
 
 ---
 
-## 1151. An AutomatedLLM-based Pipeline for Asset-Level Database Creation to Assess Deforestation Impact
+## 1151. An Automated LLM-based Pipeline for Asset-Level Database Creation to Assess Deforestation Impact
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -18457,7 +18457,7 @@
 **ID**: 2025.conll-1.40
 
 **摘要(英文)**:
-> Analogy-making lies at the heart of human cognition. Adults solve analogies such ashorse belongs to stable like chicken belongs to …?by mapping relations (kept in) and answeringchicken coop. In contrast, young children often use association, e.g., answeringegg. This paper investigates whether large language models (LLMs) solve verbal analogies in A:B::C:? form using associations, similar to what children do. We use verbal analogies extracted from an online learning environment, where 14,006 7-12 year-olds from the Netherlands solved 872 analogies in Dutch. The eight tested LLMs performed at or above the level of children, with some models approaching adult performance estimates. However, when we control for solving by association this picture changes. We conclude that the LLMs we tested rely heavily on association like young children do. However, LLMs make different errors than children, and association doesn’t fully explain their superior performance on this children’s verbal analogy task. Future work will investigate whether LLMs associations and errors are more similar to adult relational reasoning.
+> Analogy-making lies at the heart of human cognition. Adults solve analogies such as horse belongs to stable like chicken belongs to …? by mapping relations (kept in) and answering chicken coop. In contrast, young children often use association, e.g., answering egg. This paper investigates whether large language models (LLMs) solve verbal analogies in A:B::C:? form using associations, similar to what children do. We use verbal analogies extracted from an online learning environment, where 14,006 7-12 year-olds from the Netherlands solved 872 analogies in Dutch. The eight tested LLMs performed at or above the level of children, with some models approaching adult performance estimates. However, when we control for solving by association this picture changes. We conclude that the LLMs we tested rely heavily on association like young children do. However, LLMs make different errors than children, and association doesn’t fully explain their superior performance on this children’s verbal analogy task. Future work will investigate whether LLMs associations and errors are more similar to adult relational reasoning.
 
 **摘要(中文)**:
 > 类比是人类认知的核心。成年人通过映射关系（保留在其中）并回答鸡舍来解决诸如马属于马厩和鸡属于……这样的类比。相反，幼儿经常使用联想，例如回答鸡蛋。本文研究了大型语言模型 (LLM) 是否可以解决 A:B::C:? 中的言语类比问题。使用联想来形成，类似于孩子们的做法。我们使用从在线学习环境中提取的口头类比，来自荷兰的 14,006 名 7-12 岁儿童用荷兰语解决了 872 个类比。八名接受测试的大语言模型的表现达到或高于儿童水平，其中一些模型接近成人表现估计。然而，当我们控制关联求解时，情况就会发生变化。我们得出的结论是，我们测试的大语言模型像小孩子一样严重依赖关联。然而，大语言模型犯的错误与儿童不同，联想并不能完全解释他们在儿童言语类比任务中的优异表现。未来的工作将调查大语言模型的关联和错误是否与成人关系推理更相似。
@@ -18521,7 +18521,7 @@
 **ID**: 2025.realm-1.5
 
 **摘要(英文)**:
-> We present an agentic framework, Thinker, which achieves state of art performance in challenging reasoning tasks for realistic customer service scenarios that involve complex business logic and human interactions via long horizons. On the𝜏-bench retail dataset, Thinker achieves 82.6% success rate with GPT-4o (version 2024-06-01) (baseline: 68.3%), and 81.9% success rate with Llama-3.1 405B (baseline: 49.6%), without any fine-tuning. Thinker effectively closes the gap in reasoning capabilities between the base models by introducing proper structure.The key features of the Thinker framework are: (1) State-Machine Augmented Generation (SMAG), which represents business logic as state machines and the LLM uses state machines as tools. (2) Delegation of tasks from the main reasoning loop to LLM-powered tools.(3) Adaptive context management.Our prompting-only solution achieves signficant gains, while still maintaining a simple and standard agentic architecture with a ReAct style reasoning loop. The key is to innovate on the tool interface design, as exemplified by SMAG and the LLM-powered tools.
+> We present an agentic framework, Thinker, which achieves state of art performance in challenging reasoning tasks for realistic customer service scenarios that involve complex business logic and human interactions via long horizons. On the 𝜏-bench retail dataset, Thinker achieves 82.6% success rate with GPT-4o (version 2024-06-01) (baseline: 68.3%), and 81.9% success rate with Llama-3.1 405B (baseline: 49.6%), without any fine-tuning. Thinker effectively closes the gap in reasoning capabilities between the base models by introducing proper structure.The key features of the Thinker framework are: (1) State-Machine Augmented Generation (SMAG), which represents business logic as state machines and the LLM uses state machines as tools. (2) Delegation of tasks from the main reasoning loop to LLM-powered tools.(3) Adaptive context management.Our prompting-only solution achieves signficant gains, while still maintaining a simple and standard agentic architecture with a ReAct style reasoning loop. The key is to innovate on the tool interface design, as exemplified by SMAG and the LLM-powered tools.
 
 **摘要(中文)**:
 > 我们提出了一个代理框架 Thinker，它在涉及复杂业务逻辑和长期人类交互的现实客户服务场景的挑战性推理任务中实现了最先进的性能。在 𝜏-bench 零售数据集上，Thinker 使用 GPT-4o（版本 2024-06-01）实现了 82.6% 的成功率（基线：68.3%），使用 Llama-3.1 405B 实现了 81.9% 的成功率（基线：49.6%），无需任何微调。 Thinker通过引入适当的结构，有效缩小了基础模型之间推理能力的差距。Thinker框架的主要特点是：（1）状态机增强生成（SMAG），它将业务逻辑表示为状态机，LLM使用状态机作为工具。 (2) 将任务从主推理循环委托给 LLM 支持的工具。(3) 自适应上下文管理。我们的仅提示解决方案取得了显着的成果，同时仍然保持了带有 ReAct 风格推理循环的简单且标准的代理架构。关键是工具界面设计的创新，例如SMAG和LLM支持的工具。
@@ -18560,7 +18560,7 @@
 
 ---
 
-## 1160. StateAct: EnhancingLLMBase Agents via Self-prompting and State-tracking
+## 1160. StateAct: Enhancing LLM Base Agents via Self-prompting and State-tracking
 
 **类别**: `Workshop-ReALM`
 
@@ -18576,7 +18576,7 @@
 
 ---
 
-## 1161. Weight-of-Thought Reasoning: Exploring Neural Network Weights for EnhancedLLMReasoning
+## 1161. Weight-of-Thought Reasoning: Exploring Neural Network Weights for Enhanced LLM Reasoning
 
 **类别**: `Workshop-ReALM`
 
@@ -18592,7 +18592,7 @@
 
 ---
 
-## 1162. gowithnlp atSemEval-2025 Task 10: Leveraging Entity-Centric Chain of Thought and Iterative Prompt Refinement for Multi-Label Classification
+## 1162. gowithnlp at SemEval-2025 Task 10: Leveraging Entity-Centric Chain of Thought and Iterative Prompt Refinement for Multi-Label Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -18608,7 +18608,7 @@
 
 ---
 
-## 1163. UMUTeam atSemEval-2025 Task 3: Detecting Hallucinations in Multilingual Texts Using Encoder-only Models Guided by Large Language Models
+## 1163. UMUTeam at SemEval-2025 Task 3: Detecting Hallucinations in Multilingual Texts Using Encoder-only Models Guided by Large Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -18624,7 +18624,7 @@
 
 ---
 
-## 1164. MALTOatSemEval-2025 Task 4: Dual Teachers for Unlearning Sensitive Content inLLMs
+## 1164. MALTO at SemEval-2025 Task 4: Dual Teachers for Unlearning Sensitive Content in LLMs
 
 **类别**: `Workshop-SemEval`
 
@@ -18640,7 +18640,7 @@
 
 ---
 
-## 1165. TartanTritons atSemEval-2025 Task 10: Multilingual Hierarchical Entity Classification and Narrative Reasoning using Instruct-TunedLLMs
+## 1165. TartanTritons at SemEval-2025 Task 10: Multilingual Hierarchical Entity Classification and Narrative Reasoning using Instruct-Tuned LLMs
 
 **类别**: `Workshop-SemEval`
 
@@ -18656,7 +18656,7 @@
 
 ---
 
-## 1166. YNUzwt atSemEval-2025 Task 10: Tree-guided Stagewise Classifier for Entity Framing and Narrative Classification
+## 1166. YNUzwt at SemEval-2025 Task 10: Tree-guided Stagewise Classifier for Entity Framing and Narrative Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -18672,7 +18672,7 @@
 
 ---
 
-## 1167. Theme-Explanation Structure for Table Summarization using Large Language Models: A Case Study onKorean Tabular Data
+## 1167. Theme-Explanation Structure for Table Summarization using Large Language Models: A Case Study on Korean Tabular Data
 
 **类别**: `Workshop-TRL`
 
@@ -18688,7 +18688,7 @@
 
 ---
 
-## 1168. Tables as Thought: Exploring Structured Thoughts inLLMReasoning
+## 1168. Tables as Thought: Exploring Structured Thoughts in LLM Reasoning
 
 **类别**: `Workshop-TRL`
 
@@ -18713,7 +18713,7 @@
 **ID**: 2025.xllm-1.23
 
 **摘要(英文)**:
-> The LLMSR@XLLM25 formulates a low-resource structural reasoning task that challenges LLMs to generate interpretable, step-by-step rationales with minimal labeled data. We presentLess is More, the third-place winning approach in the LLMSR@XLLM25, which focuses on structured reasoning from only 24 labeled examples. Our approach leverages a multi-agent framework with reverse-prompt induction, retrieval-augmented reasoning synthesis via GPT-4o, and dual-stage reward-guided filtering to distill high-quality supervision across three subtasks: question parsing, CoT parsing, and step-level verification. All modules are fine-tuned from Meta-Llama-3-8B-Instruct under a unified LoRA+ setup. By combining structure validation with reward filtering across few-shot and zero-shot prompts, our pipeline consistently improves structure reasoning quality. These results underscore the value of controllable data distillation in enhancing structured inference under low-resource constraints. Our code is available athttps://github.com/JhCircle/Less-is-More.
+> The LLMSR@XLLM25 formulates a low-resource structural reasoning task that challenges LLMs to generate interpretable, step-by-step rationales with minimal labeled data. We present Less is More, the third-place winning approach in the LLMSR@XLLM25, which focuses on structured reasoning from only 24 labeled examples. Our approach leverages a multi-agent framework with reverse-prompt induction, retrieval-augmented reasoning synthesis via GPT-4o, and dual-stage reward-guided filtering to distill high-quality supervision across three subtasks: question parsing, CoT parsing, and step-level verification. All modules are fine-tuned from Meta-Llama-3-8B-Instruct under a unified LoRA+ setup. By combining structure validation with reward filtering across few-shot and zero-shot prompts, our pipeline consistently improves structure reasoning quality. These results underscore the value of controllable data distillation in enhancing structured inference under low-resource constraints. Our code is available at https://github.com/JhCircle/Less-is-More.
 
 **摘要(中文)**:
 > LLMSR@XLLM25 制定了一项低资源结构推理任务，挑战大语言模型以最少的标记数据生成可解释的、逐步的基本原理。我们展示了“Less is More”，这是 LLMSR@XLLM25 中第三名的获胜方法，该方法专注于仅从 24 个标记示例中进行结构化推理。我们的方法利用具有反向提示归纳、通过 GPT-4o 检索增强推理合成和双阶段奖励引导过滤的多代理框架，在三个子任务中提取高质量的监督：问题解析、CoT 解析和步骤级验证。所有模块均在统一的 LoRA+ 设置下从 Meta-Llama-3-8B-Instruct 进行微调。通过将结构验证与少样本和零样本提示中的奖励过滤相结合，我们的流程不断提高结构推理质量。这些结果强调了可控数据蒸馏在低资源约束下增强结构化推理方面的价值。我们的代码可在 https://github.com/JhCircle/Less-is-More 获取。
@@ -18770,7 +18770,7 @@
 
 ---
 
-## 1173. “Yes, MyLoRD.” Guiding Language Model Extraction with Locality Reinforced Distillation
+## 1173. “Yes, My LoRD.” Guiding Language Model Extraction with Locality Reinforced Distillation
 
 **类别**: `主会-长文`
 
@@ -18786,7 +18786,7 @@
 
 ---
 
-## 1174. KV-Latent: Dimensional-levelKVCache Reduction with Frequency-aware Rotary Positional Embedding
+## 1174. KV-Latent: Dimensional-level KV Cache Reduction with Frequency-aware Rotary Positional Embedding
 
 **类别**: `主会-长文`
 
@@ -18802,7 +18802,7 @@
 
 ---
 
-## 1175. MAPS: Motivation-Aware Personalized Search viaLLM-Driven Consultation Alignment
+## 1175. MAPS: Motivation-Aware Personalized Search via LLM-Driven Consultation Alignment
 
 **类别**: `主会-长文`
 
@@ -18818,7 +18818,7 @@
 
 ---
 
-## 1176. Towards Reward Fairness inRLHF: From a Resource Allocation Perspective
+## 1176. Towards Reward Fairness in RLHF: From a Resource Allocation Perspective
 
 **类别**: `主会-长文`
 
@@ -18850,7 +18850,7 @@
 
 ---
 
-## 1178. Enhancing Character-Level Understanding inLLMs through Token Internal Structure Learning
+## 1178. Enhancing Character-Level Understanding in LLMs through Token Internal Structure Learning
 
 **类别**: `主会-长文`
 
@@ -18875,7 +18875,7 @@
 **ID**: 2025.acl-long.197
 
 **摘要(英文)**:
-> Large Language Models (LLMs) typically track the order of tokens using positional encoding, which causes the following problems: positional bias, where the model is influenced by an ordering within the prompt, and a fixed context window, as models struggle to generalize to positions beyond those encountered during training. To address these limitations, we developed a novel method calledset encoding. This method allows multiple pieces of text to be encoded in the same position, thereby eliminating positional bias entirely. Another promising use case for set encoding is to increase the size of the input an LLM can handle. Our experiments demonstrate that set encoding allows an LLM to solve tasks with far more tokens than without set encoding. To our knowledge, set encoding is the first technique to effectively extend an LLM’s context window without requiring any additional training.
+> Large Language Models (LLMs) typically track the order of tokens using positional encoding, which causes the following problems: positional bias, where the model is influenced by an ordering within the prompt, and a fixed context window, as models struggle to generalize to positions beyond those encountered during training. To address these limitations, we developed a novel method called set encoding. This method allows multiple pieces of text to be encoded in the same position, thereby eliminating positional bias entirely. Another promising use case for set encoding is to increase the size of the input an LLM can handle. Our experiments demonstrate that set encoding allows an LLM to solve tasks with far more tokens than without set encoding. To our knowledge, set encoding is the first technique to effectively extend an LLM’s context window without requiring any additional training.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 通常使用位置编码来跟踪标记的顺序，这会导致以下问题：位置偏差（模型受到提示中的顺序的影响）和固定的上下文窗口（因为模型难以泛化到训练期间遇到的位置之外的位置）。为了解决这些限制，我们开发了一种称为集合编码的新方法。该方法允许在同一位置对多段文本进行编码，从而完全消除位置偏差。集合编码的另一个有前景的用例是增加 LLM 可以处理的输入的大小。我们的实验表明，与没有设置编码的情况相比，设置编码允许大语言模型解决具有更多标记的任务。据我们所知，集合编码是第一种无需任何额外训练即可有效扩展 LLM 上下文窗口的技术。
@@ -18891,7 +18891,7 @@
 **ID**: 2025.acl-long.198
 
 **摘要(英文)**:
-> Speculative sampling has emerged as an important technique for accelerating the auto-regressive generation process of large language models (LLMs) by utilizing a draft-then-verify mechanism to produce multiple tokens per forward pass. While state-of-the-art speculative sampling methods use only a single layer and a language modeling (LM) head as the draft model to achieve impressive layer compression, their efficiency gains are substantially reduced for large-vocabulary LLMs, such as Llama-3-8B with a vocabulary of 128k tokens. To address this, we present FR-Spec, a frequency-ranked speculative sampling framework that optimizes draft candidate selection through vocabulary space compression. By constraining the draft search to a frequency-prioritized token subset, our method reduces LM Head computation overhead by 75% while ensuring the equivalence of the final output distribution. Experiments across multiple datasets demonstrate an average of 1.12×speedup over the state-of-the-art speculative sampling method EAGLE-2. Code is availableat https://github.com/thunlp/FR-Spec.
+> Speculative sampling has emerged as an important technique for accelerating the auto-regressive generation process of large language models (LLMs) by utilizing a draft-then-verify mechanism to produce multiple tokens per forward pass. While state-of-the-art speculative sampling methods use only a single layer and a language modeling (LM) head as the draft model to achieve impressive layer compression, their efficiency gains are substantially reduced for large-vocabulary LLMs, such as Llama-3-8B with a vocabulary of 128k tokens. To address this, we present FR-Spec, a frequency-ranked speculative sampling framework that optimizes draft candidate selection through vocabulary space compression. By constraining the draft search to a frequency-prioritized token subset, our method reduces LM Head computation overhead by 75% while ensuring the equivalence of the final output distribution. Experiments across multiple datasets demonstrate an average of 1.12× speedup over the state-of-the-art speculative sampling method EAGLE-2. Code is availableat https://github.com/thunlp/FR-Spec.
 
 **摘要(中文)**:
 > 推测采样已成为一种重要技术，通过利用先草后验证的机制在每次前向传递中生成多个令牌，从而加速大型语言模型 (LLM) 的自回归生成过程。虽然最先进的推测采样方法仅使用单层和语言建模 (LM) 头作为草稿模型来实现令人印象深刻的层压缩，但对于大词汇量 LLM（例如词汇量为 128k 标记的 Llama-3-8B），其效率增益会大幅降低。为了解决这个问题，我们提出了 FR-Spec，这是一种频率排名的推测性采样框架，可通过词汇空间压缩来优化候选选秀选择。通过将草稿搜索限制为频率优先的标记子集，我们的方法将 LM Head 计算开销减少了 75%，同时确保最终输出分布的等效性。跨多个数据集的实验表明，与最先进的推测采样方法 EAGLE-2 相比，平均速度提高了 1.12 倍。代码可在 https://github.com/thunlp/FR-Spec 获取。
@@ -18923,7 +18923,7 @@
 **ID**: 2025.acl-long.229
 
 **摘要(英文)**:
-> The mechanisms behind multilingual capabilities in Large Language Models (LLMs) have been examined using neuron-based or internal-activation-based methods. However, these methods often face challenges such as superposition and layer-wise activation variance, which limit their reliability. Sparse Autoencoders (SAEs) offer a more nuanced analysis by decomposing the activations of LLMs into a sparse linear combination of SAE features. We introduce a novel metric to assess the monolinguality of features obtained from SAEs, discovering that some features are strongly related to specific languages. Additionally, we show that ablating these SAE features only significantly reduces abilities in one language of LLMs, leaving others almost unaffected. Interestingly, we find some languages have multiple synergistic SAE features, and ablating them together yields greater improvement than ablating individually. Moreover, we leverage these SAE-derived language-specific features to enhance steering vectors, achieving control over the language generated by LLMs. The code is publicly available athttps://github.com/Aatrox103/multilingual-llm-features.
+> The mechanisms behind multilingual capabilities in Large Language Models (LLMs) have been examined using neuron-based or internal-activation-based methods. However, these methods often face challenges such as superposition and layer-wise activation variance, which limit their reliability. Sparse Autoencoders (SAEs) offer a more nuanced analysis by decomposing the activations of LLMs into a sparse linear combination of SAE features. We introduce a novel metric to assess the monolinguality of features obtained from SAEs, discovering that some features are strongly related to specific languages. Additionally, we show that ablating these SAE features only significantly reduces abilities in one language of LLMs, leaving others almost unaffected. Interestingly, we find some languages have multiple synergistic SAE features, and ablating them together yields greater improvement than ablating individually. Moreover, we leverage these SAE-derived language-specific features to enhance steering vectors, achieving control over the language generated by LLMs. The code is publicly available at https://github.com/Aatrox103/multilingual-llm-features.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 中多语言功能背后的机制已使用基于神经元或基于内部激活的方法进行了检查。然而，这些方法经常面临叠加和逐层激活方差等挑战，这限制了它们的可靠性。稀疏自动编码器 (SAE) 通过将 LLM 的激活分解为 SAE 特征的稀疏线性组合来提供更细致的分析。我们引入了一种新的指标来评估从 SAE 获得的特征的单语性，发现一些特征与特定语言密切相关。此外，我们表明，消除这些 SAE 功能只会显着降低大语言模型的一种语言的能力，而其他语言几乎不受影响。有趣的是，我们发现一些语言具有多种协同 SAE 功能，将它们一起消融比单独消融能产生更大的改进。此外，我们利用这些 SAE 衍生的语言特定功能来增强引导向量，实现对大语言模型生成的语言的控制。该代码可在 https://github.com/Aatrox103/multilingual-llm-features 上公开获取。
@@ -18955,14 +18955,14 @@
 **ID**: 2025.acl-long.249
 
 **摘要(英文)**:
-> This paper revisits the implementation ofLoad-Balancing-Loss (LBL) when training Mixture-of-Experts (MoEs) models. Specifically, LBL for MoEs is defined asNE∑i=1NEfipi, whereNEis the total number of experts,firepresents the frequency of expertibeing selected, andpidenotes the average gating score of the experti. Existing MoE training frameworks usually employ the parallel training strategy so thatfiand the LBL are calculated within amicro-batchand averaged across parallel groups.However, a micro-batch for training billion-scale LLMs typically contains very few sequences, leading to the micro-batch LBL being almost at the sequence level, and the router is pushed to distribute the token evenly within each sequence.Under this strict constraint, even tokens from a domain-specific sequence (e.g., code) are uniformly routed to all experts, thereby inhibiting expert specialization.In this work, we propose calculating LBL using aglobal-batchto loose this constraint. Because a global-batch contains much more diverse sequences than a micro-batch, which will encourage load balance at the corpus level. Specifically, we introduce an extra communication step to synchronizefiacross micro-batches and then use it to calculate the LBL.Through experiments on training MoEs-based LLMs (up to42.8Bparameters and400Btokens), we surprisingly find that the global-batch LBL strategy yields excellent performance gains in both pre-training perplexity and downstream tasks.Our analysis reveals that the global-batch LBL greatly improves the domain specialization of experts.Global-batch LBL is also used in Qwen3-MoEs.
+> This paper revisits the implementation of Load-Balancing-Loss (LBL) when training Mixture-of-Experts (MoEs) models. Specifically, LBL for MoEs is defined as NE ∑i=1NE fipi, where NE is the total number of experts, fi represents the frequency of expert i being selected, and pi denotes the average gating score of the expert i. Existing MoE training frameworks usually employ the parallel training strategy so that fi and the LBL are calculated within a micro-batch and averaged across parallel groups. However, a micro-batch for training billion-scale LLMs typically contains very few sequences, leading to the micro-batch LBL being almost at the sequence level, and the router is pushed to distribute the token evenly within each sequence. Under this strict constraint, even tokens from a domain-specific sequence (e.g., code) are uniformly routed to all experts, thereby inhibiting expert specialization. In this work, we propose calculating LBL using a global-batch to loose this constraint. Because a global-batch contains much more diverse sequences than a micro-batch, which will encourage load balance at the corpus level. Specifically, we introduce an extra communication step to synchronize fi across micro-batches and then use it to calculate the LBL. Through experiments on training MoEs-based LLMs (up to 42.8B parameters and 400B tokens), we surprisingly find that the global-batch LBL strategy yields excellent performance gains in both pre-training perplexity and downstream tasks. Our analysis reveals that the global-batch LBL greatly improves the domain specialization of experts. Global-batch LBL is also used in Qwen3-MoEs.
 
 **摘要(中文)**:
 > 本文重新审视了训练混合专家 (MoE) 模型时负载平衡损失 (LBL) 的实现。具体来说，MoE的LBL定义为NEΣi=1NEfipi，其中NE是专家总数，fire表示专家被选择的频率，pi表示专家的平均门控分数。现有的 MoE 训练框架通常采用并行训练策略，以便在微批次内计算 f 和 LBL，并在并行组之间求平均值。然而，用于训练十亿级 LLM 的微批次通常包含很少的序列，导致微批次 LBL 几乎处于序列级别，并且路由器被推动在每个序列内均匀分配令牌。在这种严格约束下，即使来自特定于域的序列（例如代码）的令牌也会被统一路由在这项工作中，我们建议使用全局批次来计算 LBL，以放松此约束。因为全局批次包含比微批次更加多样化的序列，这将鼓励语料库级别的负载平衡。具体来说，我们引入了一个额外的通信步骤来跨微批次同步，然后用它来计算 LBL。通过训练基于 MoEs 的 LLM（高达 42.8B 参数和 400B 令牌）的实验，我们惊讶地发现全局批量 LBL 策略在预训练困惑度和下游任务中都产生了出色的性能增益。我们的分析表明，全局批量 LBL 极大地提高了专家的领域专业化。 LBL 也用于 Qwen3-MoE。
 
 ---
 
-## 1185. MakingFETCH! Happen: Finding Emergent Dog Whistles Through Common Habitats
+## 1185. Making FETCH! Happen: Finding Emergent Dog Whistles Through Common Habitats
 
 **类别**: `主会-长文`
 
@@ -19042,7 +19042,7 @@
 
 ---
 
-## 1190. LLMBraces: Straightening OutLLMPredictions with Relevant Sub-Updates
+## 1190. LLM Braces: Straightening Out LLM Predictions with Relevant Sub-Updates
 
 **类别**: `主会-长文`
 
@@ -19138,7 +19138,7 @@
 
 ---
 
-## 1196. Pre3: Enabling Deterministic Pushdown Automata for Faster StructuredLLMGeneration
+## 1196. Pre3: Enabling Deterministic Pushdown Automata for Faster Structured LLM Generation
 
 **类别**: `主会-长文`
 
@@ -19147,7 +19147,7 @@
 **ID**: 2025.acl-long.551
 
 **摘要(英文)**:
-> Extensive LLM applications demand efficient structured generations, particularly for LR(1) grammars, to produce outputs in specified formats (e.g., JSON). Existing methods primarily parse LR(1) grammars into a pushdown automaton (PDA), leading to runtime execution overhead for context-dependent token processing, especially inefficient under large inference batches.To address these issues, we proposePre3that exploits deterministic pushdown automata (DPDA) to optimize the constrained LLM decoding efficiency.First, by **pre**computing **pre**fix-conditioned edges during the **pre**processing,Pre3enables ahead-of-time edge analysis and thus makes parallel transition processing possible.Futher, leveraging the prefix-conditioned edges,Pre3introduces a novel approach that transforms LR(1) transition graphs into DPDA, eliminating the need for runtime path exploration and achieving edge transitions with minimal overhead.Pre3can be seamlessly integrated into standard LLM inference frameworks, improving time per output token (TPOT) by up to 40% and throughput by up to 36% in our experiments. Our code is available at https://github.com/ModelTC/lightllm.
+> Extensive LLM applications demand efficient structured generations, particularly for LR(1) grammars, to produce outputs in specified formats (e.g., JSON). Existing methods primarily parse LR(1) grammars into a pushdown automaton (PDA), leading to runtime execution overhead for context-dependent token processing, especially inefficient under large inference batches.To address these issues, we propose Pre3 that exploits deterministic pushdown automata (DPDA) to optimize the constrained LLM decoding efficiency.First, by **pre**computing **pre**fix-conditioned edges during the **pre**processing, Pre3 enables ahead-of-time edge analysis and thus makes parallel transition processing possible.Futher, leveraging the prefix-conditioned edges, Pre3 introduces a novel approach that transforms LR(1) transition graphs into DPDA, eliminating the need for runtime path exploration and achieving edge transitions with minimal overhead.Pre3 can be seamlessly integrated into standard LLM inference frameworks, improving time per output token (TPOT) by up to 40% and throughput by up to 36% in our experiments. Our code is available at https://github.com/ModelTC/lightllm.
 
 **摘要(中文)**:
 > 广泛的 LLM 应用需要高效的结构化生成，特别是对于 LR(1) 语法，以生成指定格式（例如 JSON）的输出。现有方法主要将 LR(1) 语法解析为下推自动机 (PDA)，导致上下文相关令牌处理的运行时执行开销，特别是在大批量推理下效率低下。为了解决这些问题，我们提出 Pre3，利用确定性下推自动机 (DPDA) 来优化受限 LLM 解码效率。首先，通过在 **预处理期间 **pre** 计算 **pre**fix-conditioned 边缘，Pre3 可以提前启用边缘分析，从而使并行转换处理成为可能。此外，利用前缀条件边缘，Pre3引入了一种新颖的方法，将LR（1）转换图转换为DPDA，消除了运行时路径探索的需要，并以最小的开销实现边缘转换。Pre3可以无缝集成到标准LLM推理框架中，在我们的实验中，每个输出令牌的时间（TPOT）提高了高达40％，吞吐量提高了高达36％。我们的代码可在 https://github.com/ModelTC/lightllm 获取。
@@ -19163,7 +19163,7 @@
 **ID**: 2025.acl-long.581
 
 **摘要(英文)**:
-> Large language models (LLMs) face significant challenges in handling long-context tasks because of their limited effective context window size during pretraining, which restricts their ability to generalize over extended sequences. Meanwhile, extending the context window in LLMs through post-pretraining is highly resource-intensive.To address this, we introduce LongRecipe, an efficient training strategy for extending the context window of LLMs, including impactful token analysis, position index transformation, and training optimization strategies. It simulates long-sequence inputs while maintaining training efficiency and significantly improves the model’s understanding of long-range dependencies. Experiments on three types of LLMs show that LongRecipe can utilize long sequences while requiring only 30% of the target context window size, and reduces computational training resource over 85% compared to full sequence training. Furthermore, LongRecipe also preserves the original LLM’s capabilities in general tasks. Ultimately,we can extend effective context window of open-source LLMs from 8k to 128k, achieving performance close to GPT-4 with just one day of dedicated training using a single GPU with 80G memory.Our code is released at https://github.com/zhiyuanhubj/LongRecipe.
+> Large language models (LLMs) face significant challenges in handling long-context tasks because of their limited effective context window size during pretraining, which restricts their ability to generalize over extended sequences. Meanwhile, extending the context window in LLMs through post-pretraining is highly resource-intensive.To address this, we introduce LongRecipe, an efficient training strategy for extending the context window of LLMs, including impactful token analysis, position index transformation, and training optimization strategies. It simulates long-sequence inputs while maintaining training efficiency and significantly improves the model’s understanding of long-range dependencies. Experiments on three types of LLMs show that LongRecipe can utilize long sequences while requiring only 30% of the target context window size, and reduces computational training resource over 85% compared to full sequence training. Furthermore, LongRecipe also preserves the original LLM’s capabilities in general tasks. Ultimately, we can extend effective context window of open-source LLMs from 8k to 128k, achieving performance close to GPT-4 with just one day of dedicated training using a single GPU with 80G memory.Our code is released at https://github.com/zhiyuanhubj/LongRecipe.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）在处理长上下文任务时面临着重大挑战，因为它们在预训练期间的有效上下文窗口大小有限，这限制了它们泛化扩展序列的能力。同时，通过预训练后扩展LLM的上下文窗口是高度资源密集型的。为了解决这个问题，我们引入了LongRecipe，一种用于扩展LLM上下文窗口的高效训练策略，包括有影响力的token分析、位置索引转换和训练优化策略。它在保持训练效率的同时模拟长序列输入，并显着提高模型对长程依赖关系的理解。对三种类型的 LLM 的实验表明，LongRecipe 可以利用长序列，同时只需要 30% 的目标上下文窗口大小，与全序列训练相比，可以减少 85% 以上的计算训练资源。此外，LongRecipe还保留了原始LLM在一般任务中的能力。最终，我们可以将开源LLM的有效上下文窗口从8k扩展到128k，使用具有80G内存的单GPU仅进行一天的专门训练就可以达到接近GPT-4的性能。我们的代码发布在https://github.com/zhiyuanhubj/LongRecipe。
@@ -19179,14 +19179,14 @@
 **ID**: 2025.acl-long.590
 
 **摘要(英文)**:
-> Ensuring awareness of fairness and privacy in Large Language Models (LLMs) is critical. Interestingly, we discover a counter-intuitive trade-off phenomenon that enhancing an LLM’s privacy awareness through Supervised Fine-Tuning (SFT) methods significantly decreases its fairness awareness with thousands of samples. To address this issue, inspired by the information theory, we introduce a training-free method toSuppress thePrivacy and faIrness coupledNeurons (SPIN), which theoretically and empirically decrease the mutual information between fairness and privacy awareness. Extensive experimental results demonstrate that SPIN eliminates the trade-off phenomenon and significantly improves LLMs’ fairness and privacy awareness simultaneously without compromising general capabilities, e.g., improving Qwen-2-7B-Instruct’s fairness awareness by 12.2% and privacy awareness by 14.0%.More crucially, SPIN remains robust and effective with limited annotated data or even when only malicious fine-tuning data is available, whereas SFT methods may fail to perform properly in such scenarios. Furthermore, we show that SPIN could generalize to other potential trade-off dimensions.We hope this study provides valuable insights into concurrently addressing fairness and privacy concerns in LLMs and can be integrated into comprehensive frameworks to develop more ethical and responsible AI systems. Our code is available athttps://github.com/ChnQ/SPIN.
+> Ensuring awareness of fairness and privacy in Large Language Models (LLMs) is critical. Interestingly, we discover a counter-intuitive trade-off phenomenon that enhancing an LLM’s privacy awareness through Supervised Fine-Tuning (SFT) methods significantly decreases its fairness awareness with thousands of samples. To address this issue, inspired by the information theory, we introduce a training-free method to Suppress the Privacy and faIrness coupled Neurons (SPIN), which theoretically and empirically decrease the mutual information between fairness and privacy awareness. Extensive experimental results demonstrate that SPIN eliminates the trade-off phenomenon and significantly improves LLMs’ fairness and privacy awareness simultaneously without compromising general capabilities, e.g., improving Qwen-2-7B-Instruct’s fairness awareness by 12.2% and privacy awareness by 14.0%.More crucially, SPIN remains robust and effective with limited annotated data or even when only malicious fine-tuning data is available, whereas SFT methods may fail to perform properly in such scenarios. Furthermore, we show that SPIN could generalize to other potential trade-off dimensions.We hope this study provides valuable insights into concurrently addressing fairness and privacy concerns in LLMs and can be integrated into comprehensive frameworks to develop more ethical and responsible AI systems. Our code is available at https://github.com/ChnQ/SPIN.
 
 **摘要(中文)**:
 > 确保大型语言模型 (LLM) 中的公平和隐私意识至关重要。有趣的是，我们发现了一种反直觉的权衡现象，即通过监督微调（SFT）方法增强大语言模型的隐私意识，却显着降低了其对数千个样本的公平意识。为了解决这个问题，受信息论的启发，我们引入了一种免训练的方法来抑制隐私和公平耦合神经元（SPIN），该方法从理论上和经验上减少了公平和隐私意识之间的互信息。大量的实验结果表明，SPIN消除了这种权衡现象，在不影响一般能力的情况下，显着提高了LLM的公平性和隐私意识，例如，将Qwen-2-7B-Instruct的公平意识提高了12.2%，隐私意识提高了14.0%。更重要的是，SPIN在有限的注释数据甚至只有恶意微调数据的情况下仍然保持稳健和有效，而SFT方法在这种情况下可能无法正常执行。此外，我们表明 SPIN 可以推广到其他潜在的权衡维度。我们希望这项研究为同时解决大语言模型的公平和隐私问题提供有价值的见解，并可以集成到综合框架中以开发更道德和负责任的人工智能系统。我们的代码可在 https://github.com/ChnQ/SPIN 获取。
 
 ---
 
-## 1199. SAMDecoding: Speculative Decoding via Suffix Automaton
+## 1199. SAM Decoding: Speculative Decoding via Suffix Automaton
 
 **类别**: `主会-长文`
 
@@ -19195,7 +19195,7 @@
 **ID**: 2025.acl-long.595
 
 **摘要(英文)**:
-> Speculative decoding (SD) has been demonstrated as an effective technique for lossless LLM inference acceleration.Retrieval-based SD methods, one kind of model-free method, have yielded promising speedup, but they often rely on single retrieval resources, inefficient retrieval methods, and are constrained to certain tasks. This paper presents a novel retrieval-based speculative decoding method that adapts the suffix automaton (SAM) for efficient and accurate draft generation by utilizing the generating text sequence and static text corpus. Unlike existingn-gram matching methods, SAM-Decoding finds the exact longest suffix match, achieving an average time complexity of O(1) per generation step of SAM update and suffix retrieval.It can also integrate with existing methods, adaptively selecting a draft generation strategy based on match length to generalize to broader domains. Extensive experiments on Spec-Bench show that our method is 18% faster than other retrieval-based SD methods. Additionally, when combined with advanced EAGLE-2, it provides an additional speedup of 3.28% – 11.13% across various-sized LLM backbones.
+> Speculative decoding (SD) has been demonstrated as an effective technique for lossless LLM inference acceleration. Retrieval-based SD methods, one kind of model-free method, have yielded promising speedup, but they often rely on single retrieval resources, inefficient retrieval methods, and are constrained to certain tasks. This paper presents a novel retrieval-based speculative decoding method that adapts the suffix automaton (SAM) for efficient and accurate draft generation by utilizing the generating text sequence and static text corpus. Unlike existing n-gram matching methods, SAM-Decoding finds the exact longest suffix match, achieving an average time complexity of O(1) per generation step of SAM update and suffix retrieval.It can also integrate with existing methods, adaptively selecting a draft generation strategy based on match length to generalize to broader domains. Extensive experiments on Spec-Bench show that our method is 18% faster than other retrieval-based SD methods. Additionally, when combined with advanced EAGLE-2, it provides an additional speedup of 3.28% – 11.13% across various-sized LLM backbones.
 
 **摘要(中文)**:
 > 推测解码（SD）已被证明是无损 LLM 推理加速的有效技术。基于检索的 SD 方法是一种无模型方法，虽然取得了可喜的加速效果，但它们往往依赖于单一的检索资源，检索方法效率低下，并且受限于某些任务。本文提出了一种新颖的基于检索的推测解码方法，该方法采用后缀自动机（SAM），利用生成文本序列和静态文本语料库来高效、准确地生成草稿。与现有的 n-gram 匹配方法不同，SAM-Decoding 找到精确的最长后缀匹配，实现 SAM 更新和后缀检索的每个生成步骤的平均时间复杂度为 O(1)。它还可以与现有方法集成，根据匹配长度自适应地选择草稿生成策略，以推广到更广泛的领域。 Spec-Bench 上的大量实验表明，我们的方法比其他基于检索的 SD 方法快 18%。此外，与先进的 EAGLE-2 结合使用时，它可以在各种规模的 LLM 主干网络中提供 3.28% - 11.13% 的额外加速。
@@ -19218,7 +19218,7 @@
 
 ---
 
-## 1201. STUN: Structured-Then-Unstructured Pruning for ScalableMoEPruning
+## 1201. STUN: Structured-Then-Unstructured Pruning for Scalable MoE Pruning
 
 **类别**: `主会-长文`
 
@@ -19227,7 +19227,7 @@
 **ID**: 2025.acl-long.671
 
 **摘要(英文)**:
-> Mixture-of-experts (MoEs) have been adopted for reducing inference costs by sparsely activating experts in large language models (LLMs). Despite these reductions, the massive number of parameters in MoEs still makes them expensive to serve. Conventionally, unstructured or structured pruning has been considered to reduce number of parameters. Our key contribution is exploring the interpolation between structured and unstructured pruning, to propose a novel structured-then-unstructured (STUN) approach outperforming both of structured or unstructured pruning, especially for MoEs. In the first stage, we show a scalable expert pruning with O(1) forward pass, unlike existing work requiringO(kn⁄√n)forward passes fornexperts that cannot scale for recent MoEs with hundreds of experts. We then show our expert-pruned MoEs are robust to unstructured pruning to follow. Experiments on Snowflake Arctic and Mixtral shows that our proposal is highly effective– For Snowflake Arctic, a 480B-sized MoE with 128 experts, our method needs only one H100 and two hours to achieve nearly no loss in performance with 40% sparsity, even in generative tasks such as GSM8K, where state-of-the-art structured or unstructured pruning methods fail. The code is publicly available.
+> Mixture-of-experts (MoEs) have been adopted for reducing inference costs by sparsely activating experts in large language models (LLMs). Despite these reductions, the massive number of parameters in MoEs still makes them expensive to serve. Conventionally, unstructured or structured pruning has been considered to reduce number of parameters. Our key contribution is exploring the interpolation between structured and unstructured pruning, to propose a novel structured-then-unstructured (STUN) approach outperforming both of structured or unstructured pruning, especially for MoEs. In the first stage, we show a scalable expert pruning with O(1) forward pass, unlike existing work requiring O(kn⁄√n) forward passes for n experts that cannot scale for recent MoEs with hundreds of experts. We then show our expert-pruned MoEs are robust to unstructured pruning to follow. Experiments on Snowflake Arctic and Mixtral shows that our proposal is highly effective– For Snowflake Arctic, a 480B-sized MoE with 128 experts, our method needs only one H100 and two hours to achieve nearly no loss in performance with 40% sparsity, even in generative tasks such as GSM8K, where state-of-the-art structured or unstructured pruning methods fail. The code is publicly available.
 
 **摘要(中文)**:
 > 专家混合（MoE）已被采用，通过稀疏地激活大型语言模型（LLM）中的专家来降低推理成本。尽管减少了这些，MoE 中的大量参数仍然使得它们的服务成本昂贵。传统上，非结构化或结构化剪枝被认为可以减少参数数量。我们的主要贡献是探索结构化和非结构化剪枝之间的插值，提出一种新颖的结构化然后非结构化（STUN）方法，其性能优于结构化或非结构化剪枝，特别是对于 MoE。在第一阶段，我们展示了具有 O(1) 前向传递的可扩展专家剪枝，这与需要 O(kn⁄√n) 前向传递的现有工作不同，而现有工作无法针对具有数百名专家的最新 MoE 进行扩展。然后，我们证明我们经过专家修剪的 MoE 对于后续的非结构化修剪具有鲁棒性。 Snowflake Arctic 和 Mixtral 上的实验表明，我们的建议非常有效——对于 Snowflake Arctic，一个拥有 128 名专家的 480B 大小的 MoE，我们的方法只需要一个 H100 和两个小时就可以在 40% 的稀疏度下实现几乎没有性能损失的性能，即使是在 GSM8K 等最先进的结构化或非结构化剪枝方法失败的生成任务中也是如此。该代码是公开的。
@@ -19291,7 +19291,7 @@
 **ID**: 2025.acl-long.815
 
 **摘要(英文)**:
-> This work explores sequential model editing in large language models (LLMs), a critical task that involves modifying internal knowledge within LLMs continuously through multi-round editing, each incorporating updates or corrections to adjust the model’s outputs without the need for costly retraining. Existing model editing methods, especially those that alter model parameters, typically focus on single-round editing and often face significant challenges in sequential model editing-most notably issues of model forgetting and failure. To address these challenges, we introduce a new model editing method, namelyNeuron-levelSequentialEditing (NSE), tailored for supporting sequential model editing. Specifically, we optimize the target layer’s hidden states using the model’s original weights to prevent model failure. Furthermore, we iteratively select neurons in multiple layers for editing based on their activation values to mitigate model forgetting. Our empirical experiments demonstrate that NSE significantly outperforms current modifying parameters model editing methods, marking a substantial advancement in the field of sequential model editing. Our code is released onhttps://anonymous.4open.science/r/NSE-0A8D/.
+> This work explores sequential model editing in large language models (LLMs), a critical task that involves modifying internal knowledge within LLMs continuously through multi-round editing, each incorporating updates or corrections to adjust the model’s outputs without the need for costly retraining. Existing model editing methods, especially those that alter model parameters, typically focus on single-round editing and often face significant challenges in sequential model editing-most notably issues of model forgetting and failure. To address these challenges, we introduce a new model editing method, namely Neuron-level Sequential Editing (NSE), tailored for supporting sequential model editing. Specifically, we optimize the target layer’s hidden states using the model’s original weights to prevent model failure. Furthermore, we iteratively select neurons in multiple layers for editing based on their activation values to mitigate model forgetting. Our empirical experiments demonstrate that NSE significantly outperforms current modifying parameters model editing methods, marking a substantial advancement in the field of sequential model editing. Our code is released on https://anonymous.4open.science/r/NSE-0A8D/.
 
 **摘要(中文)**:
 > 这项工作探索了大语言模型 (LLM) 中的顺序模型编辑，这是一项关键任务，涉及通过多轮编辑不断修改 LLM 内的内部知识，每次编辑都包含更新或修正来调整模型的输出，而无需进行昂贵的重新训练。现有的模型编辑方法，尤其是那些改变模型参数的方法，通常侧重于单轮编辑，并且在顺序模型编辑中经常面临重大挑战，尤其是模型遗忘和失败的问题。为了解决这些挑战，我们引入了一种新的模型编辑方法，即神经元级顺序编辑（NSE），专为支持顺序模型编辑而定制。具体来说，我们使用模型的原始权重来优化目标层的隐藏状态，以防止模型失败。此外，我们根据神经元的激活值迭代地选择多层神经元进行编辑，以减轻模型遗忘。我们的实证实验表明，NSE 显着优于当前的修改参数模型编辑方法，标志着顺序模型编辑领域的重大进步。我们的代码发布在 https://anonymous.4open.science/r/NSE-0A8D/ 上。
@@ -19314,7 +19314,7 @@
 
 ---
 
-## 1207. DualGuard: A Parameter Space Transformation Approach for Bidirectional Defense in Split-BasedLLMFine-Tuning
+## 1207. DualGuard: A Parameter Space Transformation Approach for Bidirectional Defense in Split-Based LLM Fine-Tuning
 
 **类别**: `主会-长文`
 
@@ -19394,7 +19394,7 @@
 
 ---
 
-## 1212. WhenGPTSpills the Tea: Comprehensive Assessment of Knowledge File Leakage inGPTs
+## 1212. When GPT Spills the Tea: Comprehensive Assessment of Knowledge File Leakage in GPTs
 
 **类别**: `主会-长文`
 
@@ -19426,7 +19426,7 @@
 
 ---
 
-## 1214. DIVEintoMoE: Diversity-Enhanced Reconstruction of Large Language Models from Dense into Mixture-of-Experts
+## 1214. DIVE into MoE: Diversity-Enhanced Reconstruction of Large Language Models from Dense into Mixture-of-Experts
 
 **类别**: `主会-长文`
 
@@ -19467,7 +19467,7 @@
 **ID**: 2025.acl-long.1055
 
 **摘要(英文)**:
-> Fine-tuning pre-trained Large Language Models (LLMs) for specialized tasks incurs substantial computational and data costs. While model merging offers a training-free solution to integrate multiple task-specific models, existing methods suffer from safety-utility conflicts where enhanced general capabilities degrade safety safeguards. We identify two root causes:neuron misidentificationdue to simplistic parameter magnitude-based selection, andcross-task neuron interferenceduring merging.To address these challenges, we proposeLED-Merging, a three-stage framework thatLocates task-specific neurons via gradient-based attribution, dynamicallyElects critical neurons through multi-model importance fusion, andDisjoints conflicting updates through parameter isolation.Extensive experiments on Llama-3-8B, Mistral-7B, and Llama2-13B demonstrate that LED-Merging effectively reduces harmful response rates, showing a 31.4% decrease on Llama-3-8B-Instruct on HarmBench, while simultaneously preserving 95% of utility performance, such as achieving 52.39% accuracy on GSM8K.LED-Merging resolves safety-utility conflicts and provides a lightweight, training-free paradigm for constructing reliable multi-task LLMs.Code is available at https://github.com/MqLeet/LED-Merging
+> Fine-tuning pre-trained Large Language Models (LLMs) for specialized tasks incurs substantial computational and data costs. While model merging offers a training-free solution to integrate multiple task-specific models, existing methods suffer from safety-utility conflicts where enhanced general capabilities degrade safety safeguards. We identify two root causes: neuron misidentification due to simplistic parameter magnitude-based selection, and cross-task neuron interference during merging.To address these challenges, we propose LED-Merging, a three-stage framework that Locates task-specific neurons via gradient-based attribution, dynamically Elects critical neurons through multi-model importance fusion, and Disjoints conflicting updates through parameter isolation.Extensive experiments on Llama-3-8B, Mistral-7B, and Llama2-13B demonstrate that LED-Merging effectively reduces harmful response rates, showing a 31.4% decrease on Llama-3-8B-Instruct on HarmBench, while simultaneously preserving 95% of utility performance, such as achieving 52.39% accuracy on GSM8K.LED-Merging resolves safety-utility conflicts and provides a lightweight, training-free paradigm for constructing reliable multi-task LLMs.Code is available at https://github.com/MqLeet/LED-Merging
 
 **摘要(中文)**:
 > 针对专门任务微调预训练的大型语言模型 (LLM) 会产生大量的计算和数据成本。虽然模型合并提供了一种无需培训的解决方案来集成多个特定于任务的模型，但现有方法会遇到安全与实用冲突的问题，其中增强的通用功能会降低安全保障。我们确定了两个根本原因：由于简单化的基于参数大小的选择而导致的神经元错误识别，以及合并过程中的跨任务神经元干扰。为了解决这些挑战，我们提出了 LED-Merging，这是一个三阶段框架，通过基于梯度的归因来定位任务特定神经元，通过多模型重要性融合动态地选择关键神经元，并通过参数隔离来分离冲突的更新。在 Llama-3-8B、Mistral-7B 和Llama2-13B 证明 LED-Merging 有效降低了有害响应率，在 HarmBench 上显示比 Llama-3-8B-Instruct 降低了 31.4%，同时保留了 95% 的实用性能，例如在 GSM8K 上实现 52.39% 的准确度。LED-Merging 解决了安全与实用冲突，并为构建可靠的多任务 LLM 提供了一种轻量级、免培训的范例。代码可在以下网址获取： https://github.com/MqLeet/LED-Merging
@@ -19506,7 +19506,7 @@
 
 ---
 
-## 1219. Look Both Ways and No Sink: ConvertingLLMs into Text Encoders without Training
+## 1219. Look Both Ways and No Sink: Converting LLMs into Text Encoders without Training
 
 **类别**: `主会-长文`
 
@@ -19554,7 +19554,7 @@
 
 ---
 
-## 1222. MobiLoRA: AcceleratingLoRA-basedLLMInference on Mobile Devices via Context-awareKVCache Optimization
+## 1222. MobiLoRA: Accelerating LoRA-based LLM Inference on Mobile Devices via Context-aware KV Cache Optimization
 
 **类别**: `主会-长文`
 
@@ -19570,7 +19570,7 @@
 
 ---
 
-## 1223. AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-PerformanceLLM-Based Multi-Agent Collaboration
+## 1223. AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration
 
 **类别**: `主会-长文`
 
@@ -19579,14 +19579,14 @@
 **ID**: 2025.acl-long.1170
 
 **摘要(英文)**:
-> Multi-agent systems (MAS) based on large language models (LLMs) have demonstrated significant potential in collaborative problem-solving. However, they still face substantial challenges of low communication efficiency and suboptimal task performance, making the careful design of the agents’ communication topologies particularly important. Inspired by the management theory that roles in an efficient team are often dynamically adjusted, we proposeAgentDropout, which identifies redundant agents and communication across different communication rounds by optimizing the adjacency matrices of the communication graphs and eliminates them to enhance both token efficiency and task performance. Compared to state-of-the-art methods, AgentDropout achieves an average reduction of 21.6% in prompt token consumption and 18.4% in completion token consumption, along with a performance improvement of 1.14 on the tasks. Furthermore, the extended experiments demonstrate that AgentDropout achieves notable domain transferability and structure robustness, revealing its reliability and effectiveness. We release our code at https://github.com/wangzx1219/AgentDropout.
+> Multi-agent systems (MAS) based on large language models (LLMs) have demonstrated significant potential in collaborative problem-solving. However, they still face substantial challenges of low communication efficiency and suboptimal task performance, making the careful design of the agents’ communication topologies particularly important. Inspired by the management theory that roles in an efficient team are often dynamically adjusted, we propose AgentDropout, which identifies redundant agents and communication across different communication rounds by optimizing the adjacency matrices of the communication graphs and eliminates them to enhance both token efficiency and task performance. Compared to state-of-the-art methods, AgentDropout achieves an average reduction of 21.6% in prompt token consumption and 18.4% in completion token consumption, along with a performance improvement of 1.14 on the tasks. Furthermore, the extended experiments demonstrate that AgentDropout achieves notable domain transferability and structure robustness, revealing its reliability and effectiveness. We release our code at https://github.com/wangzx1219/AgentDropout.
 
 **摘要(中文)**:
 > 基于大语言模型 (LLM) 的多智能体系统 (MAS) 在协作解决问题方面表现出了巨大的潜力。然而，它们仍然面临通信效率低和任务性能欠佳的巨大挑战，这使得智能体通信拓扑的精心设计显得尤为重要。受高效团队中的角色经常动态调整的管理理论的启发，我们提出了AgentDropout，它通过优化通信图的邻接矩阵来识别不同通信轮次中的冗余代理和通信，并将其消除，以提高令牌效率和任务性能。与最先进的方法相比，AgentDropout 的提示令牌消耗平均减少了 21.6%，完成令牌消耗平均减少了 18.4%，任务性能提高了 1.14。此外，扩展实验表明 AgentDropout 实现了显着的域可转移性和结构鲁棒性，揭示了其可靠性和有效性。我们在 https://github.com/wangzx1219/AgentDropout 发布了我们的代码。
 
 ---
 
-## 1224. ChemActor: Enhancing Automated Extraction of Chemical Synthesis Actions withLLM-Generated Data
+## 1224. ChemActor: Enhancing Automated Extraction of Chemical Synthesis Actions with LLM-Generated Data
 
 **类别**: `主会-长文`
 
@@ -19595,7 +19595,7 @@
 **ID**: 2025.acl-long.1183
 
 **摘要(英文)**:
-> With the increasing interest in robotic synthesis in the context of organic chemistry, the automated extraction of chemical procedures from literature is critical. However, this task remains challenging due to the inherent ambiguity of chemical language and the high cost of human annotation required for developing reliable computer-aided extraction protocols. Here, we presentChemActor, a fully fine-tuned large language model (LLM), as a chemical executor to convert between unstructured experimental procedures and structured action sequences. We propose a sequential LLM-generated data framework to address the challenges of insufficient and low-quality annotated data. This framework integrates a data selection module that selects data based on distribution divergence, with a general-purpose LLM, to generate machine-executable actions from a single molecule input. Additionally, we introduce a novel multi-round LLMs circle review metric, which reflects the model’s advanced understanding of chemical experimental procedures. Extensive experiments on reaction-to-description (R2D) and description-to-action (D2A) tasks demonstrate that ChemActor, augmented by LLM-generated data, achieves state-of-the-art performance, outperforming the baseline model by 10%. The code is available at: https://github.com/Zhanghahah/ChemActor.
+> With the increasing interest in robotic synthesis in the context of organic chemistry, the automated extraction of chemical procedures from literature is critical. However, this task remains challenging due to the inherent ambiguity of chemical language and the high cost of human annotation required for developing reliable computer-aided extraction protocols. Here, we present ChemActor, a fully fine-tuned large language model (LLM), as a chemical executor to convert between unstructured experimental procedures and structured action sequences. We propose a sequential LLM-generated data framework to address the challenges of insufficient and low-quality annotated data. This framework integrates a data selection module that selects data based on distribution divergence, with a general-purpose LLM, to generate machine-executable actions from a single molecule input. Additionally, we introduce a novel multi-round LLMs circle review metric, which reflects the model’s advanced understanding of chemical experimental procedures. Extensive experiments on reaction-to-description (R2D) and description-to-action (D2A) tasks demonstrate that ChemActor, augmented by LLM-generated data, achieves state-of-the-art performance, outperforming the baseline model by 10%. The code is available at: https://github.com/Zhanghahah/ChemActor.
 
 **摘要(中文)**:
 > 随着有机化学背景下对机器人合成的兴趣日益浓厚，从文献中自动提取化学程序至关重要。然而，由于化学语言固有的模糊性以及开发可靠的计算机辅助提取协议所需的人工注释成本高昂，这项任务仍然具有挑战性。在这里，我们提出了 ChemActor，一个完全微调的大语言模型（LLM），作为化学执行器在非结构化实验程序和结构化动作序列之间进行转换。我们提出了一个由 LLM 生成的连续数据框架，以解决注释数据不足和低质量的挑战。该框架集成了一个数据选择模块，该模块根据分布差异选择数据，并具有通用 LLM，以从单个分子输入生成机器可执行的操作。此外，我们引入了一种新颖的多轮大语言模型循环评审指标，反映了该模型对化学实验程序的高级理解。对反应到描述 (R2D) 和描述到行动 (D2A) 任务的大量实验表明，ChemActor 在 LLM 生成的数据的增强下，实现了最先进的性能，比基线模型高出 10%。代码位于：https://github.com/Zhanghahah/ChemActor。
@@ -19627,7 +19627,7 @@
 **ID**: 2025.acl-long.1199
 
 **摘要(英文)**:
-> Large language models (LLMs) are known to suffer from severe hallucination issues. One of the main causes lies in the knowledge misalignment between the pre-training stage and the supervised fine-tuning stage. The unfamiliar knowledge encountered during fine-tuning may encourage LLMs to generate facts that are not grounded in parametric knowledge. To address this, we propose Seal, a novel training objective with an abstention mechanism, in which the model learns to selectively reject tokens that misalign with the desired knowledge distribution via a special[REJ]token. This allows the model the option of acknowledging the insufficiency of knowledge rather than blindly assigning high probability to all ground-truth answers. We further propose a regularized decoding objective that penalizes uncertain predictions during inference by using the[REJ]probability learned during training. Extensive experiments on six short-form and long-form QA datasets with three LLMs of different sizes demonstrate that our method effectively alleviates hallucinations caused by knowledge misalignment. Further analysis highlights the adaptations of our method in answer refusal scenarios and its ability to effectively maintain the model’s instruction-following capabilities.
+> Large language models (LLMs) are known to suffer from severe hallucination issues. One of the main causes lies in the knowledge misalignment between the pre-training stage and the supervised fine-tuning stage. The unfamiliar knowledge encountered during fine-tuning may encourage LLMs to generate facts that are not grounded in parametric knowledge. To address this, we propose Seal, a novel training objective with an abstention mechanism, in which the model learns to selectively reject tokens that misalign with the desired knowledge distribution via a special [REJ] token. This allows the model the option of acknowledging the insufficiency of knowledge rather than blindly assigning high probability to all ground-truth answers. We further propose a regularized decoding objective that penalizes uncertain predictions during inference by using the [REJ] probability learned during training. Extensive experiments on six short-form and long-form QA datasets with three LLMs of different sizes demonstrate that our method effectively alleviates hallucinations caused by knowledge misalignment. Further analysis highlights the adaptations of our method in answer refusal scenarios and its ability to effectively maintain the model’s instruction-following capabilities.
 
 **摘要(中文)**:
 > 众所周知，大型语言模型（LLM）存在严重的幻觉问题。主要原因之一在于预训练阶段和监督微调阶段之间的知识错位。微调过程中遇到的不熟悉的知识可能会鼓励大语言模型生成不以参数知识为基础的事实。为了解决这个问题，我们提出了 Seal，这是一种具有弃权机制的新颖训练目标，其中模型学习通过特殊的 [REJ] 令牌有选择地拒绝与所需知识分布不一致的令牌。这使得模型可以选择承认知识的不足，而不是盲目地为所有真实答案分配高概率。我们进一步提出了一个正则化解码目标，通过使用训练期间学到的[REJ]概率来惩罚推理过程中的不确定预测。对三个不同规模的大语言模型的六个短格式和长格式的 QA 数据集进行的广泛实验表明，我们的方法有效地减轻了由知识错位引起的幻觉。进一步的分析强调了我们的方法在拒绝回答场景中的适应性及其有效维持模型指令跟踪能力的能力。
@@ -19643,7 +19643,7 @@
 **ID**: 2025.acl-long.1207
 
 **摘要(英文)**:
-> Safety concerns in large language models (LLMs) have gained significant attention due to their exposure to potentially harmful data during pre-training. In this paper, we identify a new safety vulnerability in LLMs: their susceptibility tonatural distribution shiftsbetween attack prompts and original toxic prompts, where seemingly benign prompts, semantically related to harmful content, can bypass safety mechanisms. To explore this issue, we introduce a novel attack method,ActorBreaker, which identifies actors related to toxic prompts within pre-training distribution to craft multi-turn prompts that gradually lead LLMs to reveal unsafe content. ActorBreaker is grounded in Latour’s actor-network theory, encompassing both human and non-human actors to capture a broader range of vulnerabilities. Our experimental results demonstrate that ActorBreaker outperforms existing attack methods in terms of diversity, effectiveness, and efficiency across aligned LLMs. To address this vulnerability, we propose expanding safety training to cover a broader semantic space of toxic content. We thus construct a multi-turn safety dataset using ActorBreaker. Fine-tuning models on our dataset shows significant improvements in robustness, though with some trade-offs in utility. Code is available at https://github.com/AI45Lab/ActorAttack.
+> Safety concerns in large language models (LLMs) have gained significant attention due to their exposure to potentially harmful data during pre-training. In this paper, we identify a new safety vulnerability in LLMs: their susceptibility to natural distribution shifts between attack prompts and original toxic prompts, where seemingly benign prompts, semantically related to harmful content, can bypass safety mechanisms. To explore this issue, we introduce a novel attack method, ActorBreaker, which identifies actors related to toxic prompts within pre-training distribution to craft multi-turn prompts that gradually lead LLMs to reveal unsafe content. ActorBreaker is grounded in Latour’s actor-network theory, encompassing both human and non-human actors to capture a broader range of vulnerabilities. Our experimental results demonstrate that ActorBreaker outperforms existing attack methods in terms of diversity, effectiveness, and efficiency across aligned LLMs. To address this vulnerability, we propose expanding safety training to cover a broader semantic space of toxic content. We thus construct a multi-turn safety dataset using ActorBreaker. Fine-tuning models on our dataset shows significant improvements in robustness, though with some trade-offs in utility. Code is available at https://github.com/AI45Lab/ActorAttack.
 
 **摘要(中文)**:
 > 由于大型语言模型 (LLM) 在预训练期间接触到潜在有害数据，因此其安全问题引起了广泛关注。在本文中，我们发现了 LLM 中的一个新的安全漏洞：它们对自然分布的敏感性在攻击提示和原始有毒提示之间变化，其中看似良性的提示，在语义上与有害内容相关，可以绕过安全机制。为了探讨这个问题，我们引入了一种新颖的攻击方法，ActorBreaker，该方法识别与预训练分布中的有毒提示相关的参与者，以制作多轮提示，逐渐导致大语言模型揭示不安全内容。 ActorBreaker 基于 Latour 的参与者网络理论，涵盖人类和非人类参与者，以捕获更广泛的漏洞。我们的实验结果表明，ActorBreaker 在跨对齐的 LLM 的多样性、有效性和效率方面优于现有的攻击方法。为了解决这一漏洞，我们建议扩大安全培训范围，以涵盖更广泛的有毒内容语义空间。因此，我们使用 ActorBreaker 构建了一个多回合安全数据集。在我们的数据集上微调模型显示出鲁棒性的显着提高，尽管在效用方面存在一些权衡。代码可在 https://github.com/AI45Lab/ActorAttack 获取。
@@ -19659,7 +19659,7 @@
 **ID**: 2025.acl-long.1232
 
 **摘要(英文)**:
-> We introduce the concept of theself-referencing causal cycle(abbreviatedReCall)—a mechanism that enables large language models (LLMs) to bypass the limitations of unidirectional causality, which underlies a phenomenon known as thereversal curse. When an LLM is prompted with sequential data, it often fails to recall preceding context. For example, when we ask an LLM to recall the line preceding “O say does that star-spangled banner yet wave” in the U.S. National Anthem, it often fails to correctly return “Gave proof through the night that our flag was still there”—this is due to the reversal curse. It occurs because language models such as ChatGPT and Llama generate text based on preceding tokens, requiring facts to be learned and reproduced in a consistent token order. While the reversal curse is often viewed as a limitation, we offer evidence of an alternative view: it is not always an obstacle in practice. We find thatReCallis driven by what we designate ascycle tokens—sequences that connect different parts of the training data, enabling recall of preceding tokens from succeeding ones. Through rigorous probabilistic formalization and controlled experiments, we demonstrate how the cycles they induce influence a model’s ability to reproduce information. To facilitate reproducibility, we provide our code and experimental details at https://anonymous.4open.science/r/remember-B0B8/.
+> We introduce the concept of the self-referencing causal cycle (abbreviated ReCall )—a mechanism that enables large language models (LLMs) to bypass the limitations of unidirectional causality, which underlies a phenomenon known as the reversal curse. When an LLM is prompted with sequential data, it often fails to recall preceding context. For example, when we ask an LLM to recall the line preceding “O say does that star-spangled banner yet wave” in the U.S. National Anthem, it often fails to correctly return “Gave proof through the night that our flag was still there”—this is due to the reversal curse. It occurs because language models such as ChatGPT and Llama generate text based on preceding tokens, requiring facts to be learned and reproduced in a consistent token order. While the reversal curse is often viewed as a limitation, we offer evidence of an alternative view: it is not always an obstacle in practice. We find that ReCall is driven by what we designate as cycle tokens—sequences that connect different parts of the training data, enabling recall of preceding tokens from succeeding ones. Through rigorous probabilistic formalization and controlled experiments, we demonstrate how the cycles they induce influence a model’s ability to reproduce information. To facilitate reproducibility, we provide our code and experimental details at https://anonymous.4open.science/r/remember-B0B8/.
 
 **摘要(中文)**:
 > 我们引入了自引用因果循环（缩写ReCall）的概念，这种机制使大型语言模型（LLM）能够绕过单向因果关系的限制，这是一种称为反转诅咒的现象的基础。当大语言模型被提示提供顺序数据时，它通常无法回忆起前面的上下文。例如，当我们要求大语言模型回忆美国国歌中“哦，星条旗永不落”之前的那句台词时，它常常无法正确返回“整夜证明我们的旗帜仍然存在”——这是由于逆转诅咒。发生这种情况是因为 ChatGPT 和 Llama 等语言模型根据前面的标记生成文本，需要以一致的标记顺序学习和再现事实。虽然逆转诅咒通常被视为一种限制，但我们提供了另一种观点的证据：它并不总是实践中的障碍。我们发现，ReCall 是由我们指定的循环标记驱动的，该序列连接训练数据的不同部分，从而能够从后续标记中召回前面的标记。通过严格的概率形式化和受控实验，我们演示了它们引起的循环如何影响模型再现信息的能力。为了促进可重复性，我们在 https://anonymous.4open.science/r/remember-B0B8/ 上提供了我们的代码和实验详细信息。
@@ -19682,7 +19682,7 @@
 
 ---
 
-## 1230. Personal Travel Solver: A Preference-DrivenLLM-Solver System for Travel Planning
+## 1230. Personal Travel Solver: A Preference-Driven LLM-Solver System for Travel Planning
 
 **类别**: `主会-长文`
 
@@ -19714,7 +19714,7 @@
 
 ---
 
-## 1232. Mixture of Small and Large Models forChinese Spelling Check
+## 1232. Mixture of Small and Large Models for Chinese Spelling Check
 
 **类别**: `主会-长文`
 
@@ -19746,7 +19746,7 @@
 
 ---
 
-## 1234. Unveiling the Potential ofBERT-family: A New Recipe for Building Scalable, General and Competitive Large Language Models
+## 1234. Unveiling the Potential of BERT-family: A New Recipe for Building Scalable, General and Competitive Large Language Models
 
 **类别**: `主会-长文`
 
@@ -19762,7 +19762,7 @@
 
 ---
 
-## 1235. A Theory of Response Sampling inLLMs: Part Descriptive and Part Prescriptive
+## 1235. A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive
 
 **类别**: `主会-长文`
 
@@ -19803,7 +19803,7 @@
 **ID**: 2025.acl-long.1525
 
 **摘要(英文)**:
-> Speculative decoding (SD) is a promising method for accelerating the decoding process of Large Language Models (LLMs). The efficiency of SD primarily hinges on the consistency between the draft model and the verify model. However, existing drafting approaches typically require additional modules to be trained, which can be challenging to implement and ensure compatibility across various LLMs. In this paper, we propose CLaSp, an in-context layer-skipping strategy for self-speculative decoding. Unlike prior methods, CLaSp does not require additional drafting modules or extra training. Instead, it employs a plug-and-play mechanism by skipping intermediate layers of the verify model to construct a compressed draft model. Specifically, we develop a dynamic programming algorithm that optimizes the layer-skipping process by leveraging the complete hidden states from the last verification stage as an objective. This enables CLaSp to dynamically adjust its layer-skipping strategy after each verification stage, without relying on pre-optimized sets of skipped layers. Experimental results across diverse downstream tasks demonstrate that CLaSp achieves a speedup of1.3× ∼ 1.7×on LLaMA3 series models without altering the original distribution of the generated text.
+> Speculative decoding (SD) is a promising method for accelerating the decoding process of Large Language Models (LLMs). The efficiency of SD primarily hinges on the consistency between the draft model and the verify model. However, existing drafting approaches typically require additional modules to be trained, which can be challenging to implement and ensure compatibility across various LLMs. In this paper, we propose CLaSp, an in-context layer-skipping strategy for self-speculative decoding. Unlike prior methods, CLaSp does not require additional drafting modules or extra training. Instead, it employs a plug-and-play mechanism by skipping intermediate layers of the verify model to construct a compressed draft model. Specifically, we develop a dynamic programming algorithm that optimizes the layer-skipping process by leveraging the complete hidden states from the last verification stage as an objective. This enables CLaSp to dynamically adjust its layer-skipping strategy after each verification stage, without relying on pre-optimized sets of skipped layers. Experimental results across diverse downstream tasks demonstrate that CLaSp achieves a speedup of 1.3× ∼ 1.7× on LLaMA3 series models without altering the original distribution of the generated text.
 
 **摘要(中文)**:
 > 推测解码（SD）是一种有前途的加速大型语言模型（LLM）解码过程的方法。 SD的效率主要取决于草稿模型和验证模型之间的一致性。然而，现有的起草方法通常需要培训额外的模块，这在实施和确保各种大语言模型之间的兼容性方面可能具有挑战性。在本文中，我们提出了 CLaSp，一种用于自推测解码的上下文跳层策略。与之前的方法不同，CLaSp 不需要额外的绘图模块或额外的培训。相反，它采用即插即用机制，跳过验证模型的中间层来构建压缩草稿模型。具体来说，我们开发了一种动态编程算法，通过利用最后验证阶段的完整隐藏状态作为目标来优化跳层过程。这使得 CLaSp 能够在每个验证阶段后动态调整其跳层策略，而无需依赖预先优化的跳层集。不同下游任务的实验结果表明，CLaSp 在 LLaMA3 系列模型上实现了 1.3×∼1.7×的加速，而无需改变生成文本的原始分布。
@@ -19842,7 +19842,7 @@
 
 ---
 
-## 1240. Towards Economical Inference: EnablingDeepSeek’s Multi-Head Latent Attention in Any Transformer-basedLLMs
+## 1240. Towards Economical Inference: Enabling DeepSeek’s Multi-Head Latent Attention in Any Transformer-based LLMs
 
 **类别**: `主会-长文`
 
@@ -19906,7 +19906,7 @@
 
 ---
 
-## 1244. Multi-Programming Language Sandbox forLLMs
+## 1244. Multi-Programming Language Sandbox for LLMs
 
 **类别**: `系统演示`
 
@@ -19954,7 +19954,7 @@
 
 ---
 
-## 1247. When Will the Tokens End? Graph-Based Forecasting forLLMs Output Length
+## 1247. When Will the Tokens End? Graph-Based Forecasting for LLMs Output Length
 
 **类别**: `学生研讨会`
 
@@ -19963,7 +19963,7 @@
 **ID**: 2025.acl-srw.61
 
 **摘要(英文)**:
-> Large Language Models (LLMs) are typically trained to predict the next token in a sequence. However, their internal representations often encode signals that go beyond immediate next-token prediction. In this work, we investigate whether these hidden states also carry information about the remaining length of the generated output—an implicit form of foresight (CITATION). We formulate this as a regression problem where, at generation stept, the target is the number of remaining tokensyt= T - t, withTas the total output length.We propose two approaches: (1) an aggregation-based model that combines hidden states from multiple transformer layersℓ ∈ {8, …, 15}using element-wise operations such as mean or sum, and (2) aLayerwise Graph Regressorthat treats layerwise hidden states as nodes in a fully connected graph and applies a Graph Neural Network (GNN) to predictyt. Both models operate on frozen LLM embeddings without requiring end-to-end fine-tuning.Accurately estimating remaining output length has both theoretical and practical implications. From an interpretability standpoint, it suggests that LLMs internally track their generation progress. From a systems perspective, it enables optimizations such as output-length-aware scheduling (CITATION). Our graph-based model achieves state-of-the-art performance on the Alpaca dataset using LLaMA-3-8B-Instruct, reducing normalized mean absolute error (NMAE) by over 50% in short-output scenarios.
+> Large Language Models (LLMs) are typically trained to predict the next token in a sequence. However, their internal representations often encode signals that go beyond immediate next-token prediction. In this work, we investigate whether these hidden states also carry information about the remaining length of the generated output—an implicit form of foresight (CITATION). We formulate this as a regression problem where, at generation step t, the target is the number of remaining tokens yt = T - t, with T as the total output length.We propose two approaches: (1) an aggregation-based model that combines hidden states from multiple transformer layers ℓ ∈ {8, …, 15} using element-wise operations such as mean or sum, and (2) a Layerwise Graph Regressor that treats layerwise hidden states as nodes in a fully connected graph and applies a Graph Neural Network (GNN) to predict yt. Both models operate on frozen LLM embeddings without requiring end-to-end fine-tuning.Accurately estimating remaining output length has both theoretical and practical implications. From an interpretability standpoint, it suggests that LLMs internally track their generation progress. From a systems perspective, it enables optimizations such as output-length-aware scheduling (CITATION). Our graph-based model achieves state-of-the-art performance on the Alpaca dataset using LLaMA-3-8B-Instruct, reducing normalized mean absolute error (NMAE) by over 50% in short-output scenarios.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 通常经过训练来预测序列中的下一个标记。然而，它们的内部表示通常编码超出直接下一个令牌预测的信号。在这项工作中，我们研究这些隐藏状态是否还携带有关生成输出的剩余长度的信息——一种隐式的预见形式（CITATION）。我们将其表述为一个回归问题，其中，在生成步骤t，目标是剩余标记的数量syt = T - t，Ta为总输出长度。我们提出两种方法：（1）基于聚合的模型，使用均值或总和等逐元素操作组合来自多个变换器层ℓ ∈ {8，...，15}的隐藏状态，以及（2）分层图回归器，将分层隐藏状态视为完全连接图中的节点并应用图神经网络 (GNN) 进行预测。两种模型都在冻结的 LLM 嵌入上运行，无需端到端微调。准确估计剩余输出长度具有理论和实践意义。从可解释性的角度来看，它建议大语言模型在内部跟踪他们的生成进度。从系统角度来看，它可以实现输出长度感知调度（CITATION）等优化。我们的基于图的模型使用 LLaMA-3-8B-Instruct 在 Alpaca 数据集上实现了最先进的性能，在短输出场景中将归一化平均绝对误差 (NMAE) 降低了 50% 以上。
@@ -19995,14 +19995,14 @@
 **ID**: 2025.acl-industry.32
 
 **摘要(英文)**:
-> The pretraining of code LLMs typically begins with general data and progresses to domain-specific data through sequential stages. In the latter stages, a challenging issue is that the data of a target domain can be limited in size, and conventional approach of increasing the number of epochs does not lead to a performance gain. In this paper, we propose a novel packing method, which is extracting overlapping contexts from the training data using variable-length stride. Our method can mitigate the data-scarcity issue by providing more diverse and abundant examples of next token prediction than non-overlapping contexts. While the training time of our approach is increased proportionally to the amount of augmented examples, we present space-efficient implementations to store overlapping contexts. Extensive experiments with real datasets show that our approach outperforms the conventional approach of controlling the number of epochs in terms of the pass@krate.
+> The pretraining of code LLMs typically begins with general data and progresses to domain-specific data through sequential stages. In the latter stages, a challenging issue is that the data of a target domain can be limited in size, and conventional approach of increasing the number of epochs does not lead to a performance gain. In this paper, we propose a novel packing method, which is extracting overlapping contexts from the training data using variable-length stride. Our method can mitigate the data-scarcity issue by providing more diverse and abundant examples of next token prediction than non-overlapping contexts. While the training time of our approach is increased proportionally to the amount of augmented examples, we present space-efficient implementations to store overlapping contexts. Extensive experiments with real datasets show that our approach outperforms the conventional approach of controlling the number of epochs in terms of the pass@k rate.
 
 **摘要(中文)**:
 > 代码 LLM 的预训练通常从一般数据开始，并通过连续阶段进展到特定领域的数据。在后期阶段，一个具有挑战性的问题是目标域的数据大小可能受到限制，并且增加纪元数量的传统方法不会带来性能增益。在本文中，我们提出了一种新颖的打包方法，该方法使用可变长度步幅从训练数据中提取重叠上下文。我们的方法可以通过提供比非重叠上下文更多样化和更丰富的下一个令牌预测示例来缓解数据稀缺问题。虽然我们方法的训练时间与增强示例的数量成比例增加，但我们提出了节省空间的实现来存储重叠的上下文。对真实数据集的大量实验表明，我们的方法在 pass@krate 方面优于控制 epoch 数量的传统方法。
 
 ---
 
-## 1250. AIDE: Attribute-GuidedMultI-Hop Data Expansion for Data Scarcity in Task-Specific Fine-tuning
+## 1250. AIDE: Attribute-Guided MultI-Hop Data Expansion for Data Scarcity in Task-Specific Fine-tuning
 
 **类别**: `工业Track`
 
@@ -20018,7 +20018,7 @@
 
 ---
 
-## 1251. A Parallelized Framework for Simulating Large-ScaleLLMAgents with Realistic Environments and Interactions
+## 1251. A Parallelized Framework for Simulating Large-Scale LLM Agents with Realistic Environments and Interactions
 
 **类别**: `工业Track`
 
@@ -20034,7 +20034,7 @@
 
 ---
 
-## 1252. BayesKD:Bayesian Knowledge Distillation for CompactLLMs in Constrained Fine-tuning Scenarios
+## 1252. BayesKD: Bayesian Knowledge Distillation for Compact LLMs in Constrained Fine-tuning Scenarios
 
 **类别**: `Findings`
 
@@ -20066,7 +20066,7 @@
 
 ---
 
-## 1254. Profiling News Media for Factuality and Bias UsingLLMs and the Fact-Checking Methodology of Human Experts
+## 1254. Profiling News Media for Factuality and Bias Using LLMs and the Fact-Checking Methodology of Human Experts
 
 **类别**: `Findings`
 
@@ -20098,7 +20098,7 @@
 
 ---
 
-## 1256. Anchored Answers: Unravelling Positional Bias inGPT-2’s Multiple-Choice Questions
+## 1256. Anchored Answers: Unravelling Positional Bias in GPT-2’s Multiple-Choice Questions
 
 **类别**: `Findings`
 
@@ -20114,7 +20114,7 @@
 
 ---
 
-## 1257. Training Long-ContextLLMs Efficiently via Chunk-wise Optimization
+## 1257. Training Long-Context LLMs Efficiently via Chunk-wise Optimization
 
 **类别**: `Findings`
 
@@ -20155,7 +20155,7 @@
 **ID**: 2025.findings-acl.224
 
 **摘要(英文)**:
-> Large Language Models (LLMs) pruning seeks to remove unimportant weights for inference speedup with minimal accuracy impact. However, existing methods often suffer from accuracy degradation without full-model sparsity-aware fine-tuning. This paper presents Wanda++, a novel pruning framework that outperforms the state-of-the-art methods by utilizing decoder-block-levelregionalgradients. Specifically, Wanda++ improves the pruning score with regional gradients for the first time and proposes an efficient regional optimization method to minimize pruning-induced output discrepancies between the dense and sparse decoder output. Notably, Wanda++ improves perplexity by up to 32% over Wanda in the language modeling task and generalizes effectively to downstream tasks. Moreover, despite updating weights with regional optimization, Wanda++ remains orthogonal to sparsity-aware fine-tuning, further reducing perplexity with LoRA in great extend. Our approach is lightweight, pruning a 7B LLaMA model in under 10 minutes on a single H100 GPU.
+> Large Language Models (LLMs) pruning seeks to remove unimportant weights for inference speedup with minimal accuracy impact. However, existing methods often suffer from accuracy degradation without full-model sparsity-aware fine-tuning. This paper presents Wanda++, a novel pruning framework that outperforms the state-of-the-art methods by utilizing decoder-block-level regional gradients. Specifically, Wanda++ improves the pruning score with regional gradients for the first time and proposes an efficient regional optimization method to minimize pruning-induced output discrepancies between the dense and sparse decoder output. Notably, Wanda++ improves perplexity by up to 32% over Wanda in the language modeling task and generalizes effectively to downstream tasks. Moreover, despite updating weights with regional optimization, Wanda++ remains orthogonal to sparsity-aware fine-tuning, further reducing perplexity with LoRA in great extend. Our approach is lightweight, pruning a 7B LLaMA model in under 10 minutes on a single H100 GPU.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 修剪旨在消除不重要的权重，以加快推理速度，同时将准确性影响降至最低。然而，如果没有全模型稀疏性感知微调，现有方法常常会出现精度下降的问题。本文提出了 Wanda++，这是一种新颖的修剪框架，它通过利用解码器块级区域梯度来超越最先进的方法。具体来说，Wanda++首次利用区域梯度提高了剪枝分数，并提出了一种有效的区域优化方法，以最小化剪枝引起的密集和稀疏解码器输出之间的输出差异。值得注意的是，Wanda++ 在语言建模任务中比 Wanda 提高了高达 32% 的复杂度，并有效推广到下游任务。此外，尽管通过区域优化更新权重，Wanda++ 仍然与稀疏感知微调正交，进一步在很大程度上减少了 LoRA 的困惑。我们的方法是轻量级的，在单个 H100 GPU 上可以在 10 分钟内修剪 7B LLaMA 模型。
@@ -20171,7 +20171,7 @@
 **ID**: 2025.findings-acl.251
 
 **摘要(英文)**:
-> Understanding how feature representations evolve across layers in large language models (LLMs) is key to improving their interpretability and robustness. While recent studies have identified critical layers linked to specific functions or behaviors, these efforts typically rely on data-dependent analyses of fine-tuned models, limiting their use to post-hoc settings. In contrast, we introduce adata-obliviousapproach to identify intrinsic critical layers in pre-fine-tuned LLMs by analyzing representation dynamics via Centered Kernel Alignment (CKA). We show that layers with significant shifts in representation space are also those most affected during fine-tuning—a pattern that holds consistently across tasks for a given model. Our spectral analysis further reveals that these shifts are driven by changes in the top principal components, which encode semantic transitions from rationales to conclusions.We further apply these findings to two practical scenarios: efficient domain adaptation, where fine-tuning critical layers leads to greater loss reduction compared to non-critical layers; and backdoor defense, where freezing them reduces attack success rates by up to 40%.
+> Understanding how feature representations evolve across layers in large language models (LLMs) is key to improving their interpretability and robustness. While recent studies have identified critical layers linked to specific functions or behaviors, these efforts typically rely on data-dependent analyses of fine-tuned models, limiting their use to post-hoc settings. In contrast, we introduce a data-oblivious approach to identify intrinsic critical layers in pre-fine-tuned LLMs by analyzing representation dynamics via Centered Kernel Alignment (CKA). We show that layers with significant shifts in representation space are also those most affected during fine-tuning—a pattern that holds consistently across tasks for a given model. Our spectral analysis further reveals that these shifts are driven by changes in the top principal components, which encode semantic transitions from rationales to conclusions.We further apply these findings to two practical scenarios: efficient domain adaptation, where fine-tuning critical layers leads to greater loss reduction compared to non-critical layers; and backdoor defense, where freezing them reduces attack success rates by up to 40%.
 
 **摘要(中文)**:
 > 了解大型语言模型 (LLM) 中特征表示如何跨层演变是提高其可解释性和鲁棒性的关键。虽然最近的研究已经确定了与特定功能或行为相关的关键层，但这些努力通常依赖于对微调模型的数据依赖分析，从而限制了它们在事后设置中的使用。相比之下，我们引入了一种数据遗忘方法，通过中心核对齐（CKA）分析表示动态来识别预微调 LLM 中的内在关键层。我们表明，表示空间发生显着变化的层也是微调过程中受影响最大的层，这种模式在给定模型的任务中保持一致。我们的谱分析进一步揭示，这些变化是由顶级主成分的变化驱动的，这些成分编码从基本原理到结论的语义转换。我们进一步将这些发现应用于两个实际场景：高效的域适应，其中微调关键层与非关键层相比可以更大程度地减少损失；以及后门防御，冻结它们可以使攻击成功率降低高达 40%。
@@ -20187,7 +20187,7 @@
 **ID**: 2025.findings-acl.269
 
 **摘要(英文)**:
-> Large language models (LLMs) often exhibit Context Faithfulness Hallucinations, where outputs deviate from retrieved information due to incomplete context integration. Our analysis reveals a strong correlation between token-level uncertainty and hallucinations. We hypothesize that attention mechanisms inherently encode context utilization signals, supported by probing analysis. Based on these insights, we proposeDynamic Attention-Guided Context Decoding (DAGCD), a lightweight framework that leverages attention distributions and uncertainty signals in a single-pass decoding. Experiments on open-book QA datasets demonstrate DAGCD’s effectiveness, yielding significant improvements in faithfulness and robustness while preserving computational efficiency.
+> Large language models (LLMs) often exhibit Context Faithfulness Hallucinations, where outputs deviate from retrieved information due to incomplete context integration. Our analysis reveals a strong correlation between token-level uncertainty and hallucinations. We hypothesize that attention mechanisms inherently encode context utilization signals, supported by probing analysis. Based on these insights, we propose Dynamic Attention-Guided Context Decoding (DAGCD), a lightweight framework that leverages attention distributions and uncertainty signals in a single-pass decoding. Experiments on open-book QA datasets demonstrate DAGCD’s effectiveness, yielding significant improvements in faithfulness and robustness while preserving computational efficiency.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 通常会表现出上下文忠实性幻觉，即由于上下文集成不完整，输出与检索到的信息存在偏差。我们的分析揭示了代币级别的不确定性与幻觉之间存在很强的相关性。我们假设注意力机制本质上编码上下文利用信号，并得到探测分析的支持。基于这些见解，我们提出了动态注意力引导上下文解码（DAGCD），这是一种轻量级框架，在单通道解码中利用注意力分布和不确定性信号。在开卷 QA 数据集上进行的实验证明了 DAGCD 的有效性，在保持计算效率的同时，在忠实性和鲁棒性方面取得了显着的改进。
@@ -20242,7 +20242,7 @@
 
 ---
 
-## 1265. Achieving binary weight and activation forLLMs using Post-Training Quantization
+## 1265. Achieving binary weight and activation for LLMs using Post-Training Quantization
 
 **类别**: `Findings`
 
@@ -20283,7 +20283,7 @@
 **ID**: 2025.findings-acl.529
 
 **摘要(英文)**:
-> Honest alignment refers to the ability of a language model to truthfully convey its knowledge limitations by appropriately refusing to answer questions when it lacks sufficient information. Existing solutions, such as prompt engineering and fine-tuning, face limitations: the former provides only marginal improvements, while the latter struggles to enhance honesty when annotated data is scarce.To overcome the above limitations, we propose , a novel framework that enhances honesty through weak-to-strong generalization. Specifically, we train the strong LLMs under weak model supervision to improve their honesty. For the weak model, we employ a learning-to-rank strategy to train a “honest head”, which learns to select the most honest response among model’s outputs generated through beam search. For the strong LLM, we leverage the self-labeled dataset to update its parameters. Our proposal requires only minimal training data to train the weak honest model, yet achieve decent performance for labeling data. In addition, it enables the strong LLMs to have the capabilities to generalize even facing with the flawed label data. Extensive experiments show significantly boosts honest alignment in large models even with limited labeled data. Our code is available athttps://github.com/zewanfaan/WHAT_Honesty.
+> Honest alignment refers to the ability of a language model to truthfully convey its knowledge limitations by appropriately refusing to answer questions when it lacks sufficient information. Existing solutions, such as prompt engineering and fine-tuning, face limitations: the former provides only marginal improvements, while the latter struggles to enhance honesty when annotated data is scarce.To overcome the above limitations, we propose , a novel framework that enhances honesty through weak-to-strong generalization. Specifically, we train the strong LLMs under weak model supervision to improve their honesty. For the weak model, we employ a learning-to-rank strategy to train a “honest head”, which learns to select the most honest response among model’s outputs generated through beam search. For the strong LLM, we leverage the self-labeled dataset to update its parameters. Our proposal requires only minimal training data to train the weak honest model, yet achieve decent performance for labeling data. In addition, it enables the strong LLMs to have the capabilities to generalize even facing with the flawed label data. Extensive experiments show significantly boosts honest alignment in large models even with limited labeled data. Our code is available at https://github.com/zewanfaan/WHAT_Honesty.
 
 **摘要(中文)**:
 > 诚实对齐是指语言模型在缺乏足够信息时通过适当拒绝回答问题来真实传达其知识局限性的能力。现有的解决方案，例如即时工程和微调，面临局限性：前者仅提供边际改进，而后者在注释数据稀缺时难以增强诚实性。为了克服上述局限性，我们提出了一种新颖的框架，通过从弱到强的泛化来增强诚实性。具体来说，我们在弱模型监督下培训实力较强的大语言模型，以提高他们的诚实度。对于弱模型，我们采用学习排名策略来训练“诚实的头”，它学习在通过束搜索生成的模型输出中选择最诚实的响应。对于强LLM，我们利用自标记数据集来更新其参数。我们的建议只需要最少的训练数据来训练弱诚实模型，但在标记数据方面取得了不错的性能。此外，它使强大的大语言模型即使面对有缺陷的标签数据也具有泛化能力。大量的实验表明，即使标记数据有限，也能显着提高大型模型中的诚实对齐。我们的代码可在 https://github.com/zewanfaan/WHAT_Honesty 获取。
@@ -20322,7 +20322,7 @@
 
 ---
 
-## 1270. STeCa: Step-level Trajectory Calibration forLLMAgent Learning
+## 1270. STeCa: Step-level Trajectory Calibration for LLM Agent Learning
 
 **类别**: `Findings`
 
@@ -20354,7 +20354,7 @@
 
 ---
 
-## 1272. CoVE: Compressed Vocabulary Expansion Makes BetterLLM-based Recommender Systems
+## 1272. CoVE: Compressed Vocabulary Expansion Makes Better LLM-based Recommender Systems
 
 **类别**: `Findings`
 
@@ -20363,7 +20363,7 @@
 **ID**: 2025.findings-acl.651
 
 **摘要(英文)**:
-> Recommender systems play a pivotal role in providing relevant content to users. With the rapid development of large language models (LLMs), researchers have begun utilizing LLMs to build more powerful recommender systems. However, existing approaches that focus on aligning LLMs with recommendation tasks do not fully leverage their sequential information processing capabilities, leading to suboptimal performance. In this paper, we propose a novel system called compressed vocabulary expansion (CoVE). In CoVE, each item is assigned a unique ID within the expanded vocabulary. Our framework effectively capitalizes on sequence understanding abilities of LLMs, significantly enhancing their performance on recommendation tasks. Additionally, we compress the embedding layer, making CoVE practical for large-scale industrial applications. The effectiveness and performance of CoVE are demonstrated through comprehensive experiments on multiple recommendation datasets and comparisons with prior works. Our code can be found athttps://github.com/HaochenZhang717/CoVE-official-Repo.
+> Recommender systems play a pivotal role in providing relevant content to users. With the rapid development of large language models (LLMs), researchers have begun utilizing LLMs to build more powerful recommender systems. However, existing approaches that focus on aligning LLMs with recommendation tasks do not fully leverage their sequential information processing capabilities, leading to suboptimal performance. In this paper, we propose a novel system called compressed vocabulary expansion (CoVE). In CoVE, each item is assigned a unique ID within the expanded vocabulary. Our framework effectively capitalizes on sequence understanding abilities of LLMs, significantly enhancing their performance on recommendation tasks. Additionally, we compress the embedding layer, making CoVE practical for large-scale industrial applications. The effectiveness and performance of CoVE are demonstrated through comprehensive experiments on multiple recommendation datasets and comparisons with prior works. Our code can be found at https://github.com/HaochenZhang717/CoVE-official-Repo.
 
 **摘要(中文)**:
 > 推荐系统在向用户提供相关内容方面发挥着关键作用。随着大型语言模型（LLM）的快速发展，研究人员开始利用 LLM 来构建更强大的推荐系统。然而，现有的专注于将大语言模型与推荐任务结合起来的方法并没有充分利用其顺序信息处理能力，导致性能不佳。在本文中，我们提出了一种称为压缩词汇扩展（CoVE）的新颖系统。在 CoVE 中，每个项目在扩展词汇表中都分配有一个唯一的 ID。我们的框架有效地利用了大语言模型的序列理解能力，显着提高了他们在推荐任务上的表现。此外，我们压缩了嵌入层，使 CoVE 可用于大规模工业应用。通过对多个推荐数据集的综合实验以及与先前作品的比较，证明了 CoVE 的有效性和性能。我们的代码可以在 https://github.com/HaochenZhang717/CoVE-official-Repo 找到。
@@ -20386,7 +20386,7 @@
 
 ---
 
-## 1274. Craw4LLM: Efficient Web Crawling forLLMPretraining
+## 1274. Craw4LLM: Efficient Web Crawling for LLM Pretraining
 
 **类别**: `Findings`
 
@@ -20402,7 +20402,7 @@
 
 ---
 
-## 1275. Be Cautious When Merging UnfamiliarLLMs: A Phishing Model Capable of Stealing Privacy
+## 1275. Be Cautious When Merging Unfamiliar LLMs: A Phishing Model Capable of Stealing Privacy
 
 **类别**: `Findings`
 
@@ -20427,7 +20427,7 @@
 **ID**: 2025.findings-acl.725
 
 **摘要(英文)**:
-> As the market for illicit drugs remains extremely profitable, major online platforms have become direct-to-consumer intermediaries for illicit drug trafficking participants. These online activities raise significant social concerns that require immediate actions. Existing approaches to combat this challenge are generally impractical due to the scarcity of labeled samples and imbalance of classes in real-world applications. To this end, we propose a novelLargeLanguageModel-empoweredHeterogeneousGraph Prompt Learning framework for illicitDrugTrafficking detection, calledLLM-HetGDTthat leverages LLM to facilitate heterogeneous graph neural networks (HGNNs) to effectively identify minority classes, i.e., drug trafficking participants, in the class-imbalanced scenarios. Specifically, we first pre-train HGNN over a contrastive pretext task to capture the inherent node and structure information over an unlabeled drug trafficking heterogeneous graph (HG). Afterward, to alleviate the class-imbalanced issue, we leverage LLMs to augment the HG by generating high-quality synthetic user nodes in the minority classes. Then, we fine-tune the soft prompts on the augmented HG to capture the important information in the minority classes for the downstream drug trafficking detection task. To comprehensively study online illicit drug trafficking activities, we collect a new HG dataset over Twitter, called Twitter-HetDrug. Extensive experiments on this dataset demonstrate the effectiveness, efficiency, and applicability of our proposed method by comparing it with state-of-the-art baseline methods. Our source code is available at https://github.com/GraphResearcher/LLM-HetGDT.
+> As the market for illicit drugs remains extremely profitable, major online platforms have become direct-to-consumer intermediaries for illicit drug trafficking participants. These online activities raise significant social concerns that require immediate actions. Existing approaches to combat this challenge are generally impractical due to the scarcity of labeled samples and imbalance of classes in real-world applications. To this end, we propose a novel Large Language Model-empowered Heterogeneous Graph Prompt Learning framework for illicit Drug Trafficking detection, called LLM-HetGDT that leverages LLM to facilitate heterogeneous graph neural networks (HGNNs) to effectively identify minority classes, i.e., drug trafficking participants, in the class-imbalanced scenarios. Specifically, we first pre-train HGNN over a contrastive pretext task to capture the inherent node and structure information over an unlabeled drug trafficking heterogeneous graph (HG). Afterward, to alleviate the class-imbalanced issue, we leverage LLMs to augment the HG by generating high-quality synthetic user nodes in the minority classes. Then, we fine-tune the soft prompts on the augmented HG to capture the important information in the minority classes for the downstream drug trafficking detection task. To comprehensively study online illicit drug trafficking activities, we collect a new HG dataset over Twitter, called Twitter-HetDrug. Extensive experiments on this dataset demonstrate the effectiveness, efficiency, and applicability of our proposed method by comparing it with state-of-the-art baseline methods. Our source code is available at https://github.com/GraphResearcher/LLM-HetGDT.
 
 **摘要(中文)**:
 > 由于非法毒品市场仍然极其有利可图，主要在线平台已成为非法毒品贩运参与者直接面向消费者的中介机构。这些在线活动引起了重大的社会关注，需要立即采取行动。由于标记样本的稀缺以及现实应用中类别的不平衡，应对这一挑战的现有方法通常是不切实际的。为此，我们提出了一种新颖的基于大语言模型的异构图提示学习框架，用于非法毒品贩运检测，称为LLM-HetGDT，该框架利用LLM促进异构图神经网络（HGNN）在类别不平衡的场景中有效识别少数类别，即贩毒参与者。具体来说，我们首先通过对比借口任务对 HGNN 进行预训练，以捕获未标记的毒品贩运异构图 (HG) 上的固有节点和结构信息。之后，为了缓解类别不平衡问题，我们利用 LLM 通过在少数类别中生成高质量的合成用户节点来增强 HG。然后，我们对增强型 HG 上的软提示进行微调，以捕获少数类别中的重要信息，用于下游贩毒检测任务。为了全面研究在线非法贩毒活动，我们通过 Twitter 收集了一个新的 HG 数据集，称为 Twitter-HetDrug。通过与最先进的基线方法进行比较，对该数据集进行的大量实验证明了我们提出的方法的有效性、效率和适用性。我们的源代码位于 https://github.com/GraphResearcher/LLM-HetGDT。
@@ -20443,7 +20443,7 @@
 **ID**: 2025.findings-acl.726
 
 **摘要(英文)**:
-> The scaling law of Large Language Models (LLMs) reveals a power-law relationship, showing diminishing return on performance as model scale increases. While training LLMs from scratch is resource-intensive, fine-tuning a pre-trained model for specific tasks has become a practical alternative. Full fine-tuning (FFT) achieves strong performance; however, it is computationally expensive and inefficient. Parameter-efficient fine-tuning (PEFT) methods, like LoRA, have been proposed to address these challenges by freezing the pre-trained model and adding lightweight task-specific modules. LoRA, in particular, has proven effective, but its application to multi-task scenarios is limited by interference between tasks. Recent approaches, such as Mixture-of-Experts (MOE) and asymmetric LoRA, have aimed to mitigate these issues but still struggle with sample scarcity and noise interference due to their fixed structure. In response, we propose CoLA, a more flexible LoRA architecture with an efficient initialization scheme, which introduces three collaborative strategies to enhance performance by better utilizing the quantitative relationships between matricesAandB. Our experiments demonstrate the effectiveness and robustness of CoLA, outperforming existing PEFT methods, especially in low-sample scenarios. Our data and code are fully publicly available: https://github.com/zyy-2001/CoLA.
+> The scaling law of Large Language Models (LLMs) reveals a power-law relationship, showing diminishing return on performance as model scale increases. While training LLMs from scratch is resource-intensive, fine-tuning a pre-trained model for specific tasks has become a practical alternative. Full fine-tuning (FFT) achieves strong performance; however, it is computationally expensive and inefficient. Parameter-efficient fine-tuning (PEFT) methods, like LoRA, have been proposed to address these challenges by freezing the pre-trained model and adding lightweight task-specific modules. LoRA, in particular, has proven effective, but its application to multi-task scenarios is limited by interference between tasks. Recent approaches, such as Mixture-of-Experts (MOE) and asymmetric LoRA, have aimed to mitigate these issues but still struggle with sample scarcity and noise interference due to their fixed structure. In response, we propose CoLA, a more flexible LoRA architecture with an efficient initialization scheme, which introduces three collaborative strategies to enhance performance by better utilizing the quantitative relationships between matrices A and B. Our experiments demonstrate the effectiveness and robustness of CoLA, outperforming existing PEFT methods, especially in low-sample scenarios. Our data and code are fully publicly available: https://github.com/zyy-2001/CoLA.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 的缩放定律揭示了幂律关系，表明随着模型规模的增加，性能回报递减。虽然从头开始培训大语言模型需要大量资源，但针对特定任务微调预训练模型已成为一种实用的选择。全程微调（FFT）实现强劲性能；然而，它的计算成本昂贵且效率低下。人们提出了像 LoRA 这样的参数高效微调 (PEFT) 方法，通过冻结预训练模型并添加轻量级特定于任务的模块来应对这些挑战。尤其是LoRA，已被证明是有效的，但其在多任务场景中的应用受到任务之间干扰的限制。最近的方法，例如专家混合 (MOE) 和非对称 LoRA，旨在缓解这些问题，但由于其固定结构，仍然面临样本稀缺和噪声干扰的问题。为此，我们提出了 CoLA，一种更灵活的 LoRA 架构，具有高效的初始化方案，它引入了三种协作策略，通过更好地利用矩阵 A 和 B 之间的定量关系来增强性能。我们的实验证明了 CoLA 的有效性和稳健性，优于现有的 PEFT 方法，特别是在低样本场景中。我们的数据和代码完全公开：https://github.com/zyy-2001/CoLA。
@@ -20466,7 +20466,7 @@
 
 ---
 
-## 1279. AMXFP4: Taming Activation Outliers with Asymmetric Microscaling Floating-Point for 4-bitLLMInference
+## 1279. AMXFP4: Taming Activation Outliers with Asymmetric Microscaling Floating-Point for 4-bit LLM Inference
 
 **类别**: `Findings`
 
@@ -20482,7 +20482,7 @@
 
 ---
 
-## 1280. EnhancingLLMAgent Safety via Causal Influence Prompting
+## 1280. Enhancing LLM Agent Safety via Causal Influence Prompting
 
 **类别**: `Findings`
 
@@ -20514,7 +20514,7 @@
 
 ---
 
-## 1282. Word Form Matters:LLMs’ Semantic Reconstruction under Typoglycemia
+## 1282. Word Form Matters: LLMs’ Semantic Reconstruction under Typoglycemia
 
 **类别**: `Findings`
 
@@ -20523,14 +20523,14 @@
 **ID**: 2025.findings-acl.866
 
 **摘要(英文)**:
-> Human readers can efficiently comprehend scrambled words, a phenomenon known asTypoglycemia, primarily by relying on word form; if word form alone is insufficient, they further utilize contextual cues for interpretation. While advanced large language models (LLMs) exhibit similar abilities, the underlying mechanisms remain unclear. To investigate this, we conduct controlled experiments to analyze the roles of word form and contextual information in semantic reconstruction and examine LLM attention patterns. Specifically, we first proposeSemRecScore, a reliable metric to quantify the degree of semantic reconstruction, and validate its effectiveness. Using this metric, we study how word form and contextual information influence LLMs’ semantic reconstruction ability, identifyingword form as the core factorin this process. Furthermore, we analyzehowLLMs utilize word form and find that they rely on specialized attention heads to extract and process word form information, with this mechanism remaining stable across varying levels of word scrambling. This distinction between LLMs’ fixed attention patterns primarily focused on word form and human readers’ adaptive strategy in balancing word form and contextual information provides insights into enhancing LLM performance by incorporating human-like, context-aware mechanisms. Code is available on: https://github.com/Aurora-cx/TypoLLM.
+> Human readers can efficiently comprehend scrambled words, a phenomenon known as Typoglycemia, primarily by relying on word form; if word form alone is insufficient, they further utilize contextual cues for interpretation. While advanced large language models (LLMs) exhibit similar abilities, the underlying mechanisms remain unclear. To investigate this, we conduct controlled experiments to analyze the roles of word form and contextual information in semantic reconstruction and examine LLM attention patterns. Specifically, we first propose SemRecScore, a reliable metric to quantify the degree of semantic reconstruction, and validate its effectiveness. Using this metric, we study how word form and contextual information influence LLMs’ semantic reconstruction ability, identifying word form as the core factor in this process. Furthermore, we analyze how LLMs utilize word form and find that they rely on specialized attention heads to extract and process word form information, with this mechanism remaining stable across varying levels of word scrambling. This distinction between LLMs’ fixed attention patterns primarily focused on word form and human readers’ adaptive strategy in balancing word form and contextual information provides insights into enhancing LLM performance by incorporating human-like, context-aware mechanisms. Code is available on: https://github.com/Aurora-cx/TypoLLM.
 
 **摘要(中文)**:
 > 人类读者主要依靠单词形式可以有效地理解混乱的单词，这种现象被称为低血糖症。如果仅靠词形还不够，他们会进一步利用上下文线索进行解释。虽然高级大语言模型 (LLM) 表现出类似的能力，但其潜在机制仍不清楚。为了研究这一点，我们进行了对照实验来分析词形和上下文信息在语义重建中的作用，并检查大语言模型的注意力模式。具体来说，我们首先提出SemRecScore，一个量化语义重建程度的可靠指标，并验证其有效性。利用这个指标，我们研究词形和上下文信息如何影响大语言模型的语义重建能力，并将词形确定为这一过程的核心因素。此外，我们分析了大语言模型如何利用词形，发现它们依靠专门的注意力头来提取和处理词形信息，并且这种机制在不同级别的词扰乱中保持稳定。大语言模型的固定注意力模式主要集中在词形上，而人类读者在平衡词形和上下文信息方面的适应性策略之间的区别，为通过结合类人的上下文感知机制来提高大语言模型的表现提供了见解。代码位于：https://github.com/Aurora-cx/TypoLLM。
 
 ---
 
-## 1283. R.R.: UnveilingLLMTraining Privacy through Recollection and Ranking
+## 1283. R.R.: Unveiling LLM Training Privacy through Recollection and Ranking
 
 **类别**: `Findings`
 
@@ -20562,7 +20562,7 @@
 
 ---
 
-## 1285. Is a cute puyfred cute? Context-dependent form-meaning systematicity inLLMs
+## 1285. Is a cute puyfred cute? Context-dependent form-meaning systematicity in LLMs
 
 **类别**: `Findings`
 
@@ -20594,7 +20594,7 @@
 
 ---
 
-## 1287. KVPR: EfficientLLMInference withI/O-AwareKVCache Partial Recomputation
+## 1287. KVPR: Efficient LLM Inference with I/O-Aware KV Cache Partial Recomputation
 
 **类别**: `Findings`
 
@@ -20610,7 +20610,7 @@
 
 ---
 
-## 1288. Exploring Layer-wise Representations ofEnglish andChinese Homonymy in Pre-trained Language Models
+## 1288. Exploring Layer-wise Representations of English and Chinese Homonymy in Pre-trained Language Models
 
 **类别**: `Findings`
 
@@ -20658,7 +20658,7 @@
 
 ---
 
-## 1291. UnlockingLLMs’ Self-Improvement Capacity with Autonomous Learning for Domain Adaptation
+## 1291. Unlocking LLMs’ Self-Improvement Capacity with Autonomous Learning for Domain Adaptation
 
 **类别**: `Findings`
 
@@ -20674,7 +20674,7 @@
 
 ---
 
-## 1292. Measuring What Makes You Unique: Difference-Aware User Modeling for EnhancingLLMPersonalization
+## 1292. Measuring What Makes You Unique: Difference-Aware User Modeling for Enhancing LLM Personalization
 
 **类别**: `Findings`
 
@@ -20683,14 +20683,14 @@
 **ID**: 2025.findings-acl.1095
 
 **摘要(英文)**:
-> Personalizing Large Language Models (LLMs) has become a critical step in facilitating their widespread application to enhance individual life experiences. In pursuit of personalization, distilling key preference information from an individual’s historical data as instructional preference context to customize LLM generation has emerged as a promising direction. However, these methods face a fundamental limitation by overlooking the inter-user comparative analysis, which is essential for identifying the inter-user differences that truly shape preferences. To address this limitation, we propose Difference-aware Personalization Learning (DPL), a novel approach that emphasizes extracting inter-user differences to enhance LLM personalization. DPL strategically selects representative users for comparison and establishes a structured standard to extract meaningful, task-relevant differences for customizing LLM generation. Extensive experiments on real-world datasets demonstrate that DPL significantly enhances LLM personalization. We release our code athttps://github.com/SnowCharmQ/DPL.
+> Personalizing Large Language Models (LLMs) has become a critical step in facilitating their widespread application to enhance individual life experiences. In pursuit of personalization, distilling key preference information from an individual’s historical data as instructional preference context to customize LLM generation has emerged as a promising direction. However, these methods face a fundamental limitation by overlooking the inter-user comparative analysis, which is essential for identifying the inter-user differences that truly shape preferences. To address this limitation, we propose Difference-aware Personalization Learning (DPL), a novel approach that emphasizes extracting inter-user differences to enhance LLM personalization. DPL strategically selects representative users for comparison and establishes a structured standard to extract meaningful, task-relevant differences for customizing LLM generation. Extensive experiments on real-world datasets demonstrate that DPL significantly enhances LLM personalization. We release our code at https://github.com/SnowCharmQ/DPL.
 
 **摘要(中文)**:
 > 个性化大型语言模型（LLM）已成为促进其广泛应用以增强个人生活体验的关键一步。为了追求个性化，从个人的历史数据中提取关键偏好信息作为指导偏好背景来定制 LLM 生成已成为一个有前途的方向。然而，这些方法由于忽视了用户间比较分析而面临着根本性的限制，而用户间比较分析对于识别真正影响偏好的用户间差异至关重要。为了解决这一限制，我们提出了差异感知个性化学习（DPL），这是一种强调提取用户间差异以增强 LLM 个性化的新颖方法。 DPL 战略性地选择代表性用户进行比较，并建立结构化标准来提取有意义的、与任务相关的差异，以定制 LLM 生成。对真实世界数据集的大量实验表明，DPL 显着增强了 LLM 个性化。我们在 https://github.com/SnowCharmQ/DPL 发布了我们的代码。
 
 ---
 
-## 1293. ExplicitBayesian Inference to Uncover the Latent Themes of Large Language Models
+## 1293. Explicit Bayesian Inference to Uncover the Latent Themes of Large Language Models
 
 **类别**: `Findings`
 
@@ -20722,7 +20722,7 @@
 
 ---
 
-## 1295. Are the Values ofLLMs Structurally Aligned with Humans? A Causal Perspective
+## 1295. Are the Values of LLMs Structurally Aligned with Humans? A Causal Perspective
 
 **类别**: `Findings`
 
@@ -20754,7 +20754,7 @@
 
 ---
 
-## 1297. HATA: Trainable and Hardware-Efficient Hash-Aware Top-kAttention for Scalable Large Model Inference
+## 1297. HATA: Trainable and Hardware-Efficient Hash-Aware Top-k Attention for Scalable Large Model Inference
 
 **类别**: `Findings`
 
@@ -20763,7 +20763,7 @@
 **ID**: 2025.findings-acl.1275
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have emerged as a pivotal research area, yet the attention module remains a critical bottleneck in LLM inference, even with techniques like KVCache to mitigate redundant computations. While various top-kattention mechanisms have been proposed to accelerate LLM inference by exploiting the inherent sparsity of attention, they often struggled to strike a balance between efficiency and accuracy. In this paper, we introduce HATA (Hash-Aware Top-kAttention), a novel approach that systematically integrates low-overhead learning-to-hash techniques into the Top-kattention process. Different from the existing top-k attention methods which are devoted to seeking an absolute estimation of qk score, typically with a great cost, HATA maps queries and keys into binary hash codes, and acquires the relative qk score order with a quite low cost, which is sufficient for realizing top-k attention. Extensive experiments demonstrate that HATA achieves up to 7.2×speedup compared to vanilla full attention while maintaining model accuracy. In addition, HATA outperforms the state-of-the-art top-kattention methods in both accuracy and efficiency across multiple mainstream LLM models and diverse tasks. HATA is open source at https://github.com/gpzlx1/HATA.
+> Large Language Models (LLMs) have emerged as a pivotal research area, yet the attention module remains a critical bottleneck in LLM inference, even with techniques like KVCache to mitigate redundant computations. While various top-k attention mechanisms have been proposed to accelerate LLM inference by exploiting the inherent sparsity of attention, they often struggled to strike a balance between efficiency and accuracy. In this paper, we introduce HATA (Hash-Aware Top-k Attention), a novel approach that systematically integrates low-overhead learning-to-hash techniques into the Top-k attention process. Different from the existing top-k attention methods which are devoted to seeking an absolute estimation of qk score, typically with a great cost, HATA maps queries and keys into binary hash codes, and acquires the relative qk score order with a quite low cost, which is sufficient for realizing top-k attention. Extensive experiments demonstrate that HATA achieves up to 7.2× speedup compared to vanilla full attention while maintaining model accuracy. In addition, HATA outperforms the state-of-the-art top-k attention methods in both accuracy and efficiency across multiple mainstream LLM models and diverse tasks. HATA is open source at https://github.com/gpzlx1/HATA.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 已成为一个关键的研究领域，但即使使用 KVCache 等技术来减轻冗余计算，注意力模块仍然是 LLM 推理中的关键瓶颈。虽然人们提出了各种顶级注意力机制，通过利用注意力固有的稀疏性来加速 LLM 推理，但它们往往难以在效率和准确性之间取得平衡。在本文中，我们介绍了 HATA（哈希感知 Top-kAttention），这是一种新颖的方法，它将低开销的学习哈希技术系统地集成到 Top-kattention 过程中。与现有的top-k注意力方法致力于寻求qk分数的绝对估计（通常需要很大的成本）不同，HATA将查询和密钥映射为二进制哈希码，并以相当低的成本获取相对qk分数顺序，这足以实现top-k注意力。大量实验表明，与普通的全注意力模型相比，HATA 在保持模型准确性的同时实现了高达 7.2 倍的加速。此外，HATA 在多个主流 LLM 模型和不同任务中的准确性和效率方面均优于最先进的顶级注意力方法。 HATA 是开源的，网址为 https://github.com/gpzlx1/HATA。
@@ -20802,7 +20802,7 @@
 
 ---
 
-## 1300. ADO: Automatic Data Optimization for Inputs inLLMPrompts
+## 1300. ADO: Automatic Data Optimization for Inputs in LLM Prompts
 
 **类别**: `Findings`
 
@@ -20818,7 +20818,7 @@
 
 ---
 
-## 1301. ProcrustesGPT: CompressingLLMs with Structured Matrices and Orthogonal Transformations
+## 1301. ProcrustesGPT: Compressing LLMs with Structured Matrices and Orthogonal Transformations
 
 **类别**: `Findings`
 
@@ -20834,7 +20834,7 @@
 
 ---
 
-## 1302. AIand Climate Change Discourse: What Opinions Do Large Language Models Present?
+## 1302. AI and Climate Change Discourse: What Opinions Do Large Language Models Present?
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -20859,14 +20859,14 @@
 **ID**: 2025.fever-1.12
 
 **摘要(英文)**:
-> Automatic fact verification systems increasingly rely on large language models (LLMs). We investigate how parametric knowledge biases in these models affect fact-checking outcomes of the HerO system (baseline for FEVER-25). We examine how the system is affected by: (1) potential bias in Llama 3.1’s parametric knowledge and (2) intentionally injected bias. When prompted directly to perform fact-verification, Llama 3.1 labels nearly half the claims as “Not Enough Evidence”. Using only its parametric knowledge it is able to reach a verdict on the remaining half of the claims. In the second experiment, we prompt the model to generate supporting, refuting, or neutral fact-checking documents. These prompts significantly influence retrieval outcomes, with approximately 50% of retrieved evidence being unique to each perspective. Notably, the model sometimes refuses to generate supporting documents for claims it believes to be false, creating an inherent negative bias. Despite differences in retrieved evidence, final verdict predictions show stability across prompting strategies. The code is available at:https://github.com/eibakke/FEVER-8-Shared-Task
+> Automatic fact verification systems increasingly rely on large language models (LLMs). We investigate how parametric knowledge biases in these models affect fact-checking outcomes of the HerO system (baseline for FEVER-25). We examine how the system is affected by: (1) potential bias in Llama 3.1’s parametric knowledge and (2) intentionally injected bias. When prompted directly to perform fact-verification, Llama 3.1 labels nearly half the claims as “Not Enough Evidence”. Using only its parametric knowledge it is able to reach a verdict on the remaining half of the claims. In the second experiment, we prompt the model to generate supporting, refuting, or neutral fact-checking documents. These prompts significantly influence retrieval outcomes, with approximately 50% of retrieved evidence being unique to each perspective. Notably, the model sometimes refuses to generate supporting documents for claims it believes to be false, creating an inherent negative bias. Despite differences in retrieved evidence, final verdict predictions show stability across prompting strategies. The code is available at: https://github.com/eibakke/FEVER-8-Shared-Task
 
 **摘要(中文)**:
 > 自动事实验证系统越来越依赖大型语言模型（LLM）。我们研究这些模型中的参数知识偏差如何影响 HerO 系统的事实检查结果（FEVER-25 的基线）。我们研究了系统如何受到以下因素的影响：(1) Llama 3.1 参数知识中的潜在偏差和 (2) 故意注入的偏差。当直接提示进行事实验证时，Llama 3.1 将近一半的主张标记为“证据不足”。仅使用其参数知识，它就能够对剩余一半的索赔做出裁决。在第二个实验中，我们提示模型生成支持、反驳或中立的事实核查文档。这些提示显着影响检索结果，大约 50% 的检索证据对于每个观点都是独特的。值得注意的是，该模型有时拒绝为其认为错误的主张生成支持文件，从而造成固有的负面偏见。尽管检索到的证据存在差异，但最终的判决预测显示了提示策略的稳定性。代码位于：https://github.com/eibakke/FEVER-8-Shared-Task
 
 ---
 
-## 1304. Shallow Preference Signals: Large Language Model AlignsEven Better with Truncated Data?
+## 1304. Shallow Preference Signals: Large Language Model Aligns Even Better with Truncated Data?
 
 **类别**: `Workshop-GEM`
 
@@ -20875,14 +20875,14 @@
 **ID**: 2025.gem-1.48
 
 **摘要(英文)**:
-> Aligning large language models (LLMs) with human preferences remains a key challenge in AI. Preference-based optimization methods, such as Reinforcement Learning with Human Feedback (RLHF) and Direct Preference Optimization (DPO), rely on human-annotated datasets to improve alignment. In this work, we identify a crucial property of the existing learning method: the distinguishing signal obtained in preferred responses is often concentrated in the early tokens. We refer to this asshallow preference signals.To explore this property, we systematically truncate preference datasets at various points and train both reward models and DPO models on the truncated data.Surprisingly, models trained on truncated datasets, retaining only the first half or fewer tokens, achieve comparable or even superior performance to those trained on full datasets. For example, a reward model trained on the Skywork-Reward-Preference-80K-v0.2 dataset outperforms the full dataset when trained on a 40% truncated dataset. This pattern is consistent across multiple datasets, suggesting the widespread presence ofshallow preference signals.We further investigate the distribution of the reward signal through decoding strategies. We consider two simple decoding strategies motivated by the shallow reward signal observation, namely Length Control Decoding and KL Threshold Control Decoding, which leverage shallow preference signals to optimize the trade-off between alignment and computational efficiency. The performance is even better, which again validates our hypothesis.The phenomenon ofshallow preference signalshighlights potential issues in LLM alignment: existing alignment methods often focus on aligning only the initial tokens of responses, rather than considering the full response. This could lead to discrepancies with real-world human preferences, resulting in suboptimal alignment performance.
+> Aligning large language models (LLMs) with human preferences remains a key challenge in AI. Preference-based optimization methods, such as Reinforcement Learning with Human Feedback (RLHF) and Direct Preference Optimization (DPO), rely on human-annotated datasets to improve alignment. In this work, we identify a crucial property of the existing learning method: the distinguishing signal obtained in preferred responses is often concentrated in the early tokens. We refer to this as shallow preference signals.To explore this property, we systematically truncate preference datasets at various points and train both reward models and DPO models on the truncated data. Surprisingly, models trained on truncated datasets, retaining only the first half or fewer tokens, achieve comparable or even superior performance to those trained on full datasets. For example, a reward model trained on the Skywork-Reward-Preference-80K-v0.2 dataset outperforms the full dataset when trained on a 40% truncated dataset. This pattern is consistent across multiple datasets, suggesting the widespread presence of shallow preference signals.We further investigate the distribution of the reward signal through decoding strategies. We consider two simple decoding strategies motivated by the shallow reward signal observation, namely Length Control Decoding and KL Threshold Control Decoding, which leverage shallow preference signals to optimize the trade-off between alignment and computational efficiency. The performance is even better, which again validates our hypothesis.The phenomenon of shallow preference signals highlights potential issues in LLM alignment: existing alignment methods often focus on aligning only the initial tokens of responses, rather than considering the full response. This could lead to discrepancies with real-world human preferences, resulting in suboptimal alignment performance.
 
 **摘要(中文)**:
 > 让大型语言模型 (LLM) 与人类偏好保持一致仍然是人工智能领域的一个关键挑战。基于偏好的优化方法，例如人类反馈强化学习 (RLHF) 和直​​接偏好优化 (DPO)，依靠人工注释的数据集来改进对齐。在这项工作中，我们确定了现有学习方法的一个关键属性：在首选响应中获得的区分信号通常集中在早期标记中。我们将这种浅层偏好信号称为浅层偏好信号。为了探索这一特性，我们在各个点系统地截断偏好数据集，并在截断的数据上训练奖励模型和 DPO 模型。令人惊讶的是，在截断数据集上训练的模型（仅保留前半部分或更少的标记）实现了与在完整数据集上训练的模型相当甚至更好的性能。例如，在 Skywork-Reward-Preference-80K-v0.2 数据集上训练的奖励模型在 40% 截断的数据集上训练时，其性能优于完整数据集。这种模式在多个数据集中是一致的，表明浅层偏好信号的广泛存在。我们通过解码策略进一步研究奖励信号的分布。我们考虑由浅层奖励信号观察激发的两种简单解码策略，即长度控制解码和KL阈值控制解码，它们利用浅层偏好信号来优化对齐和计算效率之间的权衡。性能甚至更好，这再次验证了我们的假设。浅层偏好信号现象凸显了LLM对齐中的潜在问题：现有的对齐方法通常只关注对齐响应的初始标记，而不是考虑完整的响应。这可能会导致与现实世界人类偏好的差异，从而导致对齐性能不佳。
 
 ---
 
-## 1305. Hybrid Annotation for Propaganda Detection: IntegratingLLMPre-Annotations with Human Intelligence
+## 1305. Hybrid Annotation for Propaganda Detection: Integrating LLM Pre-Annotations with Human Intelligence
 
 **类别**: `Workshop-NLP4PI`
 
@@ -20898,7 +20898,7 @@
 
 ---
 
-## 1306. Mr. Snuffleupagus atSemEval-2025 Task 4: Unlearning Factual Knowledge fromLLMs Using AdaptiveRMU
+## 1306. Mr. Snuffleupagus at SemEval-2025 Task 4: Unlearning Factual Knowledge from LLMs Using Adaptive RMU
 
 **类别**: `Workshop-SemEval`
 
@@ -20914,7 +20914,7 @@
 
 ---
 
-## 1307. Jim atSemEval-2025 Task 5: MultilingualBERTEnsemble
+## 1307. Jim at SemEval-2025 Task 5: Multilingual BERT Ensemble
 
 **类别**: `Workshop-SemEval`
 
@@ -20930,7 +20930,7 @@
 
 ---
 
-## 1308. R3: “This is MySQL, Are You With Me?” A Consensus-Based Multi-Agent System for Text-to-SQLTasks
+## 1308. R3: “This is My SQL, Are You With Me?” A Consensus-Based Multi-Agent System for Text-to-SQL Tasks
 
 **类别**: `Workshop-TRL`
 
@@ -20980,7 +20980,7 @@
 
 ---
 
-## 1311. LADM: Long-context Training Data Selection with Attention-based Dependency Measurement forLLMs
+## 1311. LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs
 
 **类别**: `主会-长文`
 
@@ -21028,7 +21028,7 @@
 
 ---
 
-## 1314. HD-NDEs: Neural Differential Equations for Hallucination Detection inLLMs
+## 1314. HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs
 
 **类别**: `主会-长文`
 
@@ -21076,7 +21076,7 @@
 
 ---
 
-## 1317. AdaDHP: Fine-Grained Fine-Tuning via DualHadamard Product and Adaptive Parameter Selection
+## 1317. AdaDHP: Fine-Grained Fine-Tuning via Dual Hadamard Product and Adaptive Parameter Selection
 
 **类别**: `主会-长文`
 
@@ -21085,14 +21085,14 @@
 **ID**: 2025.acl-long.467
 
 **摘要(英文)**:
-> With the continuously expanding parameters, efficiently adapting large language models to downstream tasks is crucial in resource-limited conditions. Many parameter-efficient fine-tuning methods have emerged to address this challenge. However, they lack flexibility, like LoRA requires manually selecting trainable parameters and rank size, (IA)3can only scale the activations along columns, yielding inferior results due to less precise fine-tuning. To address these issues, we propose a novel method named AdaDHP with fewer parameters and finer granularity, which can adaptively select important parameters for each task. Specifically, we introduce two trainable vectors for each parameter and fine-tune the parameters through Hadamard product along both rows and columns. This significantly reduces the number of trainable parameters, with our parameter count capped at the lower limit of LoRA. Moreover, we design an adaptive parameter selection strategy to select important parameters for downstream tasks dynamically. This allows our method to flexibly remove unimportant parameters for downstream tasks. Finally, we demonstrate the superiority of our method on the T5-base model across 17 NLU tasks and on complex mathematical tasks with the Llama series models.
+> With the continuously expanding parameters, efficiently adapting large language models to downstream tasks is crucial in resource-limited conditions. Many parameter-efficient fine-tuning methods have emerged to address this challenge. However, they lack flexibility, like LoRA requires manually selecting trainable parameters and rank size, (IA)3 can only scale the activations along columns, yielding inferior results due to less precise fine-tuning. To address these issues, we propose a novel method named AdaDHP with fewer parameters and finer granularity, which can adaptively select important parameters for each task. Specifically, we introduce two trainable vectors for each parameter and fine-tune the parameters through Hadamard product along both rows and columns. This significantly reduces the number of trainable parameters, with our parameter count capped at the lower limit of LoRA. Moreover, we design an adaptive parameter selection strategy to select important parameters for downstream tasks dynamically. This allows our method to flexibly remove unimportant parameters for downstream tasks. Finally, we demonstrate the superiority of our method on the T5-base model across 17 NLU tasks and on complex mathematical tasks with the Llama series models.
 
 **摘要(中文)**:
 > 随着参数的不断扩展，在资源有限的情况下，使大型语言模型有效地适应下游任务至关重要。为了应对这一挑战，出现了许多参数有效的微调方法。然而，它们缺乏灵活性，例如 LoRA 需要手动选择可训练参数和等级大小，(IA)3 只能沿列缩放激活，由于微调不太精确而产生较差的结果。为了解决这些问题，我们提出了一种名为 AdaDHP 的新方法，它具有更少的参数和更细的粒度，可以自适应地为每个任务选择重要参数。具体来说，我们为每个参数引入两个可训练向量，并通过哈达玛积沿行和列微调参数。这显着减少了可训练参数的数量，我们的参数数量上限为 LoRA 的下限。此外，我们设计了一种自适应参数选择策略，为下游任务动态选择重要参数。这使得我们的方法可以灵活地删除下游任务的不重要参数。最后，我们证明了我们的方法在基于 T5 的模型上跨 17 个 NLU 任务以及使用 Llama 系列模型的复杂数学任务的优越性。
 
 ---
 
-## 1318. APB: Accelerating Distributed Long-Context Inference by Passing Compressed Context Blocks acrossGPUs
+## 1318. APB: Accelerating Distributed Long-Context Inference by Passing Compressed Context Blocks across GPUs
 
 **类别**: `主会-长文`
 
@@ -21101,14 +21101,14 @@
 **ID**: 2025.acl-long.525
 
 **摘要(英文)**:
-> While long-context inference is crucial for advancing large language model (LLM) applications, its prefill speed remains a significant bottleneck. Current approaches, including sequence parallelism strategies and compute reduction through approximate attention mechanisms, still fall short of delivering optimal inference efficiency. This hinders scaling the inputs to longer sequences and processing long-context queries in a timely manner. To address this, we introduce APB, an efficient long-context inference framework that leverages multi-host approximate attention to enhance prefill speed by reducing compute and enhancing parallelism simultaneously. APB introduces a communication mechanism for essential key-value pairs within a sequence parallelism framework, enabling a faster inference speed while maintaining task performance. We implement APB by incorporating a tailored FlashAttn kernel alongside optimized distribution strategies, supporting diverse models and parallelism configurations. APB achieves speedups of up to 9.2×, 4.2×, and 1.6×compared with FlashAttn, RingAttn, and StarAttn, respectively, without any observable task performance degradation.
+> While long-context inference is crucial for advancing large language model (LLM) applications, its prefill speed remains a significant bottleneck. Current approaches, including sequence parallelism strategies and compute reduction through approximate attention mechanisms, still fall short of delivering optimal inference efficiency. This hinders scaling the inputs to longer sequences and processing long-context queries in a timely manner. To address this, we introduce APB, an efficient long-context inference framework that leverages multi-host approximate attention to enhance prefill speed by reducing compute and enhancing parallelism simultaneously. APB introduces a communication mechanism for essential key-value pairs within a sequence parallelism framework, enabling a faster inference speed while maintaining task performance. We implement APB by incorporating a tailored FlashAttn kernel alongside optimized distribution strategies, supporting diverse models and parallelism configurations. APB achieves speedups of up to 9.2×, 4.2×, and 1.6× compared with FlashAttn, RingAttn, and StarAttn, respectively, without any observable task performance degradation.
 
 **摘要(中文)**:
 > 虽然长上下文推理对于推进大型语言模型 (LLM) 应用程序至关重要，但其预填充速度仍然是一个重大瓶颈。当前的方法，包括序列并行策略和通过近似注意机制减少计算量，仍然无法提供最佳的推理效率。这阻碍了将输入扩展到更长的序列并及时处理长上下文查询。为了解决这个问题，我们引入了 APB，一种高效的长上下文推理框架，它利用多主机近似注意力，通过减少计算和同时增强并行性来提高预填充速度。 APB 在序列并行框架内引入了基本键值对的通信机制，在保持任务性能的同时实现更快的推理速度。我们通过将定制的 FlashAttn 内核与优化的分发策略结合起来来实现 APB，支持不同的模型和并行配置。与 FlashAttn、RingAttn 和 StarAttn 相比，APB 分别实现了高达 9.2 倍、4.2 倍和 1.6 倍的加速，并且没有任何可观察到的任务性能下降。
 
 ---
 
-## 1319. Scaling up the State Size ofRNNLLMs for Long-Context Scenarios
+## 1319. Scaling up the State Size of RNN LLMs for Long-Context Scenarios
 
 **类别**: `主会-长文`
 
@@ -21124,7 +21124,7 @@
 
 ---
 
-## 1320. AccurateKVCache Quantization with Outlier Tokens Tracing
+## 1320. Accurate KV Cache Quantization with Outlier Tokens Tracing
 
 **类别**: `主会-长文`
 
@@ -21149,14 +21149,14 @@
 **ID**: 2025.acl-long.707
 
 **摘要(英文)**:
-> Decentralized training has become a resource-efficient framework to democratize the training of large language models (LLMs). However, the privacy risks associated with this framework, particularly due to the potential inclusion of sensitive data in training datasets, remain unexplored. This paper identifies a novel and realistic attack surface: the privacy leakage from training data in decentralized training, and proposesactivation inversion attack(AIA) for the first time. AIA first constructs a shadow dataset comprising text labels and corresponding activations using public datasets. Leveraging this dataset, an attack model can be trained to reconstruct the training data from activations in victim decentralized training. We conduct extensive experiments on various LLMs and publicly available datasets to demonstrate the susceptibility of decentralized training to AIA. These findings highlight the urgent need to enhance security measures in decentralized training to mitigate privacy risks in training LLMs.
+> Decentralized training has become a resource-efficient framework to democratize the training of large language models (LLMs). However, the privacy risks associated with this framework, particularly due to the potential inclusion of sensitive data in training datasets, remain unexplored. This paper identifies a novel and realistic attack surface: the privacy leakage from training data in decentralized training, and proposes activation inversion attack (AIA) for the first time. AIA first constructs a shadow dataset comprising text labels and corresponding activations using public datasets. Leveraging this dataset, an attack model can be trained to reconstruct the training data from activations in victim decentralized training. We conduct extensive experiments on various LLMs and publicly available datasets to demonstrate the susceptibility of decentralized training to AIA. These findings highlight the urgent need to enhance security measures in decentralized training to mitigate privacy risks in training LLMs.
 
 **摘要(中文)**:
 > 去中心化培训已成为一种资源高效的框架，使大型语言模型 (LLM) 的培训民主化。然而，与该框架相关的隐私风险，特别是由于训练数据集中可能包含敏感数据，尚未得到探索。本文识别了一种新颖且现实的攻击面：去中心化训练中训练数据的隐私泄露，并首次提出激活反转攻击（AIA）。 AIA 首先使用公共数据集构建一个包含文本标签和相应激活的影子数据集。利用该数据集，可以训练攻击模型，以根据受害者去中心化训练中的激活来重建训练数据。我们对各种大语言模型和公开可用的数据集进行了广泛的实验，以证明去中心化培训对 AIA 的敏感性。这些发现凸显了迫切需要加强分散培训中的安全措施，以减轻大语言模型培训中的隐私风险。
 
 ---
 
-## 1322. From Selection to Generation: A Survey ofLLM-based Active Learning
+## 1322. From Selection to Generation: A Survey of LLM-based Active Learning
 
 **类别**: `主会-长文`
 
@@ -21172,7 +21172,7 @@
 
 ---
 
-## 1323. Analyzing the Rapid Generalization ofSFTvia the Perspective of Attention Head Activation Patterns
+## 1323. Analyzing the Rapid Generalization of SFT via the Perspective of Attention Head Activation Patterns
 
 **类别**: `主会-长文`
 
@@ -21188,7 +21188,7 @@
 
 ---
 
-## 1324. Less, but Better: Efficient Multilingual Expansion forLLMs via Layer-wise Mixture-of-Experts
+## 1324. Less, but Better: Efficient Multilingual Expansion for LLMs via Layer-wise Mixture-of-Experts
 
 **类别**: `主会-长文`
 
@@ -21220,7 +21220,7 @@
 
 ---
 
-## 1326. Towards Fully ExploitingLLMInternal States to Enhance Knowledge Boundary Perception
+## 1326. Towards Fully Exploiting LLM Internal States to Enhance Knowledge Boundary Perception
 
 **类别**: `主会-长文`
 
@@ -21229,7 +21229,7 @@
 **ID**: 2025.acl-long.1184
 
 **摘要(英文)**:
-> Large language models (LLMs) exhibit impressive performance across diverse tasks but often struggle to accurately gauge their knowledge boundaries, leading to confident yet incorrect responses. This paper explores leveraging LLMs’ internal states to enhance their perception of knowledge boundaries from efficiency and risk perspectives. We investigate whether LLMs can estimate their confidence using internal states before response generation, potentially saving computational resources. Our experiments on datasets like Natural Questions, HotpotQA, and MMLU reveal that LLMs demonstrate significant pre-generation perception, which is further refined post-generation, with perception gaps remaining stable across varying conditions. To mitigate risks in critical domains, we introduce Consistency-based Confidence Calibration (C3), which assesses confidence consistency through question reformulation.C3significantly improves LLMs’ ability to recognize their knowledge gaps, enhancing the unknown perception rate by 5.6% on NQ and 4.9% on HotpotQA. Our findings suggest that pre-generation confidence estimation can optimize efficiency, whileC3effectively controls output risks, advancing the reliability of LLMs in practical applications.
+> Large language models (LLMs) exhibit impressive performance across diverse tasks but often struggle to accurately gauge their knowledge boundaries, leading to confident yet incorrect responses. This paper explores leveraging LLMs’ internal states to enhance their perception of knowledge boundaries from efficiency and risk perspectives. We investigate whether LLMs can estimate their confidence using internal states before response generation, potentially saving computational resources. Our experiments on datasets like Natural Questions, HotpotQA, and MMLU reveal that LLMs demonstrate significant pre-generation perception, which is further refined post-generation, with perception gaps remaining stable across varying conditions. To mitigate risks in critical domains, we introduce Consistency-based Confidence Calibration (C3), which assesses confidence consistency through question reformulation. C3 significantly improves LLMs’ ability to recognize their knowledge gaps, enhancing the unknown perception rate by 5.6% on NQ and 4.9% on HotpotQA. Our findings suggest that pre-generation confidence estimation can optimize efficiency, while C3 effectively controls output risks, advancing the reliability of LLMs in practical applications.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在不同的任务中表现出令人印象深刻的性能，但往往难以准确衡量其知识边界，从而导致自信但不正确的响应。本文探讨了如何利用大语言模型的内部状态，从效率和风险的角度增强他们对知识边界的感知。我们研究大语言模型是否可以在响应生成之前使用内部状态来估计其置信度，从而可能节省计算资源。我们对 Natural Questions、HotpotQA 和 MMLU 等数据集的实验表明，LLM 表现出显着的生成前感知，在生成后进一步细化，感知差距在不同条件下保持稳定。为了减轻关键领域的风险，我们引入了基于一致性的置信度校准（C3），它通过问题重新制定来评估置信度一致性。C3显着提高了大语言模型认识其知识差距的能力，将NQ的未知感知率提高了5.6％，将HotpotQA的未知感知率提高了4.9％。我们的研究结果表明，预生成置信度估计可以优化效率，而C3有效控制输出风险，提高LLM在实际应用中的可靠性。
@@ -21252,7 +21252,7 @@
 
 ---
 
-## 1328. UnravelingLoRAInterference: Orthogonal Subspaces for Robust Model Merging
+## 1328. Unraveling LoRA Interference: Orthogonal Subspaces for Robust Model Merging
 
 **类别**: `主会-长文`
 
@@ -21277,7 +21277,7 @@
 **ID**: 2025.acl-long.1294
 
 **摘要(英文)**:
-> Large language models (LLMs) are increasingly used across research and industry applications, yet their inference efficiency remains a significant challenge. As the computational power of modern GPU architectures continuously improves, their memory bandwidth and capacity have not scaled proportionally, creating a critical bottleneck during inference. To address this, we investigate ternary language models (TriLMs) that employ quantization-aware training to significantly reduce memory requirements. We first analyze the scalability of TriLMs by conducting a scaling law analysis, revealing that TriLMs benefit more from increasing training data than from scaling model parameters. Based on this observation, we introduce TriTera, an open suite of TriLMs trained on up to 1.2 trillion tokens, demonstrating sustained performance gains at scale. Furthermore, to improve inference efficiency, we propose novel 2-bit and 1.6-bit packing schemes for ternary weights, which demonstrate accelerated inference across various CPU architectures. Building on the 2-bit packing, we develop a GPU kernel called TriRun that accelerates end-to-end model inference by up to 5×compared to floating-point baselines. To encourage further exploration and development of TriLMs, we will release the TriTera suite and TriRun inference kernels. Overall, our work lays the foundation for building and deploying efficient LLMs, providing a valuable resource for the research community.
+> Large language models (LLMs) are increasingly used across research and industry applications, yet their inference efficiency remains a significant challenge. As the computational power of modern GPU architectures continuously improves, their memory bandwidth and capacity have not scaled proportionally, creating a critical bottleneck during inference. To address this, we investigate ternary language models (TriLMs) that employ quantization-aware training to significantly reduce memory requirements. We first analyze the scalability of TriLMs by conducting a scaling law analysis, revealing that TriLMs benefit more from increasing training data than from scaling model parameters. Based on this observation, we introduce TriTera, an open suite of TriLMs trained on up to 1.2 trillion tokens, demonstrating sustained performance gains at scale. Furthermore, to improve inference efficiency, we propose novel 2-bit and 1.6-bit packing schemes for ternary weights, which demonstrate accelerated inference across various CPU architectures. Building on the 2-bit packing, we develop a GPU kernel called TriRun that accelerates end-to-end model inference by up to 5 × compared to floating-point baselines. To encourage further exploration and development of TriLMs, we will release the TriTera suite and TriRun inference kernels. Overall, our work lays the foundation for building and deploying efficient LLMs, providing a valuable resource for the research community.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在研究和行业应用中越来越多地使用，但其推理效率仍然是一个重大挑战。随着现代 GPU 架构计算能力的不断提高，其内存带宽和容量并未按比例扩展，从而在推理过程中造成了关键瓶颈。为了解决这个问题，我们研究了三元语言模型（TriLM），它采用量化感知训练来显着减少内存需求。我们首先通过进行缩放法则分析来分析 TriLM 的可扩展性，结果表明 TriLM 从增加训练数据中获益更多，而不是从缩放模型参数中获益。基于这一观察，我们推出了 TriTera，这是一个开放的 TriLM 套件，接受了多达 1.2 万亿个代币的训练，展示了大规模的持续性能提升。此外，为了提高推理效率，我们提出了新颖的三元权重 2 位和 1.6 位打包方案，该方案展示了跨各种 CPU 架构的加速推理。在 2 位打包的基础上，我们开发了一个名为 TriRun 的 GPU 内核，与浮点基线相比，该内核将端到端模型推理速度提高了 5 倍。为了鼓励对 TriLM 的进一步探索和开发，我们将发布 TriTera 套件和 TriRun 推理内核。总的来说，我们的工作为构建和部署高效的大语言模型奠定了基础，为研究界提供了宝贵的资源。
@@ -21332,7 +21332,7 @@
 
 ---
 
-## 1333. RethinkingKenLM: Good and Bad Model Ensembles for Efficient Text Quality Filtering in Large Web Corpora
+## 1333. Rethinking KenLM: Good and Bad Model Ensembles for Efficient Text Quality Filtering in Large Web Corpora
 
 **类别**: `主会-短文`
 
@@ -21348,7 +21348,7 @@
 
 ---
 
-## 1334. Accelerating DenseLLMs via L0-regularized Mixture-of-Experts
+## 1334. Accelerating Dense LLMs via L0-regularized Mixture-of-Experts
 
 **类别**: `主会-短文`
 
@@ -21364,7 +21364,7 @@
 
 ---
 
-## 1335. FEAT: A Preference Feedback Dataset through a Cost-Effective Auto-Generation and Labeling Framework forEnglishAITutoring
+## 1335. FEAT: A Preference Feedback Dataset through a Cost-Effective Auto-Generation and Labeling Framework for English AI Tutoring
 
 **类别**: `主会-短文`
 
@@ -21396,7 +21396,7 @@
 
 ---
 
-## 1337. RunLoRARun: Faster and LighterLoRAImplementations
+## 1337. Run LoRA Run: Faster and Lighter LoRA Implementations
 
 **类别**: `工业Track`
 
@@ -21444,7 +21444,7 @@
 
 ---
 
-## 1340. Variable Layerwise Quantization: A Simple and Effective Approach to QuantizeLLMs
+## 1340. Variable Layerwise Quantization: A Simple and Effective Approach to Quantize LLMs
 
 **类别**: `Findings`
 
@@ -21469,7 +21469,7 @@
 **ID**: 2025.findings-acl.102
 
 **摘要(英文)**:
-> Low-Rank Adaptation (LoRA) has gained popularity for fine-tuning large foundation models, leveraging low-rank matricesAandBto represent weight changes (i.e.,𝛥 W = B A). This method reduces trainable parameters and mitigates heavy memory consumption associated with full delta matrices by sequentially multiplyingAandBwith the activation. Despite its success, the intrinsic low-rank characteristic may limit its performance. Although several variants have been proposed to address this issue, they often overlook the crucial computational and memory efficiency brought by LoRA. In this paper, we propose Circular Convolution Adaptation (C3A), which not only achieves high-rank adaptation with enhanced performance but also excels in both computational power and memory utilization. Extensive experiments demonstrate that C3A consistently outperforms LoRA and its variants across various fine-tuning tasks.
+> Low-Rank Adaptation (LoRA) has gained popularity for fine-tuning large foundation models, leveraging low-rank matrices A and B to represent weight changes (i.e., 𝛥 W = B A). This method reduces trainable parameters and mitigates heavy memory consumption associated with full delta matrices by sequentially multiplying A and B with the activation. Despite its success, the intrinsic low-rank characteristic may limit its performance. Although several variants have been proposed to address this issue, they often overlook the crucial computational and memory efficiency brought by LoRA. In this paper, we propose Circular Convolution Adaptation (C3A), which not only achieves high-rank adaptation with enhanced performance but also excels in both computational power and memory utilization. Extensive experiments demonstrate that C3A consistently outperforms LoRA and its variants across various fine-tuning tasks.
 
 **摘要(中文)**:
 > 低秩适应 (LoRA) 在微调大型基础模型方面广受欢迎，利用低秩矩阵 A 和 B 来表示权重变化（即𝛥 W = B A）。该方法通过按顺序将 A 和 B 与激活相乘来减少可训练参数并减轻与全增量矩阵相关的大量内存消耗。尽管它取得了成功，但固有的低阶特性可能会限制其性能。尽管已经提出了几种变体来解决这个问题，但它们往往忽视了 LoRA 带来的关键计算和内存效率。在本文中，我们提出了循环卷积自适应（C3A），它不仅实现了具有增强性能的高秩自适应，而且在计算能力和内存利用率方面也表现出色。大量实验表明，C3A 在各种微调任务中始终优于 LoRA 及其变体。
@@ -21485,7 +21485,7 @@
 **ID**: 2025.findings-acl.546
 
 **摘要(英文)**:
-> The rapid adoption of large language models (LLMs) in diverse applications has intensified concerns over their security and integrity, especially in cloud environments where internal model parameters are inaccessible to users. Traditional tamper detection methods, designed for deterministic classification models, fail to address the output randomness and massive parameter spaces characteristic of LLMs. In this paper, we introduceEfficient Sensitive Fingerprinting (ESF), the first fingerprinting method tailored for black-box tamper detection of LLMs. ESF generates fingerprint samples by optimizing output sensitivity at selected detection token positions and leveragesRandomness-Set Consistency Checking (RSCC)to accommodate inherent output randomness. Furthermore, a novelMax Coverage Strategy (MCS)is proposed to select an optimal set of fingerprint samples that maximizes joint sensitivity to tampering. Grounded in a rigorous theoretical framework, ESF is both computationally efficient and scalable to large models. Extensive experiments across state-of-the-art LLMs demonstrate that ESF reliably detects tampering, such as fine-tuning, model compression, and backdoor injection, with a detection rate exceeding 99.2% using 5 fingerprint samples, thereby offering a robust solution for securing cloud-based AI systems.
+> The rapid adoption of large language models (LLMs) in diverse applications has intensified concerns over their security and integrity, especially in cloud environments where internal model parameters are inaccessible to users. Traditional tamper detection methods, designed for deterministic classification models, fail to address the output randomness and massive parameter spaces characteristic of LLMs. In this paper, we introduce Efficient Sensitive Fingerprinting (ESF), the first fingerprinting method tailored for black-box tamper detection of LLMs. ESF generates fingerprint samples by optimizing output sensitivity at selected detection token positions and leverages Randomness-Set Consistency Checking (RSCC) to accommodate inherent output randomness. Furthermore, a novel Max Coverage Strategy (MCS) is proposed to select an optimal set of fingerprint samples that maximizes joint sensitivity to tampering. Grounded in a rigorous theoretical framework, ESF is both computationally efficient and scalable to large models. Extensive experiments across state-of-the-art LLMs demonstrate that ESF reliably detects tampering, such as fine-tuning, model compression, and backdoor injection, with a detection rate exceeding 99.2% using 5 fingerprint samples, thereby offering a robust solution for securing cloud-based AI systems.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在各种应用程序中的快速采用加剧了人们对其安全性和完整性的担忧，特别是在用户无法访问内部模型参数的云环境中。为确定性分类模型设计的传统篡改检测方法无法解决 LLM 的输出随机性和大量参数空间特征。在本文中，我们介绍了高效敏感指纹识别（ESF），这是第一个专为大语言模型黑盒篡改检测而定制的指纹识别方法。 ESF 通过优化所选检测标记位置的输出灵敏​​度来生成指纹样本，并利用随机性集一致性检查 (RSCC) 来适应固有的输出随机性。此外，提出了一种新颖的最大覆盖策略（MCS）来选择一组最佳的指纹样本，以最大化联合对篡改的敏感性。 ESF 基于严格的理论框架，计算效率高且可扩展至大型模型。跨最先进的大语言模型的大量实验表明，ESF 能够可靠地检测篡改，例如微调、模型压缩和后门注入，使用 5 个指纹样本的检测率超过 99.2%，从而为保护基于云的 AI 系统提供了强大的解决方案。
@@ -21508,7 +21508,7 @@
 
 ---
 
-## 1344. A2ATS: Retrieval-BasedKVCache Reduction via Windowed Rotary Position Embedding and Query-Aware Vector Quantization
+## 1344. A2ATS: Retrieval-Based KV Cache Reduction via Windowed Rotary Position Embedding and Query-Aware Vector Quantization
 
 **类别**: `Findings`
 
@@ -21517,14 +21517,14 @@
 **ID**: 2025.findings-acl.644
 
 **摘要(英文)**:
-> Long context large language models (LLMs) pose significant challenges for efficient serving due to the large memory footprint and high access overhead of KV cache.Retrieval-based KV cache reduction methods can mitigate these challenges, typically by offloading the complete KV cache to CPU and retrieving necessary tokens on demand during inference.However, these methods still suffer from unsatisfactory accuracy degradation and extra retrieval overhead.To address these limitations, this paper proposes A2ATS, a novel retrieval-based KV cache reduction method.A2ATS aims to obtain an accurate approximation of attention scores by applying the vector quantization technique to key states, thereby enabling efficient and precise retrieval of the top-K tokens.First, we propose Windowed Rotary Position Embedding, which decouples the positional dependency from query and key states after position embedding.Then, we propose query-aware vector quantization that optimizes the objective of attention score approximation directly.Finally, we design the heterogeneous inference architecture for KV cache offloading, enabling long context serving with larger batch sizes.Experimental results demonstrate that A2ATS can achieve a lower performance degradation with similar or lower overhead compared to existing methods, thereby increasing long context serving throughput by up to2.7 ×.
+> Long context large language models (LLMs) pose significant challenges for efficient serving due to the large memory footprint and high access overhead of KV cache.Retrieval-based KV cache reduction methods can mitigate these challenges, typically by offloading the complete KV cache to CPU and retrieving necessary tokens on demand during inference.However, these methods still suffer from unsatisfactory accuracy degradation and extra retrieval overhead.To address these limitations, this paper proposes A2ATS, a novel retrieval-based KV cache reduction method.A2ATS aims to obtain an accurate approximation of attention scores by applying the vector quantization technique to key states, thereby enabling efficient and precise retrieval of the top-K tokens.First, we propose Windowed Rotary Position Embedding, which decouples the positional dependency from query and key states after position embedding.Then, we propose query-aware vector quantization that optimizes the objective of attention score approximation directly.Finally, we design the heterogeneous inference architecture for KV cache offloading, enabling long context serving with larger batch sizes.Experimental results demonstrate that A2ATS can achieve a lower performance degradation with similar or lower overhead compared to existing methods, thereby increasing long context serving throughput by up to 2.7 ×.
 
 **摘要(中文)**:
 > 由于 KV 缓存的内存占用量大和访问开销高，长上下文大语言模型 (LLM) 对高效服务提出了重大挑战。基于检索的 KV 缓存缩减方法可以缓解这些挑战，通常通过将完整的 KV 缓存卸载到 CPU 并在推理过程中按需检索必要的令牌。然而，这些方法仍然存在精度下降和额外检索开销的问题。为了解决这些限制，本文提出了 A2ATS，一种新颖的基于检索的 KV 缓存缩减A2ATS 旨在通过将矢量量化技术应用于关键状态来获得注意力分数的精确近似，从而实现前 K 个标记的高效和精确检索。首先，我们提出了窗口旋转位置嵌入，它将位置嵌入后查询和关键状态的位置依赖性解耦。然后，我们提出查询感知矢量量化，直接优化注意力分数近似的目标。最后，我们设计了 KV 的异构推理架构实验结果表明，与现有方法相比，A2ATS 可以以相似或更低的开销实现较低的性能下降，从而将长上下文服务吞吐量提高高达 2.7 倍。
 
 ---
 
-## 1345. Time CourseMechInterp: Analyzing the Evolution of Components and Knowledge in Large Language Models
+## 1345. Time Course MechInterp: Analyzing the Evolution of Components and Knowledge in Large Language Models
 
 **类别**: `Findings`
 
@@ -21540,7 +21540,7 @@
 
 ---
 
-## 1346. Continual Quantization-Aware Pre-Training: When to transition from 16-bit to 1.58-bit pre-training forBitNet language models?
+## 1346. Continual Quantization-Aware Pre-Training: When to transition from 16-bit to 1.58-bit pre-training for BitNet language models?
 
 **类别**: `Findings`
 
@@ -21565,7 +21565,7 @@
 **ID**: 2025.findings-acl.746
 
 **摘要(英文)**:
-> Decomposing weight matrices into quantization and low-rank components (W≈ Q+LR) is a widely used technique for compressing large language models (LLMs). Existing joint optimization methods iteratively alternate between quantization and low-rank approximation. However, these methods tend to prioritize one component at the expense of the other, resulting in suboptimal decompositions that fail to leverage each component’s unique strengths. In this work, we introduce Outlier-Driven Low-Rank Initialization (ODLRI), which assigns low-rank components the specific role of capturing activation-sensitive weights. This structured decomposition mitigates outliers’ negative impact on quantization, enabling more effective balance between quantization and low-rank approximation. Experiments on Llama2 (7B, 13B, 70B), Llama3-8B, and Mistral-7B demonstrate that incorporating ODLRI into the joint optimization framework consistently reduces activation-aware error, minimizes quantization scale, and improves perplexity and zero-shot accuracy in low-bit settings.
+> Decomposing weight matrices into quantization and low-rank components ( W≈ Q+LR) is a widely used technique for compressing large language models (LLMs). Existing joint optimization methods iteratively alternate between quantization and low-rank approximation. However, these methods tend to prioritize one component at the expense of the other, resulting in suboptimal decompositions that fail to leverage each component’s unique strengths. In this work, we introduce Outlier-Driven Low-Rank Initialization (ODLRI), which assigns low-rank components the specific role of capturing activation-sensitive weights. This structured decomposition mitigates outliers’ negative impact on quantization, enabling more effective balance between quantization and low-rank approximation. Experiments on Llama2 (7B, 13B, 70B), Llama3-8B, and Mistral-7B demonstrate that incorporating ODLRI into the joint optimization framework consistently reduces activation-aware error, minimizes quantization scale, and improves perplexity and zero-shot accuracy in low-bit settings.
 
 **摘要(中文)**:
 > 将权重矩阵分解为量化和低秩分量 (W≈ Q+LR) 是一种广泛使用的压缩大型语言模型 (LLM) 的技术。现有的联合优化方法在量化和低秩近似之间迭代交替。然而，这些方法往往会优先考虑一个组件，而牺牲另一个组件，从而导致分解不理想，无法利用每个组件的独特优势。在这项工作中，我们引入了离群值驱动的低秩初始化（ODLRI），它为低秩组件分配捕获激活敏感权重的特定角色。这种结构化分解减轻了异常值对量化的负面影响，从而在量化和低秩近似之间实现更有效的平衡。 Llama2（7B、13B、70B）、Llama3-8B 和 Mistral-7B 上的实验表明，将 ODLRI 纳入联合优化框架可以持续减少激活感知误差，最小化量化规模，并提高低位设置中的困惑度和零样本精度。
@@ -21597,14 +21597,14 @@
 **ID**: 2025.findings-acl.936
 
 **摘要(英文)**:
-> Speculative decoding accelerates large language model inference using a smaller draft model. In this paper, we establish a surprising connection between speculative sampling and the concept of channel simulation from information theory, which aims at simulating a noisy channel using as few bits as possible. This connection allows us to provide an information-theoretic analysis of the speed up that can be achieved by speculative sampling. Leveraging this link, we derive an explicit relation between generation speed-up and the number of tokenskgenerated by the draft model for largek, which serves as an upper bound for allk. We also propose a novel speculative sampling method via exponential races called ERSS that matches state-of-the-art performance.
+> Speculative decoding accelerates large language model inference using a smaller draft model. In this paper, we establish a surprising connection between speculative sampling and the concept of channel simulation from information theory, which aims at simulating a noisy channel using as few bits as possible. This connection allows us to provide an information-theoretic analysis of the speed up that can be achieved by speculative sampling. Leveraging this link, we derive an explicit relation between generation speed-up and the number of tokens k generated by the draft model for large k, which serves as an upper bound for all k. We also propose a novel speculative sampling method via exponential races called ERSS that matches state-of-the-art performance.
 
 **摘要(中文)**:
 > 推测性解码使用较小的草稿模型加速大型语言模型推理。在本文中，我们在推测采样和信息论中的信道模拟概念之间建立了令人惊讶的联系，其目的是使用尽可能少的比特来模拟噪声信道。这种联系使我们能够对通过推测性采样实现的速度进行信息理论分析。利用这个链接，我们得出了生成速度和由largek草案模型生成的tokensk数量之间的显式关系，它作为allk的上限。我们还提出了一种新颖的推测性采样方法，通过称为 ERSS 的指数竞赛来匹配最先进的性能。
 
 ---
 
-## 1350. Sci-LoRA: Mixture of ScientificLoRAs for Cross-Domain Lay Paraphrasing
+## 1350. Sci-LoRA: Mixture of Scientific LoRAs for Cross-Domain Lay Paraphrasing
 
 **类别**: `Findings`
 
@@ -21636,7 +21636,7 @@
 
 ---
 
-## 1352. TagRouter: Learning Route toLLMs through Tags for Open-Domain Text Generation Tasks
+## 1352. TagRouter: Learning Route to LLMs through Tags for Open-Domain Text Generation Tasks
 
 **类别**: `Findings`
 
@@ -21700,7 +21700,7 @@
 
 ---
 
-## 1356. Hidden Persuasion: Detecting Manipulative Narratives on Social Media During the 2022Russian Invasion ofUkraine
+## 1356. Hidden Persuasion: Detecting Manipulative Narratives on Social Media During the 2022 Russian Invasion of Ukraine
 
 **类别**: `Workshop-UNLP`
 
@@ -21718,7 +21718,7 @@
 
 ---
 
-## 1357. Self-Instructed Derived Prompt Generation Meets In-Context Learning: Unlocking New Potential of Black-BoxLLMs
+## 1357. Self-Instructed Derived Prompt Generation Meets In-Context Learning: Unlocking New Potential of Black-Box LLMs
 
 **类别**: `主会-长文`
 
@@ -21766,7 +21766,7 @@
 
 ---
 
-## 1360. Influences onLLMCalibration: A Study of Response Agreement, Loss Functions, and Prompt Styles
+## 1360. Influences on LLM Calibration: A Study of Response Agreement, Loss Functions, and Prompt Styles
 
 **类别**: `主会-长文`
 
@@ -21814,7 +21814,7 @@
 
 ---
 
-## 1363. ExpeTrans:LLMs Are Experiential Transfer Learners
+## 1363. ExpeTrans: LLMs Are Experiential Transfer Learners
 
 **类别**: `主会-长文`
 
@@ -21894,7 +21894,7 @@
 
 ---
 
-## 1368. Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction inLLMs
+## 1368. Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction in LLMs
 
 **类别**: `主会-长文`
 
@@ -21903,7 +21903,7 @@
 **ID**: 2025.acl-long.791
 
 **摘要(英文)**:
-> We observe a novel phenomenon, *contextual entrainment*, across a wide range of language models (LMs) and prompt settings, providing a new mechanistic perspective on how LMs become distracted by “irrelevant” contextual information in the input prompt. Specifically, LMs assign significantly higher logits (or probabilities) to any tokens that have previously appeared in the context prompt, even for random tokens. This suggests that contextual entrainment is amechanisticphenomenon, occurring independently of the relevance or semantic relation of the tokens to the question or the rest of the sentence. We find statistically significant evidence that the magnitude of contextual entrainment is influenced by semantic factors. Counterfactual prompts have a greater effect compared to factual ones, suggesting that while contextual entrainment is a mechanistic phenomenon, it is modulated by semantic factors.We hypothesise that there is a circuit of attention heads — the *entrainment heads* — that corresponds to the contextual entrainment phenomenon. Using a novel entrainment head discovery method based on differentiable masking, we identify these heads across various settings. When we “turn off” these heads, i.e., set their outputs to zero, the effect of contextual entrainment is significantly attenuated, causing the model to generate output that capitulates to what it would produce if no distracting context were provided. Our discovery of contextual entrainment, along with our investigation into LM distraction via the entrainment heads, marks a key step towards the mechanistic analysis and mitigation of the distraction problem.
+> We observe a novel phenomenon, *contextual entrainment*, across a wide range of language models (LMs) and prompt settings, providing a new mechanistic perspective on how LMs become distracted by “irrelevant” contextual information in the input prompt. Specifically, LMs assign significantly higher logits (or probabilities) to any tokens that have previously appeared in the context prompt, even for random tokens. This suggests that contextual entrainment is a mechanistic phenomenon, occurring independently of the relevance or semantic relation of the tokens to the question or the rest of the sentence. We find statistically significant evidence that the magnitude of contextual entrainment is influenced by semantic factors. Counterfactual prompts have a greater effect compared to factual ones, suggesting that while contextual entrainment is a mechanistic phenomenon, it is modulated by semantic factors.We hypothesise that there is a circuit of attention heads — the *entrainment heads* — that corresponds to the contextual entrainment phenomenon. Using a novel entrainment head discovery method based on differentiable masking, we identify these heads across various settings. When we “turn off” these heads, i.e., set their outputs to zero, the effect of contextual entrainment is significantly attenuated, causing the model to generate output that capitulates to what it would produce if no distracting context were provided. Our discovery of contextual entrainment, along with our investigation into LM distraction via the entrainment heads, marks a key step towards the mechanistic analysis and mitigation of the distraction problem.
 
 **摘要(中文)**:
 > 我们在各种语言模型 (LM) 和提示设置中观察到一种新现象，“上下文夹带”，为 LM 如何被输入提示中的“不相关”上下文信息分散注意力提供了新的机制视角。具体来说，LM 为之前出现在上下文提示中的任何标记分配显着更高的 logits（或概率），即使是随机标记也是如此。这表明上下文夹带是一种机制现象，独立于标记与问题或句子其余部分的相关性或语义关系而发生。我们发现统计上显着的证据表明上下文夹带的程度受到语义因素的影响。与事实提示相比，反事实提示具有更大的效果，这表明虽然上下文夹带是一种机械现象，但它受到语义因素的调节。我们假设存在一个与上下文夹带现象相对应的注意头回路（*夹带头*）。使用基于可微分掩蔽的新型夹带头发现方法，我们可以在各种设置中识别这些头。当我们“关闭”这些头时，即将它们的输出设置为零，上下文夹带的效果会显着减弱，导致模型生成的输出屈服于如果不提供分散注意力的上下文时会产生的输出。我们对上下文夹带的发现，以及通过夹带头对 LM 干扰的研究，标志着朝着机械分析和缓解干扰问题迈出了关键一步。
@@ -21990,7 +21990,7 @@
 
 ---
 
-## 1374. Unveiling Privacy Risks inLLMAgent Memory
+## 1374. Unveiling Privacy Risks in LLM Agent Memory
 
 **类别**: `主会-长文`
 
@@ -22022,7 +22022,7 @@
 
 ---
 
-## 1376. Exploring the Impact of Instruction-Tuning onLLM’s Susceptibility to Misinformation
+## 1376. Exploring the Impact of Instruction-Tuning on LLM’s Susceptibility to Misinformation
 
 **类别**: `主会-长文`
 
@@ -22038,7 +22038,7 @@
 
 ---
 
-## 1377. Understanding the Dark Side ofLLMs’ Intrinsic Self-Correction
+## 1377. Understanding the Dark Side of LLMs’ Intrinsic Self-Correction
 
 **类别**: `主会-长文`
 
@@ -22095,14 +22095,14 @@
 **ID**: 2025.acl-long.1403
 
 **摘要(英文)**:
-> Alignment of large language models (LLMs) involves training models on preference-contrastive output pairs to adjust their responses according to human preferences. To obtain such contrastive pairs, traditional methods like RLHF and RLAIF rely onlimitedcontrasting patterns, such as varying model variants or decoding temperatures. This singularity leads to two issues: (1) alignment is not comprehensive; and thereby (2) models are susceptible to harmful response tendencies. To address these issues, we investigate how to construct more comprehensive and diversified contrasting patterns to enhance preference data (RQ1) and verify the impact of the diversification of contrasting patterns on model alignment (RQ2). For RQ1, we proposePopAlign, a framework that integrates diversified contrasting patterns across the prompt, model, and pipeline levels, introducing six contrasting strategies that do not require additional feedback labeling procedures. Regarding RQ2, we conduct thorough experiments demonstrating that PopAlign significantly outperforms existing methods, leading to more comprehensive alignment.
+> Alignment of large language models (LLMs) involves training models on preference-contrastive output pairs to adjust their responses according to human preferences. To obtain such contrastive pairs, traditional methods like RLHF and RLAIF rely on limited contrasting patterns, such as varying model variants or decoding temperatures. This singularity leads to two issues: (1) alignment is not comprehensive; and thereby (2) models are susceptible to harmful response tendencies. To address these issues, we investigate how to construct more comprehensive and diversified contrasting patterns to enhance preference data (RQ1) and verify the impact of the diversification of contrasting patterns on model alignment (RQ2). For RQ1, we propose PopAlign, a framework that integrates diversified contrasting patterns across the prompt, model, and pipeline levels, introducing six contrasting strategies that do not require additional feedback labeling procedures. Regarding RQ2, we conduct thorough experiments demonstrating that PopAlign significantly outperforms existing methods, leading to more comprehensive alignment.
 
 **摘要(中文)**:
 > 大语言模型 (LLM) 的对齐涉及在偏好对比输出对上训练模型，以根据人类偏好调整其响应。为了获得这样的对比对，RLHF 和 RLAIF 等传统方法依赖于有限的对比模式，例如不同的模型变体或解码温度。这种奇点导致了两个问题：（1）对齐不全面；因此 (2) 模型容易受到有害反应倾向的影响。为了解决这些问题，我们研究了如何构建更全面和多样化的对比模式来增强偏好数据（RQ1），并验证对比模式的多样化对模型对齐的影响（RQ2）。对于RQ1，我们提出了PopAlign，一个跨提示、模型和管道级别集成多样化对比模式的框架，引入了六种不需要额外反馈标记程序的对比策略。关于 RQ2，我们进行了彻底的实验，证明 PopAlign 显着优于现有方法，从而实现更全面的对齐。
 
 ---
 
-## 1381. MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
+## 1381. MAPoRL2: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
 
 **类别**: `主会-长文`
 
@@ -22182,7 +22182,7 @@
 
 ---
 
-## 1386. Leveraging Self-Attention for Input-Dependent Soft Prompting inLLMs
+## 1386. Leveraging Self-Attention for Input-Dependent Soft Prompting in LLMs
 
 **类别**: `主会-短文`
 
@@ -22198,7 +22198,7 @@
 
 ---
 
-## 1387. Are Optimal Algorithms Still Optimal? Rethinking Sorting inLLM-Based Pairwise Ranking with Batching and Caching
+## 1387. Are Optimal Algorithms Still Optimal? Rethinking Sorting in LLM-Based Pairwise Ranking with Batching and Caching
 
 **类别**: `主会-短文`
 
@@ -22239,14 +22239,14 @@
 **ID**: 2025.acl-srw.18
 
 **摘要(英文)**:
-> Prompt engineering has made significant contributions to the era of large language models, yet its effectiveness depends on the skills of a prompt author. This paper introducesiPrOp, a novel interactive prompt optimization approach, to bridge manual prompt engineering and automatic prompt optimization while offering users the flexibility to assess evolving prompts. We aim to provide users with task-specific guidance to enhance human engagement in the optimization process, which is structured through prompt variations, informative instances, predictions generated by large language models along with their corresponding explanations, and relevant performance metrics. This approach empowers users to choose and further refine the prompts based on their individual preferences and needs. It can not only assist non-technical domain experts in generating optimal prompts tailored to their specific tasks or domains, but also enable to study the intrinsic parameters that influence the performance of prompt optimization. The evaluation shows that our approach has the capability to generate improved prompts, leading to enhanced task performance.
+> Prompt engineering has made significant contributions to the era of large language models, yet its effectiveness depends on the skills of a prompt author. This paper introduces iPrOp, a novel interactive prompt optimization approach, to bridge manual prompt engineering and automatic prompt optimization while offering users the flexibility to assess evolving prompts. We aim to provide users with task-specific guidance to enhance human engagement in the optimization process, which is structured through prompt variations, informative instances, predictions generated by large language models along with their corresponding explanations, and relevant performance metrics. This approach empowers users to choose and further refine the prompts based on their individual preferences and needs. It can not only assist non-technical domain experts in generating optimal prompts tailored to their specific tasks or domains, but also enable to study the intrinsic parameters that influence the performance of prompt optimization. The evaluation shows that our approach has the capability to generate improved prompts, leading to enhanced task performance.
 
 **摘要(中文)**:
 > 即时工程为大型语言模型时代做出了重大贡献，但其有效性取决于即时作者的技能。本文介绍了 iPrOp，这是一种新颖的交互式提示优化方法，可以连接手动提示工程和自动提示优化，同时为用户提供评估不断变化的提示的灵活性。我们的目标是为用户提供特定于任务的指导，以增强人类对优化过程的参与，优化过程是通过即时变化、信息丰富的实例、大型语言模型生成的预测及其相应的解释以及相关的性能指标来构建的。这种方法使用户能够根据自己的个人喜好和需求选择并进一步完善提示。它不仅可以帮助非技术领域专家生成适合其特定任务或领域的最佳提示，还可以研究影响提示优化性能的内在参数。评估表明，我们的方法能够生成改进的提示，从而提高任务绩效。
 
 ---
 
-## 1390. Quantifying the Influence of Irrelevant Contexts on Political Opinions Produced byLLMs
+## 1390. Quantifying the Influence of Irrelevant Contexts on Political Opinions Produced by LLMs
 
 **类别**: `学生研讨会`
 
@@ -22278,7 +22278,7 @@
 
 ---
 
-## 1392. A Perspective onLLMData Generation with Few-shot Examples: from Intent to Kubernetes Manifest
+## 1392. A Perspective on LLM Data Generation with Few-shot Examples: from Intent to Kubernetes Manifest
 
 **类别**: `工业Track`
 
@@ -22342,7 +22342,7 @@
 
 ---
 
-## 1396. Domain Regeneration: How well doLLMs match syntactic properties of text domains?
+## 1396. Domain Regeneration: How well do LLMs match syntactic properties of text domains?
 
 **类别**: `Findings`
 
@@ -22374,7 +22374,7 @@
 
 ---
 
-## 1398. LLM-Forest: Ensemble Learning ofLLMs with Graph-Augmented Prompts for Data Imputation
+## 1398. LLM-Forest: Ensemble Learning of LLMs with Graph-Augmented Prompts for Data Imputation
 
 **类别**: `Findings`
 
@@ -22390,7 +22390,7 @@
 
 ---
 
-## 1399. Crabs: Consuming Resource via Auto-generation forLLM-DoSAttack under Black-box Settings
+## 1399. Crabs: Consuming Resource via Auto-generation for LLM-DoS Attack under Black-box Settings
 
 **类别**: `Findings`
 
@@ -22399,7 +22399,7 @@
 **ID**: 2025.findings-acl.580
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have demonstrated remarkable performance across diverse tasks yet still are vulnerable to external threats, particularly LLM Denial-of-Service (LLM-DoS) attacks. Specifically, LLM-DoS attacks aim to exhaust computational resources and block services. However, existing studies predominantly focus on white-box attacks, leaving black-box scenarios underexplored. In this paper, we introduce Auto-Generation for LLM-DoS (AutoDoS) attack, an automated algorithm designed for black-box LLMs. AutoDoS constructs the DoS Attack Tree and expands the node coverage to achieve effectiveness under black-box conditions. By transferability-driven iterative optimization, AutoDoS could work across different models in one prompt.Furthermore, we reveal that embedding the Length Trojan allows AutoDoS to bypass existing defenses more effectively.Experimental results show that AutoDoS significantly amplifies service response latency by over250×↑, leading to severe resource consumption in terms of GPU utilization and memory usage. Our work provides a new perspective on LLM-DoS attacks and security defenses.
+> Large Language Models (LLMs) have demonstrated remarkable performance across diverse tasks yet still are vulnerable to external threats, particularly LLM Denial-of-Service (LLM-DoS) attacks. Specifically, LLM-DoS attacks aim to exhaust computational resources and block services. However, existing studies predominantly focus on white-box attacks, leaving black-box scenarios underexplored. In this paper, we introduce Auto-Generation for LLM-DoS (AutoDoS) attack, an automated algorithm designed for black-box LLMs. AutoDoS constructs the DoS Attack Tree and expands the node coverage to achieve effectiveness under black-box conditions. By transferability-driven iterative optimization, AutoDoS could work across different models in one prompt.Furthermore, we reveal that embedding the Length Trojan allows AutoDoS to bypass existing defenses more effectively.Experimental results show that AutoDoS significantly amplifies service response latency by over 250×↑, leading to severe resource consumption in terms of GPU utilization and memory usage. Our work provides a new perspective on LLM-DoS attacks and security defenses.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 在各种任务中表现出了卓越的性能，但仍然容易受到外部威胁，特别是 LLM 拒绝服务 (LLM-DoS) 攻击。具体来说，LLM-DoS 攻击旨在耗尽计算资源并阻止服务。然而，现有的研究主要集中在白盒攻击上，而对黑盒场景的探索还不够。在本文中，我们介绍了 LLM-DoS (AutoDoS) 攻击的自动生成，这是一种专为黑盒 LLM 设计的自动化算法。 AutoDoS构建DoS攻击树并扩大节点覆盖范围以在黑盒条件下发挥作用。通过可转移性驱动的迭代优化，AutoDoS 可以一次性跨不同模型工作。此外，我们还发现，嵌入 Length 木马可以使 AutoDoS 更有效地绕过现有防御。实验结果表明，AutoDoS 使服务响应延迟显着增加超过 250×↑，导致 GPU 利用率和内存使用方面的资源消耗严重。我们的工作为 LLM-DoS 攻击和安全防御提供了新的视角。
@@ -22463,7 +22463,7 @@
 **ID**: 2025.findings-acl.665
 
 **摘要(英文)**:
-> In-context learning (ICL) relies heavily on high-quality demonstrations drawn from large annotated corpora. Existing approaches detect noisy annotations by ranking local perplexities, presuming that noisy samples yield higher perplexities than their clean counterparts. However, this assumption breaks down when the noise ratio is high and many demonstrations are flawed.We re-examine the perplexity-based paradigm for text generation under noisy annotations, highlighting two sources of bias in perplexity: the annotation itself and the domain-specific knowledge inherent in large language models (LLMs). To overcome these biases, we introduce a dual-debiasing framework that uses synthesized neighbors to explicitly correct perplexity estimates, yielding a robustSample Cleanliness Score. This metric uncovers absolute sample cleanliness regardless of the overall corpus noise level.Extensive experiments demonstrate our method’s superior noise-detection capabilities and show that its final ICL performance is comparable to that of a fully clean demonstration corpus. Moreover, our approach remains robust even when noise ratios are extremely high.
+> In-context learning (ICL) relies heavily on high-quality demonstrations drawn from large annotated corpora. Existing approaches detect noisy annotations by ranking local perplexities, presuming that noisy samples yield higher perplexities than their clean counterparts. However, this assumption breaks down when the noise ratio is high and many demonstrations are flawed.We re-examine the perplexity-based paradigm for text generation under noisy annotations, highlighting two sources of bias in perplexity: the annotation itself and the domain-specific knowledge inherent in large language models (LLMs). To overcome these biases, we introduce a dual-debiasing framework that uses synthesized neighbors to explicitly correct perplexity estimates, yielding a robust Sample Cleanliness Score. This metric uncovers absolute sample cleanliness regardless of the overall corpus noise level.Extensive experiments demonstrate our method’s superior noise-detection capabilities and show that its final ICL performance is comparable to that of a fully clean demonstration corpus. Moreover, our approach remains robust even when noise ratios are extremely high.
 
 **摘要(中文)**:
 > 情境学习（ICL）在很大程度上依赖于从大型注释语料库中提取的高质量演示。现有的方法通过对局部困惑度进行排名来检测噪音注释，假设噪音样本比干净的样本产生更高的困惑度。然而，当噪声比很高并且许多演示存在缺陷时，这种假设就会失效。我们重新审视了噪声注释下基于困惑度的文本生成范式，强调了困惑度偏差的两个来源：注释本身和大型语言模型（LLM）中固有的特定领域知识。为了克服这些偏差，我们引入了一个双重去偏差框架，该框架使用合成的邻居来明确纠正困惑度估计，从而产生稳健的样本清洁度分数。无论整体语料库噪声水平如何，该指标都可以揭示样本的绝对清洁度。大量实验证明了我们的方法卓越的噪声检测能力，并表明其最终 ICL 性能与完全干净的演示语料库的性能相当。此外，即使噪声比极高，我们的方法仍然保持稳健。
@@ -22495,7 +22495,7 @@
 **ID**: 2025.findings-acl.707
 
 **摘要(英文)**:
-> Large Language Models (LLMs) have been previously explored for mental healthcare training and therapy client simulation, but they still fall short in authentically capturing diverse client traits and psychological conditions. We introduceEeyore, an 8B model optimized for realistic depression simulation through a structured alignment framework, incorporating expert input at every stage.First, we systematically curate real-world depression-related conversations, extracting depressive traits to guide data filtering and psychological profile construction, and use this dataset to instruction-tune Eeyore for profile adherence. Next, to further enhance realism, Eeyore undergoes iterative preference optimization—first leveraging model-generated preferences and then calibrating with a small set of expert-annotated preferences.Throughout the entire pipeline, we actively collaborate with domain experts, developing interactive interfaces to validate trait extraction and iteratively refine structured psychological profiles for clinically meaningful role-play customization.Despite its smaller model size, the Eeyore depression simulation outperforms GPT-4o with SOTA prompting strategies, both in linguistic authenticity and profile adherence.
+> Large Language Models (LLMs) have been previously explored for mental healthcare training and therapy client simulation, but they still fall short in authentically capturing diverse client traits and psychological conditions. We introduce Eeyore , an 8B model optimized for realistic depression simulation through a structured alignment framework, incorporating expert input at every stage.First, we systematically curate real-world depression-related conversations, extracting depressive traits to guide data filtering and psychological profile construction, and use this dataset to instruction-tune Eeyore for profile adherence. Next, to further enhance realism, Eeyore undergoes iterative preference optimization—first leveraging model-generated preferences and then calibrating with a small set of expert-annotated preferences.Throughout the entire pipeline, we actively collaborate with domain experts, developing interactive interfaces to validate trait extraction and iteratively refine structured psychological profiles for clinically meaningful role-play customization.Despite its smaller model size, the Eeyore depression simulation outperforms GPT-4o with SOTA prompting strategies, both in linguistic authenticity and profile adherence.
 
 **摘要(中文)**:
 > 大型语言模型（LLM）之前已被探索用于心理保健培训和治疗客户模拟，但它们在真实捕捉不同客户特征和心理状况方面仍然存在不足。我们推出了 Eeyore，这是一种通过结构化对齐框架针对现实抑郁症模拟进行优化的 8B 模型，在每个阶段都纳入了专家的输入。首先，我们系统地策划现实世界中与抑郁症相关的对话，提取抑郁特征来指导数据过滤和心理档案构建，并使用该数据集对 Eeyore 进行指令调整，以实现档案依从性。接下来，为了进一步增强真实感，Eeyore 进行了迭代偏好优化——首先利用模型生成的偏好，然后用一小组专家注释的偏好进行校准。在整个流程中，我们积极与领域专家合作，开发交互式界面来验证特征提取，并迭代地完善结构化心理概况，以实现有临床意义的角色扮演定制。尽管模型规模较小，但 Eeyore 抑郁症模拟在语言方面均优于采用 SOTA 提示策略的 GPT-4o。真实性和个人资料遵守情况。
@@ -22518,7 +22518,7 @@
 
 ---
 
-## 1407. FANNO: Augmenting High-Quality Instruction Data with Open-SourcedLLMs Only
+## 1407. FANNO: Augmenting High-Quality Instruction Data with Open-Sourced LLMs Only
 
 **类别**: `Findings`
 
@@ -22527,7 +22527,7 @@
 **ID**: 2025.findings-acl.906
 
 **摘要(英文)**:
-> Instruction tuning stands as a crucial advancement in leveraging large language models (LLMs) for enhanced task performance. However, the annotation of instruction datasets has traditionally been expensive and laborious, often relying on manual annotations or costly proprietary LLMs. Recent works explore approaches to synthesize data with open-sourced LLMs but require high-quality human-crafted seed data. In this work, we introduce , an end-to-end framework to synthesize high-quality instruction data with open-sourced LLMs and sampled unlabeled documents, eliminating the necessity for seed data. Starting from diverse pre-screened documents, the framework synthesizes complex and diverse high-quality instruction and response pairs in different stages. We propose a tagging-based prompt method to generate diverse and complex seed data and a UCB-based approach to augment more instruction data with the seed data. A novelThink Differentprompt is proposed to address the distributional limitations of the seeds, further boosting the data diversity. Experiments prove that the can generate diverse and complex high-quality data even with a opensource small teacher model. The synthesized instruction data demonstrates performance that is comparable to, or even surpasses, baseline annotation methods with proprietary LLMs or open-sourced LLMs while requiring fewer instruction data samples.
+> Instruction tuning stands as a crucial advancement in leveraging large language models (LLMs) for enhanced task performance. However, the annotation of instruction datasets has traditionally been expensive and laborious, often relying on manual annotations or costly proprietary LLMs. Recent works explore approaches to synthesize data with open-sourced LLMs but require high-quality human-crafted seed data. In this work, we introduce , an end-to-end framework to synthesize high-quality instruction data with open-sourced LLMs and sampled unlabeled documents, eliminating the necessity for seed data. Starting from diverse pre-screened documents, the framework synthesizes complex and diverse high-quality instruction and response pairs in different stages. We propose a tagging-based prompt method to generate diverse and complex seed data and a UCB-based approach to augment more instruction data with the seed data. A novel Think Different prompt is proposed to address the distributional limitations of the seeds, further boosting the data diversity. Experiments prove that the can generate diverse and complex high-quality data even with a opensource small teacher model. The synthesized instruction data demonstrates performance that is comparable to, or even surpasses, baseline annotation methods with proprietary LLMs or open-sourced LLMs while requiring fewer instruction data samples.
 
 **摘要(中文)**:
 > 指令调优是利用大型语言模型 (LLM) 来增强任务性能的关键进步。然而，教学数据集的注释传统上是昂贵且费力的，通常依赖于手动注释或昂贵的专有大语言模型。最近的工作探索了利用开源大语言模型合成数据的方法，但需要高质量的人工种子数据。在这项工作中，我们引入了一种端到端框架，可以利用开源大语言模型和采样的未标记文档来合成高质量的指令数据，从而消除了对种子数据的需求。该框架从不同的预筛选文档开始，在不同阶段合成复杂多样的高质量指令和响应对。我们提出了一种基于标记的提示方法来生成多样化且复杂的种子数据，以及一种基于 UCB 的方法来用种子数据增强更多指令数据。提出了一种新颖的Think Differentprompt来解决种子的分布限制，进一步提高数据多样性。实验证明，即使使用开源的小型教师模型，也可以生成多样化且复杂的高质量数据。合成的指令数据表现出与专有大语言模型或开源大语言模型的基线注释方法相当甚至超越的性能，同时需要更少的指令数据样本。
@@ -22550,7 +22550,7 @@
 
 ---
 
-## 1409. A General Framework to Enhance Fine-tuning-basedLLMUnlearning
+## 1409. A General Framework to Enhance Fine-tuning-based LLM Unlearning
 
 **类别**: `Findings`
 
@@ -22614,7 +22614,7 @@
 
 ---
 
-## 1413. How Personality Traits ShapeLLMRisk-Taking Behaviour
+## 1413. How Personality Traits Shape LLM Risk-Taking Behaviour
 
 **类别**: `Findings`
 
@@ -22630,7 +22630,7 @@
 
 ---
 
-## 1414. Q-STRUMDebate: Query-Driven Contrastive Summarization for Recommendation Comparison
+## 1414. Q-STRUM Debate: Query-Driven Contrastive Summarization for Recommendation Comparison
 
 **类别**: `Findings`
 
@@ -22671,14 +22671,14 @@
 **ID**: 2025.findings-acl.1237
 
 **摘要(英文)**:
-> Reinforcement Learning from Human Feedback (RLHF) has become an essential technique for enhancing pre-trained large language models (LLMs) to generate responses that align with human preferences and societal values. Although RLHF has shown promise, the training of reward models (RMs) still faces the challenge ofreward hacking, motivating recent works to prevent RMs from finding shortcuts that bypass the intended optimization objectives by identifying simplistic patterns such as response length. Besides the issue oflength bias, our work firstly reveals thatprompt-template biaslearned by RMs can also causereward hackingwhen dealing with some marginal samples, resulting in LLMs preferring to generate responses in a specific format after RLHF fine-tuning, regardless of the format requested in the prompt. To this end, we propose a low-cost but effective method, namely Prompt Bias Calibration (PBC), to estimate theprompt-template biasterm during reward modeling, which can be utilized to calibrate reward scores in the following RL fine-tuning process. Then, we show that our PBC method can be flexibly combined with existing algorithms of removinglength bias, leading to a further improvement in the aspect of enhancing the quality of generated responses.
+> Reinforcement Learning from Human Feedback (RLHF) has become an essential technique for enhancing pre-trained large language models (LLMs) to generate responses that align with human preferences and societal values. Although RLHF has shown promise, the training of reward models (RMs) still faces the challenge of reward hacking, motivating recent works to prevent RMs from finding shortcuts that bypass the intended optimization objectives by identifying simplistic patterns such as response length. Besides the issue of length bias, our work firstly reveals that prompt-template bias learned by RMs can also cause reward hacking when dealing with some marginal samples, resulting in LLMs preferring to generate responses in a specific format after RLHF fine-tuning, regardless of the format requested in the prompt. To this end, we propose a low-cost but effective method, namely Prompt Bias Calibration (PBC), to estimate the prompt-template bias term during reward modeling, which can be utilized to calibrate reward scores in the following RL fine-tuning process. Then, we show that our PBC method can be flexibly combined with existing algorithms of removing length bias, leading to a further improvement in the aspect of enhancing the quality of generated responses.
 
 **摘要(中文)**:
 > 人类反馈强化学习 (RLHF) 已成为增强预训练大型语言模型 (LLM) 以生成符合人类偏好和社会价值观的响应的基本技术。尽管 RLHF 已显示出希望，但奖励模型 (RM) 的训练仍然面临奖励黑客的挑战，这促使最近的工作通过识别响应长度等简单模式来防止 RM 找到绕过预期优化目标的捷径。除了长度偏差问题之外，我们的工作首先揭示了 RM 学习到的提示模板偏差在处理一些边际样本时也会导致奖励黑客，导致 LLM 在 RLHF 微调后更喜欢以特定格式生成响应，而不管提示中要求的格式如何。为此，我们提出了一种低成本但有效的方法，即提示偏差校准（PBC），来估计奖励建模过程中的提示模板偏差项，该方法可用于在后续强化学习微调过程中校准奖励分数。然后，我们表明我们的 PBC 方法可以与现有的消除长度偏差的算法灵活结合，从而在提高生成响应的质量方面得到进一步的改进。
 
 ---
 
-## 1417. Iterative Repair with Weak Verifiers for Few-shot Transfer inKBQAwith Unanswerability
+## 1417. Iterative Repair with Weak Verifiers for Few-shot Transfer in KBQA with Unanswerability
 
 **类别**: `Findings`
 
@@ -22703,7 +22703,7 @@
 **ID**: 2025.findings-acl.1271
 
 **摘要(英文)**:
-> Advances in Large Language Models (LLMs) paved the way for their emerging applications in various domains, such as human behavior simulations, where LLMs could augment human-generated data in social science research and machine learning model training. However, pretrained LLMs often fail to capture the behavioral diversity of target populations due to the inherent variability across individuals and groups. To address this, we proposeMixture of Personas(MoP), aprobabilisticprompting method that aligns LLM responses with the target population. MoP is a contextual mixture model, where each component is an LM agent characterized by a persona and an exemplar that represents the behaviors of subpopulation. The persona and the exemplar are randomly chosen according to the learned mixing weights to elicit diverse LLM responses during simulation. MoP is flexible, does not require model fine-tuning, and is transferable between base models. Experiments for synthetic data generation show that MoP outperforms competing methods in alignment and diversity metrics.
+> Advances in Large Language Models (LLMs) paved the way for their emerging applications in various domains, such as human behavior simulations, where LLMs could augment human-generated data in social science research and machine learning model training. However, pretrained LLMs often fail to capture the behavioral diversity of target populations due to the inherent variability across individuals and groups. To address this, we propose Mixture of Personas (MoP), a probabilistic prompting method that aligns LLM responses with the target population. MoP is a contextual mixture model, where each component is an LM agent characterized by a persona and an exemplar that represents the behaviors of subpopulation. The persona and the exemplar are randomly chosen according to the learned mixing weights to elicit diverse LLM responses during simulation. MoP is flexible, does not require model fine-tuning, and is transferable between base models. Experiments for synthetic data generation show that MoP outperforms competing methods in alignment and diversity metrics.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 的进步为其在各个领域的新兴应用铺平了道路，例如人类行为模拟，LLM 可以在社会科学研究和机器学习模型训练中增强人类生成的数据。然而，由于个人和群体之间固有的可变性，预训练的大语言模型通常无法捕捉目标人群的行为多样性。为了解决这个问题，我们提出了Mixture of Personas（MoP），这是一种概率提示方法，可以将大语言模型的回答与目标人群保持一致。 MoP 是一个上下文混合模型，其中每个组件都是一个 LM 智能体，其特征是角色和代表子群体行为的样本。根据学习到的混合权重随机选择角色和范例，以在模拟过程中引发不同的 LLM 响应。 MoP 非常灵活，不需要模型微调，并且可以在基础模型之间转移。合成数据生成实验表明，MoP 在对齐和多样性指标方面优于竞争方法。
@@ -22726,7 +22726,7 @@
 
 ---
 
-## 1420. Do Language Models Mirror Human Confidence? Exploring Psychological Insights to Address Overconfidence inLLMs
+## 1420. Do Language Models Mirror Human Confidence? Exploring Psychological Insights to Address Overconfidence in LLMs
 
 **类别**: `Findings`
 
@@ -22742,7 +22742,7 @@
 
 ---
 
-## 1421. PLAY2PROMPT: Zero-shot Tool Instruction Optimization forLLMAgents via Tool Play
+## 1421. PLAY2PROMPT: Zero-shot Tool Instruction Optimization for LLM Agents via Tool Play
 
 **类别**: `Findings`
 
@@ -22774,7 +22774,7 @@
 
 ---
 
-## 1423. “The Facts Speak for Themselves”:GPTand Fallacy Classification
+## 1423. “The Facts Speak for Themselves”: GPT and Fallacy Classification
 
 **类别**: `Workshop-ArgMining`
 
@@ -22790,7 +22790,7 @@
 
 ---
 
-## 1424. ExploringLLMPriming Strategies for Few-Shot Stance Classification
+## 1424. Exploring LLM Priming Strategies for Few-Shot Stance Classification
 
 **类别**: `Workshop-ArgMining`
 
@@ -22806,7 +22806,7 @@
 
 ---
 
-## 1425. On IntegratingLLMs Into an Argument Annotation Workflow
+## 1425. On Integrating LLMs Into an Argument Annotation Workflow
 
 **类别**: `Workshop-ArgMining`
 
@@ -22854,7 +22854,7 @@
 
 ---
 
-## 1428. EyeLLM: Using Lookback Fixations to Enhance Human-LLMAlignment for Text Completion
+## 1428. EyeLLM: Using Lookback Fixations to Enhance Human-LLM Alignment for Text Completion
 
 **类别**: `Workshop-BEA`
 
@@ -22870,7 +22870,7 @@
 
 ---
 
-## 1429. TeamXSZatBioLaySumm2025: Section-Wise Summarization, Retrieval-AugmentedLLM, and Reinforcement Learning Fine-Tuning for Lay Summaries
+## 1429. Team XSZ at BioLaySumm2025: Section-Wise Summarization, Retrieval-Augmented LLM, and Reinforcement Learning Fine-Tuning for Lay Summaries
 
 **类别**: `Workshop-BioNLP`
 
@@ -22886,7 +22886,7 @@
 
 ---
 
-## 1430. What Makes YouCLIC: Detection ofCroatian Clickbait Headlines
+## 1430. What Makes You CLIC: Detection of Croatian Clickbait Headlines
 
 **类别**: `Workshop-BSNLP`
 
@@ -22902,7 +22902,7 @@
 
 ---
 
-## 1431. Multilabel Classification of Persuasion Techniques with self-improvingLLMagent:SlavicNLP2025 Shared Task
+## 1431. Multilabel Classification of Persuasion Techniques with self-improving LLM agent: SlavicNLP 2025 Shared Task
 
 **类别**: `Workshop-BSNLP`
 
@@ -22918,7 +22918,7 @@
 
 ---
 
-## 1432. Integrating Expert Labels intoLLM-based Emission Goal Detection: Example Selection vs Automatic Prompt Design
+## 1432. Integrating Expert Labels into LLM-based Emission Goal Detection: Example Selection vs Automatic Prompt Design
 
 **类别**: `Workshop-ClimateNLP`
 
@@ -22934,7 +22934,7 @@
 
 ---
 
-## 1433. OldJoe atAVeriTeC: In-context learning for fact-checking
+## 1433. OldJoe at AVeriTeC: In-context learning for fact-checking
 
 **类别**: `Workshop-FEVER`
 
@@ -22950,7 +22950,7 @@
 
 ---
 
-## 1434. AreLLMs (Really) Ideological? AnIRT-based Analysis and Alignment Tool for Perceived Socio-Economic Bias inLLMs
+## 1434. Are LLMs (Really) Ideological? An IRT-based Analysis and Alignment Tool for Perceived Socio-Economic Bias in LLMs
 
 **类别**: `Workshop-GEM`
 
@@ -22998,7 +22998,7 @@
 
 ---
 
-## 1437. RL+ Transformer = A General-Purpose Problem Solver
+## 1437. RL + Transformer = A General-Purpose Problem Solver
 
 **类别**: `Workshop-ReALM`
 
@@ -23014,7 +23014,7 @@
 
 ---
 
-## 1438. A.M.PatSciHal2025: Automated Hallucination Detection in Scientific Content viaLLMs and Prompt Engineering
+## 1438. A.M.P at SciHal2025: Automated Hallucination Detection in Scientific Content via LLMs and Prompt Engineering
 
 **类别**: `Workshop-SDP`
 
@@ -23030,7 +23030,7 @@
 
 ---
 
-## 1439. BERTastic atSemEval-2025 Task 10: State-of-the-Art Accuracy in Coarse-Grained Entity Framing forHindi News
+## 1439. BERTastic at SemEval-2025 Task 10: State-of-the-Art Accuracy in Coarse-Grained Entity Framing for Hindi News
 
 **类别**: `Workshop-SemEval`
 
@@ -23046,7 +23046,7 @@
 
 ---
 
-## 1440. madhans476 atSemEval-2025 Task 9: Multi-Model Ensemble and Prompt-Based Learning for Food Hazard Prediction
+## 1440. madhans476 at SemEval-2025 Task 9: Multi-Model Ensemble and Prompt-Based Learning for Food Hazard Prediction
 
 **类别**: `Workshop-SemEval`
 
@@ -23062,7 +23062,7 @@
 
 ---
 
-## 1441. LATE-GIL-nlp atSemeval-2025 Task 10: ExploringLLMs and transformers for Characterization and extraction of narratives from online news
+## 1441. LATE-GIL-nlp at Semeval-2025 Task 10: Exploring LLMs and transformers for Characterization and extraction of narratives from online news
 
 **类别**: `Workshop-SemEval`
 
@@ -23078,7 +23078,7 @@
 
 ---
 
-## 1442. MSAatSemEval-2025 Task 3: High Quality Weak Labeling andLLMEnsemble Verification for Multilingual Hallucination Detection
+## 1442. MSA at SemEval-2025 Task 3: High Quality Weak Labeling and LLM Ensemble Verification for Multilingual Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -23094,7 +23094,7 @@
 
 ---
 
-## 1443. SRCBatSemEval-2025 Task 9:LLMFinetuning Approach based on External Attention Mechanism in The Food Hazard Detection
+## 1443. SRCB at SemEval-2025 Task 9: LLM Finetuning Approach based on External Attention Mechanism in The Food Hazard Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -23110,7 +23110,7 @@
 
 ---
 
-## 1444. DNB-AI-Project atSemEval-2025 Task 5: AnLLM-Ensemble Approach for Automated Subject Indexing
+## 1444. DNB-AI-Project at SemEval-2025 Task 5: An LLM-Ensemble Approach for Automated Subject Indexing
 
 **类别**: `Workshop-SemEval`
 
@@ -23126,7 +23126,7 @@
 
 ---
 
-## 1445. HowardUniversity-AI4PCatSemEval-2025 Task 10: EnsemblingLLMs for Multi-lingual Multi-Label and Multi-Class Meta-Classification
+## 1445. Howard University-AI4PC at SemEval-2025 Task 10: Ensembling LLMs for Multi-lingual Multi-Label and Multi-Class Meta-Classification
 
 **类别**: `Workshop-SemEval`
 
@@ -23142,7 +23142,7 @@
 
 ---
 
-## 1446. Swushroomsia atSemEval-2025 Task 3: ProbingLLMs’ Collective Intelligence for Multilingual Hallucination Detection
+## 1446. Swushroomsia at SemEval-2025 Task 3: Probing LLMs’ Collective Intelligence for Multilingual Hallucination Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -23158,7 +23158,7 @@
 
 ---
 
-## 1447. UCSCatSemEval-2025 Task 3: Context, Models and Prompt Optimization for Automated Hallucination Detection inLLMOutput
+## 1447. UCSC at SemEval-2025 Task 3: Context, Models and Prompt Optimization for Automated Hallucination Detection in LLM Output
 
 **类别**: `Workshop-SemEval`
 
@@ -23174,7 +23174,7 @@
 
 ---
 
-## 1448. clujteam atSemEval-2025 Task 10: FinetuningSmolLM2 with Taxonomy-based Prompting for Explaining the Dominant Narrative in Propaganda Textt
+## 1448. clujteam at SemEval-2025 Task 10: Finetuning SmolLM2 with Taxonomy-based Prompting for Explaining the Dominant Narrative in Propaganda Textt
 
 **类别**: `Workshop-SemEval`
 
@@ -23206,7 +23206,7 @@
 
 ---
 
-## 1450. CanLLMs Rank the Harmfulness of SmallerLLMs? We are Not There Yet
+## 1450. Can LLMs Rank the Harmfulness of Smaller LLMs? We are Not There Yet
 
 **类别**: `Workshop-WOAH`
 
@@ -23222,7 +23222,7 @@
 
 ---
 
-## 1451. Self-Contrastive Loop of Thought Method for Text-to-SQLBased on Large Language Model
+## 1451. Self-Contrastive Loop of Thought Method for Text-to-SQL Based on Large Language Model
 
 **类别**: `Workshop-XLLM`
 
@@ -23320,7 +23320,7 @@
 
 ---
 
-## 1457. Length-Induced Embedding Collapse inPLM-based Models
+## 1457. Length-Induced Embedding Collapse in PLM-based Models
 
 **类别**: `主会-长文`
 
@@ -23329,7 +23329,7 @@
 **ID**: 2025.acl-long.1396
 
 **摘要(英文)**:
-> Text embeddings from PLM-based models enable a wide range of applications, yet their performance often degrades on longer texts. In this paper, we introduce a phenomenon we callLength Collapse, where embeddings of longer texts tend to cluster together. This clustering results in a distributional inconsistency between the embeddings of short and long texts. We further investigate how these differences contribute to the performance decline observed with longer texts across various downstream tasks. Through a rigorous theoretical analysis of the self-attention mechanism, which acts as a low-pass filter in PLM-based models, we demonstrate that as text length increases, the strength of low-pass filtering intensifies, causing embeddings to retain more low-frequency components. As a result, input token features become more similar, leading to clustering and ultimately the collapse of embeddings for longer texts. To address this issue, we propose a simple method, TempScale, which mitigates the Length Collapse phenomenon. By narrowing the gap in low-pass filtering rates between long and short texts, TempScale ensures more consistent embeddings across different text lengths. This approach leads to performance improvements of0.94%on MTEB and1.10%on LongEmbed, which focuses specifically on long-context retrieval, providing strong evidence for the validity of our analysis. The source code is available at bluehttps://github.com/Yuqi-Zhou/Length_Collapse.
+> Text embeddings from PLM-based models enable a wide range of applications, yet their performance often degrades on longer texts. In this paper, we introduce a phenomenon we call Length Collapse, where embeddings of longer texts tend to cluster together. This clustering results in a distributional inconsistency between the embeddings of short and long texts. We further investigate how these differences contribute to the performance decline observed with longer texts across various downstream tasks. Through a rigorous theoretical analysis of the self-attention mechanism, which acts as a low-pass filter in PLM-based models, we demonstrate that as text length increases, the strength of low-pass filtering intensifies, causing embeddings to retain more low-frequency components. As a result, input token features become more similar, leading to clustering and ultimately the collapse of embeddings for longer texts. To address this issue, we propose a simple method, TempScale, which mitigates the Length Collapse phenomenon. By narrowing the gap in low-pass filtering rates between long and short texts, TempScale ensures more consistent embeddings across different text lengths. This approach leads to performance improvements of 0.94% on MTEB and 1.10% on LongEmbed, which focuses specifically on long-context retrieval, providing strong evidence for the validity of our analysis. The source code is available at bluehttps://github.com/Yuqi-Zhou/Length_Collapse.
 
 **摘要(中文)**:
 > 基于 PLM 的模型的文本嵌入可实现广泛的应用，但其性能在较长的文本上通常会降低。在本文中，我们介绍了一种称为“长度折叠”的现象，即较长文本的嵌入往往会聚集在一起。这种聚类导致短文本和长文本的嵌入之间的分布不一致。我们进一步研究这些差异如何导致各种下游任务中较长文本所观察到的性能下降。通过对自注意力机制（在基于 PLM 的模型中充当低通滤波器）进行严格的理论分析，我们证明，随着文本长度的增加，低通滤波的强度会增强，导致嵌入保留更多的低频分量。结果，输入标记特征变得更加相似，导致聚类并最终导致较长文本的嵌入崩溃。为了解决这个问题，我们提出了一种简单的方法 TempScale，它可以减轻长度塌陷现象。通过缩小长文本和短文本之间的低通滤波率差距，TempScale 可确保不同文本长度的嵌入更加一致。这种方法使 MTEB 的性能提高了 0.94%，LongEmbed 的性能提高了 1.10%，LongEmbed 特别关注长上下文检索，为我们分析的有效性提供了有力的证据。源代码位于bluehttps://github.com/Yuqi-Zhou/Length_Collapse。
@@ -23352,7 +23352,7 @@
 
 ---
 
-## 1459. LAMB: A Training-Free Method to Enhance the Long-Context Understanding ofSSMs via Attention-Guided Token Filtering
+## 1459. LAMB: A Training-Free Method to Enhance the Long-Context Understanding of SSMs via Attention-Guided Token Filtering
 
 **类别**: `主会-短文`
 
@@ -23393,7 +23393,7 @@
 **ID**: 2025.argmining-1.15
 
 **摘要(英文)**:
-> Sequential sentence classification extends traditional classification, especially useful when dealing with long documents. However, state-of-the-art approaches face two major challenges: pre-trained language models struggle with input-length constraints, while proposed hierarchical models often introduce irrelevant content. To address these limitations, we propose a simple and effective document-level retrieval approach that extracts only the most relevant context. Specifically, we introduce two heuristic strategies:Sequential, which captures local information, andSelective, which retrieves the semantically similar sentences. Experiments on legal domain datasets show that both heuristics lead to consistent improvements over the baseline, with an average increase of∼5.5weighted-F1 points. Sequential heuristics outperform hierarchical models on two out of three datasets, with gains of up to∼1.5, demonstrating the benefits of targeted context.
+> Sequential sentence classification extends traditional classification, especially useful when dealing with long documents. However, state-of-the-art approaches face two major challenges: pre-trained language models struggle with input-length constraints, while proposed hierarchical models often introduce irrelevant content. To address these limitations, we propose a simple and effective document-level retrieval approach that extracts only the most relevant context. Specifically, we introduce two heuristic strategies: Sequential, which captures local information, and Selective, which retrieves the semantically similar sentences. Experiments on legal domain datasets show that both heuristics lead to consistent improvements over the baseline, with an average increase of ∼5.5 weighted-F1 points. Sequential heuristics outperform hierarchical models on two out of three datasets, with gains of up to ∼1.5, demonstrating the benefits of targeted context.
 
 **摘要(中文)**:
 > 顺序句子分类扩展了传统分类，在处理长文档时特别有用。然而，最先进的方法面临两个主要挑战：预先训练的语言模型与输入长度限制作斗争，而提出的分层模型经常引入不相关的内容。为了解决这些限制，我们提出了一种简单有效的文档级检索方法，仅提取最相关的上下文。具体来说，我们引入两种启发式策略：顺序策略，捕获局部信息；选择性策略，检索语义相似的句子。对合法领域数据集的实验表明，两种启发式方法都能在基线上实现持续改进，平均增加约 5.5 个加权 F1 点。在三分之二的数据集上，顺序启发式算法的性能优于分层模型，增益高达~1.5，证明了目标上下文的好处。
@@ -23427,7 +23427,7 @@
 **ID**: 2025.acl-long.263
 
 **摘要(英文)**:
-> Long-context models(LCMs) have witnessed remarkable advancements in recent years, facilitating real-world tasks like long-document QA. The success of LCMs is founded on the hypothesis that the model demonstrates strongfidelity, enabling it to respond based on the provided long context rather than relying solely on the intrinsic knowledge acquired during pre-training. Yet, in this paper, we find that open-sourced LCMs are not as faithful as expected. We introduceL-CiteEval, an out-of-the-box suite that can assess both generation quality and fidelity in long-context understanding tasks. It covers 11 tasks with context lengths ranging from 8K to 48K and a corresponding automatic evaluation pipeline. Evaluation of 11 cutting-edge closed-source and open-source LCMs indicates that, while there are minor differences in their generation, open-source models significantly lag behind closed-source counterparts in terms of fidelity. Furthermore, we analyze the benefits of citation generation for LCMs from both the perspective of explicit model output and the internal attention mechanism.
+> Long-context models(LCMs) have witnessed remarkable advancements in recent years, facilitating real-world tasks like long-document QA. The success of LCMs is founded on the hypothesis that the model demonstrates strong fidelity, enabling it to respond based on the provided long context rather than relying solely on the intrinsic knowledge acquired during pre-training. Yet, in this paper, we find that open-sourced LCMs are not as faithful as expected. We introduce L-CiteEval, an out-of-the-box suite that can assess both generation quality and fidelity in long-context understanding tasks. It covers 11 tasks with context lengths ranging from 8K to 48K and a corresponding automatic evaluation pipeline. Evaluation of 11 cutting-edge closed-source and open-source LCMs indicates that, while there are minor differences in their generation, open-source models significantly lag behind closed-source counterparts in terms of fidelity. Furthermore, we analyze the benefits of citation generation for LCMs from both the perspective of explicit model output and the internal attention mechanism.
 
 **摘要(中文)**:
 > 近年来，长上下文模型 (LCM) 取得了显着的进步，促进了长文档 QA 等现实世界的任务。 LCM 的成功建立在这样的假设之上：模型具有很强的保真度，使其能够根据提供的长上下文做出响应，而不是仅仅依赖于预训练期间获得的内在知识。然而，在本文中，我们发现开源 LCM 并不像预期的那么可靠。我们推出了 L-CiteEval，这是一个开箱即用的套件，可以评估长上下文理解任务中的生成质量和保真度。它涵盖了 11 个任务，上下文长度从 8K 到 48K 不等，以及相应的自动评估管道。对 11 个尖端闭源和开源 LCM 的评估表明，虽然它们的生成存在微小差异，但开源模型在保真度方面明显落后于闭源模型。此外，我们从显式模型输出和内部注意力机制的角度分析了 LCM 的引文生成的好处。
@@ -23450,7 +23450,7 @@
 
 ---
 
-## 1465. ICRProbe: Tracking Hidden State Dynamics for Reliable Hallucination Detection inLLMs
+## 1465. ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs
 
 **类别**: `主会-长文`
 
@@ -23466,7 +23466,7 @@
 
 ---
 
-## 1466. Hierarchical Memory Organization forWikipedia Generation
+## 1466. Hierarchical Memory Organization for Wikipedia Generation
 
 **类别**: `主会-长文`
 
@@ -23546,7 +23546,7 @@
 
 ---
 
-## 1471. AUTOSUMM: A Comprehensive Framework forLLM-Based Conversation Summarization
+## 1471. AUTOSUMM: A Comprehensive Framework for LLM-Based Conversation Summarization
 
 **类别**: `工业Track`
 
@@ -23626,7 +23626,7 @@
 
 ---
 
-## 1476. The Law of Knowledge Overshadowing: Towards Understanding, Predicting and PreventingLLMHallucination
+## 1476. The Law of Knowledge Overshadowing: Towards Understanding, Predicting and Preventing LLM Hallucination
 
 **类别**: `Findings`
 
@@ -23674,7 +23674,7 @@
 
 ---
 
-## 1479. The Law of Knowledge Overshadowing: Towards Understanding, Predicting, and PreventingLLMHallucination
+## 1479. The Law of Knowledge Overshadowing: Towards Understanding, Predicting, and Preventing LLM Hallucination
 
 **类别**: `Workshop-FEVER`
 
@@ -23706,7 +23706,7 @@
 
 ---
 
-## 1481. Knowledge-Grounded Detection of Cryptocurrency Scams with Retrieval-AugmentedLMs
+## 1481. Knowledge-Grounded Detection of Cryptocurrency Scams with Retrieval-Augmented LMs
 
 **类别**: `Workshop-KnowLLM`
 
@@ -23722,7 +23722,7 @@
 
 ---
 
-## 1482. Overview of theSciHal25 Shared Task on Hallucination Detection for Scientific Content
+## 1482. Overview of the SciHal25 Shared Task on Hallucination Detection for Scientific Content
 
 **类别**: `Workshop-SDP`
 
@@ -23738,7 +23738,7 @@
 
 ---
 
-## 1483. SciBERTMeets Contrastive Learning: A Solution for Scientific Hallucination Detection
+## 1483. SciBERT Meets Contrastive Learning: A Solution for Scientific Hallucination Detection
 
 **类别**: `Workshop-SDP`
 
@@ -23754,7 +23754,7 @@
 
 ---
 
-## 1484. keepitsimple atSemEval-2025 Task 3:LLM-Uncertainty based Approach for Multilingual Hallucination Span Detection
+## 1484. keepitsimple at SemEval-2025 Task 3: LLM-Uncertainty based Approach for Multilingual Hallucination Span Detection
 
 **类别**: `Workshop-SemEval`
 
@@ -23770,7 +23770,7 @@
 
 ---
 
-## 1485. iai_MSUatSemEval-2025 Task-3: Mu-SHROOM, the Multilingual Shared-task on Hallucinations and Related Observable Overgeneration Mistakes inEnglish
+## 1485. iai_MSU at SemEval-2025 Task-3: Mu-SHROOM, the Multilingual Shared-task on Hallucinations and Related Observable Overgeneration Mistakes in English
 
 **类别**: `Workshop-SemEval`
 
@@ -23786,7 +23786,7 @@
 
 ---
 
-## 1486. DUTJBDatSemEval-2025 Task 3: A Range of Approaches for Predicting Hallucination Generation in Models
+## 1486. DUTJBD at SemEval-2025 Task 3: A Range of Approaches for Predicting Hallucination Generation in Models
 
 **类别**: `Workshop-SemEval`
 
@@ -23802,7 +23802,7 @@
 
 ---
 
-## 1487. Deloitte (Drocks) atSemEval-2025 Task 3: Fine-Grained Multi-lingual Hallucination Detection Using InternalLLMWeights
+## 1487. Deloitte (Drocks) at SemEval-2025 Task 3: Fine-Grained Multi-lingual Hallucination Detection Using Internal LLM Weights
 
 **类别**: `Workshop-SemEval`
 
@@ -23818,7 +23818,7 @@
 
 ---
 
-## 1488. HowardUniversity -AI4PCatSemEval-2025 Task 3: Logit-based Supervised Token Classification for Multilingual Hallucination Span Identification UsingXGBOD
+## 1488. Howard University - AI4PC at SemEval-2025 Task 3: Logit-based Supervised Token Classification for Multilingual Hallucination Span Identification Using XGBOD
 
 **类别**: `Workshop-SemEval`
 
@@ -23834,7 +23834,7 @@
 
 ---
 
-## 1489. bbStar atSemEval-2025 Task 10: Improving Narrative Classification and Explanation via Fine Tuned Language Models
+## 1489. bbStar at SemEval-2025 Task 10: Improving Narrative Classification and Explanation via Fine Tuned Language Models
 
 **类别**: `Workshop-SemEval`
 
@@ -23861,7 +23861,7 @@
 **ID**: 2025.acl-long.768
 
 **摘要(英文)**:
-> In this work, we investigate how to sparsify a pre-trained dense large language model into a mixture-of-experts (MoE) architecture for faster inference. Our approach applies mask matrix to the activations for each expert, constrained byL0regularization to minimize the number of activated parameters. Starting with all parameters active, the model is progressively sparsified during training, ensuring minimal performance loss. This approach proves more efficient than one-shot sparsification techniques, which typically require significant resources for performance recovery. Moreover, our approach automatically identifies shared, token-specific, and inactive experts, allowing for more efficient allocation of computational resources. Through extensive experiments, we achieve up to 97% performance retention on downstream tasks with only 50% of the feed-forward parameters activated in dense models. Beyond enhancing inference efficiency, this strategy of sharing computational units among experts presents a valuable framework for designing more generalized and efficient MoE architectures, opening avenues for future advancements in expert-based models.
+> In this work, we investigate how to sparsify a pre-trained dense large language model into a mixture-of-experts (MoE) architecture for faster inference. Our approach applies mask matrix to the activations for each expert, constrained by L0 regularization to minimize the number of activated parameters. Starting with all parameters active, the model is progressively sparsified during training, ensuring minimal performance loss. This approach proves more efficient than one-shot sparsification techniques, which typically require significant resources for performance recovery. Moreover, our approach automatically identifies shared, token-specific, and inactive experts, allowing for more efficient allocation of computational resources. Through extensive experiments, we achieve up to 97% performance retention on downstream tasks with only 50% of the feed-forward parameters activated in dense models. Beyond enhancing inference efficiency, this strategy of sharing computational units among experts presents a valuable framework for designing more generalized and efficient MoE architectures, opening avenues for future advancements in expert-based models.
 
 **摘要(中文)**:
 > 在这项工作中，我们研究了如何将预训练的密集大型语言模型稀疏化为专家混合 (MoE) 架构，以实现更快的推理。我们的方法将掩码矩阵应用于每个专家的激活，并受到 L0 正则化的约束，以最大限度地减少激活参数的数量。从所有参数均处于活动状态开始，模型在训练过程中逐渐稀疏，确保最小的性能损失。事实证明，这种方法比一次性稀疏化技术更有效，一次性稀疏化技术通常需要大量资源来恢复性能。此外，我们的方法自动识别共享的、特定于代币的和不活跃的专家，从而可以更有效地分配计算资源。通过大量的实验，我们在下游任务上实现了高达 97% 的性能保留，而在密集模型中仅激活了 50% 的前馈参数。除了提高推理效率之外，这种在专家之间共享计算单元的策略还为设计更通用和更高效的 MoE 架构提供了一个有价值的框架，为基于专家的模型的未来发展开辟了途径。
@@ -23877,7 +23877,7 @@
 **ID**: 2025.acl-long.1571
 
 **摘要(英文)**:
-> Model merging for Large Language Models (LLMs) directly fuses the parameters of different models finetuned on various tasks, creating a unified model for multi-domain tasks. However, due to potential vulnerabilities in models available on open-source platforms, model merging is susceptible to backdoor attacks. In this paper, we proposeMerge Hijacking, the first backdoor attack targeting model merging in LLMs. The attacker constructs a malicious upload model and releases it. Once a victim user merges it with any other models, the resulting merged model inherits the backdoor while maintaining utility across tasks. Merge Hijacking defines two main objectives—effectiveness and utility—and achieves them through four steps. Extensive experiments demonstrate the effectiveness of our attack across different models, merging algorithms, and tasks. Additionally, we show that the attack remains effective even when merging real-world models. Moreover, our attack demonstrates robustness against two inference-time defenses (Paraphrasing and CLEANGEN) and one training-time defense (Fine-pruning).
+> Model merging for Large Language Models (LLMs) directly fuses the parameters of different models finetuned on various tasks, creating a unified model for multi-domain tasks. However, due to potential vulnerabilities in models available on open-source platforms, model merging is susceptible to backdoor attacks. In this paper, we propose Merge Hijacking, the first backdoor attack targeting model merging in LLMs. The attacker constructs a malicious upload model and releases it. Once a victim user merges it with any other models, the resulting merged model inherits the backdoor while maintaining utility across tasks. Merge Hijacking defines two main objectives—effectiveness and utility—and achieves them through four steps. Extensive experiments demonstrate the effectiveness of our attack across different models, merging algorithms, and tasks. Additionally, we show that the attack remains effective even when merging real-world models. Moreover, our attack demonstrates robustness against two inference-time defenses (Paraphrasing and CLEANGEN) and one training-time defense (Fine-pruning).
 
 **摘要(中文)**:
 > 大型语言模型（LLM）的模型合并直接融合在各种任务上微调的不同模型的参数，为多领域任务创建统一的模型。然而，由于开源平台上可用的模型存在潜在漏洞，模型合并容易受到后门攻击。在本文中，我们提出了 Merge Hijacking，这是 LLM 中第一个针对模型合并的后门攻击。攻击者构建恶意上传模型并发布。一旦受害者用户将其与任何其他模型合并，生成的合并模型就会继承后门，同时保持跨任务的实用性。合并劫持定义了两个主要目标——有效性和实用性——并通过四个步骤实现这些目标。大量的实验证明了我们对不同模型、合并算法和任务的攻击的有效性。此外，我们表明，即使合并现实世界的模型，攻击仍然有效。此外，我们的攻击展示了针对两种推理时间防御（释义和 CLEANGEN）和一种训练时间防御（精细修剪）的鲁棒性。
@@ -24014,7 +24014,7 @@
 
 ---
 
-## 1500. Which Retain Set Matters forLLMUnlearning? A Case Study on Entity Unlearning
+## 1500. Which Retain Set Matters for LLM Unlearning? A Case Study on Entity Unlearning
 
 **类别**: `Findings`
 
@@ -24023,14 +24023,14 @@
 **ID**: 2025.findings-acl.310
 
 **摘要(英文)**:
-> Large language models (LLMs) risk retaining unauthorized or sensitive information from their training data, which raises privacy concerns. LLM unlearning seeks to mitigate these risks by selectively removing specified data while maintaining overall model performance. However, most existing work focuses on methods to achieve effective forgetting and does not provide a detailed analysis of the retain set, the portion of training data that is not targeted for removal. In this paper, we investigate the effects of unlearning on various subsets of the retain set through a case study on entity unlearning. We introduce theSyntactically Similar Neighbor Set, a group of queries that share similar syntactic structures with the data targeted for removal, and show that this subset suffers the greatest performance drop during unlearning. Moreover, when used for regularization, this set not only preserves performance on syntactically similar queries but also delivers comparable or improved results across other data subsets. Our results highlight that syntactic similarity is a critical factor, potentially more so than domain or entity relationships, in achieving effective and practical LLM unlearning.
+> Large language models (LLMs) risk retaining unauthorized or sensitive information from their training data, which raises privacy concerns. LLM unlearning seeks to mitigate these risks by selectively removing specified data while maintaining overall model performance. However, most existing work focuses on methods to achieve effective forgetting and does not provide a detailed analysis of the retain set, the portion of training data that is not targeted for removal. In this paper, we investigate the effects of unlearning on various subsets of the retain set through a case study on entity unlearning. We introduce the Syntactically Similar Neighbor Set, a group of queries that share similar syntactic structures with the data targeted for removal, and show that this subset suffers the greatest performance drop during unlearning. Moreover, when used for regularization, this set not only preserves performance on syntactically similar queries but also delivers comparable or improved results across other data subsets. Our results highlight that syntactic similarity is a critical factor, potentially more so than domain or entity relationships, in achieving effective and practical LLM unlearning.
 
 **摘要(中文)**:
 > 大型语言模型 (LLM) 存在保留训练数据中未经授权或敏感信息的风险，这会引发隐私问题。 LLM 遗忘旨在通过有选择地删除指定数据同时保持整体模型性能来减轻这些风险。然而，大多数现有工作都集中在实现有效遗忘的方法上，并没有提供对保留集（训练数据中不属于删除目标的部分）的详细分析。在本文中，我们通过实体遗忘的案例研究来研究遗忘对保留集各个子集的影响。我们引入了语法相似邻居集，这是一组与要删除的数据共享相似语法结构的查询，并表明该子集在遗忘过程中遭受最大的性能下降。此外，当用于正则化时，该集不仅保留了语法相似的查询的性能，而且还提供了跨其他数据子集的可比或改进的结果。我们的结果强调，在实现有效且实用的 LLM 忘却过程中，句法相似性是一个关键因素，可能比领域或实体关系更重要。
 
 ---
 
-## 1501. MEMIT-Merge: AddressingMEMIT’s Key-Value Conflicts in Same-Subject Batch Editing forLLMs
+## 1501. MEMIT-Merge: Addressing MEMIT’s Key-Value Conflicts in Same-Subject Batch Editing for LLMs
 
 **类别**: `Findings`
 
@@ -24078,7 +24078,7 @@
 
 ---
 
-## 1504. SeqMMR: Sequential Model Merging andLLMRouting for Enhanced Batched Sequential Knowledge Editing
+## 1504. SeqMMR: Sequential Model Merging and LLM Routing for Enhanced Batched Sequential Knowledge Editing
 
 **类别**: `Findings`
 
@@ -24110,7 +24110,7 @@
 
 ---
 
-## 1506. NEKOatSemEval-2025 Task 4: A Gradient Ascent Based Machine Unlearning Strategy
+## 1506. NEKO at SemEval-2025 Task 4: A Gradient Ascent Based Machine Unlearning Strategy
 
 **类别**: `Workshop-SemEval`
 
@@ -24126,7 +24126,7 @@
 
 ---
 
-## 1507. DUTir atSemEval-2025 Task 4: Optimized Fine-Tuning of Linear Layers for Balanced Knowledge Forgetting and Retention
+## 1507. DUTir at SemEval-2025 Task 4: Optimized Fine-Tuning of Linear Layers for Balanced Knowledge Forgetting and Retention
 
 **类别**: `Workshop-SemEval`
 
@@ -24142,7 +24142,7 @@
 
 ---
 
-## 1508. AILS-NTUAatSemEval-2025 Task 4: Parameter-Efficient Unlearning for Large Language Models using Data Chunking
+## 1508. AILS-NTUA at SemEval-2025 Task 4: Parameter-Efficient Unlearning for Large Language Models using Data Chunking
 
 **类别**: `Workshop-SemEval`
 
@@ -24158,7 +24158,7 @@
 
 ---
 
-## 1509. Lacuna Inc. atSemEval-2025 Task 4:LoRA-Enhanced Influence-Based Unlearning forLLMs
+## 1509. Lacuna Inc. at SemEval-2025 Task 4: LoRA-Enhanced Influence-Based Unlearning for LLMs
 
 **类别**: `Workshop-SemEval`
 
@@ -24174,7 +24174,7 @@
 
 ---
 
-## 1510. HowardUniversity-AI4PCatSemEval-2025 Task 4: Unlearning Sensitive Content From Large Language Models Using Finetuning and Distillation for Selective Knowledge Removal
+## 1510. Howard University-AI4PC at SemEval-2025 Task 4: Unlearning Sensitive Content From Large Language Models Using Finetuning and Distillation for Selective Knowledge Removal
 
 **类别**: `Workshop-SemEval`
 
@@ -24190,7 +24190,7 @@
 
 ---
 
-## 1511. YNUatSemEval-2025 Task 4: Synthetic Token Alternative Training forLLMUnlearning
+## 1511. YNU at SemEval-2025 Task 4: Synthetic Token Alternative Training for LLM Unlearning
 
 **类别**: `Workshop-SemEval`
 
@@ -24206,7 +24206,7 @@
 
 ---
 
-## 1512. SHA256 atSemEval-2025 Task 4: Selective Amnesia – Constrained Unlearning for Large Language Models via Knowledge Isolation
+## 1512. SHA256 at SemEval-2025 Task 4: Selective Amnesia – Constrained Unlearning for Large Language Models via Knowledge Isolation
 
 **类别**: `Workshop-SemEval`
 
@@ -24304,7 +24304,7 @@
 
 ---
 
-## 1518. PATeam atSemEval-2025 Task 9:LLM-Augmented Fusion forAI-Driven Food Safety Hazard Detection
+## 1518. PATeam at SemEval-2025 Task 9: LLM-Augmented Fusion for AI-Driven Food Safety Hazard Detection
 
 **类别**: `Workshop-SemEval`
 
