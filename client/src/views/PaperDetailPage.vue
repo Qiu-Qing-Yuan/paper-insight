@@ -73,7 +73,8 @@ watch([id, paper], async () => {
     view.value = both.value ? 'both' : 'en'
     return
   }
-  if (!route.path.startsWith('/paper/')) return
+  // 当前卷还没就位时不算找不到；就位后本页会重新挂载
+  if (!store.ready || !route.path.startsWith('/paper/')) return
   const wanted = id.value
   searching.value = true
   const vol = await store.locate(wanted)

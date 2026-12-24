@@ -35,13 +35,12 @@ const router = createRouter({
   },
 })
 
-// 链接可以用 ?v=ICLR-2025 指明论文所在的卷
-router.beforeEach(to => {
+// 链接可以用 ?v=ICLR-2025 指明论文所在的卷。要等跳转确认后再换卷：
+// 提前换的话，还没离开的旧论文页会拿旧编号去新卷里找，找不到就把这次跳转取消掉
+router.afterEach((to, _from, failure) => {
+  if (failure) return
   const vol = parseVolume(to.query.v)
   if (vol) usePapersStore().setVolume(vol.conf, vol.year)
-})
-
-router.afterEach(to => {
   document.title = `${to.meta.title} · Paper Insight`
 })
 
@@ -64,10 +63,14 @@ router.beforeResolve((to, from) => {
     vt.finished.catch(() => {})
   })
 })
-router.afterEach(async () => {
-  await nextTick()
-  settle?.()
+router.afterEach(async to => {
+  const done = settle
   settle = null
+  if (!done) return
+  // 目标卷已在内存里时等它就位，直接过渡到论文页；还要下载就不等，先过渡到加载画面
+  if (to.meta.data) await Promise.race([usePapersStore().ensureLoaded(), new Promise(r => setTimeout(r, 120))])
+  await nextTick()
+  done()
 })
 
 export default router
