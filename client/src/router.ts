@@ -1,30 +1,73 @@
+import { nextTick } from 'vue'
 import { createRouter, createWebHashHistory } from 'vue-router'
 import HomePage from './views/HomePage.vue'
-import OverviewPage from './views/OverviewPage.vue'
-import PapersPage from './views/PapersPage.vue'
-import PaperDetailPage from './views/PaperDetailPage.vue'
-import WordcloudPage from './views/WordcloudPage.vue'
-import ChartsPage from './views/ChartsPage.vue'
-import UserCenterPage from './views/UserCenterPage.vue'
-import HistoryPage from './views/HistoryPage.vue'
-import FavoritesPage from './views/FavoritesPage.vue'
-import ToolsPage from './views/ToolsPage.vue'
+import { usePapersStore } from './stores/papers'
+import { parseVolume } from './conf'
 
+declare module 'vue-router' {
+  interface RouteMeta {
+    title: string
+    /** 页面依赖当前卷的论文数据；由 App.vue 统一加载并处理加载 / 失败状态 */
+    data?: boolean
+  }
+}
+
+// 除首页外按需加载，ECharts 只随词云页下载
 const router = createRouter({
   history: createWebHashHistory(),
-  linkActiveClass: 'active',
   routes: [
-    { path: '/', component: HomePage },
-    { path: '/overview', component: OverviewPage },
-    { path: '/papers', component: PapersPage },
-    { path: '/paper/:id', component: PaperDetailPage },
-    { path: '/wordcloud', component: WordcloudPage },
-    { path: '/charts', component: ChartsPage },
-    { path: '/user', component: UserCenterPage },
-    { path: '/history', component: HistoryPage },
-    { path: '/favorites', component: FavoritesPage },
-    { path: '/tools', component: ToolsPage },
-  ]
+    { path: '/', component: HomePage, meta: { title: '首页' } },
+    { path: '/atlas', component: () => import('./views/AtlasPage.vue'), meta: { title: '论文星图' } },
+    { path: '/overview', component: () => import('./views/OverviewPage.vue'), meta: { title: '数据总览', data: true } },
+    { path: '/papers', component: () => import('./views/PapersPage.vue'), meta: { title: '论文列表', data: true } },
+    { path: '/paper/:id', component: () => import('./views/PaperDetailPage.vue'), meta: { title: '论文详情', data: true } },
+    { path: '/wordcloud', component: () => import('./views/WordcloudPage.vue'), meta: { title: '词云分析', data: true } },
+    { path: '/charts', component: () => import('./views/ChartsPage.vue'), meta: { title: '统计图表', data: true } },
+    { path: '/tools', component: () => import('./views/ToolsPage.vue'), meta: { title: '作者检索', data: true } },
+    { path: '/favorites', component: () => import('./views/FavoritesPage.vue'), meta: { title: '我的收藏' } },
+    { path: '/history', component: () => import('./views/HistoryPage.vue'), meta: { title: '浏览历史' } },
+    { path: '/user', component: () => import('./views/UserCenterPage.vue'), meta: { title: '用户中心' } },
+  ],
+  scrollBehavior(to, from, saved) {
+    if (saved) return saved
+    if (to.path === from.path && to.query.page === from.query.page) return false
+    return { top: 0 }
+  },
+})
+
+// 链接可以用 ?v=ICLR-2025 指明论文所在的卷
+router.beforeEach(to => {
+  const vol = parseVolume(to.query.v)
+  if (vol) usePapersStore().setVolume(vol.conf, vol.year)
+})
+
+router.afterEach(to => {
+  document.title = `${to.meta.title} · Paper Insight`
+})
+
+// 页面切换：旧页淡出、新页淡入；点开论文时，列表里的题目直接放大成详情页的标题
+const calm = matchMedia('(prefers-reduced-motion: reduce)')
+let clicked: HTMLElement | null = null
+addEventListener('click', e => { clicked = (e.target as HTMLElement).closest?.('.row')?.querySelector<HTMLElement>('.vt-source') || null }, true)
+let settle: (() => void) | null = null
+router.beforeResolve((to, from) => {
+  if (to.path === from.path || !from.matched.length || calm.matches || document.hidden || !document.startViewTransition) return
+  if (clicked && to.path.startsWith('/paper/')) clicked.style.viewTransitionName = 'paper-title'
+  clicked = null
+  return new Promise<void>(go => {
+    const vt = document.startViewTransition(() => new Promise<void>(done => {
+      settle = done
+      setTimeout(done, 700) // 导航被中断时不要一直冻结画面
+      go()
+    }))
+    vt.ready.catch(() => {})
+    vt.finished.catch(() => {})
+  })
+})
+router.afterEach(async () => {
+  await nextTick()
+  settle?.()
+  settle = null
 })
 
 export default router

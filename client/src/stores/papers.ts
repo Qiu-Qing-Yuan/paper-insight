@@ -1,167 +1,187 @@
 import { defineStore } from 'pinia'
-import { ref, computed } from 'vue'
+import { ref, shallowRef, computed } from 'vue'
 import type { Paper, Conference } from '../types'
-import { categorizeDetailed, SUBCATEGORY_EN } from '../utils'
+import { categorizeDetailed } from '../utils'
+import { CONF_ORDER, DEFAULT_VOLUME, isOpenReviewConf, parseVolume, tierLabels, tierOf, volumeKey } from '../conf'
+import type { Tier } from '../conf'
 import * as api from '../api'
 
+const VOLUME_STORAGE_KEY = 'acl_active_volume'
+
 export const usePapersStore = defineStore('papers', () => {
-  const aclPapers = ref<Paper[]>([])
-  const externalPapers = ref<Paper[]>([])
-  const papers = ref<Paper[]>([])
-  const categories = ref<Record<string, number>>({})
-  const subcategories = ref<Record<string, number>>({})
-  const catSubMap = ref<Record<string, Record<string, number>>>({})
+  // ===== 当前卷 =====
+  const initial = parseVolume(localStorage.getItem(VOLUME_STORAGE_KEY)) || parseVolume(DEFAULT_VOLUME)!
+  const activeConference = ref(initial.conf)
+  const activeYear = ref(initial.year)
+  const activeKey = computed(() => volumeKey(activeConference.value, activeYear.value))
+
+  const conferences = ref<Conference[]>([])
   const lang = ref<'en' | 'zh'>('en')
+
+  // 论文对象不需要深层响应式，shallowRef 避免为数千篇论文建代理
+  const papers = shallowRef<Paper[]>([])
+  const categories = shallowRef<Record<string, number>>({})
+  const subcategories = shallowRef<Record<string, number>>({})
+  const catSubMap = shallowRef<Record<string, Record<string, number>>>({})
+  const loadedKey = ref('')
   const loading = ref(false)
   const error = ref<string | null>(null)
+  const ready = computed(() => loadedKey.value === activeKey.value)
 
-  // Multi-conference state
-  const activeConference = ref<string>('ACL')
-  const activeConferenceKey = ref<string>('ACL-2025')
-  const conferences = ref<Conference[]>([])
-  const externalLoading = ref(false)
+  const cache = new Map<string, Promise<Paper[]>>()
 
-  // Fine-grained counts
-  const oralCount = computed(() => papers.value.filter(p => p.venue === 'Oral').length)
-  const spotlightCount = computed(() => papers.value.filter(p => p.venue === 'Spotlight').length)
-  const posterCount = computed(() => papers.value.filter(p => p.venue === 'Poster').length)
-  const longPaperCount = computed(() => papers.value.filter(p => p.venue === '主会-长文').length)
-  const shortPaperCount = computed(() => papers.value.filter(p => p.venue === '主会-短文').length)
-  const findingsCount = computed(() => papers.value.filter(p => p.venue === 'Findings').length)
-  const workshopCount = computed(() => papers.value.filter(p => p.venue?.startsWith('Workshop')).length)
-  const demoCount = computed(() => papers.value.filter(p => p.venue === '系统演示').length)
-  const studentCount = computed(() => papers.value.filter(p => p.venue === '学生研讨会').length)
-  const tutorialCount = computed(() => papers.value.filter(p => p.venue === '教程').length)
-  const industryCount = computed(() => papers.value.filter(p => p.venue === '工业Track').length)
-
-  // Grouped counts
-  const mainCount = computed(() => papers.value.filter(p =>
-    p.venue?.startsWith('主会') || ['Oral', 'Spotlight', 'Poster'].includes(p.venue)
-  ).length)
-  const otherCount = computed(() => demoCount.value + studentCount.value + tutorialCount.value + industryCount.value)
-  const translatedCount = computed(() => papers.value.filter(p => p.abstract_zh).length)
-  const hasVenueTypes = computed(() => mainCount.value > 0 || findingsCount.value > 0 || workshopCount.value > 0)
-  const isOpenReview = computed(() => ['ICML', 'ICLR', 'NeurIPS'].includes(activeConference.value))
-
-  // Conference-appropriate venue filter options
-  const venueFilterOptions = computed(() => {
-    const opts: { value: string; label: string; group?: string }[] = []
-    if (isOpenReview.value) {
-      if (oralCount.value > 0) opts.push({ value: 'Oral', label: `Oral (${oralCount.value})` })
-      if (spotlightCount.value > 0) opts.push({ value: 'Spotlight', label: `Spotlight (${spotlightCount.value})` })
-      if (posterCount.value > 0) opts.push({ value: 'Poster', label: `Poster (${posterCount.value})` })
-    } else {
-      if (mainCount.value > 0) opts.push({ value: '主会', label: `主会 (${mainCount.value})` })
-      if (findingsCount.value > 0) opts.push({ value: 'Findings', label: `Findings (${findingsCount.value})` })
-      if (otherCount.value > 0) {
-        opts.push({ value: '其他', label: `其他 (${otherCount.value})` })
-        if (industryCount.value > 0) opts.push({ value: '工业Track', label: `工业 (${industryCount.value})`, group: '其他' })
-        if (demoCount.value > 0) opts.push({ value: '系统演示', label: `演示 (${demoCount.value})`, group: '其他' })
-        if (studentCount.value > 0) opts.push({ value: '学生研讨会', label: `学生 (${studentCount.value})`, group: '其他' })
-        if (tutorialCount.value > 0) opts.push({ value: '教程', label: `教程 (${tutorialCount.value})`, group: '其他' })
-      }
+  function readVolume(conf: string, year: number): Promise<Paper[]> {
+    const key = volumeKey(conf, year)
+    let job = cache.get(key)
+    if (!job) {
+      job = api.fetchVolume(conf, year).then(data => {
+        for (const p of data) {
+          const r = categorizeDetailed(p.title, p.abstract_en || '')
+          p.category = r.category
+          p.subcategory = r.subcategory
+        }
+        return data
+      })
+      job.catch(() => cache.delete(key))
+      cache.set(key, job)
     }
-    if (workshopCount.value > 0) opts.push({ value: 'Workshop', label: `Workshop (${workshopCount.value})` })
-    return opts
-  })
-
-  function getSubName(zhName: string): string {
-    return lang.value === 'en' ? (SUBCATEGORY_EN[zhName] || zhName) : zhName
+    return job
   }
 
-  function getVenueClass(venue: string): string {
-    if (!venue) return 'venue-other'
-    if (venue.startsWith('主会') || ['Oral', 'Spotlight', 'Poster'].includes(venue)) return 'venue-main'
-    if (venue === 'Findings') return 'venue-findings'
-    if (venue.startsWith('Workshop')) return 'venue-workshop'
-    if (['系统演示', '学生研讨会', '教程', '工业Track'].includes(venue)) return 'venue-workshop'
-    return 'venue-other'
-  }
-
-  function getVenueLabel(venue: string): string {
-    if (!venue) return '未知'
-    if (venue === '主会-长文') return '长文'
-    if (venue === '主会-短文') return '短文'
-    return venue
-  }
-
-  function buildCategories(data: Paper[]) {
+  function applyData(key: string, data: Paper[]) {
     const cats: Record<string, number> = {}
     const subs: Record<string, number> = {}
     const catSub: Record<string, Record<string, number>> = {}
-
-    data.forEach(p => {
-      const result = categorizeDetailed(p.title, p.abstract_en || '')
-      p.category = result.category
-      p.subcategory = result.subcategory
-      cats[p.category] = (cats[p.category] || 0) + 1
-      subs[p.subcategory] = (subs[p.subcategory] || 0) + 1
-      if (!catSub[p.category]) catSub[p.category] = {}
-      catSub[p.category][p.subcategory] = (catSub[p.category][p.subcategory] || 0) + 1
-    })
-
+    for (const p of data) {
+      const c = p.category || '其他'
+      const s = p.subcategory || '其他'
+      cats[c] = (cats[c] || 0) + 1
+      subs[s] = (subs[s] || 0) + 1
+      const bucket = catSub[c] || (catSub[c] = {})
+      bucket[s] = (bucket[s] || 0) + 1
+    }
+    papers.value = data
     categories.value = cats
     subcategories.value = subs
     catSubMap.value = catSub
+    loadedKey.value = key
   }
 
-  async function loadPapers() {
+  /** 确保当前卷的数据已就绪；重复调用是安全的 */
+  async function ensureLoaded() {
+    const key = activeKey.value
+    if (loadedKey.value === key) return
     loading.value = true
     error.value = null
     try {
-      const data = await api.fetchPapers()
-      buildCategories(data)
-      aclPapers.value = data
-      if (activeConference.value === 'ACL') {
-        papers.value = data
-      }
+      const data = await readVolume(activeConference.value, activeYear.value)
+      // 加载期间用户可能又换了一卷，过期结果直接丢弃
+      if (activeKey.value === key) applyData(key, data)
     } catch (e: any) {
-      error.value = e.message
+      if (activeKey.value === key) error.value = e?.message || '加载失败'
     } finally {
-      loading.value = false
+      if (activeKey.value === key) loading.value = false
     }
+  }
+
+  async function reload() {
+    cache.delete(activeKey.value)
+    loadedKey.value = ''
+    await ensureLoaded()
+  }
+
+  function setVolume(conf: string, year: number) {
+    if (conf === activeConference.value && year === activeYear.value) return
+    activeConference.value = conf
+    activeYear.value = year
+    error.value = null
+    loading.value = false
+    localStorage.setItem(VOLUME_STORAGE_KEY, volumeKey(conf, year))
   }
 
   async function loadConferences() {
     try {
       conferences.value = await api.fetchConferences()
-    } catch { /* ignore */ }
+    } catch (e) {
+      console.error(e)
+    }
   }
 
-  async function switchConference(conference: string, year?: number) {
-    activeConference.value = conference
-    activeConferenceKey.value = year ? `${conference}-${year}` : conference
-
-    if (conference === 'ACL' && (!year || year === 2025)) {
-      papers.value = aclPapers.value
-      buildCategories(aclPapers.value)
-      return
+  /** 在所有卷里查找一篇论文，返回所在卷。只用于没有携带卷信息的旧链接 */
+  async function locate(id: string): Promise<{ conf: string; year: number } | null> {
+    const hint = id.match(/^(\d{4})\.(acl|emnlp)/i)
+    const volumes = shelf.value.flatMap(g => g.entries.map(e => ({ conf: g.id, year: e.year })))
+    if (hint) {
+      const isHint = (v: { conf: string; year: number }) =>
+        v.conf === hint[2].toUpperCase() && v.year === Number(hint[1])
+      volumes.sort((a, b) => Number(isHint(b)) - Number(isHint(a)))
     }
+    for (const v of volumes) {
+      try {
+        const data = await readVolume(v.conf, v.year)
+        if (data.some(p => p.id === id)) return v
+      } catch { /* 某一卷缺失不影响继续查找 */ }
+    }
+    return null
+  }
 
-    externalLoading.value = true
-    try {
-      const data = await api.fetchExternalPapers(conference, year || 2024)
-      if (data.length > 0) {
-        externalPapers.value = data
-        papers.value = data
-        buildCategories(data)
+  // ===== 书架 =====
+  const shelf = computed(() =>
+    CONF_ORDER
+      .map(id => conferences.value.find(c => c.id === id))
+      .filter((c): c is Conference => !!c)
+      .map(c => {
+        const entries = [...c.entries].sort((a, b) => a.year - b.year)
+        return { id: c.id, entries, total: entries.reduce((n, e) => n + e.paperCount, 0) }
+      })
+  )
+  const shelfTotal = computed(() => shelf.value.reduce((n, g) => n + g.total, 0))
+
+  function paperCount(conf: string, year: number): number {
+    return conferences.value.find(c => c.id === conf)?.entries.find(e => e.year === year)?.paperCount || 0
+  }
+
+  // ===== 统计 =====
+  const isOpenReview = computed(() => isOpenReviewConf(activeConference.value))
+  const labels = computed(() => tierLabels(activeConference.value))
+
+  const venueCounts = computed(() => {
+    const m: Record<string, number> = {}
+    for (const p of papers.value) {
+      const v = p.venue || '未知'
+      m[v] = (m[v] || 0) + 1
+    }
+    return m
+  })
+
+  const tiers = computed(() => {
+    const n: Record<Tier, number> = { 1: 0, 2: 0, 3: 0, 4: 0 }
+    for (const p of papers.value) n[tierOf(p.venue)]++
+    return ([1, 2, 3, 4] as Tier[])
+      .filter(t => n[t] > 0)
+      .map(t => ({ tier: t, label: labels.value[t], count: n[t] }))
+  })
+
+  /** 会议类别筛选项；group 表示它是上一项的子类 */
+  const venueFilterOptions = computed(() => {
+    const opts: { value: string; label: string; count: number; tier: Tier; group?: string }[] = []
+    for (const t of tiers.value) {
+      opts.push({ value: t.label, label: t.label, count: t.count, tier: t.tier })
+      if (t.tier === 4) {
+        for (const [value, label] of [['工业Track', '工业'], ['系统演示', '演示'], ['学生研讨会', '学生'], ['教程', '教程']]) {
+          const count = venueCounts.value[value] || 0
+          if (count) opts.push({ value, label, count, tier: 4, group: t.label })
+        }
       }
-    } catch (e: any) {
-      error.value = e.message
-    } finally {
-      externalLoading.value = false
     }
-  }
+    return opts
+  })
 
   return {
-    papers, aclPapers, categories, subcategories, catSubMap,
-    lang, loading, error,
-    mainCount, oralCount, spotlightCount, posterCount,
-    longPaperCount, shortPaperCount,
-    findingsCount, workshopCount, otherCount,
-    translatedCount, hasVenueTypes, isOpenReview, venueFilterOptions,
-    activeConference, activeConferenceKey, conferences, externalLoading,
-    getSubName, getVenueClass, getVenueLabel, loadPapers,
-    loadConferences, switchConference,
+    activeConference, activeYear, activeKey, conferences, lang,
+    papers, categories, subcategories, catSubMap,
+    loading, error, ready,
+    shelf, shelfTotal, isOpenReview, tiers, venueCounts, venueFilterOptions,
+    ensureLoaded, reload, setVolume, loadConferences, locate, paperCount,
   }
 })

@@ -1,57 +1,27 @@
 import { reactive, computed } from 'vue'
 import type { Paper, FilterState } from '../types'
 import { usePapersStore } from '../stores/papers'
+import { filterPapers } from '../api'
 
+/** 页面内的临时筛选（不写入 URL），用于词云页 */
 export function usePaperFilter() {
   const store = usePapersStore()
 
-  const filter = reactive<FilterState>({
-    category: '',
-    subcategory: '',
-    venue: '',
-    search: ''
-  })
+  const filter = reactive<FilterState>({ category: '', subcategory: '', venue: '', search: '' })
 
-  const sortedCategories = computed(() =>
-    Object.keys(store.categories).sort((a, b) => store.categories[b] - store.categories[a])
-  )
-
+  const byCount = (m: Record<string, number>) => Object.entries(m).sort((a, b) => b[1] - a[1])
+  const sortedCategories = computed(() => byCount(store.categories))
+  // 选定一级方向后，细分方向只列出它下面的
   const sortedSubcategories = computed(() =>
-    Object.keys(store.subcategories).sort((a, b) => store.subcategories[b] - store.subcategories[a])
+    byCount(filter.category ? store.catSubMap[filter.category] || {} : store.subcategories)
   )
 
-  const filtered = computed<Paper[]>(() => {
-    let result = store.papers
-    if (filter.category) result = result.filter(p => p.category === filter.category)
-    if (filter.subcategory) result = result.filter(p => p.subcategory === filter.subcategory)
-    if (filter.venue) {
-      if (filter.venue === '主会') {
-        result = result.filter(p =>
-          p.venue?.startsWith('主会') || ['Oral', 'Spotlight', 'Poster'].includes(p.venue)
-        )
-      } else if (filter.venue === '其他') {
-        result = result.filter(p => ['系统演示', '学生研讨会', '教程', '工业Track'].includes(p.venue))
-      } else {
-        result = result.filter(p => p.venue === filter.venue)
-      }
-    }
-    if (filter.search) {
-      const q = filter.search.toLowerCase()
-      result = result.filter(p =>
-        (p.title || '').toLowerCase().includes(q) ||
-        (p.abstract_en || '').toLowerCase().includes(q) ||
-        (p.abstract_zh || '').toLowerCase().includes(q)
-      )
-    }
-    return result
-  })
+  const filtered = computed<Paper[]>(() => filterPapers(store.papers, { ...filter }))
+  const isFiltered = computed(() => Object.values(filter).some(Boolean))
 
   function resetFilter() {
-    filter.category = ''
-    filter.subcategory = ''
-    filter.venue = ''
-    filter.search = ''
+    Object.assign(filter, { category: '', subcategory: '', venue: '', search: '' })
   }
 
-  return { filter, sortedCategories, sortedSubcategories, filtered, resetFilter }
+  return { filter, sortedCategories, sortedSubcategories, filtered, isFiltered, resetFilter }
 }

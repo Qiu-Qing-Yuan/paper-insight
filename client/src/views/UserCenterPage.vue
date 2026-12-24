@@ -1,139 +1,68 @@
 <script setup lang="ts">
-import { ref, computed, onMounted } from 'vue'
+import { onMounted, ref } from 'vue'
 import { usePapersStore } from '../stores/papers'
+import { useLibraryStore } from '../stores/library'
+import { fmt } from '../conf'
+import { ui } from '../ui'
+import AppIcon from '../components/AppIcon.vue'
 
 const store = usePapersStore()
-
-const visitCount = ref(0)
-const favoriteCount = ref(0)
-const historyCount = ref(0)
+const library = useLibraryStore()
+const visits = ref(0)
 
 onMounted(() => {
-  visitCount.value = parseInt(localStorage.getItem('acl_visit_count') || '0') + 1
-  localStorage.setItem('acl_visit_count', String(visitCount.value))
-  favoriteCount.value = parseInt(localStorage.getItem('acl_favorites_count') || '0')
-  historyCount.value = parseInt(localStorage.getItem('acl_history_count') || '0')
+  visits.value = parseInt(localStorage.getItem('acl_visit_count') || '0') + 1
+  localStorage.setItem('acl_visit_count', String(visits.value))
 })
 
-function clearCache() {
-  localStorage.removeItem('acl_visit_count')
-  localStorage.removeItem('acl_favorites_count')
-  localStorage.removeItem('acl_history_count')
-  visitCount.value = 0
-  favoriteCount.value = 0
-  historyCount.value = 0
+// 清空收藏不可恢复，需要二次确认
+const confirming = ref(false)
+function clearFavorites() {
+  if (!confirming.value) { confirming.value = true; return }
+  library.clearFavorites()
+  confirming.value = false
 }
 </script>
 
 <template>
-  <div class="main">
-    <div class="user-header">
-      <div class="user-avatar-lg">U</div>
-      <div class="user-info">
-        <div class="user-name-lg">研究者</div>
-        <div class="user-role">Paper Insight 用户</div>
-      </div>
+  <div class="wrap">
+    <header class="page-head"><div><h1>用户中心</h1><p>收藏、历史和偏好都只保存在这台设备的浏览器里。</p></div></header>
+
+    <div class="links">
+      <router-link to="/favorites"><AppIcon name="star" /><span>收藏</span><b class="num">{{ library.favorites.length }}</b></router-link>
+      <router-link to="/history"><AppIcon name="clock" /><span>浏览历史</span><b class="num">{{ library.history.length }}</b></router-link>
+      <router-link to="/tools"><AppIcon name="search" /><span>作者检索</span></router-link>
+      <button @click="ui.feedback = true"><AppIcon name="feedback" /><span>反馈与建议</span></button>
     </div>
 
-    <div class="stats-grid" style="grid-template-columns:repeat(4,1fr)">
-      <div class="card stat-card">
-        <div class="stat-number">{{ store.papers.length }}</div>
-        <div class="stat-label">平台论文总数</div>
-      </div>
-      <div class="card stat-card">
-        <div class="stat-number">{{ visitCount }}</div>
-        <div class="stat-label">访问次数</div>
-      </div>
-      <div class="card stat-card">
-        <div class="stat-number">{{ favoriteCount }}</div>
-        <div class="stat-label">收藏论文</div>
-      </div>
-      <div class="card stat-card">
-        <div class="stat-number">{{ historyCount }}</div>
-        <div class="stat-label">浏览历史</div>
-      </div>
-    </div>
-
-    <div class="settings-grid">
-      <div class="card">
-        <div class="card-title">平台统计</div>
-        <div class="info-list">
-          <!-- ACL/EMNLP categories -->
-          <div class="info-row" v-if="!store.isOpenReview && store.mainCount > 0">
-            <span class="info-label">主会论文</span>
-            <span class="info-value">{{ store.mainCount }} 篇</span>
-          </div>
-          <div class="info-row" v-if="!store.isOpenReview && store.findingsCount > 0">
-            <span class="info-label">Findings</span>
-            <span class="info-value">{{ store.findingsCount }} 篇</span>
-          </div>
-          <div class="info-row" v-if="!store.isOpenReview && store.workshopCount > 0">
-            <span class="info-label">Workshop</span>
-            <span class="info-value">{{ store.workshopCount }} 篇</span>
-          </div>
-          <div class="info-row" v-if="!store.isOpenReview && store.otherCount > 0">
-            <span class="info-label">其他</span>
-            <span class="info-value">{{ store.otherCount }} 篇</span>
-          </div>
-          <!-- OpenReview categories -->
-          <div class="info-row" v-if="store.isOpenReview && store.oralCount > 0">
-            <span class="info-label">Oral</span>
-            <span class="info-value">{{ store.oralCount }} 篇</span>
-          </div>
-          <div class="info-row" v-if="store.isOpenReview && store.spotlightCount > 0">
-            <span class="info-label">Spotlight</span>
-            <span class="info-value">{{ store.spotlightCount }} 篇</span>
-          </div>
-          <div class="info-row" v-if="store.isOpenReview && store.posterCount > 0">
-            <span class="info-label">Poster</span>
-            <span class="info-value">{{ store.posterCount }} 篇</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">细分方向</span>
-            <span class="info-value">{{ Object.keys(store.subcategories).length }} 个</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">一级方向</span>
-            <span class="info-value">{{ Object.keys(store.categories).length }} 个</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-title">数据管理</div>
-        <div class="info-list">
-          <div class="info-row">
-            <span class="info-label">本地缓存</span>
-            <button class="btn btn-secondary" @click="clearCache" style="font-size:12px;padding:5px 14px">清除</button>
-          </div>
-          <div class="info-row">
-            <span class="info-label">论文数据</span>
-            <button class="btn btn-secondary" @click="store.loadPapers()" style="font-size:12px;padding:5px 14px">重新加载</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-title">关于平台</div>
-        <div class="info-list">
-          <div class="info-row">
-            <span class="info-label">平台名称</span>
-            <span class="info-value">Paper Insight</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">版本</span>
-            <span class="info-value">v2.0.0</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">技术栈</span>
-            <span class="info-value">Vue 3 + Vite + TypeScript + Pinia</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">数据来源</span>
-            <span class="info-value">ACL Anthology</span>
-          </div>
-        </div>
-      </div>
+    <div class="two">
+      <section>
+        <div class="section-head"><h2>数据管理</h2></div>
+        <div class="row"><span>浏览历史<small>{{ library.history.length }} 条记录</small></span><button class="btn btn-sm" :disabled="!library.history.length" @click="library.clearHistory()">清空</button></div>
+        <div class="row"><span>收藏<small>清空后无法恢复</small></span><button class="btn btn-sm" :disabled="!library.favorites.length" @click="clearFavorites" @blur="confirming = false">{{ confirming ? `确认清空 ${library.favorites.length} 篇` : '清空' }}</button></div>
+        <div class="row"><span>{{ store.activeConference }} {{ store.activeYear }} 论文数据<small>重新从服务器读取当前卷</small></span><button class="btn btn-sm" :disabled="store.loading" @click="store.reload()">{{ store.loading ? '读取中' : '重新加载' }}</button></div>
+      </section>
+      <section>
+        <div class="section-head"><h2>关于平台</h2></div>
+        <div class="row"><span>收录规模</span><span class="num">{{ store.shelf.length }} 个会议，{{ fmt(store.shelfTotal) }} 篇</span></div>
+        <div class="row"><span>数据来源</span><span>ACL Anthology、OpenReview</span></div>
+        <div class="row"><span>版本</span><span class="num">v2.0.0</span></div>
+        <div class="row"><span>访问本页</span><span class="num">{{ visits }} 次</span></div>
+      </section>
     </div>
   </div>
 </template>
+
+<style scoped>
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.links > * { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 18px; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: var(--r); font-weight: 600; transition: border-color .15s, background .15s; }
+.links > *:hover { background: var(--raised); border-color: var(--c); }
+.links svg { color: var(--c-t); }
+.links b { margin-left: auto; font-size: 20px; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; margin-top: 52px; }
+.two .section-head { margin-bottom: 0; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 58px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.row > :last-child:not(.btn) { color: var(--ink-2); text-align: right; }
+.row small { display: block; font-size: 13px; color: var(--ink-3); }
+@media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); gap: 40px; } }
+</style>

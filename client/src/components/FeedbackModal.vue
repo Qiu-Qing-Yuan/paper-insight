@@ -1,77 +1,63 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue'
+import { nextTick, ref, watch } from 'vue'
+import { ui } from '../ui'
+import AppIcon from './AppIcon.vue'
 
-const props = defineProps<{ visible: boolean }>()
-const emit = defineEmits<{ close: [] }>()
+const TYPES = [['suggestion', '建议'], ['bug', '问题反馈'], ['other', '其他']] as const
 
-const feedbackType = ref('suggestion')
-const feedbackText = ref('')
-const submitted = ref(false)
+const type = ref('suggestion')
+const text = ref('')
+const saved = ref(false)
+const dialog = ref<HTMLDialogElement | null>(null)
 
-watch(() => props.visible, (v) => {
-  if (v) {
-    feedbackType.value = 'suggestion'
-    feedbackText.value = ''
-    submitted.value = false
+// 原生 dialog 自带焦点管理、Esc 关闭与背景隔离
+watch(() => ui.feedback, async open => {
+  if (open) {
+    type.value = 'suggestion'
+    text.value = ''
+    saved.value = false
+    await nextTick()
+    dialog.value?.showModal()
+  } else {
+    dialog.value?.close()
   }
 })
 
-function submitFeedback() {
-  if (!feedbackText.value.trim()) return
-  const feedbacks = JSON.parse(localStorage.getItem('acl_feedbacks') || '[]')
-  feedbacks.push({
-    type: feedbackType.value,
-    text: feedbackText.value,
-    time: new Date().toISOString()
-  })
-  localStorage.setItem('acl_feedbacks', JSON.stringify(feedbacks))
-  submitted.value = true
-  feedbackText.value = ''
-  setTimeout(() => { submitted.value = false }, 3000)
-}
-
-function onBackdrop(e: MouseEvent) {
-  if ((e.target as HTMLElement).classList.contains('modal-backdrop')) {
-    emit('close')
-  }
+function submit() {
+  if (!text.value.trim()) return
+  const all = JSON.parse(localStorage.getItem('acl_feedbacks') || '[]')
+  all.push({ type: type.value, text: text.value, time: new Date().toISOString() })
+  localStorage.setItem('acl_feedbacks', JSON.stringify(all))
+  saved.value = true
+  text.value = ''
 }
 </script>
 
 <template>
-  <Teleport to="body">
-    <Transition name="modal">
-      <div v-if="visible" class="modal-backdrop" @click="onBackdrop">
-        <div class="modal-dialog">
-          <div class="modal-header">
-            <div class="card-title" style="margin-bottom:0">反馈与建议</div>
-            <button class="modal-close" @click="emit('close')">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-          </div>
-          <p class="modal-desc">感谢您的反馈！您的意见将帮助我们改进平台。</p>
-
-          <div class="modal-type-btns">
-            <button class="btn" :class="feedbackType === 'suggestion' ? 'btn-primary' : 'btn-secondary'" @click="feedbackType = 'suggestion'">建议</button>
-            <button class="btn" :class="feedbackType === 'bug' ? 'btn-primary' : 'btn-secondary'" @click="feedbackType = 'bug'">问题反馈</button>
-            <button class="btn" :class="feedbackType === 'other' ? 'btn-primary' : 'btn-secondary'" @click="feedbackType = 'other'">其他</button>
-          </div>
-
-          <textarea
-            v-model="feedbackText"
-            placeholder="请输入您的反馈内容..."
-            rows="5"
-            class="modal-textarea"
-          ></textarea>
-
-          <div class="modal-footer">
-            <button class="btn btn-secondary" @click="emit('close')">取消</button>
-            <div style="display:flex;align-items:center;gap:12px">
-              <button class="btn btn-primary" @click="submitFeedback">提交反馈</button>
-              <Transition name="fade"><span v-if="submitted" class="modal-success">感谢您的反馈！</span></Transition>
-            </div>
-          </div>
-        </div>
+  <dialog ref="dialog" class="fb" aria-labelledby="fb-title" @close="ui.feedback = false" @click.self="ui.feedback = false">
+    <form class="inner" @submit.prevent="submit">
+      <header>
+        <h2 id="fb-title">反馈与建议</h2>
+        <button type="button" class="icon-btn" aria-label="关闭" @click="ui.feedback = false"><AppIcon name="close" /></button>
+      </header>
+      <div class="seg" role="group" aria-label="反馈类型">
+        <button v-for="[v, l] in TYPES" :key="v" type="button" :aria-pressed="type === v" @click="type = v">{{ l }}</button>
       </div>
-    </Transition>
-  </Teleport>
+      <textarea v-model="text" class="field" rows="5" placeholder="遇到了什么问题，或希望增加什么？" aria-label="反馈内容" @input="saved = false"></textarea>
+      <footer>
+        <p role="status">{{ saved ? '已保存在本机浏览器。' : '反馈目前只保存在本机浏览器。' }}</p>
+        <button class="btn btn-solid" :disabled="!text.trim()">保存反馈</button>
+      </footer>
+    </form>
+  </dialog>
 </template>
+
+<style scoped>
+.fb { margin: auto; width: min(520px, calc(100vw - 32px)); padding: 0; border: 1px solid var(--line); border-top: 6px solid var(--c); border-radius: var(--r-lg); background: var(--raised); color: var(--ink); box-shadow: var(--shadow); }
+.fb::backdrop { background: var(--scrim); }
+.inner { padding: 20px 24px 24px; display: grid; gap: 16px; justify-items: start; }
+header, footer { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+h2 { font-size: 22px; }
+textarea.field { padding: 12px; resize: vertical; line-height: 1.6; }
+footer p { font-size: 13.5px; color: var(--ink-3); }
+</style>

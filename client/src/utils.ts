@@ -326,10 +326,57 @@ export function paperLinkUrl(paper: Paper): string {
   return `https://aclanthology.org/${paper.id}.pdf`
 }
 
-// Get the ACL Anthology page URL (only for ACL papers)
-export function anthologyUrl(paper: Paper): string {
-  if (paper.source && paper.source !== 'ACL') return ''
-  return `https://aclanthology.org/${paper.id}/`
+// 论文在官方论文库中的页面：ACL / EMNLP 在 ACL Anthology，其余在 OpenReview
+export function sourcePage(paper: Paper): { label: string; url: string } {
+  if (/^\d{4}\.[\w-]+\.\d+$/.test(paper.id)) {
+    return { label: 'ACL Anthology', url: `https://aclanthology.org/${paper.id}/` }
+  }
+  return { label: 'OpenReview', url: `https://openreview.net/forum?id=${encodeURIComponent(paper.id)}` }
+}
+
+// 站内详情页地址，携带所在卷，跨会议打开时无需逐卷查找
+export function paperTo(paper: Paper) {
+  const query: Record<string, string> = paper.source && paper.year ? { v: `${paper.source}-${paper.year}` } : {}
+  return { path: `/paper/${encodeURIComponent(paper.id)}`, query }
+}
+
+// 把文本按搜索词切段，供高亮显示
+export function splitHits(text: string, q: string): { text: string; hit: boolean }[] {
+  const needle = q.trim().toLowerCase()
+  if (!needle) return [{ text, hit: false }]
+  const lower = text.toLowerCase()
+  const parts: { text: string; hit: boolean }[] = []
+  let from = 0
+  for (let at = lower.indexOf(needle); at !== -1; at = lower.indexOf(needle, from)) {
+    if (at > from) parts.push({ text: text.slice(from, at), hit: false })
+    parts.push({ text: text.slice(at, at + needle.length), hit: true })
+    from = at + needle.length
+  }
+  if (from < text.length) parts.push({ text: text.slice(from), hit: false })
+  return parts
+}
+
+const STOPWORDS = new Set('a an and are as at be by can do does for from how in into is it its of on or that the their to toward towards using via we what when where which with without'.split(' '))
+
+function titleWords(title: string): Set<string> {
+  return new Set((title.toLowerCase().match(/[a-z][a-z0-9-]{2,}/g) || []).filter(w => !STOPWORDS.has(w)))
+}
+
+// 同一细分方向内，按标题用词的重合度（越罕见的词权重越高）推荐相关论文
+export function relatedPapers(paper: Paper, papers: Paper[], limit = 6): Paper[] {
+  const pool = papers.filter(p => p.subcategory === paper.subcategory && p.id !== paper.id)
+  const bags = pool.map(p => titleWords(p.title))
+  const df: Record<string, number> = {}
+  for (const bag of bags) for (const w of bag) df[w] = (df[w] || 0) + 1
+  const words = [...titleWords(paper.title)]
+  return pool
+    .map((p, i) => ({
+      p,
+      score: words.reduce((s, w) => (bags[i].has(w) ? s + Math.log(1 + pool.length / df[w]) : s), 0),
+    }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map(x => x.p)
 }
 
 // Generate BibTeX for a paper

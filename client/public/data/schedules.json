@@ -2,6 +2,18 @@
   "version": 1,
   "schedules": [
     {
+      "conf": "ACL", "fullName": "Annual Meeting of the Association for Computational Linguistics", "year": 2027,
+      "color": "#22c55e", "website": "https://2027.aclweb.org/",
+      "location": "Kyoto, Japan",
+      "dates": [
+        { "label": "ARR 截稿", "date": "2027-01-04", "aoe": true },
+        { "label": "Commitment 截止", "date": "2027-03-15", "aoe": true },
+        { "label": "录用通知", "date": "2027-05-07" },
+        { "label": "Camera-Ready", "date": "2027-05-21", "aoe": true },
+        { "label": "会议日期", "date": "2027-08-17" }
+      ]
+    },
+    {
       "conf": "ACL", "fullName": "Annual Meeting of the Association for Computational Linguistics", "year": 2026,
       "color": "#22c55e", "website": "https://2026.aclweb.org/",
       "location": "San Diego, USA",
@@ -26,15 +38,24 @@
       ]
     },
     {
+      "conf": "EMNLP", "fullName": "Conference on Empirical Methods in Natural Language Processing", "year": 2027,
+      "color": "#a855f7", "website": "https://2027.emnlp.org/",
+      "location": "Riviera Maya, Mexico",
+      "dates": [
+        { "label": "ARR 截稿", "date": "2027-04-05" },
+        { "label": "会议日期", "date": "2027-11-02" }
+      ]
+    },
+    {
       "conf": "EMNLP", "fullName": "Conference on Empirical Methods in Natural Language Processing", "year": 2026,
       "color": "#a855f7", "website": "https://2026.emnlp.org/",
-      "location": "待定",
+      "location": "Budapest, Hungary",
       "dates": [
-        { "label": "ARR 截稿", "date": "2026-05-19" },
-        { "label": "Commitment 截止", "date": "2026-08-01" },
+        { "label": "ARR 截稿", "date": "2026-05-25" },
+        { "label": "Commitment 截止", "date": "2026-08-02" },
         { "label": "录用通知", "date": "2026-08-20" },
-        { "label": "Camera-Ready", "date": "2026-09-19" },
-        { "label": "会议日期", "date": "2026-11-04" }
+        { "label": "Camera-Ready", "date": "2026-08-30" },
+        { "label": "会议日期", "date": "2026-10-24" }
       ]
     },
     {
@@ -50,13 +71,24 @@
       ]
     },
     {
+      "conf": "ICML", "fullName": "International Conference on Machine Learning", "year": 2027,
+      "color": "#3b82f6", "website": "https://icml.cc/Conferences/2027",
+      "location": "Rio de Janeiro, Brazil",
+      "dates": [
+        { "label": "摘要截稿", "date": "2027-01-14", "aoe": true },
+        { "label": "全文截稿", "date": "2027-01-22", "aoe": true },
+        { "label": "录用通知", "date": "2027-05-03" },
+        { "label": "会议日期", "date": "2027-07-31" }
+      ]
+    },
+    {
       "conf": "ICML", "fullName": "International Conference on Machine Learning", "year": 2026,
       "color": "#3b82f6", "website": "https://icml.cc/Conferences/2026",
-      "location": "待定",
+      "location": "Seoul, South Korea",
       "dates": [
-        { "label": "全文截稿", "date": "2026-01-31" },
-        { "label": "录用通知", "date": "2026-05-01" },
-        { "label": "会议日期", "date": "2026-07-13" }
+        { "label": "全文截稿", "date": "2026-01-28" },
+        { "label": "录用通知", "date": "2026-04-30" },
+        { "label": "会议日期", "date": "2026-07-06" }
       ]
     },
     {
@@ -64,9 +96,20 @@
       "color": "#3b82f6", "website": "https://icml.cc/Conferences/2025",
       "location": "Vancouver, Canada",
       "dates": [
-        { "label": "全文截稿", "date": "2025-01-31" },
+        { "label": "全文截稿", "date": "2025-01-30" },
         { "label": "录用通知", "date": "2025-05-01" },
         { "label": "会议日期", "date": "2025-07-13" }
+      ]
+    },
+    {
+      "conf": "ICLR", "fullName": "International Conference on Learning Representations", "year": 2027,
+      "color": "#06b6d4", "website": "https://iclr.cc/Conferences/2027",
+      "location": "San Francisco, USA",
+      "dates": [
+        { "label": "摘要截稿", "date": "2026-09-18", "aoe": true },
+        { "label": "全文截稿", "date": "2026-09-25", "aoe": true },
+        { "label": "录用通知", "date": "2026-12-16" },
+        { "label": "会议日期", "date": "2027-04-26" }
       ]
     },
     {
@@ -74,9 +117,9 @@
       "color": "#06b6d4", "website": "https://iclr.cc/Conferences/2026",
       "location": "Rio de Janeiro, Brazil",
       "dates": [
-        { "label": "摘要截稿", "date": "2025-09-20" },
-        { "label": "全文截稿", "date": "2025-09-25" },
-        { "label": "录用通知", "date": "2026-03-17" },
+        { "label": "摘要截稿", "date": "2025-09-19" },
+        { "label": "全文截稿", "date": "2025-09-24" },
+        { "label": "录用通知", "date": "2026-01-25" },
         { "label": "会议日期", "date": "2026-04-23" }
       ]
     },
@@ -85,11 +128,17 @@
       "color": "#06b6d4", "website": "https://iclr.cc/Conferences/2025",
       "location": "Singapore",
       "dates": [
-        { "label": "摘要截稿", "date": "2024-09-14" },
-        { "label": "全文截稿", "date": "2024-09-28" },
+        { "label": "摘要截稿", "date": "2024-09-27" },
+        { "label": "全文截稿", "date": "2024-10-01" },
         { "label": "录用通知", "date": "2025-01-22" },
         { "label": "会议日期", "date": "2025-04-24" }
       ]
+    },
+    {
+      "conf": "NeurIPS", "fullName": "Conference on Neural Information Processing Systems", "year": 2027,
+      "color": "#eab308", "website": "https://neurips.cc/Conferences/FutureMeetings",
+      "location": "欧洲，城市待定",
+      "dates": []
     },
     {
       "conf": "NeurIPS", "fullName": "Conference on Neural Information Processing Systems", "year": 2025,
@@ -97,19 +146,19 @@
       "location": "San Diego, USA",
       "dates": [
         { "label": "Abstract 截稿", "date": "2025-05-11" },
-        { "label": "全文截稿", "date": "2025-05-16" },
+        { "label": "全文截稿", "date": "2025-05-15" },
         { "label": "录用通知", "date": "2025-09-18" },
-        { "label": "会议日期", "date": "2025-12-01" }
+        { "label": "会议日期", "date": "2025-12-02" }
       ]
     },
     {
       "conf": "NeurIPS", "fullName": "Conference on Neural Information Processing Systems", "year": 2026,
       "color": "#eab308", "website": "https://neurips.cc/Conferences/2026",
-      "location": "待定",
+      "location": "Sydney, Australia",
       "dates": [
         { "label": "Abstract 截稿", "date": "2026-05-04" },
         { "label": "全文截稿", "date": "2026-05-06" },
-        { "label": "录用通知", "date": "2026-09-18" },
+        { "label": "录用通知", "date": "2026-09-24" },
         { "label": "会议日期", "date": "2026-12-06" }
       ]
     }

@@ -1,9 +1,24 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light" data-conf="ACL">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="浏览 ACL、EMNLP、NeurIPS、ICML、ICLR 近三年的会议论文：按方向筛选、词云、统计与会议日程。">
   <title>Paper Insight</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='7' height='22' rx='1' fill='%231F7A4D'/%3E%3Crect x='11' y='3' width='10' height='25' rx='1' fill='%232B63C0'/%3E%3Crect x='22' y='8' width='6' height='20' rx='1' fill='%23B8402F'/%3E%3C/svg%3E">
+  <script>
+    // 在首帧之前确定主题与当前卷，避免闪烁
+    (function () {
+      var root = document.documentElement
+      try {
+        var saved = localStorage.getItem('acl_theme')
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        root.setAttribute('data-theme', dark ? 'dark' : 'light')
+        var vol = localStorage.getItem('acl_active_volume')
+        if (vol) root.setAttribute('data-conf', vol.split('-')[0])
+      } catch (e) { /* 隐私模式下 localStorage 不可用，沿用默认值 */ }
+    })()
+  </script>
 </head>
 <body>
   <div id="app"></div>

@@ -1,5 +1,6 @@
 import type { Paper, Conference } from './types'
-import { extractNounKeywords } from './utils'
+import type { ScheduleDate } from './dates'
+import { matchVenue } from './conf'
 
 export interface ScheduleEntry {
   conf: string
@@ -7,28 +8,11 @@ export interface ScheduleEntry {
   year: number
   color: string
   website: string
-  dates: { label: string; date: string }[]
+  dates: ScheduleDate[] // 官网尚未公布日期时为空
   location: string
 }
 
-export interface PaginatedResult {
-  items: Paper[]
-  total: number
-  page: number
-  totalPages: number
-  limit: number
-}
-
-export interface FilterOptions {
-  categories: Record<string, number>
-  subcategories: Record<string, number>
-  catSubMap: Record<string, Record<string, number>>
-  total: number
-}
-
 export interface QueryParams {
-  page?: number
-  limit?: number
   category?: string
   subcategory?: string
   venue?: string
@@ -36,137 +20,69 @@ export interface QueryParams {
   sort?: string
 }
 
-// ===== 静态数据缓存 =====
-let _allPapers: Paper[] | null = null
-let _filters: FilterOptions | null = null
-
-async function loadAllPapers(): Promise<Paper[]> {
-  if (!_allPapers) {
-    const r = await fetch('/data/papers.json')
-    _allPapers = await r.json()
-  }
-  return _allPapers!
-}
-
-async function loadFilters(): Promise<FilterOptions> {
-  if (!_filters) {
-    const r = await fetch('/data/filters.json')
-    _filters = await r.json()
-  }
-  return _filters!
-}
-
-// ===== 日程数据（localStorage 缓存，24h TTL） =====
+// ===== 日程数据（每次取最新，日期更新后立即可见；请求失败时退回上次的缓存） =====
 const SCHEDULES_CACHE_KEY = 'acl_schedules_cache'
-const SCHEDULES_TTL = 24 * 60 * 60 * 1000
 
 export async function fetchSchedules(): Promise<ScheduleEntry[]> {
-  const cached = localStorage.getItem(SCHEDULES_CACHE_KEY)
-  if (cached) {
+  try {
+    const r = await fetch('/data/schedules.json')
+    if (!r.ok) throw new Error(`日程数据请求失败（${r.status}）`)
+    const { schedules } = await r.json()
     try {
-      const { data, timestamp, version } = JSON.parse(cached)
-      if (Date.now() - timestamp < SCHEDULES_TTL) return data
-    } catch { /* ignore corrupt cache */ }
+      localStorage.setItem(SCHEDULES_CACHE_KEY, JSON.stringify({ data: schedules }))
+    } catch { /* 存储已满或被禁用时不影响显示 */ }
+    return schedules
+  } catch (e) {
+    let cached: ScheduleEntry[] | undefined
+    try { cached = JSON.parse(localStorage.getItem(SCHEDULES_CACHE_KEY) || '{}').data } catch { /* 缓存损坏 */ }
+    if (cached) return cached
+    throw e
   }
-  const r = await fetch('/data/schedules.json')
-  const json = await r.json()
-  localStorage.setItem(SCHEDULES_CACHE_KEY, JSON.stringify({
-    data: json.schedules,
-    timestamp: Date.now(),
-    version: json.version,
-  }))
-  return json.schedules
-}
-
-// ===== 分页查询（客户端筛选 + 分页） =====
-export async function queryPapers(params: QueryParams, sourceData?: Paper[]): Promise<PaginatedResult> {
-  let data = sourceData || await loadAllPapers()
-
-  // 筛选
-  if (params.category) data = data.filter(p => p.category === params.category)
-  if (params.subcategory) data = data.filter(p => p.subcategory === params.subcategory)
-  if (params.venue) {
-    if (params.venue === '主会') data = data.filter(p => p.venue?.startsWith('主会') || ['Oral','Spotlight','Poster'].includes(p.venue))
-    else if (params.venue === '其他') data = data.filter(p => ['系统演示','学生研讨会','教程','工业Track'].includes(p.venue))
-    else if (params.venue === 'Workshop') data = data.filter(p => p.venue?.startsWith('Workshop'))
-    else data = data.filter(p => p.venue === params.venue)
-  }
-  if (params.search) {
-    const q = params.search.toLowerCase()
-    data = data.filter(p =>
-      (p.title || '').toLowerCase().includes(q) ||
-      (p.abstract_en || '').toLowerCase().includes(q) ||
-      (p.abstract_zh || '').includes(params.search!) ||
-      (p.authors || []).some(a => a.toLowerCase().includes(q))
-    )
-  }
-
-  // 排序
-  if (params.sort === 'venue') data.sort((a, b) => (a.venue || '').localeCompare(b.venue || ''))
-  else if (params.sort === 'id') data.sort((a, b) => (a.id || '').localeCompare(b.id || ''))
-  else if (params.sort === 'title') data.sort((a, b) => (a.title || '').localeCompare(b.title || ''))
-
-  const limit = params.limit || 20
-  const total = data.length
-  const totalPages = Math.ceil(total / limit)
-  const page = Math.max(1, Math.min(params.page || 1, totalPages || 1))
-  const start = (page - 1) * limit
-  const items = data.slice(start, start + limit)
-
-  return { items, total, page, totalPages, limit }
-}
-
-export async function fetchFilterOptions(): Promise<FilterOptions> {
-  return loadFilters()
-}
-
-export function computeFilterOptions(papers: Paper[]): FilterOptions {
-  const categories: Record<string, number> = {}
-  const subcategories: Record<string, number> = {}
-  const catSubMap: Record<string, Record<string, number>> = {}
-
-  for (const p of papers) {
-    const cat = p.category || '其他'
-    const sub = p.subcategory || '其他'
-    categories[cat] = (categories[cat] || 0) + 1
-    subcategories[sub] = (subcategories[sub] || 0) + 1
-    if (!catSubMap[cat]) catSubMap[cat] = {}
-    catSubMap[cat][sub] = (catSubMap[cat][sub] || 0) + 1
-  }
-
-  return { categories, subcategories, catSubMap, total: papers.length }
-}
-
-// ===== 论文列表（全量，用于其他页面） =====
-export async function fetchPapers(): Promise<Paper[]> {
-  return loadAllPapers()
-}
-
-export async function fetchKeywords(lang: string, sub?: string, sourceData?: Paper[]): Promise<[string, number][]> {
-  if (sub) {
-    // Client-side extraction for subcategory filtering
-    const papers = sourceData || await loadAllPapers()
-    const filtered = papers.filter(p => p.subcategory === sub)
-    return extractNounKeywords(filtered, lang as 'en' | 'zh')
-  }
-  if (sourceData) {
-    // Client-side extraction for current conference (non-ACL or filtered view)
-    return extractNounKeywords(sourceData, lang as 'en' | 'zh')
-  }
-  const r = await fetch(`/data/keywords-${lang}.json`)
-  return r.json()
 }
 
 export async function fetchConferences(): Promise<Conference[]> {
   const r = await fetch('/data/conferences.json')
-  if (r.ok) return r.json()
-  return []
+  if (!r.ok) throw new Error(`会议目录请求失败（${r.status}）`)
+  return r.json()
 }
 
-export async function fetchExternalPapers(conference: string, year: number = 2024): Promise<Paper[]> {
-  try {
-    const r = await fetch(`/data/external-${conference}-${year}.json`)
-    if (!r.ok) return []
-    return r.json()
-  } catch { return [] }
+/** 读取一卷论文。ACL 2025 是内置的 papers.json，其余为 external-*.json */
+export async function fetchVolume(conf: string, year: number): Promise<Paper[]> {
+  const file = conf === 'ACL' && year === 2025 ? 'papers.json' : `external-${conf}-${year}.json`
+  const r = await fetch(`/data/${file}`)
+  // 开发服务器对不存在的文件会返回 index.html，需要同时检查类型
+  if (!r.ok || !(r.headers.get('content-type') || '').includes('json')) {
+    throw new Error(`没有找到 ${conf} ${year} 的数据文件`)
+  }
+  const data: Paper[] = await r.json()
+  for (const p of data) {
+    p.source = p.source || conf
+    p.year = p.year || year
+    // OpenReview 导出的是站内相对路径，补全域名后才能打开
+    if (p.pdf_url?.startsWith('/')) p.pdf_url = 'https://openreview.net' + p.pdf_url
+  }
+  return data
+}
+
+// ===== 客户端筛选与排序 =====
+export function filterPapers(data: Paper[], params: QueryParams): Paper[] {
+  const { category, subcategory, venue, search, sort } = params
+  const q = (search || '').trim().toLowerCase()
+
+  const result = data.filter(p =>
+    (!category || p.category === category) &&
+    (!subcategory || p.subcategory === subcategory) &&
+    (!venue || matchVenue(p.venue, venue)) &&
+    (!q ||
+      (p.title || '').toLowerCase().includes(q) ||
+      (p.abstract_en || '').toLowerCase().includes(q) ||
+      (p.abstract_zh || '').toLowerCase().includes(q) ||
+      (p.authors || []).some(a => a.toLowerCase().includes(q)))
+  )
+
+  // filter 已返回新数组，排序不会打乱原始顺序
+  if (sort === 'venue') result.sort((a, b) => (a.venue || '').localeCompare(b.venue || ''))
+  else if (sort === 'id') result.sort((a, b) => (a.id || '').localeCompare(b.id || '', 'en', { numeric: true }))
+  else if (sort === 'title') result.sort((a, b) => (a.title || '').localeCompare(b.title || ''))
+  return result
 }

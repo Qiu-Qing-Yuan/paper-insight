@@ -1,125 +1,127 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue'
-import { usePaginatedPapers } from '../composables/usePaginatedPapers'
+import { computed, ref } from 'vue'
+import { usePaperQuery } from '../composables/usePaperQuery'
 import { usePapersStore } from '../stores/papers'
-import { scholarUrl } from '../utils'
+import { fmt } from '../conf'
+import AppIcon from '../components/AppIcon.vue'
+import PagerBar from '../components/PagerBar.vue'
+import PaperRow from '../components/PaperRow.vue'
 
 const store = usePapersStore()
+const { filter, total, totalPages, page, offset, items, searchText, onSearchInput, setFilter, goToPage, reset } = usePaperQuery()
 
-const venueOptions = computed(() => store.venueFilterOptions)
+const facetsOpen = ref(false)
 
-const {
-  category, subcategory, venue, search, sortBy,
-  page, total, totalPages, loading, papers,
-  filterOptions, visiblePages,
-  applyFilter, applySort, resetFilter, goToPage, onSearchInput,
-} = usePaginatedPapers()
+const byCount = (m: Record<string, number>) => Object.entries(m).sort((a, b) => b[1] - a[1])
+const cats = computed(() => byCount(store.categories).sort((a, b) => Number(a[0] === '其他') - Number(b[0] === '其他')))
+// 只按细分方向进入时（如从搜索面板），同样展开它所属的一级方向
+const openCat = computed(() => filter.value.category
+  || Object.keys(store.catSubMap).find(c => filter.value.subcategory in store.catSubMap[c]) || '')
 
-const jumpPage = ref('')
+const chips = computed(() => {
+  const f = filter.value
+  return [
+    f.category && { label: f.category, clear: () => setFilter({ category: '', subcategory: '' }) },
+    f.subcategory && { label: f.subcategory, clear: () => setFilter({ subcategory: '' }) },
+    f.venue && { label: store.venueFilterOptions.find(o => o.value === f.venue)?.label || f.venue, clear: () => setFilter({ venue: '' }) },
+    f.search && { label: `“${f.search}”`, clear: () => { searchText.value = ''; setFilter({ search: '' }) } },
+  ].filter((c): c is { label: string; clear: () => void } => !!c)
+})
 
-function doJumpPage() {
-  const p = parseInt(jumpPage.value)
-  if (p >= 1 && p <= totalPages.value) {
-    goToPage(p)
-    jumpPage.value = ''
-    window.scrollTo({ top: 0, behavior: 'smooth' })
-  }
+function pickCategory(c: string) {
+  setFilter({ category: filter.value.category === c && !filter.value.subcategory ? '' : c, subcategory: '' })
 }
-
-function scrollTopAndGo(p: number) {
-  goToPage(p)
-  window.scrollTo({ top: 0, behavior: 'smooth' })
+function pickSub(c: string, s: string) {
+  setFilter(filter.value.subcategory === s ? { category: c, subcategory: '' } : { category: c, subcategory: s })
 }
 </script>
 
 <template>
-  <div class="main">
-    <div class="card">
-      <div class="section-header">
-        <div class="card-title">筛选条件</div>
-        <div class="header-actions">
-          <button class="btn btn-secondary btn-sm" @click="resetFilter">重置</button>
-        </div>
-      </div>
-      <div class="filters">
-        <div class="filter-group">
-          <label>一级方向</label>
-          <select v-model="category" @change="applyFilter">
-            <option value="">全部方向</option>
-            <option v-for="(count, c) in (filterOptions?.categories || {})" :key="c" :value="c">{{ c }} ({{ count }})</option>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label>细分方向</label>
-          <select v-model="subcategory" @change="applyFilter">
-            <option value="">全部细分</option>
-            <option v-for="(count, s) in (filterOptions?.subcategories || {})" :key="s" :value="s">{{ s }} ({{ count }})</option>
-          </select>
-        </div>
-        <div class="filter-group" v-if="venueOptions.length > 0">
-          <label>会议类别</label>
-          <select v-model="venue" @change="applyFilter">
-            <option value="">全部类别</option>
-            <template v-for="opt in venueOptions" :key="opt.value">
-              <option v-if="!opt.group" :value="opt.value">{{ opt.label }}</option>
-              <option v-else :value="opt.value" style="padding-left:20px">└ {{ opt.label }}</option>
-            </template>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label>关键词搜索</label>
-          <input v-model="search" @input="onSearchInput" placeholder="搜索标题、摘要...">
-        </div>
-      </div>
-      <div class="filters" style="margin-bottom:0">
-        <div class="filter-group" style="min-width:120px">
-          <label>排序方式</label>
-          <select v-model="sortBy" @change="applySort">
-            <option value="default">默认顺序</option>
+  <div class="wrap">
+    <header class="page-head"><h1>论文列表</h1></header>
+
+    <div class="cols">
+      <aside class="facets" :class="{ open: facetsOpen }" aria-label="筛选">
+        <section v-if="store.venueFilterOptions.length > 1">
+          <h2>会议类别</h2>
+          <button v-for="o in store.venueFilterOptions" :key="o.value" class="facet" :class="{ nested: o.group }" :aria-pressed="filter.venue === o.value" @click="setFilter({ venue: filter.venue === o.value ? '' : o.value })">
+            <i v-if="!o.group" class="swatch" :data-tier="o.tier"></i><span>{{ o.label }}</span><span class="num">{{ fmt(o.count) }}</span>
+          </button>
+        </section>
+        <section>
+          <h2>研究方向</h2>
+          <template v-for="[c, n] in cats" :key="c">
+            <button class="facet" :aria-pressed="filter.category === c && !filter.subcategory" :aria-expanded="openCat === c" @click="pickCategory(c)"><span>{{ c }}</span><span class="num">{{ fmt(n) }}</span></button>
+            <div v-if="openCat === c && Object.keys(store.catSubMap[c]).length > 1" class="subs">
+              <button v-for="[s, k] in byCount(store.catSubMap[c])" :key="s" class="facet" :aria-pressed="filter.subcategory === s" @click="pickSub(c, s)"><span>{{ s }}</span><span class="num">{{ fmt(k) }}</span></button>
+            </div>
+          </template>
+        </section>
+      </aside>
+
+      <div class="main">
+        <div class="tools">
+          <label class="find"><AppIcon name="search" :size="18" /><span class="sr-only">搜索</span><input v-model="searchText" class="field" type="search" placeholder="搜索标题、摘要、作者" @input="onSearchInput"></label>
+          <button class="btn facet-toggle" :aria-expanded="facetsOpen" @click="facetsOpen = !facetsOpen"><AppIcon name="filter" :size="18" />筛选</button>
+          <select class="select sort" aria-label="排序方式" :value="filter.sort" @change="setFilter({ sort: ($event.target as HTMLSelectElement).value })">
+            <option value="">默认顺序</option>
             <option value="venue">按会议类别</option>
             <option value="id">按论文序号</option>
             <option value="title">按标题字母</option>
           </select>
         </div>
-      </div>
-    </div>
 
-    <div class="result-info">共 {{ total }} 篇，第 {{ page }} / {{ totalPages }} 页</div>
-
-    <div v-if="loading">
-      <div v-for="i in 5" :key="i" class="paper-item" style="height:80px">
-        <div class="stat-skeleton" style="height:60px;width:100%"></div>
-      </div>
-    </div>
-    <div v-else>
-      <router-link v-for="(paper, idx) in papers" :key="paper.id" :to="'/paper/' + encodeURIComponent(paper.id)" class="paper-item" style="text-decoration:none;display:block">
-        <div style="display:flex;gap:12px;align-items:flex-start">
-          <span style="color:rgba(255,255,255,0.3);font-size:12px;min-width:40px;padding-top:4px">#{{ (page-1)*20 + idx + 1 }}</span>
-          <div style="flex:1">
-            <div class="paper-title">{{ paper.title }}</div>
-            <div class="paper-meta">
-              <span class="venue-badge" :class="store.getVenueClass(paper.venue)">{{ store.getVenueLabel(paper.venue) }}</span>
-              <span class="sub-badge">{{ paper.subcategory }}</span>
-              <a :href="scholarUrl(paper.title)" target="_blank" class="scholar-link" @click.stop>Google Scholar</a>
-              <span class="paper-authors">{{ (paper.authors||[]).slice(0,3).join(', ') }}</span>
-            </div>
-          </div>
+        <div class="status">
+          <p class="num" role="status"><b>{{ fmt(total) }}</b> 篇<template v-if="totalPages > 1">，第 {{ page }} / {{ totalPages }} 页</template></p>
+          <button v-for="c in chips" :key="c.label" class="chip" :aria-label="`移除筛选 ${c.label}`" @click="c.clear">{{ c.label }}<AppIcon name="close" :size="13" /></button>
+          <button v-if="chips.length > 1" class="link" @click="reset">全部清除</button>
         </div>
-      </router-link>
-      <div v-if="papers.length===0 && !loading" class="no-data">没有匹配的论文</div>
-    </div>
 
-    <div v-if="totalPages > 1" style="display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px;flex-wrap:wrap">
-      <div class="pagination" style="margin:0">
-        <button class="page-btn" :class="{disabled:page<=1}" @click="scrollTopAndGo(page-1)">‹</button>
-        <button v-for="p in visiblePages" :key="p" class="page-btn" :class="{active:p===page}" @click="scrollTopAndGo(p)">{{ p }}</button>
-        <button class="page-btn" :class="{disabled:page>=totalPages}" @click="scrollTopAndGo(page+1)">›</button>
-      </div>
-      <div style="display:flex;align-items:center;gap:8px">
-        <span style="color:var(--text-muted);font-size:13px">跳转到</span>
-        <input v-model="jumpPage" @keyup.enter="doJumpPage" placeholder="页码" style="width:60px;padding:6px 10px;border:1px solid var(--border-input);border-radius:6px;background:var(--bg-input);color:var(--text-primary);font-size:13px;text-align:center">
-        <button class="btn btn-secondary" @click="doJumpPage" style="padding:6px 12px;font-size:13px">确定</button>
+        <PaperRow v-for="(p, i) in items" :key="p.id" :paper="p" :index="offset + i + 1" :q="filter.search" />
+        <div v-if="!total" class="empty"><strong>没有符合条件的论文</strong>放宽筛选条件，或换一个关键词<br><button class="btn" @click="reset">清除全部条件</button></div>
+        <PagerBar :page="page" :total="totalPages" @go="goToPage" />
       </div>
     </div>
   </div>
 </template>
+
+<style scoped>
+.page-head { margin-bottom: 20px; }
+.cols { display: grid; grid-template-columns: 224px minmax(0, 1fr); gap: 40px; align-items: start; }
+.facets { position: sticky; top: calc(var(--bar-h) + 20px); max-height: calc(100vh - var(--bar-h) - 40px); overflow-y: auto; display: grid; gap: 26px; padding: 2px 8px 2px 2px; scrollbar-width: thin; }
+.facets h2 { font-size: 16px; padding-bottom: 7px; border-bottom: 1px solid var(--line-2); margin-bottom: 4px; }
+.facet { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 31px; padding: 3px 8px; border-radius: var(--r); font-size: 14px; color: var(--ink-2); }
+.facet span:first-of-type { flex: 1; }
+.facet .num { font-size: 13px; color: var(--ink-3); }
+.facet:hover { background: var(--sunken); color: var(--ink); }
+.facet[aria-pressed='true'] { background: color-mix(in oklab, var(--c) 20%, transparent); color: var(--ink); font-weight: 650; }
+.facet[aria-pressed='true'] .num { color: var(--ink-2); }
+.facet.nested { padding-left: 26px; }
+.subs { margin: 2px 0 6px 10px; padding-left: 6px; border-left: 2px solid var(--c); }
+
+.tools { display: flex; gap: 10px; }
+.find { position: relative; flex: 1; }
+.find svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--ink-3); pointer-events: none; }
+.find .field { padding-left: 38px; }
+.sort { width: 136px; }
+.facet-toggle { display: none; }
+.status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-height: 52px; padding: 10px 0; border-bottom: 1px solid var(--line-2); font-size: 14px; color: var(--ink-3); }
+.status b { color: var(--ink); font-size: 16px; }
+.status p { margin-right: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 9px; border-radius: var(--r); font-size: 13px; color: var(--ink); background: color-mix(in oklab, var(--c) 20%, transparent); }
+.chip:hover { background: color-mix(in oklab, var(--c) 32%, transparent); }
+
+@media (max-width: 900px) {
+  .cols { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .facets { display: none; position: static; max-height: none; padding: 0 0 24px; }
+  .facets.open { display: grid; }
+  .facet { min-height: 42px; }
+  .facet-toggle { display: inline-flex; }
+}
+@media (max-width: 760px) {
+  .tools { flex-wrap: wrap; }
+  .find { flex-basis: 100%; }
+  .facet-toggle, .sort { flex: 1; width: auto; }
+  .chip { height: 36px; }
+}
+</style>

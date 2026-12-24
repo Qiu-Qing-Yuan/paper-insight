@@ -1,284 +1,234 @@
 <script setup lang="ts">
-import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
+import { computed, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import * as echarts from 'echarts'
+import { indexOf, loadAtlas, loadTitles, neighborsOf, stub } from '../atlas/data'
+import type { Atlas, Titles } from '../atlas/data'
 import { usePapersStore } from '../stores/papers'
-import { scholarUrl, generateBibtex, paperLinkUrl, anthologyUrl } from '../utils'
-import { getChartColors } from '../composables/useTheme'
-import * as api from '../api'
+import { useLibraryStore } from '../stores/library'
+import { generateBibtex, paperLinkUrl, paperTo, relatedPapers, scholarUrl, sourcePage, SUBCATEGORY_EN } from '../utils'
+import { fmt, tierLabels, tierOf, venueLabel, volumeKey } from '../conf'
+import type { Tier } from '../conf'
+import AppIcon from '../components/AppIcon.vue'
+import StarLocator from '../components/StarLocator.vue'
 
+// App.vue 保证挂载时当前卷已就绪
 const store = usePapersStore()
+const library = useLibraryStore()
 const route = useRoute()
 const router = useRouter()
 
-const activeTab = ref('abstract')
-const abstractLang = ref<'en' | 'zh'>('en')
-const copied = ref(false)
-const venueChartEl = ref<HTMLElement | null>(null)
-const searchText = ref('')
-let venueChart: echarts.ECharts | null = null
+const id = computed(() => String(route.params.id || ''))
+const paper = computed(() => store.papers.find(p => p.id === id.value))
 
-const avatarColors = ['#2563eb','#3b82f6','#0ea5e9','#06b6d4','#14b8a6','#22c55e','#84cc16','#eab308','#f97316','#ef4444']
-
-const paperNotFound = ref(false)
-const paperLoading = ref(true)
-
-function findPaper() {
-  const id = decodeURIComponent(route.params.id as string || '')
-  return store.papers.find(p => p.id === id) || null
-}
-
-const paper = computed(() => findPaper())
-
-// Ensure papers are loaded when accessing detail page directly
-async function ensurePapersLoaded() {
-  paperLoading.value = true
+// 星图里的位置与内容最接近的论文（跨会议、跨年份）；数据没取到时退回同细分方向的论文
+const spot = shallowRef<{ atlas: Atlas; titles: Titles; i: number; near: number[] } | null>(null)
+const spotFailed = ref(false)
+watch(paper, async p => {
+  spot.value = null
+  spotFailed.value = false
+  if (!p) return
   try {
-    // Ensure ACL papers are loaded
-    if (store.aclPapers.length === 0) {
-      await store.loadPapers()
-    }
-    if (findPaper()) return
-
-    // Check if the ID looks like an external conference paper
-    const id = decodeURIComponent(route.params.id as string || '')
-    const extMatch = id.match(/^(\d{4})\.(emnlp|neurips|icml|iclr)/i)
-    if (extMatch) {
-      const year = parseInt(extMatch[1])
-      const conf = extMatch[2].toUpperCase()
-      await store.switchConference(conf, year)
-      if (findPaper()) return
-    }
-
-    // Search across all external conferences without changing active view
-    const searchConfs: Array<[string, number[]]> = [['EMNLP', [2023, 2024, 2025]], ['NeurIPS', [2023, 2024, 2025]], ['ICML', [2023, 2024, 2025]], ['ICLR', [2023, 2024, 2025]]]
-    for (const [conf, years] of searchConfs) {
-      for (const year of years) {
-        const data = await api.fetchExternalPapers(conf, year)
-        const match = data.find(p => p.id === id)
-        if (match) {
-          store.switchConference(conf, year)
-          return
-        }
-      }
-    }
-
-    // Paper not found in any conference
-    paperNotFound.value = true
-  } finally {
-    paperLoading.value = false
+    const [atlas, titles] = await Promise.all([loadAtlas(), loadTitles()])
+    const i = indexOf(atlas, titles, p.id, store.activeConference, store.activeYear)
+    if (i < 0) throw new Error(`星图中没有 ${p.id}`)
+    const near = await neighborsOf(i)
+    if (paper.value?.id === p.id) spot.value = { atlas, titles, i, near }
+  } catch (e) {
+    console.error(e)
+    if (paper.value?.id === p.id) spotFailed.value = true
   }
-}
+}, { immediate: true })
+const near = computed(() => {
+  const s = spot.value
+  if (s) return s.near.map(i => ({ ...stub(s.atlas, s.titles, i), note: s.atlas.regions[s.atlas.region[i]].name }))
+  return paper.value && spotFailed.value ? relatedPapers(paper.value, store.papers).map(p => ({ ...p, note: p.subcategory })) : []
+})
+const starLink = computed(() => ({ path: '/atlas', query: { at: `${volumeKey(store.activeConference, store.activeYear)}/${id.value}` } }))
+const source = computed(() => (paper.value ? sourcePage(paper.value) : null))
+const bibtex = computed(() => (paper.value ? generateBibtex(paper.value) : ''))
+const fav = computed(() => library.isFavorite(id.value))
 
-const relatedPapers = computed(() => {
-  if (!paper.value) return []
-  return store.papers
-    .filter(p => p.subcategory === paper.value!.subcategory && p.id !== paper.value!.id)
-    .slice(0, 5)
+const view = ref<'en' | 'zh' | 'both'>('en')
+const both = computed(() => !!paper.value?.abstract_en && !!paper.value?.abstract_zh)
+
+// 同细分方向的层级构成
+const peers = computed(() => {
+  const n: Record<Tier, number> = { 1: 0, 2: 0, 3: 0, 4: 0 }
+  const list = store.papers.filter(p => p.subcategory === paper.value?.subcategory)
+  for (const p of list) n[tierOf(p.venue)]++
+  const labels = tierLabels(store.activeConference)
+  return {
+    total: list.length,
+    parts: ([1, 2, 3, 4] as Tier[]).filter(t => n[t]).map(t => ({ tier: t, label: labels[t], count: n[t] })),
+  }
 })
 
-const bibtex = computed(() => {
-  if (!paper.value) return ''
-  return generateBibtex(paper.value)
-})
-
-function avatarColor(i: number) { return avatarColors[i % avatarColors.length] }
-
-function doSearch() {
-  if (searchText.value.trim()) {
-    window.location.hash = '#/papers?search=' + encodeURIComponent(searchText.value.trim())
+// 旧链接没有携带卷信息：到其他卷里查找
+const searching = ref(false)
+const notFound = ref(false)
+watch([id, paper], async () => {
+  notFound.value = false
+  if (paper.value) {
+    library.visit(paper.value)
+    view.value = both.value ? 'both' : 'en'
+    return
   }
-}
+  if (!route.path.startsWith('/paper/')) return
+  const wanted = id.value
+  searching.value = true
+  const vol = await store.locate(wanted)
+  searching.value = false
+  if (id.value !== wanted) return
+  if (vol) router.replace({ path: route.path, query: { v: `${vol.conf}-${vol.year}` } })
+  else notFound.value = true
+}, { immediate: true })
 
-function copyBibTeX() {
-  navigator.clipboard.writeText(bibtex.value).then(() => {
+const copied = ref(false)
+async function copyBibtex() {
+  try {
+    await navigator.clipboard.writeText(bibtex.value)
     copied.value = true
     setTimeout(() => { copied.value = false }, 2000)
-  })
+  } catch (e) {
+    console.error('复制失败', e)
+  }
 }
-
-function renderVenueChart() {
-  const el = venueChartEl.value
-  if (!el || !paper.value) return
-  const sub = paper.value.subcategory
-  const venueData: Record<string, number> = {}
-  store.papers.filter(p => p.subcategory === sub).forEach(p => {
-    const v = p.venue || '未知'
-    venueData[v] = (venueData[v] || 0) + 1
-  })
-  const data = Object.entries(venueData).sort((a, b) => b[1] - a[1])
-  if (data.length === 0) { el.innerHTML = '<div class="chart-loading">暂无数据</div>'; return }
-  const c = getChartColors()
-  if (venueChart) { venueChart.dispose(); venueChart = null }
-  el.innerHTML = ''
-  venueChart = echarts.init(el)
-  venueChart.setOption({
-    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-    grid: { left: '8%', right: '8%', bottom: '12%', top: '8%', containLabel: true },
-    xAxis: {
-      type: 'category',
-      data: data.map(d => d[0].length > 6 ? d[0].substring(0, 6) + '…' : d[0]),
-      axisLabel: { color: c.label, fontSize: 10, rotate: 20 },
-      axisLine: { lineStyle: { color: c.axisLine } }
-    },
-    yAxis: {
-      type: 'value',
-      axisLabel: { color: c.label, fontSize: 10 },
-      splitLine: { lineStyle: { color: c.splitLine } },
-      axisLine: { lineStyle: { color: c.axisLine } }
-    },
-    series: [{
-      type: 'bar',
-      data: data.map((d, i) => ({
-        value: d[1],
-        itemStyle: { color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: avatarColors[i % avatarColors.length] }, { offset: 1, color: avatarColors[(i + 1) % avatarColors.length] }]) }
-      })),
-      barWidth: '50%',
-      itemStyle: { borderRadius: [4, 4, 0, 0] }
-    }]
-  })
-}
-
-onMounted(async () => {
-  await ensurePapersLoaded()
-  watch(() => store.papers.length, () => {
-    if (paper.value) nextTick(renderVenueChart)
-  }, { immediate: true })
-  watch(() => route.params.id, () => {
-    activeTab.value = 'abstract'
-    abstractLang.value = 'en'
-    paperNotFound.value = false
-    nextTick(renderVenueChart)
-  })
-  // Navigate to papers list when conference changes (paper won't exist in new conference)
-  watch(() => store.activeConferenceKey, () => {
-    router.push('/papers')
-  })
-})
-
-onUnmounted(() => {
-  if (venueChart) venueChart.dispose()
-})
 </script>
 
 <template>
-  <div class="detail-page">
-    <div class="detail-breadcrumb" style="display:flex;justify-content:space-between;align-items:center">
-      <div style="display:flex;align-items:center;gap:8px">
-        <router-link to="/papers">Papers</router-link>
-        <span class="sep">></span>
-        <span>论文列表</span>
+  <div v-if="paper" class="wrap">
+    <nav class="crumbs" aria-label="面包屑">
+      <router-link to="/papers">论文列表</router-link><AppIcon name="right" :size="13" />
+      <router-link :to="{ path: '/papers', query: { category: paper.category } }">{{ paper.category }}</router-link>
+      <template v-if="paper.subcategory !== paper.category"><AppIcon name="right" :size="13" /><router-link :to="{ path: '/papers', query: { category: paper.category, subcategory: paper.subcategory } }">{{ paper.subcategory }}</router-link></template>
+    </nav>
+
+    <header class="top">
+      <h1 lang="en" class="vt-title">{{ paper.title }}</h1>
+      <p class="authors"><template v-for="(a, i) in paper.authors" :key="i"><router-link :to="{ path: '/papers', query: { search: a } }" :title="`查看 ${a} 在本卷的论文`">{{ a }}</router-link><template v-if="i < paper.authors.length - 1">, </template></template></p>
+      <div class="acts">
+        <a v-if="paperLinkUrl(paper)" class="btn btn-solid" :href="paperLinkUrl(paper)" target="_blank" rel="noopener">阅读 PDF<AppIcon name="external" :size="15" /></a>
+        <button class="btn fav" :class="{ on: fav }" :aria-pressed="fav" @click="library.toggleFavorite(paper)"><AppIcon name="star" :size="17" />{{ fav ? '已收藏' : '收藏' }}</button>
+        <a v-if="source" class="btn" :href="source.url" target="_blank" rel="noopener">{{ source.label }}</a>
+        <a class="btn" :href="scholarUrl(paper.title)" target="_blank" rel="noopener">Google Scholar</a>
       </div>
-      <div style="display:flex;align-items:center;gap:10px">
-        <input v-model="searchText" @keyup.enter="doSearch" placeholder="输入关键词搜索..." style="width:240px;padding:7px 14px;border:1px solid #404040;border-radius:8px;background:#1e1e1e;color:#e5e5e5;font-size:13px">
-        <button class="btn btn-secondary" @click="doSearch" style="padding:7px 14px;font-size:13px">搜索</button>
+    </header>
+
+    <div class="cols">
+      <div>
+        <section>
+          <div class="section-head">
+            <h2>摘要</h2>
+            <div v-if="both" class="seg" role="group" aria-label="摘要语言">
+              <button :aria-pressed="view === 'both'" @click="view = 'both'">对照</button>
+              <button :aria-pressed="view === 'en'" @click="view = 'en'">English</button>
+              <button :aria-pressed="view === 'zh'" @click="view = 'zh'">中文</button>
+            </div>
+            <p v-else-if="!paper.abstract_zh">本卷暂无中文翻译</p>
+          </div>
+          <div class="abs" :class="view">
+            <p v-if="view !== 'zh'" lang="en">{{ paper.abstract_en || '暂无英文摘要' }}</p>
+            <p v-if="view !== 'en'">{{ paper.abstract_zh }}</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head"><h2>{{ spotFailed ? '同方向的论文' : '内容最接近的论文' }}</h2><p v-if="spot">按标题和摘要的相似度，从全部 {{ fmt(spot.atlas.n) }} 篇里找出</p></div>
+          <ol class="near">
+            <li v-for="p in near" :key="p.id" class="row" :data-conf="p.source"><router-link :to="paperTo(p)"><i aria-hidden="true"></i><strong class="vt-source" lang="en">{{ p.title }}</strong><span><b>{{ p.source }} <span class="num">{{ p.year }}</span></b>{{ p.note }}</span></router-link></li>
+            <template v-if="!near.length"><li v-for="k in 6" :key="k" class="wait" aria-hidden="true"></li></template>
+          </ol>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <h2>引用</h2>
+            <button class="btn btn-sm" @click="copyBibtex"><AppIcon :name="copied ? 'check' : 'copy'" :size="15" />{{ copied ? '已复制' : '复制 BibTeX' }}</button>
+          </div>
+          <pre>{{ bibtex }}</pre>
+        </section>
       </div>
+
+      <aside>
+        <section v-if="!spotFailed" class="locate">
+          <h2>在星图里的位置</h2>
+          <router-link :to="starLink" class="window" :aria-label="`在论文星图中打开，位于${spot ? spot.atlas.regions[spot.atlas.region[spot.i]].name : ''}区域`">
+            <StarLocator v-if="spot" :atlas="spot.atlas" :index="spot.i" :near="spot.near" />
+          </router-link>
+          <p v-if="spot">位于「{{ spot.atlas.regions[spot.atlas.region[spot.i]].name }}」<router-link :to="starLink">走进星图<AppIcon name="right" :size="13" /></router-link></p>
+        </section>
+        <section>
+          <h2>论文信息</h2>
+          <dl>
+            <dt>会议</dt><dd>{{ paper.source }} <span class="num">{{ paper.year }}</span></dd>
+            <dt>类别</dt><dd class="tier-tag"><i class="swatch" :data-tier="tierOf(paper.venue)"></i>{{ venueLabel(paper.venue) }}</dd>
+            <dt>一级方向</dt><dd>{{ paper.category }}</dd>
+            <dt>细分方向</dt><dd>{{ paper.subcategory }}<small v-if="SUBCATEGORY_EN[paper.subcategory || '']" lang="en">{{ SUBCATEGORY_EN[paper.subcategory || ''] }}</small></dd>
+            <dt>编号</dt><dd class="id">{{ paper.id }}</dd>
+          </dl>
+        </section>
+        <section>
+          <h2>{{ paper.subcategory }}，共 <span class="num">{{ fmt(peers.total) }}</span> 篇</h2>
+          <div class="stack" aria-hidden="true"><i v-for="t in peers.parts" :key="t.tier" :data-tier="t.tier" :style="{ flexGrow: t.count }"></i></div>
+          <ul class="keys"><li v-for="t in peers.parts" :key="t.tier" class="tier-tag"><i class="swatch" :data-tier="t.tier"></i>{{ t.label }} <span class="num">{{ fmt(t.count) }}</span></li></ul>
+        </section>
+      </aside>
     </div>
+  </div>
 
-    <template v-if="paper">
-      <div class="detail-main">
-        <div class="card">
-          <h1 class="detail-main-title">{{ paper.title }}</h1>
-          <div class="detail-main-meta">
-            <span class="venue-badge" :class="store.getVenueClass(paper.venue)" style="font-size:12px;padding:4px 12px">{{ store.getVenueLabel(paper.venue) }}</span>
-            <span class="id-text">ID: {{ paper.id }}</span>
-            <a v-if="paperLinkUrl(paper)" :href="paperLinkUrl(paper)" target="_blank" class="pdf-link">PDF</a>
-            <a :href="scholarUrl(paper.title)" target="_blank" class="scholar-link" style="font-size:12px;padding:4px 12px">Google Scholar</a>
-          </div>
-
-          <div class="detail-authors">
-            <div v-for="(author, i) in paper.authors" :key="i" class="author-chip">
-              <div class="author-avatar" :style="{ background: avatarColor(i) }">{{ author.charAt(0).toUpperCase() }}</div>
-              <span class="author-name">{{ author }}</span>
-            </div>
-          </div>
-
-          <div class="detail-tabs">
-            <button class="detail-tab" :class="{ active: activeTab === 'abstract' }" @click="activeTab = 'abstract'">摘要</button>
-            <button class="detail-tab" :class="{ active: activeTab === 'detail' }" @click="activeTab = 'detail'">详情</button>
-            <button class="detail-tab" :class="{ active: activeTab === 'cite' }" @click="activeTab = 'cite'">引用</button>
-          </div>
-
-          <div v-show="activeTab === 'abstract'">
-            <div class="abstract-lang-toggle">
-              <button class="abstract-lang-btn" :class="{ active: abstractLang === 'en' }" @click="abstractLang = 'en'">English</button>
-              <button class="abstract-lang-btn" :class="{ active: abstractLang === 'zh' }" @click="abstractLang = 'zh'">中文</button>
-            </div>
-            <div class="detail-abstract-text">{{ abstractLang === 'en' ? (paper.abstract_en || '暂无英文摘要') : (paper.abstract_zh || '暂无中文翻译') }}</div>
-          </div>
-
-          <div v-show="activeTab === 'detail'">
-            <div class="detail-info-grid">
-              <div class="detail-info-label">论文ID</div><div class="detail-info-value">{{ paper.id }}</div>
-              <div class="detail-info-label">会议类别</div><div class="detail-info-value"><span class="venue-badge" :class="store.getVenueClass(paper.venue)">{{ store.getVenueLabel(paper.venue) }}</span></div>
-              <div class="detail-info-label">一级方向</div><div class="detail-info-value">{{ paper.category }}</div>
-              <div class="detail-info-label">细分方向</div><div class="detail-info-value">{{ paper.subcategory }}</div>
-              <div class="detail-info-label">作者</div><div class="detail-info-value">{{ (paper.authors||[]).join(', ') }}</div>
-              <div v-if="anthologyUrl(paper)" class="detail-info-label">ACL链接</div><div v-if="anthologyUrl(paper)" class="detail-info-value"><a :href="anthologyUrl(paper)" target="_blank" style="color:#2563eb;text-decoration:none">{{ anthologyUrl(paper) }}</a></div>
-              <div v-if="paper.pdf_url" class="detail-info-label">PDF链接</div><div v-if="paper.pdf_url" class="detail-info-value"><a :href="paper.pdf_url" target="_blank" style="color:#2563eb;text-decoration:none">{{ paper.pdf_url }}</a></div>
-              <div class="detail-info-label">Google Scholar</div><div class="detail-info-value"><a :href="scholarUrl(paper.title)" target="_blank" style="color:#3b82f6;text-decoration:none">在 Google Scholar 中搜索</a></div>
-            </div>
-          </div>
-
-          <div v-show="activeTab === 'cite'">
-            <div class="detail-citation">
-              <div class="detail-citation-title">引用此论文</div>
-              <div class="citation-box">
-                <button class="copy-btn" :class="{ copied }" @click="copyBibTeX">{{ copied ? '已复制' : '复制' }}</button>
-{{ bibtex }}</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="detail-sidebar">
-        <div class="sidebar-card">
-          <div class="sidebar-card-title">论文的研究方向</div>
-          <div class="sidebar-direction">
-            <div class="dir-row">
-              <span class="dir-label">方向</span>
-              <span class="dir-badge venue-main" style="font-size:13px">{{ paper.category }}</span>
-            </div>
-            <div class="dir-row">
-              <span class="dir-label">细分</span>
-              <span class="dir-badge" style="background:rgba(37,99,235,0.15);color:#3b82f6;font-size:13px">{{ paper.subcategory }}</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="sidebar-card">
-          <div class="sidebar-card-title">venue分布</div>
-          <div ref="venueChartEl" class="sidebar-venue-chart"></div>
-        </div>
-
-        <div class="sidebar-card">
-          <div class="sidebar-card-title">相关论文推荐</div>
-          <div class="related-list">
-            <router-link v-for="rp in relatedPapers" :key="rp.id" :to="'/paper/' + encodeURIComponent(rp.id)" class="related-item">
-              <div class="related-item-title">{{ rp.title }}</div>
-              <div class="related-item-meta">
-                <span class="venue-badge" :class="store.getVenueClass(rp.venue)" style="font-size:10px;padding:2px 8px">{{ store.getVenueLabel(rp.venue) }}</span>
-                <a :href="scholarUrl(rp.title)" target="_blank" class="scholar-link" @click.stop>Google Scholar</a>
-              </div>
-            </router-link>
-            <div v-if="relatedPapers.length === 0" style="color:rgba(255,255,255,0.3);font-size:13px;padding:10px 0">暂无相关论文</div>
-          </div>
-        </div>
-      </div>
-    </template>
-
-    <template v-else-if="paperLoading">
-      <div style="grid-column:1/-1;text-align:center;padding:80px 0">
-        <div class="chart-loading" style="font-size:16px">正在加载论文数据...</div>
-      </div>
-    </template>
-
-    <template v-else>
-      <div style="grid-column:1/-1;text-align:center;padding:80px 0">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:16px;opacity:0.4"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-        <div style="color:rgba(255,255,255,0.5);font-size:16px">未找到该论文</div>
-        <router-link to="/papers" class="btn btn-primary" style="display:inline-block;margin-top:20px;text-decoration:none">返回论文列表</router-link>
-      </div>
-    </template>
+  <div v-else class="wrap">
+    <div v-if="searching" class="empty" role="status"><strong>正在各卷中查找这篇论文</strong>链接里没有注明所在的会议，可能需要一点时间</div>
+    <div v-else-if="notFound" class="empty"><strong>没有找到这篇论文</strong>编号 {{ id }} 不在已收录的会议录中<br><router-link to="/papers" class="btn">返回论文列表</router-link></div>
   </div>
 </template>
+
+<style scoped>
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-3); margin-bottom: 20px; }
+.crumbs a:hover { color: var(--c-t); text-decoration: underline; text-underline-offset: 3px; }
+.top { padding-bottom: 30px; margin-bottom: 34px; border-bottom: 6px solid var(--c); }
+.top h1 { font-size: clamp(27px, 3.7vw, 46px); font-weight: 650; line-height: 1.18; letter-spacing: -.008em; max-width: 24em; overflow-wrap: anywhere; }
+.authors { margin-top: 16px; font-family: var(--serif); font-size: 17px; line-height: 1.6; color: var(--ink-2); max-width: 74ch; }
+.authors a:hover { color: var(--c-t); text-decoration: underline; text-underline-offset: 3px; }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.fav.on { color: var(--c-t); border-color: var(--c); }
+.fav.on :deep(path) { fill: currentColor; }
+
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 56px; align-items: start; }
+.section-head { align-items: center; min-height: 50px; }
+.abs { font-family: var(--serif); font-size: 18px; line-height: 1.68; }
+.abs p { max-width: 68ch; hanging-punctuation: first; }
+.abs p:not([lang]) { font-size: 16.5px; line-height: 1.95; }
+.abs.both { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; font-size: 16.5px; }
+.abs.both p:not([lang]) { font-size: 15.5px; padding-left: 32px; border-left: 1px solid var(--line); }
+pre { font-family: var(--mono); font-size: 13px; line-height: 1.65; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+aside { display: grid; gap: 36px; }
+aside h2 { font-size: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line-2); margin-bottom: 12px; }
+dl { display: grid; grid-template-columns: 5em 1fr; gap: 8px; font-size: 14px; }
+dt { color: var(--ink-3); }
+dd small { display: block; font-size: 13px; color: var(--ink-3); }
+dd.tier-tag { font-size: 14px; font-weight: 450; color: var(--ink); }
+.id { overflow-wrap: anywhere; }
+.stack { display: flex; gap: 2px; height: 14px; }
+.stack i { flex-basis: 0; min-width: 3px; background: var(--tier); }
+.keys { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; }
+.near { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin-top: -16px; }
+.near li { border-bottom: 1px solid var(--line); min-height: 84px; }
+.near a { position: relative; display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 8px 14px 18px; transition: background .15s; }
+.near a:hover { background: var(--surface); }
+.near i { position: absolute; left: 0; top: 14px; bottom: 14px; width: 5px; border-radius: 1px; background: var(--c); transition: top .25s var(--ease), bottom .25s var(--ease); }
+.near a:hover i { top: 0; bottom: 0; }
+.near strong { font-family: var(--serif); font-size: 16.5px; font-weight: 600; line-height: 1.35; text-wrap: pretty; overflow-wrap: anywhere; }
+.near a > span { margin-top: auto; font-size: 13px; color: var(--ink-3); }
+.near b { margin-right: 10px; font-weight: 650; color: var(--c-t); }
+.near .wait { background: linear-gradient(var(--sunken), var(--sunken)) 18px 18px / 70% 14px no-repeat; }
+.window { display: block; aspect-ratio: 1; background: #060a0b; border-radius: var(--r-lg); overflow: hidden; }
+.locate p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; margin-top: 10px; font-size: 14px; color: var(--ink-2); }
+.locate p a { display: inline-flex; align-items: center; gap: 3px; font-weight: 600; color: var(--c-t); }
+.locate p a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 1180px) { .abs.both { grid-template-columns: 1fr; gap: 20px; } .abs.both p:not([lang]) { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--line); } }
+@media (max-width: 960px) { .cols { grid-template-columns: minmax(0, 1fr); gap: 44px; } .window { max-width: 420px; } }
+@media (max-width: 640px) { .near { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .acts .btn { flex: 1 1 calc(50% - 4px); } .abs { font-size: 17px; } }
+</style>

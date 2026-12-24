@@ -1,40 +1,17 @@
 <script setup lang="ts">
-import { ref, onMounted } from 'vue'
-import { usePapersStore } from '../stores/papers'
-import { scholarUrl } from '../utils'
+import { useLibraryStore } from '../stores/library'
+import PaperRow from '../components/PaperRow.vue'
 
-const store = usePapersStore()
-const history = ref<any[]>([])
-
-onMounted(async () => {
-  if (store.papers.length === 0) await store.loadPapers()
-  const ids = JSON.parse(localStorage.getItem('acl_history') || '[]')
-  history.value = ids.map((id: string) => store.papers.find(p => p.id === id)).filter(Boolean)
-})
-
-function clearHistory() {
-  localStorage.removeItem('acl_history')
-  localStorage.setItem('acl_history_count', '0')
-  history.value = []
-}
+const library = useLibraryStore()
 </script>
 
 <template>
-  <div class="main">
-    <div class="card">
-      <div class="section-header">
-        <div class="card-title">浏览历史</div>
-        <button class="btn btn-secondary" @click="clearHistory" style="font-size:12px;padding:6px 14px">清空历史</button>
-      </div>
-      <div v-if="history.length === 0" class="no-data">暂无浏览历史</div>
-      <div v-for="paper in history" :key="paper.id" class="paper-item" @click="$router.push('/paper/' + encodeURIComponent(paper.id))">
-        <div class="paper-title">{{ paper.title }}</div>
-        <div class="paper-meta">
-          <span class="venue-badge" :class="store.getVenueClass(paper.venue)">{{ store.getVenueLabel(paper.venue) }}</span>
-          <span class="sub-badge">{{ paper.subcategory }}</span>
-          <a :href="scholarUrl(paper.title)" target="_blank" class="scholar-link" @click.stop>Google Scholar</a>
-        </div>
-      </div>
-    </div>
+  <div class="wrap">
+    <header class="page-head">
+      <div><h1>浏览历史</h1><p v-if="library.history.length" class="num">最近 {{ library.history.length }} 篇，保存在本机浏览器</p></div>
+      <button v-if="library.history.length" class="btn" @click="library.clearHistory()">清空历史</button>
+    </header>
+    <PaperRow v-for="p in library.history" :key="p.id" :paper="p" show-volume />
+    <div v-if="!library.history.length" class="empty"><strong>还没有浏览记录</strong>打开过的论文会按时间倒序列在这里<br><router-link to="/papers" class="btn">浏览论文</router-link></div>
   </div>
 </template>
