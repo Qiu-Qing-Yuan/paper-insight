@@ -8,7 +8,7 @@ AI & CS 论文分析平台 — 汇集 ACL、ICML、EMNLP、NeurIPS 等顶会论�
 # 安装依赖
 npm run install:all
 
-# 启动服务
+# 启动服务（第一次会先自动构建网页；之后源码或数据有更新时也会自动重新构建）
 npm start
 # 浏览器访问 http://localhost:8000
 
@@ -67,7 +67,7 @@ cd client && npm run dev
 ## 本地开发
 
 ```bash
-# 启动后端 API（端口 8000）
+# 启动服务：网页 + API（端口 8000，可用环境变量 PORT 更换）
 npm start
 
 # 另开终端，启动前端开发服务器（端口 5173，自动代理 API）
@@ -112,6 +112,7 @@ git push
 │   └── public/data/      # 构建时生成的静态数据
 ├── server/               # Express 后端
 │   ├── index.js          # 入口
+│   ├── preflight.js      # 启动前检查依赖、按需构建网页
 │   ├── parser.js         # Markdown 解析
 │   ├── keywords.js       # 关键词提取
 │   └── classify.js       # 分类规则

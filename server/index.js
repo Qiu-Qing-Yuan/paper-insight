@@ -2,6 +2,9 @@
 // 用法: node server/index.js
 // 然后在浏览器打开 http://localhost:8000
 
+// 先检查依赖和网页构建，再加载 express
+const SITE_DIR = require('./preflight')();
+
 const express = require('express');
 const compression = require('compression');
 const path = require('path');
@@ -10,10 +13,9 @@ const DataCache = require('./cache');
 const ExternalCache = require('./external-cache');
 const { queryPapers, getFilterOptions } = require('./paginated');
 
-const PORT = 8000;
+const PORT = Number(process.env.PORT) || 8000;
 const BASE = path.resolve(__dirname, '..');
 const REPORTS_DIR = path.join(BASE, 'reports');
-const SITE_DIR = path.join(BASE, 'site');
 
 // 初始化缓存
 const cache = new DataCache(REPORTS_DIR);
@@ -165,10 +167,22 @@ function broadcast(event, data) {
 }
 
 // ===== 静态文件服务 =====
-app.use(express.static(SITE_DIR));
+app.use('/api', (req, res) => {
+  res.status(404).json({ error: 'Not found' });
+});
 
-// SPA fallback - 所有非文件请求返回 index.html
+app.use(express.static(SITE_DIR, {
+  setHeaders(res, filePath) {
+    // assets/ 下的文件名带哈希，内容变了名字就会变，可以长期缓存；其余每次向服务器确认
+    const hashed = path.relative(SITE_DIR, filePath).startsWith('assets' + path.sep);
+    res.setHeader('Cache-Control', hashed ? 'public, max-age=31536000, immutable' : 'no-cache');
+  },
+}));
+
+// SPA fallback - 页面请求返回 index.html；缺失的数据或资源文件如实返回 404
 app.get('*', (req, res) => {
+  if (path.extname(req.path)) return res.status(404).type('text').send('Not found');
+  res.setHeader('Cache-Control', 'no-cache');
   res.sendFile(path.join(SITE_DIR, 'index.html'));
 });
 
@@ -186,26 +200,30 @@ function main() {
 
   console.log('关键词将在首次请求时加载');
   console.log('='.repeat(50));
-  console.log(`服务器启动: http://localhost:${PORT}`);
   console.log(`数据来源: ${REPORTS_DIR}`);
   console.log(`静态文件: ${SITE_DIR}`);
   console.log('优化: 内存缓存 + Gzip压缩 + HTTP缓存 + 懒加载');
   console.log('外部会议: ACL, ICML, ICLR, EMNLP, NeurIPS (按需获取)');
-  console.log('修改 reports/*.md 后刷新浏览器即可看到更新');
-  console.log('按 Ctrl+C 停止');
+  console.log('修改 reports/*.md 后 /api 接口自动更新；网页读取 client/public/data/，需重新导出');
   console.log('='.repeat(50));
 
-  app.listen(PORT, () => {
-    // 监听 site/ 和 reports/ 文件变化，自动通知浏览器刷新
-    const watcher = chokidar.watch(
-      [SITE_DIR, REPORTS_DIR],
-      { ignoreInitial: true, ignored: /node_modules/ }
-    );
+  const server = app.listen(PORT, () => {
+    console.log(`服务器已启动，请在浏览器打开: http://localhost:${PORT}`);
+    console.log('按 Ctrl+C 停止');
+
+    // 监听 reports/ 文件变化，清除接口缓存并通知已连接的客户端
+    const watcher = chokidar.watch(REPORTS_DIR, { ignoreInitial: true });
     watcher.on('all', (event, filePath) => {
       cache.invalidate();
       broadcast('reload', { file: path.relative(BASE, filePath) });
       console.log(`[live-reload] ${event}: ${path.relative(BASE, filePath)}`);
     });
+  });
+
+  server.on('error', (err) => {
+    if (err.code !== 'EADDRINUSE') throw err;
+    console.error(`\n端口 ${PORT} 已被占用。可能已经启动过一次；也可以设置环境变量 PORT 换一个端口。\n`);
+    process.exit(1);
   });
 }
 
