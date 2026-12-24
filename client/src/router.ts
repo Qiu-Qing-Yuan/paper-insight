@@ -51,10 +51,15 @@ addEventListener('click', e => { clicked = (e.target as HTMLElement).closest?.('
 let settle: (() => void) | null = null
 router.beforeResolve((to, from) => {
   if (to.path === from.path || !from.matched.length || calm.matches || document.hidden || !document.startViewTransition) return
-  if (clicked && to.path.startsWith('/paper/')) clicked.style.viewTransitionName = 'paper-title'
+  // 从论文页或星图点开另一篇时，页面上已有一个大标题占着这个名字；重名会让浏览器取消整个过渡，所以先让它让位
+  const source = to.path.startsWith('/paper/') ? clicked : null
+  const renamed = source ? [source, ...document.querySelectorAll<HTMLElement>('.vt-title')] : []
+  renamed.forEach(el => { el.style.viewTransitionName = el === source ? 'paper-title' : 'none' })
   clicked = null
   return new Promise<void>(go => {
     const vt = document.startViewTransition(() => new Promise<void>(done => {
+      // 旧画面已经截好，还原名字：大标题的元素可能会留给下一篇继续用
+      renamed.forEach(el => { el.style.viewTransitionName = '' })
       settle = done
       setTimeout(done, 700) // 导航被中断时不要一直冻结画面
       go()
