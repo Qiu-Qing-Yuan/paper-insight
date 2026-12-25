@@ -2,6 +2,7 @@ import { computed, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { usePapersStore } from '../stores/papers'
 import { filterPapers } from '../api'
+import { useFullText } from './useFullText'
 
 const PAGE_SIZE = 20
 type Field = 'category' | 'subcategory' | 'venue' | 'search' | 'sort'
@@ -22,7 +23,9 @@ export function usePaperQuery() {
     sort: read('sort'),
   }))
 
-  const results = computed(() => filterPapers(store.papers, filter.value))
+  // 先按标题和作者找，摘要到齐后再找一遍
+  useFullText(() => !!filter.value.search)
+  const results = computed(() => (store.textsReady, filterPapers(store.papers, filter.value)))
   const total = computed(() => results.value.length)
   const totalPages = computed(() => Math.max(1, Math.ceil(total.value / PAGE_SIZE)))
   const page = computed(() => Math.min(Math.max(1, parseInt(read('page')) || 1), totalPages.value))

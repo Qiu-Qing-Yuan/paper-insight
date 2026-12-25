@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, reactive, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { confIndex, confOf, createPaperReader, indexOf, loadAtlas, loadTitles, neighborsOf, searchAtlas, stub, yearIndex, yearOf } from '../atlas/data'
+import { confIndex, confOf, createPaperReader, indexOf, loadAtlas, loadTitles, neighborsOf, searchAtlas, stub, volOf, yearIndex, yearOf } from '../atlas/data'
 import type { Atlas, Hits, Titles } from '../atlas/data'
 import { HEAT, STAR, StarEngine, WORLD } from '../atlas/engine'
 import { Labels } from '../atlas/labels'
@@ -9,7 +9,7 @@ import { CONF_ORDER, fmt, parseVolume, tierLabels, volumeKey } from '../conf'
 import type { Tier } from '../conf'
 import type { Paper } from '../types'
 import { useLibraryStore } from '../stores/library'
-import { applyFixes } from '../site'
+import { applyFixes, siteReady } from '../site'
 import { paperTo } from '../utils'
 import { setNight } from '../ui'
 import AppIcon from '../components/AppIcon.vue'
@@ -97,7 +97,7 @@ const region = computed(() => (pick.value?.kind === 'region' ? atlas.value!.regi
 
 const info = (i: number) => {
   const a = atlas.value!, conf = confOf(a.vol[i])
-  return { i, conf, year: yearOf(a.vol[i]), title: titles.value?.titles[i] || '正在载入题目…', tier: tierLabels(conf, a.graded[a.vol[i]])[a.tier[i] as Tier], region: a.regions[a.region[i]].name }
+  return { i, conf, year: yearOf(a.vol[i]), title: titles.value?.titles[i] || (i === paperIndex.value && detail.value?.title) || '正在载入题目…', tier: tierLabels(conf, a.graded[a.vol[i]])[a.tier[i] as Tier], region: a.regions[a.region[i]].name }
 }
 const current = computed(() => (atlas.value && paperIndex.value >= 0 ? info(paperIndex.value) : null))
 const tip = computed(() => (atlas.value && hover.value >= 0 && hover.value !== paperIndex.value ? info(hover.value) : null))
@@ -171,20 +171,33 @@ async function selectPaper(i: number, fly = true) {
   await nextTick()
   if (fly) flyTo(a.xy[i * 2], a.xy[i * 2 + 1], 7)
   else Object.assign(engine!.goal, { sx: offsets().sx, sy: offsets().sy })
-  const v = a.vol[i], conf = confOf(v), year = yearOf(v)
-  const [list, t] = await Promise.all([neighborsOf(i).catch(() => []), loadTitles()])
-  if (paperIndex.value !== i) return
-  near.value = list
-  // 拉到刚好看得见整个星座；离得最远的两篇可以出画
-  if (fly && list.length) {
-    const far = list.map(j => Math.hypot(a.xy[j * 2] - a.xy[i * 2], a.xy[j * 2 + 1] - a.xy[i * 2 + 1])).sort((m, n) => m - n)[5] * WORLD
-    engine!.goal.d = Math.max(2.4, Math.min(11, engine!.frameRadius(far, .5)))
+  neighborsOf(i).catch(() => []).then(list => {
+    if (paperIndex.value !== i || !engine) return
+    near.value = list
+    // 拉到刚好看得见整个星座；离得最远的两篇可以出画
+    if (fly && list.length) {
+      const far = list.map(j => Math.hypot(a.xy[j * 2] - a.xy[i * 2], a.xy[j * 2 + 1] - a.xy[i * 2 + 1])).sort((m, n) => m - n)[5] * WORLD
+      engine.goal.d = Math.max(2.4, Math.min(11, engine.frameRadius(far, .5)))
+    }
+  })
+  const mark = (id: string) => {
+    const at = `${volumeKey(confOf(a.vol[i]), yearOf(a.vol[i]))}/${id}`
+    if (route.query.at !== at) router.replace({ query: { ...route.query, at } })
   }
-  router.replace({ query: { ...route.query, at: `${volumeKey(conf, year)}/${t.ids[i]}` } })
+  if (titles.value) mark(titles.value.ids[i])
   try {
-    const p = await reader!.read(conf, year, t.ids[i])
-    if (paperIndex.value === i) { detail.value = p && (applyFixes([p])[0] || p); detailState.value = 'idle' }
+    const [p] = await Promise.all([readPaper(i), siteReady()])
+    if (paperIndex.value !== i) return
+    detail.value = p && (applyFixes([p])[0] || p)
+    detailState.value = 'idle'
+    if (p) mark(p.id)
   } catch { if (paperIndex.value === i) detailState.value = 'error' }
+}
+/** 全部题目有 2 MB，还没下载完时，按位置到这一卷的列表里取 */
+async function readPaper(i: number) {
+  const a = atlas.value!, v = a.vol[i], conf = confOf(v), year = yearOf(v)
+  const p = titles.value ? null : await reader!.read(conf, year, i - a.offsets[v], a.counts[v])
+  return p || reader!.read(conf, year, (await loadTitles()).ids[i])
 }
 async function selectRegion(r: number) {
   const a = atlas.value
@@ -218,11 +231,20 @@ function openRoute() {
   else openTrip(from)
 }
 /** 链接可以直接指向某一颗星：?at=ICLR-2025/<论文编号> */
-function openAt() {
+async function openAt() {
   const at = String(route.query.at || ''), cut = at.indexOf('/')
   const vol = cut > 0 ? parseVolume(at.slice(0, cut)) : null
-  if (!vol || !titles.value || !atlas.value || !engine) return
-  const i = indexOf(atlas.value, titles.value, at.slice(cut + 1), vol.conf, vol.year)
+  const a = atlas.value
+  if (!vol || !a || !engine) return
+  const id = at.slice(cut + 1), v = volOf(vol.conf, vol.year)
+  let i = -1
+  if (titles.value) i = indexOf(a, titles.value, id, vol.conf, vol.year)
+  else if (v >= 0) {
+    const p = await reader!.read(vol.conf, vol.year, id, a.counts[v]).catch(() => null)
+    // 等的时候可能已经点开了别的，或者离开了星图
+    if (!p || !engine || pick.value || trip.open || route.query.at !== at) return
+    i = a.offsets[v] + p.row!
+  }
   if (i >= 0 && i !== paperIndex.value) selectPaper(i)
 }
 function random() {
@@ -648,6 +670,7 @@ onMounted(async () => {
   cleanup = [() => ro.disconnect(), () => document.removeEventListener('visibilitychange', vis), () => removeEventListener('keydown', onKey)]
   engine.start()
 
+  openAt()
   try { titles.value = await loadTitles() } catch (e) { console.error(e) }
   if (titles.value?.hidden.size && engine) { engine.off = titles.value.hidden; repaint() }
   openAt()
@@ -725,7 +748,7 @@ const pct = (v: number) => (v * 100).toFixed(1) + '%'
           <h2 lang="en" class="vt-title">{{ current.title }}</h2>
           <p v-if="detail?.authors?.length" class="authors">{{ detail.authors.slice(0, 5).join(', ') }}<template v-if="detail.authors.length > 5"> 等 {{ detail.authors.length }} 人</template></p>
           <div class="acts">
-            <router-link v-if="titles && atlas" class="btn btn-solid btn-sm" :to="paperTo(stub(atlas, titles, current.i))">打开论文</router-link>
+            <router-link v-if="detail || (titles && atlas)" class="btn btn-solid btn-sm" :to="paperTo(detail || stub(atlas!, titles!, current.i))">打开论文</router-link>
             <button v-if="detail" class="btn btn-sm" :aria-pressed="library.isFavorite(detail.id)" @click="library.toggleFavorite(detail)"><AppIcon name="star" :size="15" />{{ library.isFavorite(detail.id) ? '已收藏' : '收藏' }}</button>
             <button class="btn btn-sm" @click="openTrip(current.i)"><AppIcon name="route" :size="15" />从这里启航</button>
           </div>

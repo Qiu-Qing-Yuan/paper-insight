@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import * as echarts from 'echarts/core'
 import { TooltipComponent } from 'echarts/components'
 import { CanvasRenderer } from 'echarts/renderers'
@@ -7,11 +7,12 @@ import 'echarts-wordcloud'
 import { usePapersStore } from '../stores/papers'
 import { usePaperFilter } from '../composables/usePaperFilter'
 import { useTheme } from '../composables/useTheme'
-import { filterPapers } from '../api'
-import { extractNounKeywords } from '../utils'
+import type { Words } from '../api'
+import { countWords } from '../utils'
 import { fmt } from '../conf'
 import BarList from '../components/BarList.vue'
 import PaperDrawer from '../components/PaperDrawer.vue'
+import TextNote from '../components/TextNote.vue'
 
 echarts.use([CanvasRenderer, TooltipComponent])
 
@@ -19,10 +20,25 @@ const store = usePapersStore()
 const { isDark } = useTheme()
 const { filter, sortedCategories, sortedSubcategories, filtered, isFiltered, resetFilter } = usePaperFilter()
 
-const hasZh = computed(() => store.papers.some(p => p.abstract_zh))
+const hasZh = computed(() => store.papers.some(p => (p.has || 0) & 2))
 if (!hasZh.value) store.lang = 'en'
 
-const keywords = computed(() => extractNounKeywords(filtered.value, store.lang))
+// 每篇有哪些术语是事先算好的，不必为了词云下载全部摘要
+const words = shallowRef<Words | null>(null)
+const wordsFailed = ref(false)
+async function readWords() {
+  const key = store.activeKey
+  words.value = null
+  wordsFailed.value = false
+  try {
+    const w = await store.readWords(store.activeConference, store.activeYear)
+    if (store.activeKey === key) words.value = w
+  } catch { if (store.activeKey === key) wordsFailed.value = true }
+}
+watch(() => store.activeKey, readWords, { immediate: true })
+const rows = computed(() => words.value?.[store.lang])
+
+const keywords = computed(() => countWords(filtered.value, rows.value))
 const top = computed(() => keywords.value.slice(0, 30).map(([k, n]) => ({ key: k, label: k, value: n })))
 
 // 各细分方向论文里最常出现的词，比「关键词数量」更能说明方向特点
@@ -32,13 +48,17 @@ const bySub = computed(() => {
   return Object.entries(groups)
     .sort((a, b) => b[1].length - a[1].length)
     .slice(0, 12)
-    .map(([sub, list]) => ({ sub, count: list.length, words: extractNounKeywords(list, store.lang, 6) }))
+    .map(([sub, list]) => ({ sub, count: list.length, words: countWords(list, rows.value, 6) }))
     .filter(g => g.words.length)
 })
 
 const drawer = ref('')
 const drawerWord = ref('')
-const drawerPapers = computed(() => (drawerWord.value ? filterPapers(filtered.value, { search: drawerWord.value }) : []))
+// 与词云的数字同一口径：列出的就是数进去的那些
+const drawerPapers = computed(() => {
+  const r = rows.value, w = r ? r.of.indexOf(drawerWord.value) : -1
+  return r && w >= 0 ? filtered.value.filter(p => r.rows[p.row!]?.includes(w)) : []
+})
 function openWord(w: string) {
   drawerWord.value = w
   drawer.value = w
@@ -130,11 +150,13 @@ watch(() => filter.category, () => {
       <select v-if="store.venueFilterOptions.length > 1" v-model="filter.venue" class="select" aria-label="会议类别"><option value="">全部类别</option><option v-for="o in store.venueFilterOptions" :key="o.value" :value="o.value">{{ o.group ? '└ ' : '' }}{{ o.label }} ({{ o.count }})</option></select>
       <input v-model.lazy="filter.search" class="field" type="search" placeholder="限定关键词，回车生效" aria-label="限定关键词">
     </div>
-    <p class="status num" role="status">基于 {{ fmt(filtered.length) }} 篇论文<button v-if="isFiltered" class="link" @click="resetFilter">清除条件</button></p>
+    <p class="status num" role="status">基于 {{ fmt(filtered.length) }} 篇论文<button v-if="isFiltered" class="link" @click="resetFilter">清除条件</button><TextNote v-if="filter.search" /></p>
 
     <div class="cloud">
       <div ref="el" class="canvas" role="img" :aria-label="`关键词词云，前几名：${top.slice(0, 5).map(t => t.label).join('、')}`"></div>
-      <div v-if="!keywords.length" class="empty over"><strong>没有提取到关键词</strong>放宽筛选条件后再试</div>
+      <div v-if="wordsFailed" class="empty over"><strong>词云没有加载成功</strong><button class="btn" @click="readWords">重新加载</button></div>
+      <div v-else-if="!words" class="empty over" role="status">正在取出术语</div>
+      <div v-else-if="!keywords.length && !(filter.search && store.textsBusy)" class="empty over"><strong>没有提取到关键词</strong>放宽筛选条件后再试</div>
     </div>
 
     <div class="two">

@@ -6,6 +6,7 @@ import { fmt } from '../conf'
 import AppIcon from '../components/AppIcon.vue'
 import PagerBar from '../components/PagerBar.vue'
 import PaperRow from '../components/PaperRow.vue'
+import TextNote from '../components/TextNote.vue'
 import { toEnglish } from '../terms'
 import { autoZh, translateTitles } from '../zh'
 
@@ -78,6 +79,7 @@ function pickSub(c: string, s: string) {
 
         <div class="status">
           <p class="num" role="status"><b>{{ fmt(total) }}</b> 篇<template v-if="totalPages > 1">，第 {{ page }} / {{ totalPages }} 页</template></p>
+          <TextNote v-if="filter.search" />
           <p v-if="english" class="also">同时按英文 <span lang="en">{{ english }}</span> 查找</p>
           <button v-for="c in chips" :key="c.label" class="chip" :aria-label="`移除筛选 ${c.label}`" @click="c.clear">{{ c.label }}<AppIcon name="close" :size="13" /></button>
           <button v-if="chips.length > 1" class="link" @click="reset">全部清除</button>
@@ -85,7 +87,7 @@ function pickSub(c: string, s: string) {
         </div>
 
         <PaperRow v-for="(p, i) in items" :key="p.id" :paper="p" :index="offset + i + 1" :q="filter.search" />
-        <div v-if="!total" class="empty"><strong>没有符合条件的论文</strong>放宽筛选条件，或换一个关键词<br><button class="btn" @click="reset">清除全部条件</button></div>
+        <div v-if="!total && !(filter.search && store.textsBusy)" class="empty"><strong>没有符合条件的论文</strong>放宽筛选条件，或换一个关键词<br><button class="btn" @click="reset">清除全部条件</button></div>
         <PagerBar :page="page" :total="totalPages" @go="goToPage" />
       </div>
     </div>

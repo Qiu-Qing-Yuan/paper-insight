@@ -1,5 +1,7 @@
 import { reactive, ref, watch } from 'vue'
 import type { Paper } from './types'
+import { lacksText } from './api'
+import { loadText } from './texts'
 import rules from './glossary.json'
 
 // 中文译文。来源依次是：随馆藏存好的译文文件、本站的翻译接口、浏览器自带的翻译（Chrome / Edge，在本机完成）。
@@ -107,11 +109,14 @@ const whole = (p: Paper, zh: Zh | null) => !!zh?.title && (!!zh.abstract || !p.a
 /** 译一篇。byBrowser：用户同意下载语言包后，直接用浏览器自带的翻译 */
 export async function translate(p: Paper, byBrowser = false): Promise<void> {
   const s = zhOf(p), key = `${volOf(p)}/${p.id}`
-  if (s.busy || whole(p, s.zh)) return
+  if (s.busy || (!lacksText(p) && whole(p, s.zh))) return
   s.busy = true
   s.error = ''
   s.need = 'none'
   try {
+    await loadText(p)
+    if (s.zh && !s.zh.abstract && p.abstract_zh) s.zh = { ...s.zh, abstract: p.abstract_zh }
+    if (whole(p, s.zh)) return
     const kept = await recall(key)
     if (whole(p, kept)) { s.zh = kept; return }
     let zh: Zh | null = null, why = '翻译服务暂时连不上'

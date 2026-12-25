@@ -2,9 +2,8 @@
 import { computed, onMounted, reactive, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { usePapersStore } from '../../stores/papers'
-import { fetchVolume, readSchedules } from '../../api'
+import { fetchList, fetchText, readSchedules } from '../../api'
 import type { ScheduleEntry } from '../../api'
-import { categorizeDetailed } from '../../utils'
 import { CONF_ORDER, fmt } from '../../conf'
 import { ask } from '../../desk/api'
 import { ago } from '../../desk/stats'
@@ -54,9 +53,9 @@ async function edit(key: string) {
   opening.value = true
   said.fix = ''
   try {
-    const list = await fetchVolume(m[1], Number(m[2])), raw = list.find(p => p.id === m[3])
+    const list = await fetchList(m[1], Number(m[2])), raw = list.find(p => p.id === m[3])
     if (!raw) throw new Error('没有找到这篇论文，它所在的那一卷可能已经移除')
-    for (const p of list) if (!p.category || p === raw) { const c = categorizeDetailed(p.title, p.abstract_en || ''); p.category = c.category; p.subcategory = c.subcategory }
+    await fetchText(raw)
     const uniq = (k: 'category' | 'subcategory') => [...new Set(list.map(p => p[k] || ''))].filter(Boolean).sort((a, b) => a.localeCompare(b, 'zh'))
     editing.value = { key, raw, cats: uniq('category'), subs: uniq('subcategory') }
     const f = saved.value?.fixes[key] || {}

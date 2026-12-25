@@ -1,11 +1,11 @@
 import { defineStore } from 'pinia'
 import { ref, shallowRef, computed } from 'vue'
 import type { Paper, Conference } from '../types'
-import { categorizeDetailed } from '../utils'
 import { CONF_ORDER, DEFAULT_VOLUME, isOpenReviewConf, parseVolume, tierLabels, tierOf, volumeKey } from '../conf'
 import type { Tier } from '../conf'
 import * as api from '../api'
 import { applyFixes, siteReady } from '../site'
+import { loadTexts as readTexts } from '../texts'
 
 const VOLUME_STORAGE_KEY = 'acl_active_volume'
 
@@ -35,14 +35,7 @@ export const usePapersStore = defineStore('papers', () => {
     const key = volumeKey(conf, year)
     let job = cache.get(key)
     if (!job) {
-      job = Promise.all([api.fetchVolume(conf, year), siteReady()]).then(([data]) => {
-        for (const p of data) {
-          const r = categorizeDetailed(p.title, p.abstract_en || '')
-          p.category = r.category
-          p.subcategory = r.subcategory
-        }
-        return applyFixes(data)
-      })
+      job = Promise.all([api.fetchList(conf, year), siteReady()]).then(([data]) => applyFixes(data))
       job.catch(() => cache.delete(key))
       cache.set(key, job)
     }
@@ -85,10 +78,50 @@ export const usePapersStore = defineStore('papers', () => {
     }
   }
 
+  function forget(conf: string, year: number) {
+    const key = volumeKey(conf, year)
+    cache.delete(key)
+    words.delete(key)
+    api.forgetTexts(key)
+    if (textsKey.value === key) textsKey.value = ''
+    if (loadedKey.value === key) loadedKey.value = ''
+  }
   async function reload() {
-    cache.delete(activeKey.value)
-    loadedKey.value = ''
+    forget(activeConference.value, activeYear.value)
     await ensureLoaded()
+  }
+
+  // ===== 整卷摘要：只有按内容搜索时才下载 =====
+  const textsKey = ref('')
+  const textsBusy = ref(false)
+  const textsFailed = ref(false)
+  const textsReady = computed(() => textsKey.value === activeKey.value)
+  async function loadTexts() {
+    const key = activeKey.value
+    if (!ready.value || textsReady.value || textsBusy.value) return
+    textsBusy.value = true
+    textsFailed.value = false
+    try {
+      await readTexts(papers.value, activeConference.value, activeYear.value)
+      if (activeKey.value === key) textsKey.value = key
+    } catch {
+      if (activeKey.value === key) textsFailed.value = true
+    } finally {
+      textsBusy.value = false
+    }
+  }
+
+  // ===== 词表 =====
+  const words = new Map<string, Promise<api.Words>>()
+  function readWords(conf: string, year: number) {
+    const key = volumeKey(conf, year)
+    let job = words.get(key)
+    if (!job) {
+      job = api.fetchWords(conf, year)
+      job.catch(() => words.delete(key))
+      words.set(key, job)
+    }
+    return job
   }
 
   function setVolume(conf: string, year: number) {
@@ -97,6 +130,7 @@ export const usePapersStore = defineStore('papers', () => {
     activeYear.value = year
     error.value = null
     loading.value = false
+    textsFailed.value = false
     localStorage.setItem(VOLUME_STORAGE_KEY, volumeKey(conf, year))
   }
 
@@ -190,6 +224,7 @@ export const usePapersStore = defineStore('papers', () => {
     papers, categories, subcategories, catSubMap,
     loading, error, ready,
     shelf, shelfTotal, isOpenReview, graded, labels, tiers, venueCounts, venueFilterOptions,
-    ensureLoaded, reload, readVolume, forget: (conf: string, year: number) => { cache.delete(volumeKey(conf, year)); if (loadedKey.value === volumeKey(conf, year)) loadedKey.value = '' }, setVolume, loadConferences, locate, paperCount,
+    textsReady, textsBusy, textsFailed, loadTexts, readWords,
+    ensureLoaded, reload, readVolume, forget, setVolume, loadConferences, locate, paperCount,
   }
 })

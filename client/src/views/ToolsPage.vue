@@ -4,15 +4,17 @@ import { usePapersStore } from '../stores/papers'
 import { fmt } from '../conf'
 import BarList from '../components/BarList.vue'
 import PaperRow from '../components/PaperRow.vue'
+import { useFullText } from '../composables/useFullText'
 
 const store = usePapersStore()
 const text = ref('')
 const mode = ref<'author' | 'title' | 'abstract'>('author')
 const MODES = [['author', '作者'], ['title', '标题'], ['abstract', '摘要']] as const
 
+useFullText(() => mode.value === 'abstract')
 const results = computed(() => {
   const q = text.value.toLowerCase().trim()
-  if (!q) return []
+  if (!q || (mode.value === 'abstract' && !store.textsReady)) return []
   return store.papers.filter(p => {
     if (mode.value === 'title') return (p.title || '').toLowerCase().includes(q)
     if (mode.value === 'author') return (p.authors || []).some(a => a.toLowerCase().includes(q))
@@ -41,7 +43,8 @@ function pickAuthor(a: string) {
       <input v-model="text" class="field" type="search" :placeholder="mode === 'author' ? '作者姓名，如 Iryna Gurevych' : '输入关键词'" aria-label="检索词">
     </div>
     <template v-if="text.trim()">
-      <p class="status num" role="status">找到 {{ fmt(results.length) }} 篇<template v-if="results.length > 50">，显示前 50 篇</template></p>
+      <p v-if="mode === 'abstract' && !store.textsReady" class="status" role="status"><template v-if="store.textsFailed">摘要没有读到。<button class="link" @click="store.loadTexts()">再试一次</button></template><template v-else>正在读取摘要</template></p>
+      <p v-else class="status num" role="status">找到 {{ fmt(results.length) }} 篇<template v-if="results.length > 50">，显示前 50 篇</template></p>
       <PaperRow v-for="p in results.slice(0, 50)" :key="p.id" :paper="p" :q="mode === 'abstract' ? '' : text" />
       <div v-if="!results.length" class="empty"><strong>没有匹配的论文</strong>检查拼写，或换一个检索范围</div>
     </template>

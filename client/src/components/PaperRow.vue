@@ -5,6 +5,7 @@ import { useLibraryStore } from '../stores/library'
 import { paperLinkUrl, paperTo, scholarUrl, splitHits } from '../utils'
 import { tierOf, venueLabel } from '../conf'
 import { autoZh, translate, zhOf } from '../zh'
+import { useText } from '../texts'
 import AppIcon from './AppIcon.vue'
 import ZhNote from './ZhNote.vue'
 
@@ -14,12 +15,18 @@ const library = useLibraryStore()
 const expanded = ref(false)
 const zh = computed(() => zhOf(props.paper))
 const zhTitle = computed(() => zh.value.zh?.title || '')
-const zhText = computed(() => props.paper.abstract_zh || zh.value.zh?.abstract || '')
-const chinese = ref(!!props.paper.abstract_zh || autoZh.value)
-const abstract = computed(() => (chinese.value && zhText.value) || props.paper.abstract_en || zhText.value)
+const text = useText(() => props.paper)
+const { waiting, failed } = text
+const zhText = computed(() => text.zh.value || zh.value.zh?.abstract || '')
+const chinese = ref(!!props.paper.abstract_zh || ((props.paper.has || 0) & 2) > 0 || autoZh.value)
+const abstract = computed(() => (chinese.value && zhText.value) || text.en.value || zhText.value)
+async function read() {
+  await text.load()
+  if (expanded.value && chinese.value && !zhText.value && !failed.value) translate(props.paper)
+}
 function toggle() {
   expanded.value = !expanded.value
-  if (expanded.value && chinese.value && !zhText.value) translate(props.paper)
+  if (expanded.value) read()
 }
 function swap() {
   chinese.value = !chinese.value
@@ -39,13 +46,14 @@ const fav = computed(() => library.isFavorite(props.paper.id))
       <h3 class="vt-source"><router-link :to="paperTo(paper)"><template v-for="(s, i) in splitHits(paper.title, q)" :key="i"><mark v-if="s.hit">{{ s.text }}</mark><template v-else>{{ s.text }}</template></template></router-link></h3>
       <p v-if="zhTitle && (autoZh || expanded)" class="zh-title">{{ zhTitle }}</p>
       <p v-if="authors" class="authors"><template v-for="(s, i) in splitHits(authors, q)" :key="i"><mark v-if="s.hit">{{ s.text }}</mark><template v-else>{{ s.text }}</template></template></p>
-      <template v-if="abstract && expanded"><p class="abs" :lang="chinese && zhText ? undefined : 'en'">{{ abstract }}</p><ZhNote v-if="chinese" class="note" :paper="paper" /></template>
+      <p v-if="expanded && waiting" class="abs wait" role="status"><template v-if="failed">摘要没有读到。<button class="link" @click="read">再试一次</button></template><template v-else>正在读取摘要</template></p>
+      <template v-else-if="abstract && expanded"><p class="abs" :lang="chinese && zhText ? undefined : 'en'">{{ abstract }}</p><ZhNote v-if="chinese" class="note" :paper="paper" /></template>
       <div class="meta">
         <span v-if="showVolume && paper.source" class="vol">{{ paper.source }} <span class="num">{{ paper.year }}</span></span>
         <span v-if="paper.venue" class="tier-tag"><i class="swatch" :data-tier="tierOf(paper.venue)"></i>{{ venueLabel(paper.venue) }}</span>
         <span v-if="paper.subcategory">{{ paper.subcategory }}</span>
-        <button v-if="abstract" class="act" :aria-expanded="expanded" @click="toggle">{{ expanded ? '收起摘要' : '摘要' }}</button>
-        <button v-if="expanded && paper.abstract_en" class="act" @click="swap">{{ chinese ? '看英文' : '译成中文' }}</button>
+        <button v-if="waiting || abstract" class="act" :aria-expanded="expanded" @click="toggle">{{ expanded ? '收起摘要' : '摘要' }}</button>
+        <button v-if="expanded && text.en.value" class="act" @click="swap">{{ chinese ? '看英文' : '译成中文' }}</button>
         <a v-if="paperLinkUrl(paper)" class="act" :href="paperLinkUrl(paper)" target="_blank" rel="noopener">PDF</a>
         <a class="act" :href="scholarUrl(paper.title)" target="_blank" rel="noopener">Scholar</a>
       </div>
@@ -71,6 +79,7 @@ h3 a:focus-visible::after { outline: 2px solid var(--c-t); outline-offset: -2px;
 .note { position: relative; z-index: 1; margin-top: 10px; max-width: 72ch; }
 .authors { margin-top: 4px; font-size: 14px; color: var(--ink-2); }
 .abs { position: relative; z-index: 1; margin-top: 10px; font-family: var(--serif); font-size: 15.5px; line-height: 1.7; color: var(--ink-2); max-width: 72ch; }
+.wait { font-family: var(--ui); font-size: 14px; color: var(--ink-3); }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 9px; font-size: 13px; color: var(--ink-3); }
 .vol { font-weight: 650; color: var(--c-t); }
 .act { position: relative; z-index: 1; padding: 3px 0; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }

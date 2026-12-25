@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { usePapersStore } from '../stores/papers'
 import { fetchSchedules } from '../api'
 import type { ScheduleEntry } from '../api'
@@ -50,7 +50,18 @@ onMounted(async () => {
     scheduleState.value = 'error'
   }
 })
-onUnmounted(() => clearInterval(timer))
+onUnmounted(() => { clearInterval(timer); clearTimeout(ahead) })
+
+// 首页看得差不多了，先把当前卷的列表（几百 KB）取好，点进去就不用等。开了省流量模式的不取
+let ahead: ReturnType<typeof setTimeout> | undefined
+watch(() => store.activeKey, () => {
+  clearTimeout(ahead)
+  if ((navigator as any).connection?.saveData) return
+  ahead = setTimeout(() => {
+    store.readVolume(store.activeConference, store.activeYear).catch(() => { /* 真正打开时会再取，并说明原因 */ })
+    import('./PapersPage.vue').catch(() => {})
+  }, 2500)
+}, { immediate: true })
 </script>
 
 <template>

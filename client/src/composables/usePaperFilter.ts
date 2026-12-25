@@ -2,6 +2,7 @@ import { reactive, computed } from 'vue'
 import type { Paper, FilterState } from '../types'
 import { usePapersStore } from '../stores/papers'
 import { filterPapers } from '../api'
+import { useFullText } from './useFullText'
 
 /** 页面内的临时筛选（不写入 URL），用于词云页 */
 export function usePaperFilter() {
@@ -16,7 +17,8 @@ export function usePaperFilter() {
     byCount(filter.category ? store.catSubMap[filter.category] || {} : store.subcategories)
   )
 
-  const filtered = computed<Paper[]>(() => filterPapers(store.papers, { ...filter }))
+  useFullText(() => !!filter.search)
+  const filtered = computed<Paper[]>(() => (store.textsReady, filterPapers(store.papers, { ...filter })))
   const isFiltered = computed(() => Object.values(filter).some(Boolean))
 
   function resetFilter() {

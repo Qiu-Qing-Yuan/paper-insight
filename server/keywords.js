@@ -158,6 +158,16 @@ const ZH_NOUN_SET = new Set([
   '人工评估', '自动评估',
 ]);
 
+/** 一篇论文里出现的术语，每个只算一次，按出现的先后排列 */
+function wordsOf(p, lang = 'en') {
+  if (lang === 'en') {
+    const text = ((p.title || '') + ' ' + (p.abstract_en || '')).toLowerCase();
+    const words = (text.match(/\b[a-zA-Z][a-zA-Z\-]{2,}\b/g) || []).map(w => w.replace(/^-+|-+$/g, ''));
+    return [...new Set(words)].filter(w => NOUN_SET.has(w));
+  }
+  return [...new Set((p.abstract_zh || '').match(/[一-龥]{2,6}/g) || [])].filter(w => ZH_NOUN_SET.has(w));
+}
+
 /**
  * 提取名词性关键词
  * @param {Array} papers - 论文数组
@@ -167,33 +177,11 @@ const ZH_NOUN_SET = new Set([
  */
 function extractNounKeywords(papers, lang = 'en', topN = 150) {
   const keywords = {};
-
-  for (const p of papers) {
-    if (lang === 'en') {
-      const text = (p.title || '') + ' ' + (p.abstract_en || '');
-      const words = new Set(
-        (text.toLowerCase().match(/\b[a-zA-Z][a-zA-Z\-]{2,}\b/g) || [])
-          .map(w => w.replace(/^-+|-+$/g, ''))
-      );
-      for (const w of words) {
-        if (NOUN_SET.has(w)) {
-          keywords[w] = (keywords[w] || 0) + 1;
-        }
-      }
-    } else {
-      const text = p.abstract_zh || '';
-      const zhWords = new Set(text.match(/[一-龥]{2,6}/g) || []);
-      for (const w of zhWords) {
-        if (ZH_NOUN_SET.has(w)) {
-          keywords[w] = (keywords[w] || 0) + 1;
-        }
-      }
-    }
-  }
+  for (const p of papers) for (const w of wordsOf(p, lang)) keywords[w] = (keywords[w] || 0) + 1;
 
   return Object.entries(keywords)
     .sort((a, b) => b[1] - a[1])
     .slice(0, topN);
 }
 
-module.exports = { extractNounKeywords, NOUN_SET, ZH_NOUN_SET };
+module.exports = { extractNounKeywords, wordsOf, NOUN_SET, ZH_NOUN_SET };

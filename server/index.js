@@ -12,6 +12,7 @@ const chokidar = require('chokidar');
 const DataCache = require('./cache');
 const library = require('./library');
 const desk = require('./desk');
+const slim = require('./slim');
 const { queryPapers, getFilterOptions } = require('./paginated');
 
 const PORT = Number(process.env.PORT) || 8000;
@@ -226,7 +227,15 @@ app.use('/api', (req, res) => {
   res.status(404).json({ error: 'Not found' });
 });
 
-// 论文数据直接读 client/public/data/，导入新论文后不用重新构建网页
+// 论文列表、摘要分片和词表由原始文件现算
+app.use('/data', (req, res, next) => {
+  const body = slim.pick(library.DATA, req.path);
+  if (!body) return next();
+  res.setHeader('Cache-Control', 'no-cache');
+  res.type('json').send(body);
+});
+
+// 其余数据直接读 client/public/data/，导入新论文后不用重新构建网页
 app.use('/data', express.static(library.DATA, { setHeaders: res => res.setHeader('Cache-Control', 'no-cache') }), (req, res) => {
   res.status(404).type('text').send('Not found');
 });

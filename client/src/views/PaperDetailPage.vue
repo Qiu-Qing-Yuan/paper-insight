@@ -14,6 +14,7 @@ import AppIcon from '../components/AppIcon.vue'
 import StarLocator from '../components/StarLocator.vue'
 import ZhNote from '../components/ZhNote.vue'
 import { autoZh, translate, zhOf } from '../zh'
+import { useText } from '../texts'
 
 // App.vue 保证挂载时当前卷已就绪
 const store = usePapersStore()
@@ -56,7 +57,9 @@ const fav = computed(() => library.isFavorite(id.value))
 const view = ref<'en' | 'zh' | 'both'>('en')
 const zh = computed(() => (paper.value ? zhOf(paper.value) : null))
 const zhTitle = computed(() => zh.value?.zh?.title || '')
-const zhText = computed(() => paper.value?.abstract_zh || zh.value?.zh?.abstract || '')
+const { en: enText, zh: ownZh, waiting, failed, load: loadAbstract } = useText(() => paper.value)
+watch(paper, loadAbstract, { immediate: true })
+const zhText = computed(() => ownZh.value || zh.value?.zh?.abstract || '')
 // 选了要看中文、而中文还没有时才去翻译
 function show(v: 'en' | 'zh' | 'both') {
   view.value = v
@@ -85,7 +88,7 @@ watch([id, paper], async () => {
   if (paper.value) {
     library.visit(paper.value)
     if (autoZh.value) show('both')
-    else view.value = zhText.value && paper.value.abstract_en ? 'both' : 'en'
+    else view.value = (paper.value.has === 3 || zhText.value) && paper.value.has !== 2 ? 'both' : 'en'
     return
   }
   // 当前卷还没就位时不算找不到；就位后本页会重新挂载
@@ -146,11 +149,15 @@ async function copyBibtex() {
             </div>
           </div>
           <div class="abs" :class="view">
-            <p v-if="view !== 'zh'" lang="en">{{ paper.abstract_en || '暂无英文摘要' }}</p>
-            <p v-if="view !== 'en' && (zhText || !paper.abstract_en)">{{ zhText || '暂无摘要' }}</p>
-            <div v-else-if="view !== 'en'" class="blank" :class="{ busy: zh?.busy }" aria-hidden="true"><i v-for="k in 9" :key="k"></i></div>
+            <template v-if="view !== 'zh'">
+              <div v-if="waiting" class="blank" :class="{ busy: !failed }" aria-hidden="true"><i v-for="k in 9" :key="k"></i></div>
+              <p v-else lang="en">{{ enText || '暂无英文摘要' }}</p>
+            </template>
+            <p v-if="view !== 'en' && (zhText || (!waiting && !enText))">{{ zhText || '暂无摘要' }}</p>
+            <div v-else-if="view !== 'en'" class="blank" :class="{ busy: zh?.busy || (waiting && !failed) }" aria-hidden="true"><i v-for="k in 9" :key="k"></i></div>
           </div>
-          <ZhNote v-if="view !== 'en'" :paper="paper" />
+          <p v-if="failed" class="missed" role="status">摘要没有读到。<button class="link" @click="loadAbstract">再试一次</button></p>
+          <ZhNote v-else-if="view !== 'en' && !waiting" :paper="paper" />
         </section>
 
         <section class="section">
@@ -222,7 +229,10 @@ async function copyBibtex() {
 .abs { font-family: var(--serif); font-size: 18px; line-height: 1.68; }
 .abs p { max-width: 68ch; hanging-punctuation: first; }
 .abs p:not([lang]) { font-size: 16.5px; line-height: 1.95; }
+.missed { margin-top: 18px; font-size: 14px; color: var(--ink-3); }
 .blank { display: grid; align-content: start; gap: 17px; padding-top: 9px; }
+/* 没有在读取就不占位，否则失败后看着像还在加载 */
+.blank:not(.busy) { display: none; }
 .blank i { height: 13px; background: var(--sunken); border-radius: var(--r); }
 .blank i:last-child { width: 46%; }
 .blank.busy i { background: linear-gradient(90deg, var(--sunken) 30%, var(--line) 50%, var(--sunken) 70%) 0 0 / 300% 100%; animation: sweep 1.4s linear infinite; }

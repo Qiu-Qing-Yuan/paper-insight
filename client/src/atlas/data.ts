@@ -64,8 +64,8 @@ const once = <T>(job: () => Promise<T>) => {
   }
 }
 
-async function get(file: string) {
-  const r = await fetch(BASE + file)
+async function get(file: string, priority: RequestPriority = 'auto') {
+  const r = await fetch(BASE + file, { priority })
   // 开发服务器对不存在的文件会返回 index.html
   if (!r.ok || (r.headers.get('content-type') || '').includes('html')) throw new Error(`星图数据 ${file} 没有加载成功`)
   return r
@@ -120,7 +120,7 @@ export const loadAtlas = once(async (): Promise<Atlas> => {
 })
 
 export const loadTitles = once(async (): Promise<Titles> => {
-  const [d, a] = await Promise.all([get('titles.json').then(r => r.json()), loadAtlas(), siteReady()])
+  const [d, a] = await Promise.all([get('titles.json', 'low').then(r => r.json()), loadAtlas(), siteReady()])
   const t: Titles = { ids: d.ids, titles: d.titles, lower: [], hidden: new Set() }
   for (const [key, f] of Object.entries(site.fixes)) {
     const i = f.title || f.hidden ? indexOfKey(a, t, key) : -1
@@ -139,7 +139,7 @@ export const loadWords = once(async (): Promise<Words> => (await get('words.json
 
 const NEAR = 8
 export const loadNeighbors = once(async () => {
-  const [{ n }, buf] = await Promise.all([loadAtlas(), get('neighbors.bin').then(r => r.arrayBuffer())])
+  const [{ n }, buf] = await Promise.all([loadAtlas(), get('neighbors.bin', 'low').then(r => r.arrayBuffer())])
   // 论文超过 65,536 篇后，编号用 4 字节存
   return buf.byteLength === n * NEAR * 4 ? new Uint32Array(buf) : new Uint16Array(buf)
 })
@@ -229,9 +229,10 @@ export function createPaperReader() {
   }
   worker.onerror = e => fail(new Error(e.message || '后台线程没有启动'))
   return {
-    read: (conf: string, year: number, id: string) => new Promise<Paper | null>((ok, no) => {
+    /** who 是论文编号，或它在这一卷里的位置。给了 count 而这一卷不是这么多篇时返回 null：星图数据与论文数据对不上，位置不可信 */
+    read: (conf: string, year: number, who: string | number, count?: number) => new Promise<Paper | null>((ok, no) => {
       waiting.set(++seq, { ok, no })
-      worker.postMessage({ seq, conf, year, id })
+      worker.postMessage({ seq, conf, year, who, count })
     }),
     close() { worker.terminate(); waiting.clear() },
   }

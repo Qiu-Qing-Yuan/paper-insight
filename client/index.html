@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="浏览 ACL、EMNLP、NeurIPS、ICML、ICLR 近三年的会议论文：按方向筛选、词云、统计与会议日程。">
+  <meta name="description" content="浏览 ACL、EMNLP、NeurIPS、ICML、ICLR 近四年的会议论文：按方向筛选、词云、统计与会议日程。">
   <title>Paper Insight</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='7' height='22' rx='1' fill='%231F7A4D'/%3E%3Crect x='11' y='3' width='10' height='25' rx='1' fill='%232B63C0'/%3E%3Crect x='22' y='8' width='6' height='20' rx='1' fill='%23B8402F'/%3E%3C/svg%3E">
   <script>
@@ -16,7 +16,30 @@
         root.setAttribute('data-theme', dark ? 'dark' : 'light')
         var vol = localStorage.getItem('acl_active_volume')
         if (vol) root.setAttribute('data-conf', vol.split('-')[0])
+        var keeper = localStorage.getItem('pi_admin')
       } catch (e) { /* 隐私模式下 localStorage 不可用，沿用默认值 */ }
+
+      // 网页代码还在下载时，就把这一页要用的代码和数据一起要来，不必排队
+      function ahead(href, as) {
+        var l = document.createElement('link')
+        if (as) { l.rel = 'preload'; l.as = as } else l.rel = 'modulepreload'
+        l.crossOrigin = 'anonymous' // 与 Vite 加载代码和样式的方式一致，否则会下载两遍
+        l.href = href
+        document.head.appendChild(l)
+      }
+      var hash = location.hash.slice(1).split('?'), page = hash[0].split('/')[1] || ''
+      var files = /*PAGES*/{}[page] || []
+      files.forEach(function (f) { ahead(f, /\.css$/.test(f) ? 'style' : '') })
+      ahead('/data/conferences.json', 'fetch')
+      if (!keeper) ahead('/api/desk/site', 'fetch')
+      if (/^(overview|papers|paper|wordcloud|charts|tools)$/.test(page)) {
+        var v = (/(?:^|&)v=([^&]+)/.exec(hash[1] || '') || [])[1] || vol || 'ACL-2025'
+        if (/^(ACL|EMNLP|NeurIPS|ICML|ICLR)-\d{4}$/.test(v)) {
+          ahead('/data/list/' + v + '.json', 'fetch')
+          if (page === 'wordcloud') ahead('/data/words/' + v + '.json', 'fetch')
+        }
+      }
+      if (/^(atlas|trends)$/.test(page)) { ahead('/data/atlas/meta.json', 'fetch'); ahead('/data/atlas/points.bin', 'fetch') }
     })()
   </script>
 </head>
