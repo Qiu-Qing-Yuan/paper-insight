@@ -15,6 +15,7 @@ import StarLocator from '../components/StarLocator.vue'
 import ZhNote from '../components/ZhNote.vue'
 import { autoZh, translate, zhOf } from '../zh'
 import { useText } from '../texts'
+import { putFirst } from '../ui'
 
 // App.vue 保证挂载时当前卷已就绪
 const store = usePapersStore()
@@ -25,13 +26,20 @@ const router = useRouter()
 const id = computed(() => String(route.params.id || ''))
 const paper = computed(() => store.papers.find(p => p.id === id.value))
 
-// 星图里的位置与内容最接近的论文（跨会议、跨年份）；数据没取到时退回同细分方向的论文
+const { en: enText, zh: ownZh, waiting, failed, load: loadAbstract } = useText(() => paper.value)
+
+// 星图里的位置与内容最接近的论文（跨会议、跨年份）；数据没取到时退回同细分方向的论文。
+// 星图数据有 3 MB，等摘要到了再取，免得抢它的带宽
 const spot = shallowRef<{ atlas: Atlas; titles: Titles; i: number; near: number[] } | null>(null)
 const spotFailed = ref(false)
 watch(paper, async p => {
   spot.value = null
   spotFailed.value = false
   if (!p) return
+  const text = loadAbstract()
+  putFirst(text)
+  await text
+  if (paper.value?.id !== p.id) return
   try {
     const [atlas, titles] = await Promise.all([loadAtlas(), loadTitles()])
     const i = indexOf(atlas, titles, p.id, store.activeConference, store.activeYear)
@@ -57,8 +65,6 @@ const fav = computed(() => library.isFavorite(id.value))
 const view = ref<'en' | 'zh' | 'both'>('en')
 const zh = computed(() => (paper.value ? zhOf(paper.value) : null))
 const zhTitle = computed(() => zh.value?.zh?.title || '')
-const { en: enText, zh: ownZh, waiting, failed, load: loadAbstract } = useText(() => paper.value)
-watch(paper, loadAbstract, { immediate: true })
 const zhText = computed(() => ownZh.value || zh.value?.zh?.abstract || '')
 // 选了要看中文、而中文还没有时才去翻译
 function show(v: 'en' | 'zh' | 'both') {

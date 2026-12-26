@@ -234,6 +234,6 @@ export function createPaperReader() {
       waiting.set(++seq, { ok, no })
       worker.postMessage({ seq, conf, year, who, count })
     }),
-    close() { worker.terminate(); waiting.clear() },
+    close() { worker.terminate(); fail(new Error('已经离开')) },
   }
 }

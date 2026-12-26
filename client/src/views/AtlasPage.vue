@@ -11,7 +11,7 @@ import type { Paper } from '../types'
 import { useLibraryStore } from '../stores/library'
 import { applyFixes, siteReady } from '../site'
 import { paperTo } from '../utils'
-import { setNight } from '../ui'
+import { putFirst, setNight } from '../ui'
 import AppIcon from '../components/AppIcon.vue'
 import YearBars from '../components/YearBars.vue'
 import EraBar from '../components/EraBar.vue'
@@ -231,16 +231,19 @@ function openRoute() {
   else openTrip(from)
 }
 /** 链接可以直接指向某一颗星：?at=ICLR-2025/<论文编号> */
-async function openAt() {
+function target() {
   const at = String(route.query.at || ''), cut = at.indexOf('/')
   const vol = cut > 0 ? parseVolume(at.slice(0, cut)) : null
-  const a = atlas.value
-  if (!vol || !a || !engine) return
-  const id = at.slice(cut + 1), v = volOf(vol.conf, vol.year)
+  return vol && { at, ...vol, id: at.slice(cut + 1) }
+}
+async function openAt() {
+  const to = target(), a = atlas.value
+  if (!to || !a || !engine) return
+  const { at, id, conf, year } = to, v = volOf(conf, year)
   let i = -1
-  if (titles.value) i = indexOf(a, titles.value, id, vol.conf, vol.year)
+  if (titles.value) i = indexOf(a, titles.value, id, conf, year)
   else if (v >= 0) {
-    const p = await reader!.read(vol.conf, vol.year, id, a.counts[v]).catch(() => null)
+    const p = await reader!.read(conf, year, id, a.counts[v]).catch(() => null)
     // 等的时候可能已经点开了别的，或者离开了星图
     if (!p || !engine || pick.value || trip.open || route.query.at !== at) return
     i = a.offsets[v] + p.row!
@@ -631,6 +634,10 @@ function onKey(e: KeyboardEvent) {
 let cleanup: (() => void)[] = []
 onMounted(async () => {
   setNight(true)
+  // 链接指向某一篇时，它的内容和星图一起取，不等星图画好
+  reader = createPaperReader()
+  const to = target()
+  if (to) putFirst(reader.read(to.conf, to.year, to.id))
   try {
     atlas.value = await loadAtlas()
     atlas.value.years.forEach((_, y) => years.add(y))
@@ -643,7 +650,6 @@ onMounted(async () => {
     error.value = e?.message || '星图没有加载成功'
     return
   }
-  reader = createPaperReader()
   labels = new Labels(labelHost.value!, engine, selectRegion)
   engine.resize(stage.value!.clientWidth, stage.value!.clientHeight)
   pose()
@@ -670,7 +676,9 @@ onMounted(async () => {
   cleanup = [() => ro.disconnect(), () => document.removeEventListener('visibilitychange', vis), () => removeEventListener('keydown', onKey)]
   engine.start()
 
-  openAt()
+  // 全部题目有 2 MB，等卡片上的内容到了再取，免得抢它的带宽
+  await openAt()
+  if (!engine) return
   try { titles.value = await loadTitles() } catch (e) { console.error(e) }
   if (titles.value?.hidden.size && engine) { engine.off = titles.value.hidden; repaint() }
   openAt()
